@@ -138,8 +138,8 @@ class CatConfig:
     CAT_EXPEDITION_IMG_DIR = os.path.join(CAT_EXPEDITION_DIR, "expedition")    # 剧情/Boss图文件夹
     CAT_EXPEDITION_ACTS_PATH = os.path.join(CAT_EXPEDITION_DIR, "expedition_acts.json")  # 关卡配置
 
-    CAT_EXPEDITION_RANDOM_MIN = 0.8   # 伤害随机下限
-    CAT_EXPEDITION_RANDOM_MAX = 1.2   # 伤害随机上限
+    CAT_EXPEDITION_RANDOM_MIN = 0.0000   # 伤害随机下限（保留四位小数）
+    CAT_EXPEDITION_RANDOM_MAX = 2.0000   # 伤害随机上限
 
     CAT_EXPEDITION_CRIT_CHANCE = 0.10  # 远征暴击概率
     CAT_EXPEDITION_CRIT_MULT = 1.5     # 远征暴击伤害倍率

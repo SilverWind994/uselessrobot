@@ -172,6 +172,28 @@ def _save_json(path: str, data: dict) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
+def expedition_mult_rank(entries: list, limit: int = 3) -> dict:
+    """按本次远征倍率排行（倍率不含天气/地形加成，含暴击）。
+
+    返回倍率最高（最暴力刀）与最低（最平和刀）各 limit 条，均带出刀日期。
+    历史记录里没有 mult 字段的条目直接跳过。
+    """
+    rows = []
+    for entry in entries or []:
+        mult = entry.get("mult")
+        if not isinstance(mult, (int, float)):
+            continue
+        rows.append({
+            "qq": str(entry.get("qq", "")),
+            "name": entry.get("name", ""),
+            "mult": round(float(mult), 4),
+            "date": entry.get("date", ""),
+        })
+    high = sorted(rows, key=lambda r: r["mult"], reverse=True)[:limit]
+    low = sorted(rows, key=lambda r: r["mult"])[:limit]
+    return {"high": high, "low": low, "count": len(rows)}
+
+
 class CatExpeditionPlugin:
     """猫猫远征队：抽卡养成 + 远征战斗小游戏"""
 
@@ -1274,22 +1296,23 @@ class CatExpeditionPlugin:
         if total_power <= 0:
             return ["你还没有喵喵喵～"]
 
-        # 随机系数
-        ratio = random.uniform(CatConfig.CAT_EXPEDITION_RANDOM_MIN,
-                               CatConfig.CAT_EXPEDITION_RANDOM_MAX)
-        damage = int(total_power * ratio)
+        # 随机倍率：0.0000~2.0000，保留四位小数
+        ratio = round(random.uniform(CatConfig.CAT_EXPEDITION_RANDOM_MIN,
+                                     CatConfig.CAT_EXPEDITION_RANDOM_MAX), 4)
 
-        # 暴击：概率造成 1.5 倍伤害
+        # 暴击：概率额外 ×1.5。本次倍率记录暴击，但不含天气/地形加成
         is_crit = random.random() < CatConfig.CAT_EXPEDITION_CRIT_CHANCE
-        if is_crit:
-            damage = int(damage * CatConfig.CAT_EXPEDITION_CRIT_MULT)
+        mult = round(ratio * (CatConfig.CAT_EXPEDITION_CRIT_MULT if is_crit else 1), 4)
+        damage = int(total_power * mult)
 
         # 扣减Boss血量
         exp["boss_hp"] = max(0, exp["boss_hp"] - damage)
         exp["damage_log"].append({
             "qq": str(ctx.user_id),
             "name": ctx.sender_nickname or f"玩家{ctx.user_id}",
-            "damage": damage
+            "damage": damage,
+            "mult": mult,
+            "date": today,
         })
 
         # 遗物·曦座日轮圣盾：1% 概率本次远征不消耗当日次数
@@ -1310,8 +1333,8 @@ class CatExpeditionPlugin:
             lines = self._handle_stage_clear(ctx, exp, stage_cfg, act_cfg)
         else:
             hp_percent = exp["boss_hp"] / stage_cfg["boss_hp"] * 100
-            if hp_percent > 25:
-                # 血量>25%：显示详细伤害明细
+            if hp_percent > 10:
+                # 血量>10%：显示详细伤害明细
                 lines = [
                     f"【远征】{act_cfg.get('name', '???')} 第{exp['stage']}关",
                     f"天气：{weather} | 地形：{terrain}",
@@ -1322,14 +1345,14 @@ class CatExpeditionPlugin:
                     lines.extend(detail_lines)
                 else:
                     lines.append("  无匹配天气/地形的猫猫")
-                lines.append(f"总战力：{base_total}×{1+total_bonus_ratio:.2f}={total_power}，随机倍率：{ratio:.2f}")
+                lines.append(f"总战力：{base_total}×{1+total_bonus_ratio:.2f}={total_power}，随机倍率：{ratio:.4f}")
                 if sword_bonus:
                     lines.append(f"遗物加成：圣辉誓约长剑 +{sword_bonus} 战力")
                 crit_text = f"（⚡暴击 ×{CatConfig.CAT_EXPEDITION_CRIT_MULT}）" if is_crit else ""
-                lines.append(f"本次伤害：{damage}{crit_text}")
+                lines.append(f"本次倍率：{mult:.4f}{crit_text}｜本次伤害：{damage}")
                 lines.append(f"Boss剩余血量：{exp['boss_hp']}/{stage_cfg['boss_hp']}（{hp_percent:.1f}%）")
             else:
-                # 血量≤25%：只显示"???"，不说伤害
+                # 血量≤10%：只显示"???"，不说伤害
                 lines = [
                     f"【远征】{act_cfg.get('name', '???')} 第{exp['stage']}关",
                     f"天气：{weather} | 地形：{terrain}",
@@ -1533,39 +1556,34 @@ class CatExpeditionPlugin:
                 lines.insert(0, "———")
             self._send_act_image(ctx, act_cfg, "boss_image")
 
-        if hp_percent > 25:
+        if hp_percent > 10:
             lines.append(f"血量：{exp['boss_hp']}/{boss_max}（{hp_percent:.1f}%）")
         else:
             lines.append("血量：???")
 
         lines.append(f"地形：{terrain}")
         lines.append(f"通关奖励：🐟{stage_cfg['reward_fish']} 💎{stage_cfg['reward_eye']}")
-        lines.append(f"第1名：🐟{stage_cfg['top1_fish']} 💎{stage_cfg['top1_eye']}")
-        lines.append(f"第2名：🐟{stage_cfg['top2_fish']} 💎{stage_cfg['top2_eye']}")
-        lines.append(f"第3名：🐟{stage_cfg['top3_fish']} 💎{stage_cfg['top3_eye']}")
-        lines.append(f"最后一击：🐟{stage_cfg['last_hit_fish']} 💎{stage_cfg['last_hit_eye']}")
+        lines.append(f"刀奖励（最暴力/最平和/最幸运/最后刀）："
+                     f"🐟{stage_cfg['last_hit_fish']} 💎{stage_cfg['last_hit_eye']}")
 
-        # 排行榜（血量>25%才显示）；单独作为第二段，和关卡信息分开发
+        # 倍率榜（血量>10%才显示）；每次出刀都参与排名并标注日期
         rank_lines = []
-        if hp_percent > 25:
-            damage_log = exp.get("damage_log", [])
-            if damage_log:
-                # 按QQ聚合伤害
-                totals = {}
-                names = {}
-                for entry in damage_log:
-                    qq = entry["qq"]
-                    totals[qq] = totals.get(qq, 0) + entry["damage"]
-                    names[qq] = entry["name"]
-                sorted_players = sorted(totals.items(), key=lambda x: x[1], reverse=True)
-                rank_lines.append("【伤害排行】")
-                for i, (qq, dmg) in enumerate(sorted_players[:10], 1):
-                    name = names.get(qq, qq)
-                    rank_lines.append(f"  {i}. {name}：{dmg}")
+        if hp_percent > 10:
+            board = expedition_mult_rank(exp.get("damage_log", []))
+            rank_lines.append("【倍率榜】")
+            if board["count"]:
+                rank_lines.append("最暴力刀：")
+                for r in board["high"]:
+                    rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
+                rank_lines.append("最平和刀：")
+                for r in board["low"]:
+                    rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
+            else:
+                rank_lines.append("  还没有人出手喵")
         else:
-            rank_lines.append("【伤害排行】???")
+            rank_lines.append("【倍率榜】???")
 
-        # 拆成两段发：关卡信息一段，伤害排行一段，群聊整条太长容易被拒
+        # 拆成两段发：关卡信息一段，倍率榜一段，群聊整条太长容易被拒
         self._reply_lines(ctx, lines)
         if rank_lines:
             self._reply_lines(ctx, rank_lines)
@@ -1604,40 +1622,40 @@ class CatExpeditionPlugin:
             self._update_player(int(qq), p)
         lines.append(f"通关奖励（全员 {len(participants)} 人）：🐟{stage_cfg['reward_fish']} 💎{stage_cfg['reward_eye']}")
 
-        # 发放 top3 奖励
+        # 四刀奖励：最暴力刀 / 最平和刀 / 最幸运刀 / 最后刀，统一按尾刀标准发放
         damage_log = exp.get("damage_log", [])
-        if damage_log:
-            totals = {}
-            names = {}
-            for entry in damage_log:
-                qq = entry["qq"]
-                totals[qq] = totals.get(qq, 0) + entry["damage"]
-                names[qq] = entry["name"]
-            sorted_players = sorted(totals.items(), key=lambda x: x[1], reverse=True)
+        knife_fish = stage_cfg["last_hit_fish"]
+        knife_eye = stage_cfg["last_hit_eye"]
 
-            for i, (qq, dmg) in enumerate(sorted_players[:3], 1):
-                p = self._peek_player(int(qq))
-                if p:
-                    self._change_currency(int(qq), p, "fish",
-                                          stage_cfg[f"top{i}_fish"], f"远征第{i}名")
-                    self._change_currency(int(qq), p, "eye_stones",
-                                          stage_cfg[f"top{i}_eye"], f"远征第{i}名")
-                    self._update_player(int(qq), p)
-                name = names.get(qq, qq)
-                lines.append(f"  第{i}名 {name}：🐟{stage_cfg[f'top{i}_fish']} 💎{stage_cfg[f'top{i}_eye']}")
-
-        # 发放最后一击奖励
-        last_hit = exp.get("damage_log", [])
-        if last_hit:
-            last_qq = last_hit[-1]["qq"]
-            p = self._peek_player(int(last_qq))
+        def _award_knife(entry: dict, label: str, detail: str = "") -> None:
+            """按尾刀标准给某一刀的发刀人发奖，并在通关信息里列一行"""
+            qq = int(entry["qq"])
+            p = self._peek_player(qq)
             if p:
-                self._change_currency(int(last_qq), p, "fish",
-                                      stage_cfg["last_hit_fish"], "远征最后一击")
-                self._change_currency(int(last_qq), p, "eye_stones",
-                                      stage_cfg["last_hit_eye"], "远征最后一击")
-                self._update_player(int(last_qq), p)
-            lines.append(f"  最后一击 {last_hit[-1]['name']}：🐟{stage_cfg['last_hit_fish']} 💎{stage_cfg['last_hit_eye']}")
+                self._change_currency(qq, p, "fish", knife_fish, f"远征{label}")
+                self._change_currency(qq, p, "eye_stones", knife_eye, f"远征{label}")
+                self._update_player(qq, p)
+            suffix = f"（{detail}）" if detail else ""
+            lines.append(f"  {label}{suffix} {entry.get('name', qq)}：🐟{knife_fish} 💎{knife_eye}")
+
+        if damage_log:
+            # 最暴力刀（倍率最高）与最平和刀（倍率最低）
+            mult_entries = [e for e in damage_log if isinstance(e.get("mult"), (int, float))]
+            if mult_entries:
+                hardest = max(mult_entries, key=lambda e: e["mult"])
+                softest = min(mult_entries, key=lambda e: e["mult"])
+                _award_knife(hardest, "最暴力刀", f"×{hardest['mult']:.4f}")
+                _award_knife(softest, "最平和刀", f"×{softest['mult']:.4f}")
+
+            # 最幸运刀：随机百分比 × 总刀数得到目标刀位，取最接近的那一刀
+            # （百分比与计算方式都不告诉玩家，只公布结果）
+            target = len(damage_log) * random.uniform(0.01, 1.0)
+            _, lucky_hit = min(enumerate(damage_log, 1),
+                               key=lambda pair: (abs(pair[0] - target), pair[0]))
+            _award_knife(lucky_hit, "最幸运刀")
+
+            # 最后刀：击杀 Boss 的那一刀
+            _award_knife(damage_log[-1], "最后刀")
 
         # 进入下一关
         stages = act_cfg.get("stages", [])

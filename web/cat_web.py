@@ -11,7 +11,8 @@ import os
 from datetime import date
 
 from plugins.cat_config import CatConfig
-from plugins.cat_expedition import CatExpeditionPlugin, CAT_RARITY_ORDER
+from plugins.cat_expedition import (CatExpeditionPlugin, CAT_RARITY_ORDER,
+                                    expedition_mult_rank)
 from core.message_sender import MessageSender
 from core.command_router import CommandContext
 import avatar_web
@@ -204,20 +205,17 @@ def cat_collection(qq: int) -> dict:
 
 # ==================== 远征 ====================
 
-def _ranking(exp: dict) -> list:
-    """按 QQ 聚合伤害排行（全部玩家）"""
-    totals, names = {}, {}
-    for entry in exp.get("damage_log", []):
-        qq = entry.get("qq")
-        totals[qq] = totals.get(qq, 0) + entry.get("damage", 0)
-        names[qq] = entry.get("name", qq)
-    ranked = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)
-    return [{"qq": qq, "name": names.get(qq, qq), "damage": dmg,
-             "avatar": avatar_web.avatar_url(qq)} for qq, dmg in ranked]
+def _mult_board(exp: dict) -> dict:
+    """当前 Boss 的倍率榜：最暴力刀（倍率最高）与最平和刀（倍率最低），带出刀日期"""
+    board = expedition_mult_rank(exp.get("damage_log", []))
+    for key in ("high", "low"):
+        for row in board[key]:
+            row["avatar"] = avatar_web.avatar_url(row.get("qq", ""))
+    return board
 
 
 def expedition_state(qq: int):
-    """当前远征 Boss 情况：血量（≤25% 隐藏）、奖励、伤害排行、剧情"""
+    """当前远征 Boss 情况：血量（≤10% 隐藏）、奖励、倍率榜、剧情"""
     exp = _ensure_expedition()
     act = exp.get("act", 1)
     act_cfg = _plugin._get_act_config(act)
@@ -228,18 +226,16 @@ def expedition_state(qq: int):
     boss_max = stage_cfg.get("boss_hp", 1)
     hp = exp.get("boss_hp", boss_max)
     percent = hp / boss_max * 100 if boss_max else 0
-    hidden = percent <= 25
+    hidden = percent <= 10
 
     rewards = {
         "clear": {"fish": stage_cfg.get("reward_fish", 0), "eye": stage_cfg.get("reward_eye", 0)},
-        "top": [
-            {"rank": i, "fish": stage_cfg.get(f"top{i}_fish", 0), "eye": stage_cfg.get(f"top{i}_eye", 0)}
-            for i in (1, 2, 3)
-        ],
-        "last_hit": {"fish": stage_cfg.get("last_hit_fish", 0), "eye": stage_cfg.get("last_hit_eye", 0)},
+        # 最暴力刀 / 最平和刀 / 最幸运刀 / 最后刀 统一按尾刀标准
+        "knife": {"fish": stage_cfg.get("last_hit_fish", 0), "eye": stage_cfg.get("last_hit_eye", 0)},
     }
 
     player = _player(qq)
+    board = _mult_board(exp)
     return {
         "act": act,
         "act_name": act_cfg.get("name", "???"),
@@ -251,7 +247,9 @@ def expedition_state(qq: int):
         "boss_max": None if hidden else boss_max,
         "percent": None if hidden else round(percent, 1),
         "rewards": rewards,
-        "ranking": [] if hidden else _ranking(exp),
+        "mult_high": [] if hidden else board["high"],
+        "mult_low": [] if hidden else board["low"],
+        "mult_count": 0 if hidden else board["count"],
         "story_text": act_cfg.get("story_text", "") if exp.get("stage") == 1 else "",
         "boss_text": act_cfg.get("boss_text", "") if exp.get("stage") == 10 and not hidden else "",
         "ran_today": player.get("last_expedition") == _today(),

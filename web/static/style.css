@@ -575,6 +575,7 @@ code { background: #120f0d; border: 1px solid var(--line); border-radius: 6px; p
 .rank-name { flex: 1; }
 .rank-val { color: var(--blue); font-weight: 700; }
 .rank-reward { color: var(--text-dim); font-size: 12px; }
+.rank-head { color: var(--text-dim); font-size: 13px; margin-top: 4px; }
 
 /* ---------- 遗物研究 ---------- */
 

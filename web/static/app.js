@@ -3496,21 +3496,25 @@ function renderExpedition(s) {
   const rw = s.rewards;
   expRewards.innerHTML = `
     <div class="exp-rw-row"><span class="exp-rw-tag">通关奖励（全员）</span>${rewardText(rw.clear)}</div>
-    ${rw.top.map((t) => `<div class="exp-rw-row"><span class="exp-rw-tag">第${t.rank}名</span>${rewardText(t)}</div>`).join('')}
-    <div class="exp-rw-row"><span class="exp-rw-tag">最后一击</span>${rewardText(rw.last_hit)}</div>`;
+    <div class="exp-rw-row"><span class="exp-rw-tag">最暴力 / 最平和 / 最幸运 / 最后刀</span>${rewardText(rw.knife)}</div>`;
 
   if (s.hidden) {
-    expRank.innerHTML = '<p class="room-empty">Boss 血量已低于 25%，伤害排行暂不公开喵</p>';
-  } else if (!s.ranking.length) {
+    expRank.innerHTML = '<p class="room-empty">Boss 血量已低于 10%，倍率榜暂不公开喵</p>';
+  } else if (!s.mult_count) {
     expRank.innerHTML = '<p class="room-empty">还没有人出手喵</p>';
   } else {
-    expRank.innerHTML = s.ranking.map((r, i) => `
+    const knifeRow = (r, tag) => `
       <div class="rank-row">
-        <span class="rank-no">${i + 1}</span>
+        <span class="rank-no">${tag}</span>
         ${avatarHtml(r)}
         <span class="rank-name">${esc(r.name)}</span>
-        <span class="rank-val">${r.damage}</span>
-      </div>`).join('');
+        <span class="rank-val">×${Number(r.mult).toFixed(4)}</span>
+        <span class="rank-reward">${esc(r.date)}</span>
+      </div>`;
+    expRank.innerHTML = '<div class="rank-head">最暴力刀</div>'
+      + s.mult_high.map((r) => knifeRow(r, '🗡️')).join('')
+      + '<div class="rank-head">最平和刀</div>'
+      + s.mult_low.map((r) => knifeRow(r, '🌿')).join('');
   }
 
   btnExpRun.disabled = !!s.ran_today;

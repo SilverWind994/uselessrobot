@@ -998,7 +998,7 @@ def cat_collection(cat_token: str = Cookie(default="")) -> JSONResponse:
 
 @app.get("/api/expedition/state")
 def expedition_state(cat_token: str = Cookie(default="")) -> JSONResponse:
-    """当前远征 Boss 情况：血量、奖励、伤害排行"""
+    """当前远征 Boss 情况：血量、奖励、倍率榜"""
     qq = _auth_qq(cat_token)
     if qq is None:
         return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)

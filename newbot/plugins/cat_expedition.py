@@ -172,7 +172,7 @@ def _save_json(path: str, data: dict) -> None:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
 
-def expedition_mult_rank(entries: list, limit: int = 3) -> dict:
+def expedition_mult_rank(entries: list, limit: int = 5) -> dict:
     """按本次远征倍率排行（倍率不含天气/地形加成，含暴击）。
 
     返回倍率最高（最暴力刀）与最低（最平和刀）各 limit 条，均带出刀日期。

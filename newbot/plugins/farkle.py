@@ -160,8 +160,8 @@ _DIE_DIST = {
     DICE_FLOAT: (1 / 6,) * 6,
     DICE_TWIN: (1 / 6,) * 6,
     DICE_SICH_A: (1 / 6, 2 / 6, 2 / 6, 1 / 6, 0.0, 0.0),
-    # 西克曼 B 的 8 在 DP 里近似成 6（8 点本身由 _roll_die 单独返回）
-    DICE_SICH_B: (1 / 6, 0.0, 1 / 6, 1 / 6, 1 / 6, 2 / 6),
+    # 西克曼 B：1/3/4/5/6/8，第 7 位是 8 点（偶数万能）
+    DICE_SICH_B: (1 / 6, 0.0, 1 / 6, 1 / 6, 1 / 6, 1 / 6, 1 / 6),
 }
 
 _DIE_NAMES = {
@@ -645,15 +645,18 @@ def _roll_has_score(dice) -> bool:
 _BOT_POLICY_CACHE = {}
 
 
-def _subset_score_counts(counts, wilds):
+def _subset_score_counts(counts, wilds, even_wilds=0):
     """按「每面颗数 + 万能面数量」计算一组锁定骰子的得分；无解返回 None。
 
     counts 为 6 元组（点数 1~6 各几颗，不含万能面）；万能面必须参与三张/顺子或
     小顺子，不能单独当 1/5 散点，与玩家手动锁定时的校验规则保持一致。
+    even_wilds 为西克曼 B 的 8 点数量，只能当 2/4/6 参与组合。
     """
-    if wilds == 0:
-        return _score_selection({i + 1: c for i, c in enumerate(counts) if c})
     reals = Counter({i + 1: c for i, c in enumerate(counts) if c})
+    if even_wilds:
+        return _score_with_wilds(reals, Counter(), even_wilds, wilds)
+    if wilds == 0:
+        return _score_selection(reals)
     best = None
     for combo in itertools.combinations_with_replacement(range(1, 7), wilds):
         merged = Counter(reals)
@@ -667,10 +670,10 @@ def _subset_score_counts(counts, wilds):
     return best
 
 
-def _subset_score_counts_fin(counts, wilds):
+def _subset_score_counts_fin(counts, wilds, even_wilds=0):
     """fin 骰组的策略计分：无万能面时启用 2、2、3 的 223 分组合。"""
-    if wilds:
-        return _subset_score_counts(counts, wilds)
+    if wilds or even_wilds:
+        return _subset_score_counts(counts, wilds, even_wilds)
     reals = Counter({i + 1: c for i, c in enumerate(counts) if c})
     return _score_selection(reals, reals)
 
@@ -698,9 +701,62 @@ def _bot_policy(dice, target: int):
                            dynamic_kind=DICE_GAMBLER if gambler else None,
                            no_bank_kind=DICE_GAMBLER if gambler else None,
                            bonus_kind=DICE_SENBEI if senbei else None,
-                           bonus_per_die=SENBEI_BONUS)
+                           bonus_per_die=SENBEI_BONUS,
+                           twin_kind=DICE_TWIN if DICE_TWIN in kinds else None,
+                           reroll_kind=DICE_FLOAT if DICE_FLOAT in kinds else None,
+                           even_wild_kind=DICE_SICH_B if DICE_SICH_B in kinds else None)
         _BOT_POLICY_CACHE[key] = pol
     return pol
+
+
+def _shakuni_turn_ev(policy) -> float:
+    """沙恭尼骰组的「空手开一轮」期望得分。
+
+    首掷只摇 3 颗普通骰；看到结果后再自选沙恭尼点数，最后摇剩下 2 颗，
+    之后按该骰组的策略表继续最优打法。选点发生在看到前 3 颗之后，所以
+    不能简单当成 6 颗均匀骰。"""
+    hand_kinds = [DICE_NORMAL] * 5 + [DICE_SHAKUNI]
+    cache: Dict[tuple, float] = {}
+
+    def hand_value(values) -> float:
+        key = tuple(sorted(values))
+        hit = cache.get(key)
+        if hit is not None:
+            return hit
+        best = 0.0
+        n = len(values)
+        for mask in range(1, 1 << n):
+            counts = [0] * 6
+            for i in range(n):
+                if mask >> i & 1:
+                    v = values[i]
+                    if 1 <= v <= 6:
+                        counts[v - 1] += 1
+            sc = policy.score_counts(tuple(counts), 0)
+            if sc is None:
+                continue
+            rem = [hand_kinds[i] for i in range(n) if not (mask >> i & 1)]
+            total = policy.value(rem, sc)
+            if total > best:
+                best = total
+        cache[key] = best
+        return best
+
+    total = 0.0
+    for a in range(1, 7):
+        for b in range(1, 7):
+            for c in range(1, 7):
+                best_face = 0.0
+                for face in range(1, 7):
+                    ev = 0.0
+                    for r1 in range(1, 7):
+                        for r2 in range(1, 7):
+                            ev += hand_value((a, b, c, face, r1, r2))
+                    ev /= 36.0
+                    if ev > best_face:
+                        best_face = ev
+                total += best_face
+    return total / 216.0
 
 
 def _rem_units(target: int, total: int) -> int:

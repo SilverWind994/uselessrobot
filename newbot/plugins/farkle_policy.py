@@ -39,13 +39,16 @@ _MISS = object()
 
 
 def _multiset_dists(count: int, probs) -> list:
-    """count 颗同种骰子的点数多重集分布：[(每面颗数(6 元组), 概率)]"""
+    """count 颗同种骰子的点数多重集分布：[(每面颗数元组, 概率)]。
+
+    probs 可以是 6 元组（1~6 点），也可以是 7 元组（第 7 位是西克曼 B 的 8 点）。"""
+    nfaces = len(probs)
     out = []
 
     def rec(pos: int, left: int, counts: list, p: float) -> None:
-        if pos == 5:
-            counts[5] = left
-            q = p * probs[5] ** left
+        if pos == nfaces - 1:
+            counts[pos] = left
+            q = p * probs[pos] ** left
             if q > 0:
                 out.append((tuple(counts), q))
             return
@@ -53,7 +56,7 @@ def _multiset_dists(count: int, probs) -> list:
             counts[pos] = k
             rec(pos + 1, left - k, counts, p * math.comb(left, k) * probs[pos] ** k)
 
-    rec(0, count, [0] * 6, 1.0)
+    rec(0, count, [0] * nfaces, 1.0)
     return out
 
 
@@ -72,7 +75,8 @@ class Policy:
                  force_kinds=(), special_kind=None, special_bust_p=0.0,
                  special_bonus_p=0.0, special_bonus_score=0,
                  dynamic_kind=None, no_bank_kind=None,
-                 bonus_kind=None, bonus_per_die=0):
+                 bonus_kind=None, bonus_per_die=0, twin_kind=None,
+                 reroll_kind=None, even_wild_kind=None, even_wild_value=8):
         self._probs = {}
         for k in set(kinds):
             dist = tuple(probs[k])
@@ -97,6 +101,13 @@ class Policy:
         # 加分骰型（如仙贝骰）：本次锁定里每颗该骰型为每颗其他骰额外加分
         self.bonus_kind = bonus_kind
         self.bonus_per_die = int(bonus_per_die)
+        # 双生骰：两颗永远同点，必须同时锁定或同时留下
+        self.twin_kind = twin_kind
+        # 浮骰：爆骰时自动免费重投一次（这里只建模爆骰救援）
+        self.reroll_kind = reroll_kind
+        # 偶数万能骰型（西克曼 B）：掷出 even_wild_value 时只能当 2/4/6 参与组合
+        self.even_wild_kind = even_wild_kind
+        self.even_wild_value = even_wild_value
         self.step = STEP
         self.s_max = max(STEP, int(s_max) // STEP * STEP)
         self._score_cache = {}
@@ -110,7 +121,8 @@ class Policy:
             # 特殊结果骰型不能与同分布的普通骰合并：它有爆骰/大成功等额外语义；
             # 动态骰型与加分骰型同理（计分规则与普通骰不同）
             if (k == wild_kind or k == special_kind or k == dynamic_kind
-                    or k == bonus_kind):
+                    or k == bonus_kind or k == twin_kind or k == reroll_kind
+                    or k == even_wild_kind):
                 canon[k] = k
                 continue
             sig = tuple(round(p, 9) for p in probs[k])
@@ -151,20 +163,31 @@ class Policy:
         key = tuple(sorted(self.canon.get(k, k) for k in kinds))
         return key or self.full
 
-    def _score(self, counts: tuple, wilds: int):
+    def _score(self, counts: tuple, wilds: int, even_wilds: int = 0):
         """带缓存的子集计分（counts 为不含万能面的每面颗数）"""
-        key = (counts, wilds)
+        key = (counts, wilds, even_wilds)
         hit = self._score_cache.get(key, _MISS)
         if hit is _MISS:
-            hit = self.score_counts(counts, wilds)
+            hit = self.score_counts(counts, wilds, even_wilds)
             self._score_cache[key] = hit
         return hit
 
     def _outcomes(self, state: tuple) -> list:
         """该状态下所有掷出结果：[(按骰型的每面颗数, 概率)]"""
         groups = sorted(Counter(state).items())
-        dists = [(kind, _multiset_dists(cnt, self._probs_of(kind, len(state))))
-                 for kind, cnt in groups]
+        dists = []
+        for kind, cnt in groups:
+            if kind == self.twin_kind and cnt >= 2:
+                # 双生骰永远同点：整组只摇一次，六种点数等概率
+                ds = []
+                for face in range(6):
+                    arr = [0] * 6
+                    arr[face] = cnt
+                    ds.append((tuple(arr), 1.0 / 6))
+                dists.append((kind, ds))
+            else:
+                dists.append(
+                    (kind, _multiset_dists(cnt, self._probs_of(kind, len(state)))))
         out = []
 
         def rec(i, acc, p):
@@ -202,20 +225,25 @@ class Policy:
         """
         buckets = []
         for kind, counts in outcome:
-            for face in range(6):
-                if counts[face]:
-                    buckets.append((kind, face + 1, counts[face]))
+            for idx, c in enumerate(counts):
+                if not c:
+                    continue
+                # 第 7 位（idx==6）是西克曼 B 的 8 点，按偶数万能处理
+                if kind == self.even_wild_kind and idx == 6:
+                    buckets.append((kind, 0, c, True))
+                else:
+                    buckets.append((kind, idx + 1, c, False))
 
         best = {}
         sel_faces = [0] * 6
         sel_kinds = defaultdict(int)
-        state = {"wilds": 0, "total": 0}
+        state = {"wilds": 0, "even": 0, "total": 0}
 
         def dfs(i):
             if i == len(buckets):
                 if state["total"] == 0:
                     return
-                sc = self._score(tuple(sel_faces), state["wilds"])
+                sc = self._score(tuple(sel_faces), state["wilds"], state["even"])
                 if sc is None:
                     return
                 if self.bonus_kind:
@@ -232,16 +260,23 @@ class Policy:
                     best[rem_i] = sc
                 return
 
-            kind, face, cnt = buckets[i]
+            kind, face, cnt, is_even = buckets[i]
             wild = (kind == self.wild_kind and face == self.wild_value)
-            # 强制计分的骰型必须整批选中（如开司骰）
-            choices = (cnt,) if kind in self.force_kinds else range(cnt + 1)
+            # 强制计分的骰型必须整批选中（如开司骰）；双生骰必须同时锁定或同时留下
+            if kind in self.force_kinds:
+                choices = (cnt,)
+            elif kind == self.twin_kind:
+                choices = (0, cnt)
+            else:
+                choices = range(cnt + 1)
             for k in choices:
                 if k:
                     sel_kinds[kind] += k
                     state["total"] += k
                     if wild:
                         state["wilds"] += k
+                    elif is_even:
+                        state["even"] += k
                     else:
                         sel_faces[face - 1] += k
                 dfs(i + 1)
@@ -250,6 +285,8 @@ class Policy:
                     state["total"] -= k
                     if wild:
                         state["wilds"] -= k
+                    elif is_even:
+                        state["even"] -= k
                     else:
                         sel_faces[face - 1] -= k
 
@@ -264,6 +301,32 @@ class Policy:
             grouped = defaultdict(float)
             for outcome, p in self._outcomes(state):
                 best = self._options(outcome, state_counts)
+                if not best and self.reroll_kind and state_counts.get(self.reroll_kind):
+                    # 爆骰时浮骰自动免费重投一次：换一个点数再看能否计分
+                    cur = None
+                    for kind, counts in outcome:
+                        if kind == self.reroll_kind:
+                            for fi, c in enumerate(counts):
+                                if c:
+                                    cur = fi
+                    if cur is not None:
+                        share = p / 6.0
+                        for v in range(6):
+                            if v == cur:
+                                grouped[()] += share
+                                continue
+                            new = []
+                            for kind, counts in outcome:
+                                if kind == self.reroll_kind:
+                                    arr = list(counts)
+                                    arr[cur] -= 1
+                                    arr[v] += 1
+                                    new.append((kind, tuple(arr)))
+                                else:
+                                    new.append((kind, counts))
+                            b2 = self._options(tuple(new), state_counts)
+                            grouped[tuple(sorted(b2.items())) if b2 else ()] += share
+                        continue
                 key = tuple(sorted(best.items())) if best else ()
                 grouped[key] += p
             # 特殊结果骰型（20 面骰）：正常面的概率整体收缩，另外拆出
@@ -431,13 +494,13 @@ class Policy:
         sel_faces = [0] * 6
         sel_kinds = defaultdict(int)
         chosen = []
-        st = {"wilds": 0, "total": 0, "best": None}
+        st = {"wilds": 0, "even": 0, "total": 0, "best": None}
 
         def dfs(i):
             if i == len(keys):
                 if st["total"] == 0:
                     return
-                sc = self._score(tuple(sel_faces), st["wilds"])
+                sc = self._score(tuple(sel_faces), st["wilds"], st["even"])
                 if sc is None:
                     return
                 if self.bonus_kind:
@@ -461,8 +524,14 @@ class Policy:
             kind, value = keys[i]
             idxs = buckets[keys[i]]
             wild = (kind == self.wild_kind and value == self.wild_value)
-            # 强制计分的骰型必须整批选中（如开司骰）
-            choices = (len(idxs),) if kind in self.force_kinds else range(len(idxs) + 1)
+            is_even = (kind == self.even_wild_kind and value == self.even_wild_value)
+            # 强制计分的骰型必须整批选中（如开司骰）；双生骰必须同时锁定或同时留下
+            if kind in self.force_kinds:
+                choices = (len(idxs),)
+            elif kind == self.twin_kind:
+                choices = (0, len(idxs))
+            else:
+                choices = range(len(idxs) + 1)
             for k in choices:
                 if k:
                     sel_kinds[kind] += k
@@ -470,6 +539,8 @@ class Policy:
                     chosen.extend(idxs[:k])
                     if wild:
                         st["wilds"] += k
+                    elif is_even:
+                        st["even"] += k
                     else:
                         sel_faces[value - 1] += k
                 dfs(i + 1)
@@ -479,6 +550,8 @@ class Policy:
                     st["total"] -= k
                     if wild:
                         st["wilds"] -= k
+                    elif is_even:
+                        st["even"] -= k
                     else:
                         sel_faces[value - 1] -= k
 
@@ -796,7 +869,8 @@ def build_policy(kinds, probs, score_counts, s_max, wild_kind=None, wild_value=1
                  force_kinds=(), special_kind=None, special_bust_p=0.0,
                  special_bonus_p=0.0, special_bonus_score=0,
                  dynamic_kind=None, no_bank_kind=None,
-                 bonus_kind=None, bonus_per_die=0) -> Policy:
+                 bonus_kind=None, bonus_per_die=0, twin_kind=None,
+                 reroll_kind=None, even_wild_kind=None, even_wild_value=8) -> Policy:
     """构造（并求解）一副骰组的最优策略。
 
     kinds        : 6 个骰型字符串
@@ -816,5 +890,6 @@ def build_policy(kinds, probs, score_counts, s_max, wild_kind=None, wild_value=1
     pol = Policy(kinds, probs, score_counts, s_max, wild_kind, wild_value,
                  force_kinds, special_kind, special_bust_p, special_bonus_p,
                  special_bonus_score, dynamic_kind, no_bank_kind,
-                 bonus_kind, bonus_per_die)
+                 bonus_kind, bonus_per_die, twin_kind, reroll_kind,
+                 even_wild_kind, even_wild_value)
     return pol

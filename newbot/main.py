@@ -179,8 +179,11 @@ class Bot:
             return {}
 
         if ctx.is_group and not self._groups.find(ctx.group_id):
+            print(f"[skip] group {ctx.group_id} not connected, "
+                  f"send __connecttouselessrobot__ in that group")
             return {}
         if ctx.is_private and not self._users.find(ctx.user_id):
+            print(f"[skip] private {ctx.user_id} not connected")
             return {}
 
         # 何切阿瓦隆：出题人待发图状态下的图片捕获（优先于指令路由）

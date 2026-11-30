@@ -31,10 +31,14 @@ class MessageSender:
 
     def _post(self, endpoint: str, payload: Dict[str, Any]) -> Optional[requests.Response]:
         try:
-            return requests.post(f"{self._base_url}/{endpoint}", json=payload, timeout=15)
+            resp = requests.post(f"{self._base_url}/{endpoint}", json=payload, timeout=15)
         except requests.RequestException as e:
             print(f"[MessageSender] Request failed: {e}")
             return None
+        # OneBot 出错时也返回 200 以外的状态码，不检查就会变成“发出去了但没反应”
+        if resp.status_code != 200:
+            print(f"[MessageSender] {endpoint} -> {resp.status_code}: {resp.text[:200]}")
+        return resp
 
     def _send_to_target(self, target: Target, message_segment: Dict[str, Any]) -> Optional[requests.Response]:
         if target.is_group:

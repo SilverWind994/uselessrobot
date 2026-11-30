@@ -1,4 +1,8 @@
+import re
 from typing import Callable, List, Dict, Any, Optional, Set
+
+# 群聊里 @机器人 时，消息开头会带 [CQ:at,qq=...]，解析指令前要先剥掉
+_CQ_PREFIX_RE = re.compile(r"^(?:\s*\[CQ:[^\]]*\])+\s*")
 
 
 class CommandContext:
@@ -13,21 +17,23 @@ class CommandContext:
         self.is_group = self.message_type == "group"
         self.is_private = self.message_type == "private"
         self.sender_nickname = data.get("sender", {}).get("nickname", "")
+        # 去掉开头 @ 的 CQ 码后的指令文本，群聊与私聊解析保持一致
+        self.command_text = _CQ_PREFIX_RE.sub("", self.raw_message).strip()
 
     def get_target_data(self) -> Dict[str, Any]:
         return self.raw_data
 
     def split_message(self) -> tuple:
-        parts = self.raw_message.split(" ", 1)
+        parts = self.command_text.split(" ", 1)
         if len(parts) > 1:
             parts[1] = parts[1].strip()
         return tuple(parts)
 
     def get_instruction(self) -> str:
-        return self.raw_message.split(" ", 1)[0].lower()
+        return self.command_text.split(" ", 1)[0].lower()
 
     def get_args(self) -> str:
-        parts = self.raw_message.split(" ", 1)
+        parts = self.command_text.split(" ", 1)
         return parts[1].strip() if len(parts) > 1 else ""
 
 

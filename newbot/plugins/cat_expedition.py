@@ -1574,7 +1574,7 @@ class CatExpeditionPlugin:
             lines.append("")
             lines.append("【伤害排行】???")
 
-        self._sender.reply(ctx, "\n".join(lines))
+        self._reply_lines(ctx, lines)
 
     def _handle_stage_clear(self, ctx: CommandContext, exp: dict,
                             stage_cfg: dict, act_cfg: dict) -> list:

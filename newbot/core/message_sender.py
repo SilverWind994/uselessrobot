@@ -3,10 +3,6 @@ import requests
 from dataclasses import dataclass
 from typing import Optional, List, Dict, Any
 
-from config import Config
-
-# 群消息发送失败时，私聊通知管理员的冷却时间（秒），避免刷屏
-NOTIFY_INTERVAL = 60
 # 群消息发送失败后的重试间隔（秒）
 RETRY_DELAY = 0.8
 
@@ -36,7 +32,6 @@ class Target:
 class MessageSender:
     def __init__(self, base_url: str = "http://localhost:3000"):
         self._base_url = base_url.rstrip("/")
-        self._notified_at: Dict[int, float] = {}
 
     def _request(self, endpoint: str, payload: Dict[str, Any]):
         """发一次请求并判定成败，返回 (resp, ok, reason)；打印和通知由 _post 负责"""
@@ -66,7 +61,7 @@ class MessageSender:
         return resp, True, ""
 
     def _post(self, endpoint: str, payload: Dict[str, Any],
-              retries: int = 0, notify: bool = True) -> Optional[requests.Response]:
+              retries: int = 0) -> Optional[requests.Response]:
         """发送请求；群消息失败时默认重试一次（NTQQ 偶发 sequence 错误、连续发送过快）"""
         resp, ok, reason = self._request(endpoint, payload)
         attempt = 0
@@ -80,34 +75,11 @@ class MessageSender:
         preview = ""
         msg = payload.get("message")
         if isinstance(msg, list) and msg:
-            preview = str(msg[0].get("data", {}).get("text", ""))[:60]
+            preview = str(msg[0].get("data", {}).get("text", ""))[:40]
         elif isinstance(msg, str):
-            preview = msg[:60]
+            preview = msg[:40]
         print(f"[MessageSender] {endpoint} failed -> {reason} | msg={preview}")
-        # 群消息被拒时 QQ 侧不会给任何反馈，私聊管理员一份错误，免得上群干等
-        group_id = payload.get("group_id")
-        if notify and endpoint == "send_group_msg" and group_id:
-            self._notify_group_failure(
-                group_id,
-                f"[群消息发送失败] 群 {group_id}\n"
-                f"返回：{reason}\n"
-                f"内容开头：{preview or '（图片/非文本）'}")
         return resp
-
-    def _notify_group_failure(self, group_id: int, text: str) -> None:
-        """把群发送失败的原因私聊给管理员；同一群有冷却时间，避免刷屏"""
-        admins = list(getattr(Config, "ADMIN_USER_IDS", []) or [])
-        if not admins:
-            return
-        now = time.time()
-        if now - self._notified_at.get(group_id, 0.0) < NOTIFY_INTERVAL:
-            return
-        self._notified_at[group_id] = now
-        for admin in admins:
-            self._post("send_private_msg", {
-                "user_id": admin,
-                "message": [{"type": "text", "data": {"text": text}}],
-            })
 
 
     def _send_to_target(self, target: Target, message_segment: Dict[str, Any]) -> Optional[requests.Response]:

@@ -7,6 +7,8 @@ from config import Config
 
 # 群消息发送失败时，私聊通知管理员的冷却时间（秒），避免刷屏
 NOTIFY_INTERVAL = 60
+# 群消息发送失败后的重试间隔（秒）
+RETRY_DELAY = 0.8
 
 
 @dataclass
@@ -36,52 +38,60 @@ class MessageSender:
         self._base_url = base_url.rstrip("/")
         self._notified_at: Dict[int, float] = {}
 
-    def _post(self, endpoint: str, payload: Dict[str, Any]) -> Optional[requests.Response]:
+    def _request(self, endpoint: str, payload: Dict[str, Any]):
+        """发一次请求并判定成败，返回 (resp, ok, reason)；打印和通知由 _post 负责"""
         try:
             resp = requests.post(f"{self._base_url}/{endpoint}", json=payload, timeout=15)
         except requests.RequestException as e:
-            print(f"[MessageSender] Request failed: {e}")
-            return None
+            return None, False, f"请求异常: {e}"
         # OneBot 出错有两种表现：HTTP 非 200，或 HTTP 200 但 status=failed / retcode!=0。
         # 不检查就会变成“发出去了但群里没反应”，排查起来毫无线索。
-        failed = resp.status_code != 200
-        detail = ""
+        if resp.status_code != 200:
+            return resp, False, f"HTTP {resp.status_code}: {resp.text[:200]}"
         try:
             body = resp.json()
         except ValueError:
-            body = None
-        if isinstance(body, dict):
-            status = str(body.get("status", "ok")).lower()
-            try:
-                retcode = int(body.get("retcode") or 0)
-            except (TypeError, ValueError):
-                retcode = -1
-            # status=async 是部分实现（go-cqhttp 等）的异步成功返回，retcode 为 1，不算失败
-            if status not in ("ok", "async") or (status == "ok" and retcode != 0):
-                failed = True
-                detail = f"status={status} retcode={retcode} " \
-                         f"msg={body.get('message') or body.get('wording') or ''}"
-        elif not failed:
-            detail = f"non-json body: {resp.text[:120]}"
-            failed = bool(detail)
-        if failed:
-            preview = ""
-            msg = payload.get("message")
-            if isinstance(msg, list) and msg:
-                preview = str(msg[0].get("data", {}).get("text", ""))[:60]
-            elif isinstance(msg, str):
-                preview = msg[:60]
-            reason = detail or resp.text[:200]
-            print(f"[MessageSender] {endpoint} failed -> {resp.status_code} "
-                  f"{reason} | msg={preview}")
-            # 群消息被拒时 QQ 侧不会给任何反馈，私聊管理员一份错误，免得上群干等
-            group_id = payload.get("group_id")
-            if endpoint == "send_group_msg" and group_id:
-                self._notify_group_failure(
-                    group_id,
-                    f"[群消息发送失败] 群 {group_id}\n"
-                    f"返回：{resp.status_code} {reason}\n"
-                    f"内容开头：{preview or '（图片/非文本）'}")
+            return resp, False, f"非 JSON 返回: {resp.text[:120]}"
+        if not isinstance(body, dict):
+            return resp, True, ""
+        status = str(body.get("status", "ok")).lower()
+        try:
+            retcode = int(body.get("retcode") or 0)
+        except (TypeError, ValueError):
+            retcode = -1
+        # status=async 是部分实现（go-cqhttp 等）的异步成功返回，retcode 为 1，不算失败
+        if status not in ("ok", "async") or (status == "ok" and retcode != 0):
+            return resp, False, (f"status={status} retcode={retcode} "
+                                 f"msg={body.get('message') or body.get('wording') or ''}")
+        return resp, True, ""
+
+    def _post(self, endpoint: str, payload: Dict[str, Any],
+              retries: int = 0, notify: bool = True) -> Optional[requests.Response]:
+        """发送请求；群消息失败时默认重试一次（NTQQ 偶发 sequence 错误、连续发送过快）"""
+        resp, ok, reason = self._request(endpoint, payload)
+        attempt = 0
+        while not ok and attempt < retries:
+            attempt += 1
+            time.sleep(RETRY_DELAY)
+            resp, ok, reason = self._request(endpoint, payload)
+        if ok:
+            return resp
+
+        preview = ""
+        msg = payload.get("message")
+        if isinstance(msg, list) and msg:
+            preview = str(msg[0].get("data", {}).get("text", ""))[:60]
+        elif isinstance(msg, str):
+            preview = msg[:60]
+        print(f"[MessageSender] {endpoint} failed -> {reason} | msg={preview}")
+        # 群消息被拒时 QQ 侧不会给任何反馈，私聊管理员一份错误，免得上群干等
+        group_id = payload.get("group_id")
+        if notify and endpoint == "send_group_msg" and group_id:
+            self._notify_group_failure(
+                group_id,
+                f"[群消息发送失败] 群 {group_id}\n"
+                f"返回：{reason}\n"
+                f"内容开头：{preview or '（图片/非文本）'}")
         return resp
 
     def _notify_group_failure(self, group_id: int, text: str) -> None:
@@ -105,7 +115,7 @@ class MessageSender:
             return self._post("send_group_msg", {
                 "group_id": target.group_id,
                 "message": [message_segment]
-            })
+            }, retries=1)
         return self._post("send_private_msg", {
             "user_id": target.user_id,
             "message": [message_segment]
@@ -158,7 +168,7 @@ class MessageSender:
             return self._post("send_group_msg", {
                 "group_id": target.group_id,
                 "message": segments
-            })
+            }, retries=1)
         return self._post("send_private_msg", {
             "user_id": target.user_id,
             "message": segments

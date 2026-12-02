@@ -1574,7 +1574,8 @@ class CatExpeditionPlugin:
             lines.append("")
             lines.append("【伤害排行】???")
 
-        self._reply_lines(ctx, lines)
+        # boss 信息较长且含大量昵称/数字，群聊整条容易被整条拒收，拆小段发
+        self._reply_lines(ctx, lines, limit=200)
 
     def _handle_stage_clear(self, ctx: CommandContext, exp: dict,
                             stage_cfg: dict, act_cfg: dict) -> list:

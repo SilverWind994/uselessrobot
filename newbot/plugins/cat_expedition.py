@@ -1522,11 +1522,7 @@ class CatExpeditionPlugin:
                 lines.insert(0, "")
                 lines.insert(0, story)
                 lines.insert(0, "———")
-            story_img = act_cfg.get("story_image", "")
-            if story_img:
-                img_path = os.path.join(CatConfig.CAT_EXPEDITION_IMG_DIR, story_img)
-                if os.path.exists(img_path):
-                    self._sender.send_image(Target.from_data(ctx.raw_data), img_path)
+            self._send_act_image(ctx, act_cfg, "story_image")
 
         # 第10关显示Boss登场
         if exp["stage"] == 10 and hp_percent > 0:
@@ -1535,11 +1531,7 @@ class CatExpeditionPlugin:
                 lines.insert(0, "")
                 lines.insert(0, boss_text)
                 lines.insert(0, "———")
-            boss_img = act_cfg.get("boss_image", "")
-            if boss_img:
-                img_path = os.path.join(CatConfig.CAT_EXPEDITION_IMG_DIR, boss_img)
-                if os.path.exists(img_path):
-                    self._sender.send_image(Target.from_data(ctx.raw_data), img_path)
+            self._send_act_image(ctx, act_cfg, "boss_image")
 
         if hp_percent > 25:
             lines.append(f"血量：{exp['boss_hp']}/{boss_max}（{hp_percent:.1f}%）")
@@ -1553,7 +1545,8 @@ class CatExpeditionPlugin:
         lines.append(f"第3名：🐟{stage_cfg['top3_fish']} 💎{stage_cfg['top3_eye']}")
         lines.append(f"最后一击：🐟{stage_cfg['last_hit_fish']} 💎{stage_cfg['last_hit_eye']}")
 
-        # 排行榜（血量>25%才显示）
+        # 排行榜（血量>25%才显示）；单独作为第二段，和关卡信息分开发
+        rank_lines = []
         if hp_percent > 25:
             damage_log = exp.get("damage_log", [])
             if damage_log:
@@ -1565,17 +1558,27 @@ class CatExpeditionPlugin:
                     totals[qq] = totals.get(qq, 0) + entry["damage"]
                     names[qq] = entry["name"]
                 sorted_players = sorted(totals.items(), key=lambda x: x[1], reverse=True)
-                lines.append("")
-                lines.append("【伤害排行】")
+                rank_lines.append("【伤害排行】")
                 for i, (qq, dmg) in enumerate(sorted_players[:10], 1):
                     name = names.get(qq, qq)
-                    lines.append(f"  {i}. {name}：{dmg}")
+                    rank_lines.append(f"  {i}. {name}：{dmg}")
         else:
-            lines.append("")
-            lines.append("【伤害排行】???")
+            rank_lines.append("【伤害排行】???")
 
-        # boss 信息较长且含大量昵称/数字，群聊整条容易被整条拒收，拆小段发
-        self._reply_lines(ctx, lines, limit=200)
+        # 拆成两段发：关卡信息一段，伤害排行一段，群聊整条太长容易被拒
+        self._reply_lines(ctx, lines)
+        if rank_lines:
+            self._reply_lines(ctx, rank_lines)
+
+    def _send_act_image(self, ctx: CommandContext, act_cfg: dict, key: str) -> None:
+        """只有图片文件存在时才发送；没有图就完全不动作"""
+        name = act_cfg.get(key, "")
+        if not name:
+            return
+        path = os.path.join(CatConfig.CAT_EXPEDITION_IMG_DIR, name)
+        if not os.path.exists(path):
+            return
+        self._sender.send_image(Target.from_data(ctx.raw_data), path)
 
     def _handle_stage_clear(self, ctx: CommandContext, exp: dict,
                             stage_cfg: dict, act_cfg: dict) -> list:

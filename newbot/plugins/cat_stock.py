@@ -1306,6 +1306,17 @@ class CatStockPlugin:
             countries[code] = self._make_country(code)
             bonds.setdefault(code, self._bond_default(code))
             added.append(code)
+        # 新国开埠：从未上市名录里拨两家过去，挂牌后就有自己的商号
+        pending = list(market.get("catalog") or [])
+        for code in added:
+            moved = 0
+            while pending and moved < 2:
+                item = pending.pop(0)
+                if item.get("country") == code:
+                    continue
+                item["country"] = code
+                item["intro"] = self._era_intro(code, self._sectors_of(item), index)
+                moved += 1
         return added
 
     @staticmethod
@@ -1398,6 +1409,17 @@ class CatStockPlugin:
         return [dict(person, shares=shares)
                 for person, shares in zip(picked, (900, 700, 500))]
 
+    def _era_intro(self, country: str, secs: List[str], index: int) -> str:
+        """按国家与行业现编一段商号来历，换国后也能重写"""
+        cname = self._country_name(country) or country
+        if index <= 0:
+            # 初蒙时代的商号还没有字号、行会这些说法，来历要写得粗粝一些
+            return (f"{cname}地界上最早凑成一伙的一批人，起先只围着{secs[0]}打转，"
+                    f"后来把{'、'.join(secs[1:]) if secs[1:] else '左近的零碎活计'}也一并揽下，"
+                    "章程全靠火塘边一句一句说定。")
+        return (f"{cname}地界上的老字号，起先只做{secs[0]}，"
+                f"后来把手伸向{'、'.join(secs[1:]) if secs[1:] else '左近的零碎营生'}。")
+
     def _era_company(self, code: str, name: str, country: str, sectors, base,
                      index: int = 0, intro: str = "",
                      tags: Optional[List[str]] = None) -> dict:
@@ -1407,16 +1429,8 @@ class CatStockPlugin:
             secs = [str(s).strip()[:4] for s in sectors if str(s).strip()][:4] or ["综合"]
         else:
             secs = [str(sectors).strip()[:4] or "综合"]
-        cname = self._country_name(country) or country
         if not intro:
-            if index <= 0:
-                # 初蒙时代的商号还没有字号、行会这些说法，来历要写得粗粝一些
-                intro = (f"{cname}地界上最早凑成一伙的一批人，起先只围着{secs[0]}打转，"
-                         f"后来把{'、'.join(secs[1:]) if secs[1:] else '左近的零碎活计'}也一并揽下，"
-                         "章程全靠火塘边一句一句说定。")
-            else:
-                intro = (f"{cname}地界上的老字号，起先只做{secs[0]}，"
-                         f"后来把手伸向{'、'.join(secs[1:]) if secs[1:] else '左近的零碎营生'}。")
+            intro = self._era_intro(country, secs, index)
         return {
             "code": code,
             "name": name,

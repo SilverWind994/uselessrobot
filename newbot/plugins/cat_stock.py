@@ -141,6 +141,7 @@ CAT_STOCK_ERA_COLLAPSE_RATE = 0.5    # 亡国时该国企业持仓的清算比�
 CAT_STOCK_ERA_LEGACY_RATE = 0.7      # 时代更迭时未延续企业按末价的比例折成猫薄荷（选错方向要有损失）
 CAT_STOCK_ERA_COUNTRY_MIN = 3        # 至少保留多少个尚存国家
 CAT_STOCK_ERA_WAR_CHANCE = 0.08      # 战事升级为亡国的概率
+CAT_STOCK_ERA_REVIVE_CHANCE = 0.35   # 时代更迭时，亡国重立国号的概率
 CAT_STOCK_SHORT_MARGIN = 0.1         # 开空所需保证金比例
 CAT_STOCK_SHORT_FEE = 0.0            # 开空不收手续费
 CAT_STOCK_SHORT_MIN_SHARES = 1       # 做空也不设最小股数限制
@@ -593,17 +594,197 @@ _ERAS = [
     {
         "name": "火种燎原时代",
         "theme": "火耕的村落连成一片，夜里的烟柱成了新的路标",
-        "parent": 1,
+        "sectors": ["火种", "火耕", "陶器", "石砌", "村落", "沃土"],
+        "companies": [
+            {"name": "火种驿社", "country": "vo", "sectors": ["火种", "贸易"], "base": 26},
+            {"name": "燎原垦荒队", "country": "du", "sectors": ["火耕", "垦荒"], "base": 24},
+            {"name": "烟柱哨站", "country": "ta", "sectors": ["守夜", "传信"], "base": 22},
+            {"name": "陶轮联坊", "country": "sy", "sectors": ["陶器", "联营"], "tags": ["陶器"], "base": 28},
+            {"name": "石砌渠盟", "country": "za", "sectors": ["石砌", "治水"], "tags": ["治水"], "base": 30},
+            {"name": "牧火两用棚", "country": "mo", "sectors": ["畜牧", "火耕"], "base": 23},
+            {"name": "渡口火塘", "country": "ze", "sectors": ["火种", "渡口"], "base": 21},
+            {"name": "星火观测台", "country": "as", "sectors": ["观测", "火种"], "base": 25},
+            {"name": "圣火同燃堂", "country": "au", "sectors": ["祭仪", "火种"], "base": 27},
+            {"name": "烬田播种社", "country": "ig", "sectors": ["火耕", "沃土"], "base": 26},
+            {"name": "潮畔盐火摊", "country": "ma", "sectors": ["火种", "贸易"], "base": 20},
+            {"name": "龙脊火道队", "country": "dr", "sectors": ["火种", "运输"], "base": 24},
+            {"name": "连村石路社", "country": "vo", "sectors": ["石砌", "道路"], "base": 29},
+            {"name": "陶范联合窑", "country": "du", "sectors": ["陶器", "铸范"], "tags": ["陶器"], "base": 25},
+            {"name": "烽烟传警台", "country": "ta", "sectors": ["传信", "守夜"], "base": 22},
+            {"name": "火校联田队", "country": "sy", "sectors": ["火耕", "授艺"], "base": 19},
+            {"name": "垦荒换工盟", "country": "za", "sectors": ["火耕", "互助"], "base": 18},
+            {"name": "灰烬肥田联盟", "country": "mo", "sectors": ["火耕", "沃土"], "base": 21},
+            {"name": "炉火借种站", "country": "ze", "sectors": ["火种", "互助"], "base": 17},
+            {"name": "火痕记事棚", "country": "as", "sectors": ["岩画", "记账"], "base": 20},
+            {"name": "燎原号角坊", "country": "au", "sectors": ["号角", "传信"], "base": 23},
+            {"name": "烧窑授艺棚", "country": "ig", "sectors": ["陶器", "授艺"], "tags": ["陶器"], "base": 22},
+            {"name": "沿海火种船", "country": "ma", "sectors": ["火种", "舟渡"], "base": 24},
+            {"name": "山脊火道哨", "country": "dr", "sectors": ["守夜", "瞭望"], "base": 21},
+            {"name": "村落联防社", "country": "vo", "sectors": ["守卫", "联盟"], "tags": ["联盟"], "base": 27},
+            {"name": "分火陶坛社", "country": "du", "sectors": ["陶器", "火种"], "tags": ["陶器"], "base": 19},
+            {"name": "火耕田界队", "country": "ta", "sectors": ["火耕", "田界"], "base": 20},
+            {"name": "陶片路引铺", "country": "sy", "sectors": ["陶器", "引路"], "tags": ["陶器"], "base": 16},
+            {"name": "灰田轮作社", "country": "za", "sectors": ["火耕", "沃土"], "base": 19},
+            {"name": "火塘议事棚", "country": "mo", "sectors": ["议事", "火种"], "base": 18},
+            {"name": "越海火种使", "country": "ze", "sectors": ["火种", "使团"], "base": 23},
+            {"name": "星火灯台", "country": "as", "sectors": ["照明", "观测"], "base": 22},
+            {"name": "圣火接力队", "country": "au", "sectors": ["祭仪", "传信"], "base": 25},
+            {"name": "熔渣制砖坊", "country": "ig", "sectors": ["石砌", "制砖"], "base": 21},
+            {"name": "潮汐火号台", "country": "ma", "sectors": ["传信", "渡口"], "base": 19},
+            {"name": "火纹皮货行", "country": "dr", "sectors": ["皮货", "火耕"], "base": 20},
+        ],
+        "catalog": [
+            {"name": "水车升级社", "country": "mo", "sectors": ["水利", "治水"], "tags": ["治水"], "base": 24},
+            {"name": "陶范记号坊", "country": "du", "sectors": ["陶器", "印记"], "tags": ["陶器"], "base": 21},
+            {"name": "火耕算田所", "country": "vo", "sectors": ["火耕", "记账"], "base": 22},
+            {"name": "牧草火储棚", "country": "za", "sectors": ["畜牧", "储粮"], "base": 19},
+            {"name": "篝火巡田队", "country": "sy", "sectors": ["守夜", "火耕"], "base": 18},
+            {"name": "火道铺石队", "country": "ta", "sectors": ["石砌", "道路"], "base": 23},
+            {"name": "炉灰陶釉坊", "country": "ig", "sectors": ["陶器", "釉作"], "tags": ["陶器"], "base": 20},
+            {"name": "海风火种铺", "country": "ma", "sectors": ["火种", "贸易"], "base": 21},
+            {"name": "火痕占候台", "country": "as", "sectors": ["观测", "占候"], "base": 19},
+            {"name": "越岭驮火队", "country": "dr", "sectors": ["运输", "火种"], "base": 22},
+            {"name": "圣火余烬庵", "country": "au", "sectors": ["祭仪", "火种"], "base": 20},
+            {"name": "联村木栅行", "country": "ze", "sectors": ["木作", "联盟"], "tags": ["联盟"], "base": 18},
+        ],
+        "paths": [
+            {"name": "燎原烽火", "kind": "战争", "tag": "火种",
+             "desc": "一处村寨的火星落进邻村，整片大陆的烟柱接连亮起", "next": 13},
+            {"name": "炉火百工", "kind": "科技", "tag": "陶器",
+             "desc": "窑火昼夜不熄，匠人按火色分工，器具第一次有了标准", "next": 14},
+            {"name": "火耕王庭", "kind": "政治", "tag": "联盟",
+             "desc": "连成片的火耕村落推举出共主，田界与兵役写进同一本账", "next": 15},
+        ],
     },
     {
         "name": "牧野长风时代",
         "theme": "畜群漫过草坡，牧人赶着牲口走出一条比田埂更宽的路",
-        "parent": 1,
+        "sectors": ["畜牧", "马具", "迁徙", "草场", "运输", "盟约"],
+        "companies": [
+            {"name": "长风牧马场", "country": "vo", "sectors": ["畜牧", "马具"], "tags": ["畜牧"], "base": 32},
+            {"name": "草浪毡帐营", "country": "du", "sectors": ["居所", "畜牧"], "base": 24},
+            {"name": "长鞭牧道队", "country": "ta", "sectors": ["畜牧", "运输"], "tags": ["畜牧"], "base": 28},
+            {"name": "牧草晒场", "country": "sy", "sectors": ["畜牧", "储粮"], "base": 20},
+            {"name": "逐水迁徙团", "country": "za", "sectors": ["迁徙", "畜牧"], "tags": ["迁徙"], "base": 26},
+            {"name": "奶食工坊", "country": "mo", "sectors": ["畜牧", "食肆"], "base": 22},
+            {"name": "海风牧场", "country": "ze", "sectors": ["畜牧", "渡口"], "base": 23},
+            {"name": "星夜牧灯台", "country": "as", "sectors": ["照明", "畜牧"], "base": 21},
+            {"name": "圣牧祈愿堂", "country": "au", "sectors": ["祭仪", "畜牧"], "base": 25},
+            {"name": "熔原马具坊", "country": "ig", "sectors": ["马具", "皮货"], "base": 27},
+            {"name": "潮草牧行", "country": "ma", "sectors": ["畜牧", "贸易"], "base": 22},
+            {"name": "龙脊驮队", "country": "dr", "sectors": ["运输", "畜牧"], "tags": ["运输"], "base": 29},
+            {"name": "牧道哨卡", "country": "vo", "sectors": ["守夜", "运输"], "base": 20},
+            {"name": "毛毡缝制社", "country": "du", "sectors": ["皮货", "制衣"], "base": 19},
+            {"name": "草原盟誓台", "country": "ta", "sectors": ["盟约", "祭仪"], "tags": ["盟约"], "base": 24},
+            {"name": "牧犬训牧棚", "country": "sy", "sectors": ["畜牧", "守夜"], "base": 18},
+            {"name": "水草轮牧队", "country": "za", "sectors": ["畜牧", "沃土"], "base": 21},
+            {"name": "骨角器作坊", "country": "mo", "sectors": ["骨器", "马具"], "base": 17},
+            {"name": "越海牧灯坊", "country": "ze", "sectors": ["照明", "舟渡"], "base": 20},
+            {"name": "观测牧云台", "country": "as", "sectors": ["观测", "占候"], "base": 22},
+            {"name": "圣牧号角坊", "country": "au", "sectors": ["号角", "传信"], "base": 23},
+            {"name": "熔炉蹄铁铺", "country": "ig", "sectors": ["马具", "锻造"], "base": 26},
+            {"name": "潮畔牧市", "country": "ma", "sectors": ["畜牧", "贸易"], "base": 21},
+            {"name": "山道驮铃行", "country": "dr", "sectors": ["运输", "传信"], "tags": ["运输"], "base": 19},
+            {"name": "牧场盟约社", "country": "vo", "sectors": ["盟约", "畜牧"], "tags": ["盟约"], "base": 25},
+            {"name": "毡帐木架行", "country": "du", "sectors": ["木作", "居所"], "base": 18},
+            {"name": "牧道界石队", "country": "ta", "sectors": ["石砌", "田界"], "base": 17},
+            {"name": "草籽储仓社", "country": "sy", "sectors": ["储粮", "种籽"], "base": 16},
+            {"name": "长风号角队", "country": "za", "sectors": ["传信", "畜牧"], "base": 18},
+            {"name": "牧火同营棚", "country": "mo", "sectors": ["火种", "畜牧"], "base": 19},
+            {"name": "海风牧笛社", "country": "ze", "sectors": ["祭仪", "畜牧"], "base": 20},
+            {"name": "星牧夜巡队", "country": "as", "sectors": ["守夜", "畜牧"], "base": 21},
+            {"name": "圣牧草冠坊", "country": "au", "sectors": ["织造", "祭仪"], "base": 22},
+            {"name": "熔原皮革坊", "country": "ig", "sectors": ["皮货", "制衣"], "base": 23},
+            {"name": "潮草牧灯铺", "country": "ma", "sectors": ["照明", "贸易"], "base": 18},
+            {"name": "龙脊牧铃坊", "country": "dr", "sectors": ["铸铃", "畜牧"], "base": 20},
+        ],
+        "catalog": [
+            {"name": "牧马选修棚", "country": "vo", "sectors": ["畜牧", "授艺"], "base": 22},
+            {"name": "毡帐漆作坊", "country": "du", "sectors": ["居所", "漆作"], "base": 19},
+            {"name": "牧道验马所", "country": "ta", "sectors": ["畜牧", "检验"], "base": 21},
+            {"name": "草场分界队", "country": "sy", "sectors": ["田界", "畜牧"], "base": 18},
+            {"name": "逐水占候台", "country": "za", "sectors": ["占候", "畜牧"], "base": 20},
+            {"name": "骨哨牧号坊", "country": "mo", "sectors": ["骨器", "号角"], "base": 17},
+            {"name": "越海牧舟社", "country": "ze", "sectors": ["舟渡", "畜牧"], "base": 19},
+            {"name": "牧云记时棚", "country": "as", "sectors": ["观测", "记时"], "base": 18},
+            {"name": "圣牧香火行", "country": "au", "sectors": ["祭仪", "香火"], "base": 20},
+            {"name": "熔原蹄铁课徒坊", "country": "ig", "sectors": ["马具", "授艺"], "base": 21},
+            {"name": "潮市牧价牌", "country": "ma", "sectors": ["贸易", "记账"], "base": 17},
+            {"name": "驮铃调音铺", "country": "dr", "sectors": ["铸铃", "调音"], "tags": ["运输"], "base": 18},
+        ],
+        "paths": [
+            {"name": "长车远徙", "kind": "社会", "tag": "迁徙",
+             "desc": "长车碾过草海，牧人把家安在车轮上，一年只回一次旧营地", "next": 16},
+            {"name": "草原盟誓", "kind": "政治", "tag": "盟约",
+             "desc": "各部在风中的石堆前歃血，盟约比草场边界更被看重", "next": 17},
+            {"name": "牧道商队", "kind": "经济", "tag": "运输",
+             "desc": "驮队沿着牧道来回，盐、皮货与故事装在同一个驮筐里", "next": 18},
+        ],
     },
     {
         "name": "陶纹集市时代",
         "theme": "陶罐上刻着纹路，纹路成了记账的方式，集市第一次有了价",
-        "parent": 1,
+        "sectors": ["集市", "陶器", "记账", "契约", "度量", "贸易"],
+        "companies": [
+            {"name": "陶纹集市行", "country": "vo", "sectors": ["集市", "陶器"], "tags": ["集市"], "base": 30},
+            {"name": "刻纹记账所", "country": "du", "sectors": ["陶器", "记账"], "tags": ["陶器"], "base": 26},
+            {"name": "集市度量坊", "country": "ta", "sectors": ["度量", "集市"], "tags": ["集市"], "base": 24},
+            {"name": "陶罐价牌社", "country": "sy", "sectors": ["陶器", "记账"], "tags": ["陶器"], "base": 22},
+            {"name": "谷市换物摊", "country": "za", "sectors": ["集市", "储粮"], "base": 21},
+            {"name": "陶印契约铺", "country": "mo", "sectors": ["陶器", "契约"], "tags": ["契约"], "base": 25},
+            {"name": "渡口陶市", "country": "ze", "sectors": ["集市", "渡口"], "base": 23},
+            {"name": "星纹量尺坊", "country": "as", "sectors": ["度量", "观测"], "base": 24},
+            {"name": "圣市供奉堂", "country": "au", "sectors": ["祭仪", "集市"], "base": 27},
+            {"name": "熔陶联坊", "country": "ig", "sectors": ["陶器", "联营"], "tags": ["陶器"], "base": 28},
+            {"name": "潮市陶船行", "country": "ma", "sectors": ["集市", "舟渡"], "base": 22},
+            {"name": "山道陶商队", "country": "dr", "sectors": ["陶器", "运输"], "base": 25},
+            {"name": "集期发布台", "country": "vo", "sectors": ["集市", "传信"], "tags": ["集市"], "base": 20},
+            {"name": "陶范铸筹码坊", "country": "du", "sectors": ["陶器", "筹子"], "tags": ["陶器"], "base": 21},
+            {"name": "市坊界线队", "country": "ta", "sectors": ["田界", "集市"], "base": 19},
+            {"name": "陶片欠条社", "country": "sy", "sectors": ["陶器", "契约"], "tags": ["契约"], "base": 18},
+            {"name": "谷价占候棚", "country": "za", "sectors": ["占候", "记账"], "base": 20},
+            {"name": "陶纹授艺棚", "country": "mo", "sectors": ["陶器", "授艺"], "tags": ["陶器"], "base": 17},
+            {"name": "越海陶样铺", "country": "ze", "sectors": ["陶器", "贸易"], "base": 21},
+            {"name": "星纹印泥坊", "country": "as", "sectors": ["印记", "陶器"], "base": 19},
+            {"name": "圣市唱价队", "country": "au", "sectors": ["集市", "唱诵"], "base": 22},
+            {"name": "熔窑釉彩坊", "country": "ig", "sectors": ["陶器", "釉作"], "tags": ["陶器"], "base": 24},
+            {"name": "潮市陶罐摊", "country": "ma", "sectors": ["陶器", "食肆"], "base": 18},
+            {"name": "山道陶铃坊", "country": "dr", "sectors": ["陶器", "铸铃"], "base": 20},
+            {"name": "集市巡场队", "country": "vo", "sectors": ["守卫", "集市"], "tags": ["集市"], "base": 19},
+            {"name": "陶仓储货社", "country": "du", "sectors": ["陶器", "储粮"], "base": 18},
+            {"name": "市坊地契所", "country": "ta", "sectors": ["契约", "田界"], "tags": ["契约"], "base": 21},
+            {"name": "陶纹价目堂", "country": "sy", "sectors": ["陶器", "记账"], "tags": ["陶器"], "base": 23},
+            {"name": "谷市夜灯棚", "country": "za", "sectors": ["照明", "集市"], "base": 17},
+            {"name": "陶模换工盟", "country": "mo", "sectors": ["陶器", "互助"], "base": 16},
+            {"name": "海市陶驿", "country": "ze", "sectors": ["集市", "使团"], "base": 19},
+            {"name": "星纹验货台", "country": "as", "sectors": ["检验", "度量"], "base": 20},
+            {"name": "圣市香火铺", "country": "au", "sectors": ["祭仪", "香火"], "base": 21},
+            {"name": "熔陶火记坊", "country": "ig", "sectors": ["陶器", "火种"], "base": 22},
+            {"name": "潮市账房", "country": "ma", "sectors": ["记账", "集市"], "base": 24},
+            {"name": "龙脊陶道驿", "country": "dr", "sectors": ["集市", "运输"], "base": 20},
+        ],
+        "catalog": [
+            {"name": "陶纹印版坊", "country": "vo", "sectors": ["陶器", "印记"], "tags": ["陶器"], "base": 20},
+            {"name": "集市巡夜队", "country": "du", "sectors": ["守夜", "集市"], "base": 18},
+            {"name": "量斗校准所", "country": "ta", "sectors": ["度量", "校准"], "base": 21},
+            {"name": "陶价记账社", "country": "sy", "sectors": ["陶器", "记账"], "base": 19},
+            {"name": "谷市换工棚", "country": "za", "sectors": ["集市", "互助"], "base": 17},
+            {"name": "陶范课徒坊", "country": "mo", "sectors": ["陶器", "授艺"], "base": 18},
+            {"name": "越海陶价台", "country": "ze", "sectors": ["贸易", "记账"], "base": 19},
+            {"name": "星纹布尺社", "country": "as", "sectors": ["度量", "织造"], "base": 18},
+            {"name": "圣市印信坊", "country": "au", "sectors": ["印记", "祭仪"], "base": 20},
+            {"name": "熔陶釉料棚", "country": "ig", "sectors": ["陶器", "釉作"], "base": 19},
+            {"name": "潮市验秤铺", "country": "ma", "sectors": ["度量", "检验"], "base": 18},
+            {"name": "陶铃集号坊", "country": "dr", "sectors": ["铸铃", "集市"], "base": 17},
+        ],
+        "paths": [
+            {"name": "陶文契约", "kind": "经济", "tag": "契约",
+             "desc": "陶片上的刻痕成了契约，集市靠这些纹路定纷止争", "next": 19},
+            {"name": "市坊林立", "kind": "社会", "tag": "集市",
+             "desc": "集市围出成排的坊市，招牌比陶罐更值钱", "next": 20},
+            {"name": "器纹礼制", "kind": "信仰", "tag": "祭仪",
+             "desc": "器物的纹路定了尊卑，谁的陶罐上刻几道纹，一看便知", "next": 21},
+        ],
     },
     {
         "name": "神谕鼎盛时代",
@@ -635,7 +816,82 @@ _ERAS = [
         "theme": "地势一沉再沉，剩下的人把家安在木筏上，坟都漂走了",
         "parent": 3,
     },
+    # ===== 第三世代：火种燎原 / 牧野长风 / 陶纹集市 各自的三条去路 =====
+    {
+        "name": "燎原烽火时代",
+        "theme": "烽火从一处村寨烧到整片大陆，火种成了最硬的通货",
+        "parent": 4,
+    },
+    {
+        "name": "炉火百工时代",
+        "theme": "窑火昼夜不熄，匠人按火色分工，器具第一次有了标准",
+        "parent": 4,
+    },
+    {
+        "name": "火耕王庭时代",
+        "theme": "火耕的田连成王畿，收成与兵役记在同一本账上",
+        "parent": 4,
+    },
+    {
+        "name": "长车远徙时代",
+        "theme": "长车碾过草海，牧人把家安在车轮上，一年只回一次旧营地",
+        "parent": 5,
+    },
+    {
+        "name": "草原盟誓时代",
+        "theme": "各部在风中的石堆前歃血，盟约比草场边界更被看重",
+        "parent": 5,
+    },
+    {
+        "name": "牧道商队时代",
+        "theme": "驮队沿着牧道来回，盐、皮货与故事装在同一个驮筐里",
+        "parent": 5,
+    },
+    {
+        "name": "陶文契约时代",
+        "theme": "陶片上的刻痕成了契约，集市靠这些纹路定纷止争",
+        "parent": 6,
+    },
+    {
+        "name": "市坊林立时代",
+        "theme": "集市围出成排的坊市，招牌比陶罐更值钱",
+        "parent": 6,
+    },
+    {
+        "name": "器纹礼制时代",
+        "theme": "器物的纹路定了尊卑，谁的陶罐上刻几道纹，一看便知",
+        "parent": 6,
+    },
 ]
+
+# 时代代数：初蒙 0；火耕/神权/洪水 1；它们各自的三个后继 2；再往下一层 3。
+# 完整写法的时代不带 parent（避免继承企业名录），所以代数单独记一份。
+_ERA_DEPTH = {
+    0: 0,
+    1: 1, 2: 1, 3: 1,
+    4: 2, 5: 2, 6: 2, 7: 2, 8: 2, 9: 2, 10: 2, 11: 2, 12: 2,
+    13: 3, 14: 3, 15: 3, 16: 3, 17: 3, 18: 3, 19: 3, 20: 3, 21: 3,
+}
+
+
+def _era_depth(index: int) -> int:
+    """时代沿父链回溯到源头要几代：初蒙为 0，火耕一代为 1"""
+    idx = int(index) % len(_ERAS)
+    if idx in _ERA_DEPTH:
+        return _ERA_DEPTH[idx]
+    parent = _ERAS[idx].get("parent")
+    if parent is None:
+        return 0
+    return _era_depth(int(parent)) + 1
+
+
+def _countries_for_era(index: int) -> List[str]:
+    """该时代应当存在的国家：源头六国，每深入一代解锁一批新国"""
+    codes = list(_ERA0_COUNTRIES)
+    for tier in _COUNTRY_UNLOCK_TIERS[:max(0, _era_depth(index))]:
+        codes.extend(tier)
+    return codes
+
 
 # 各国君主：均为集权体制，由 AI 智能体扮演，性格各不相同
 _MONARCHS = {
@@ -669,7 +925,27 @@ _ERA0_SHORT_NAMES = {
     "sy": "西尔瓦尼斯",
     "za": "扎哈拉",
     "mo": "莫尔塔",
+    # 后续世代才登场的大陆诸国
+    "ze": "泽菲尔",
+    "as": "阿斯特拉",
+    "au": "奥雷利亚",
+    "ig": "伊格尼斯",
+    "ma": "玛瑞纳",
+    "dr": "德拉科尼亚",
+    "no": "诺克提斯",
+    "ch": "克罗尼亚",
+    "so": "索姆尼娅",
+    "ab": "阿比斯",
+    "ci": "辛德拉",
 }
+
+# 时代越往后，大陆上的国家越完整：每深入一代解锁一批新国
+_COUNTRY_UNLOCK_TIERS = [
+    ["ze", "as", "au"],               # 第二代：远方海国与星穹之邦登场
+    ["ig", "ma", "dr"],               # 第三代：熔火、潮歌与龙脊加入
+    ["no", "ch", "so", "ab", "ci"],   # 第四代：永夜、时砂、梦沼、深渊与灰誓现身
+]
+
 
 # 第一世代的六位开国之主，名字比后世那些冕号更粗粝
 _ERA0_MONARCHS = {
@@ -960,12 +1236,13 @@ class CatStockPlugin:
                 comp["sectors"] = sectors
             comp["sectors"] = [str(s).strip()[:4] for s in sectors if str(s).strip()][:4] or ["综合"]
             comp["sector"] = comp["sectors"][0]
-        # 老存档补上各国国债（当前只有地图上的六国发债）
+        # 老存档补齐国债：以当前在册国家为准，时代新增的国家也要发债
+        self._ensure_era_countries(state)
         bonds = state.setdefault("bonds", {})
         for country in list(bonds):
-            if country not in _ERA0_COUNTRIES:
+            if country not in state["countries"]:
                 bonds.pop(country, None)
-        for country in _ERA0_COUNTRIES:
+        for country in state["countries"]:
             bonds.setdefault(country, self._bond_default(country))
         return state
 
@@ -991,35 +1268,51 @@ class CatStockPlugin:
 
     # ==================== 时代更迭 ====================
 
+    def _make_country(self, code: str) -> dict:
+        """按代码造一个国家：初蒙六国有手写的开国之主，后续诸国用 _MONARCHS"""
+        info = (_ERA0_MONARCHS.get(code)
+                or _MONARCHS.get(code)
+                or {"name": f"{code}君主", "style": "集权", "persona": "行事难以捉摸"})
+        lore = _COUNTRY_LORE.get(code) or {}
+        return {
+            "code": code,
+            "name": self._country_name(code) or code,
+            "alive": True,
+            "system": lore.get("system") or "集权",
+            "origin": lore.get("origin") or "",
+            "monarch": info.get("name") or f"{code}君主",
+            "style": info.get("style") or "集权",
+            "persona": info.get("persona") or "行事难以捉摸",
+            "aggression": round(random.uniform(0.2, 0.8), 2),
+            "power": random.randint(40, 100),
+            "fallen_at": "",
+            "fall_reason": "",
+        }
+
     def _default_countries(self) -> dict:
         """开局列国：初蒙时代只有六国，均为集权体制，君主由各自的智能体扮演"""
-        result = {}
-        for code in _ERA0_COUNTRIES:
-            info = (_ERA0_MONARCHS.get(code)
-                    or _MONARCHS.get(code)
-                    or {"name": f"{code}君主", "style": "集权", "persona": "行事难以捉摸"})
-            lore = _COUNTRY_LORE.get(code) or {}
-            result[code] = {
-                "code": code,
-                "name": self._country_name(code) or code,
-                "alive": True,
-                "system": lore.get("system") or "集权",
-                "origin": lore.get("origin") or "",
-                "monarch": info.get("name") or f"{code}君主",
-                "style": info.get("style") or "集权",
-                "persona": info.get("persona") or "行事难以捉摸",
-                "aggression": round(random.uniform(0.2, 0.8), 2),
-                "power": random.randint(40, 100),
-                "fallen_at": "",
-                "fall_reason": "",
-            }
-        return result
+        return {code: self._make_country(code) for code in _ERA0_COUNTRIES}
+
+    def _ensure_era_countries(self, market: dict, index: Optional[int] = None) -> List[str]:
+        """把该时代应当存在的国家补齐；已亡国保留在册（由复国机制处理），不重复创建"""
+        if index is None:
+            index = int((market.get("era") or {}).get("index", 0) or 0)
+        countries = market.setdefault("countries", {})
+        bonds = market.setdefault("bonds", {})
+        added: List[str] = []
+        for code in _countries_for_era(index):
+            if code in countries:
+                continue
+            countries[code] = self._make_country(code)
+            bonds.setdefault(code, self._bond_default(code))
+            added.append(code)
+        return added
 
     @staticmethod
     def _countries_of(countries: Optional[dict] = None) -> List[str]:
-        """当前世界地图上真正存在的国家代码（第一世代六国，灭国后从列国中移除）"""
+        """当前世界地图上真正存在的国家代码（含后续世代解锁的诸国，亡国后从列国中移除）"""
         countries = countries or {}
-        codes = [c for c in _ERA0_COUNTRIES if (countries.get(c) or {}).get("alive", True)]
+        codes = [c for c, info in countries.items() if (info or {}).get("alive", True)]
         return codes or list(_ERA0_COUNTRIES)
 
     @staticmethod
@@ -1142,6 +1435,27 @@ class CatStockPlugin:
             "era_company": True,
         }
 
+    @staticmethod
+    def _spread_country_codes(codes: List[str], alive: List[str]) -> List[str]:
+        """把企业所属国家摊到每个尚存国家上：新登场的大陆国家至少分到一家商号"""
+        if not alive:
+            return list(codes)
+        result = [c if c in alive else random.choice(alive) for c in codes]
+        counts: Dict[str, int] = {}
+        for c in result:
+            counts[c] = counts.get(c, 0) + 1
+        for code in alive:
+            if counts.get(code, 0) > 0:
+                continue
+            donors = [c for c in counts if counts[c] > 1]
+            if not donors:
+                break
+            donor = max(donors, key=lambda k: counts[k])
+            result[result.index(donor)] = code
+            counts[donor] -= 1
+            counts[code] = 1
+        return result
+
     def _era_pool(self, index: int, countries: Optional[dict] = None,
                   size: int = 0, used: Optional[set] = None) -> List[dict]:
         """用该时代手写好的企业名录铺出企业池，不再用前后缀临时拼名字"""
@@ -1154,9 +1468,11 @@ class CatStockPlugin:
                     CAT_STOCK_COMPANY_START + CAT_STOCK_COMPANY_GROWTH * max(0, index))
         if size > 0:
             limit = min(limit, size)
+        items = list((data.get("companies") or [])[:limit])
+        assigned = self._spread_country_codes(
+            [item.get("country") for item in items], alive)
         pool: List[dict] = []
-        for item in (data.get("companies") or [])[:limit]:
-            country = item.get("country") if item.get("country") in alive else random.choice(alive)
+        for item, country in zip(items, assigned):
             secs = item.get("sectors") or item.get("sector") or "综合"
             name = str(item.get("name") or "无名商号")[:10]
             pool.append(self._era_company(
@@ -1176,8 +1492,9 @@ class CatStockPlugin:
         items = list(data.get("catalog") or [])
         if size > 0:
             items = items[:size]
-        for item in items:
-            country = item.get("country") if item.get("country") in alive else random.choice(alive)
+        assigned = self._spread_country_codes(
+            [item.get("country") for item in items], alive)
+        for item, country in zip(items, assigned):
             secs = item.get("sectors") or item.get("sector") or "综合"
             name = str(item.get("name") or "无名商号")[:10]
             catalog.append(self._era_company(
@@ -1681,6 +1998,27 @@ class CatStockPlugin:
         return {"title": f"亡国：{self._country_name(code)}的君主陨落，国号不复存在",
                 "detail": detail}
 
+    def _revive_countries(self, market: dict) -> List[dict]:
+        """时代更迭时，亡国若仍有遗民，有一定机会重立国号（企业需在新世代重新上市）"""
+        news: List[dict] = []
+        countries = market.setdefault("countries", {})
+        for code, info in list(countries.items()):
+            if not info or info.get("alive", True):
+                continue
+            if code == "ci":   # 灰誓团本无国土，谈不上复国
+                continue
+            if random.random() >= CAT_STOCK_ERA_REVIVE_CHANCE:
+                continue
+            fresh = self._make_country(code)
+            fresh["revived_at"] = datetime.now().strftime("%Y-%m-%d")
+            countries[code] = fresh
+            news.append({
+                "title": f"复国：{self._country_name(code)}的旧王族在废墟上重立国号",
+                "detail": (f"{fresh['monarch']}聚拢散落四方的遗民与旧部，重新插起旗号；"
+                           f"国中百废待兴，商号只得以新世代的营生重新上市"),
+            })
+        return news
+
     def _era_country_actions(self, market: dict, players: dict,
                              actions: Optional[dict]) -> List[dict]:
         """列国君主的战和举动：结盟、宣战、变法、灾疫，偶尔直接灭国"""
@@ -1812,6 +2150,8 @@ class CatStockPlugin:
 
         countries = market.get("countries") or self._default_countries()
         market["countries"] = countries
+        # 新世代会把更多国家拉进历史：先补齐该时代应当存在的国家
+        self._ensure_era_countries(market, next_index)
         fate_news: List[dict] = []
         if fate in ("wasteland", "silence", "collapse", "deluge"):
             # 延续下来的商号所在国不在此次灾变中亡国，否则刚接上的香火又断
@@ -1826,6 +2166,9 @@ class CatStockPlugin:
                     f"{path.get('name', '大灾变')}席卷全境")
                 if fallen:
                     fate_news.append(fallen)
+
+        # 时代翻页也是旧国复立的时机：有遗民与旧王族，就有机会重插旗号
+        fate_news.extend(self._revive_countries(market))
 
         survivors: List[dict] = []
         for code in survivor_codes:
@@ -2336,7 +2679,7 @@ class CatStockPlugin:
 
     def _geography_prompt(self) -> str:
         lines = ["\n世界地理（国家间互动必须符合地图距离与连通性）："]
-        for code in _ERA0_COUNTRIES:
+        for code in _COUNTRY_GEO:
             geo = _COUNTRY_GEO.get(code) or {}
             name = self._country_name(code)
             if geo.get("note"):
@@ -2828,14 +3171,14 @@ class CatStockPlugin:
         if rest:
             name = rest[0]
             code = ""
-            for c in _ERA0_COUNTRIES:
+            for c in countries:
                 info = countries.get(c) or {}
                 if name.upper() == c.upper() or name == info.get("name") or name == self._country_name(c):
                     code = c
                     break
             if not code:
                 # 也允许按简称模糊匹配
-                for c in _ERA0_COUNTRIES:
+                for c in countries:
                     if name in (self._country_name(c) or ""):
                         code = c
                         break
@@ -2862,9 +3205,9 @@ class CatStockPlugin:
             self._sender.send_text(target, "\n".join(lines))
             return
 
-        alive = [c for c in _ERA0_COUNTRIES if (countries.get(c) or {}).get("alive", True)]
+        alive = [c for c, info in countries.items() if info.get("alive", True)]
         lines = ["【喵股市 · 列国志】"]
-        for c in _ERA0_COUNTRIES:
+        for c in countries:
             info = countries.get(c) or {}
             if not info.get("alive", True):
                 lines.append(f"{c} {self._country_name(c)}：已亡（{info.get('fall_reason') or '国祚断绝'}）")
@@ -5858,8 +6201,6 @@ class CatStockPlugin:
         }
         country_rows = []
         for code, info in (market.get("countries") or {}).items():
-            if code not in _ERA0_COUNTRIES:
-                continue
             country_rows.append({
                 "code": code,
                 "name": self._country_name(code),

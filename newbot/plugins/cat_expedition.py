@@ -1934,6 +1934,13 @@ class CatExpeditionPlugin:
                 progress += gain
                 lines.append(f"⚡ 尤里卡！额外进度 +{gain}（最多到斩杀线 {kill_line}）")
 
+        # 本次研究第一次跨入斩杀线：刷新所有人当日研究次数，
+        # 免得早上先研究过的人反而赶不上最后的冲刺
+        if not in_kill and progress >= kill_line:
+            player["relic_research_date"] = None
+            self._refresh_relic_research_chances()
+            lines.append("⚡ 全服进入斩杀线：今日研究次数已刷新，所有人都可以再研究一次")
+
         # 实际进度按真实增量记（尤里卡被斩杀线削减就按削减后的数）；完成时只算到本项目需求
         actual_gain = min(progress, target) - start_progress
         self._append_relic_log(qq, player, code, tier, chance, eureka_chance,
@@ -1969,6 +1976,17 @@ class CatExpeditionPlugin:
         self._update_player(qq, player)
         self._save_relics(data)
         return lines
+
+    def _refresh_relic_research_chances(self) -> None:
+        """遗物进入斩杀线：清空所有人的当日研究标记，让提前研究过的人也能再参与"""
+        players = self._load_players()
+        changed = False
+        for record in players.values():
+            if record.get("relic_research_date"):
+                record["relic_research_date"] = None
+                changed = True
+        if changed:
+            self._save_players(players)
 
     @staticmethod
     def _relic_expected_gain(chance: float, eureka_chance: float,

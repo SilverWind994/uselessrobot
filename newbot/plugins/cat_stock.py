@@ -886,9 +886,14 @@ def _era_depth(index: int) -> int:
 
 
 def _countries_for_era(index: int) -> List[str]:
-    """该时代应当存在的国家：源头六国，每深入一代解锁一批新国"""
+    """该时代应当存在的国家：源头六国，每往后一代多解锁一批新国。
+
+    初蒙（0 代）六国；火耕这一代仍只有六国；它的后继（2 代）补到九国，
+    再往下一层十二国，最后补满十七国。
+    """
     codes = list(_ERA0_COUNTRIES)
-    for tier in _COUNTRY_UNLOCK_TIERS[:max(0, _era_depth(index))]:
+    tiers = max(0, _era_depth(index) - 1)
+    for tier in _COUNTRY_UNLOCK_TIERS[:tiers]:
         codes.extend(tier)
     return codes
 
@@ -1236,8 +1241,7 @@ class CatStockPlugin:
                 comp["sectors"] = sectors
             comp["sectors"] = [str(s).strip()[:4] for s in sectors if str(s).strip()][:4] or ["综合"]
             comp["sector"] = comp["sectors"][0]
-        # 老存档补齐国债：以当前在册国家为准，时代新增的国家也要发债
-        self._ensure_era_countries(state)
+        # 国债以当前在册国家为准；新国只在时代更迭时登场，不在中途追加
         bonds = state.setdefault("bonds", {})
         for country in list(bonds):
             if country not in state["countries"]:

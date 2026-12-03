@@ -134,6 +134,7 @@ CAT_STOCK_ECON_SUPPORT_MAX = 0.008   # 过冷时每整点对持仓施加的最�
 CAT_STOCK_ECON_SUPPORT_COEF = 0.06   # 低于过冷线的比例换算成托底力度
 CAT_STOCK_PENDING_MAX = 20           # 休市期间每人最多挂多少笔次日开盘单
 CAT_STOCK_ERA_DAYS = 30              # 每个时代固定延续的自然日，到期按可能性随机翻页
+CAT_STOCK_ERA_TOTAL = 12             # 策划中的总世代数（界面显示“第 N/12 时代”）
 CAT_STOCK_ERA_CAPITAL_DAYS = 14      # 玩家买入额只统计最近 14 天，避免老资金永久左右走向
 CAT_STOCK_ERA_CAPITAL_PER_POINT = 2000  # 累计 2000 猫薄荷买入推进 1 点时代走向
 CAT_STOCK_ERA_CAPITAL_POINT_MAX = 2  # 单个走向每整点最多因资金推进 2 点
@@ -3151,7 +3152,7 @@ class CatStockPlugin:
         era = market.get("era") or {}
         if era:
             lines.append(
-                f"纪元：第 {int(era.get('index', 0)) + 1}/{len(_ERAS)} 时代"
+                f"纪元：第 {_era_depth(int(era.get('index', 0) or 0)) + 1}/{CAT_STOCK_ERA_TOTAL} 时代"
                 f"「{era.get('name', '')}」｜{era.get('theme', '')}")
         alive_count = sum(1 for c in (market.get("countries") or {}).values()
                           if c.get("alive", True))
@@ -6217,8 +6218,8 @@ class CatStockPlugin:
         # 地图跟着世界状态走：亡国变灰、交战双方之间打红叉
         era_map_url = self.era_map_url(market)
         era_view = {
-            "index": era_index,
-            "total": len(_ERAS),
+            "index": _era_depth(era_index),
+            "total": CAT_STOCK_ERA_TOTAL,
             "name": era.get("name") or era_data["name"],
             "theme": era.get("theme") or era_data["theme"],
             "parent": era_data.get("parent"),
@@ -8163,7 +8164,7 @@ class CatStockPlugin:
             else:
                 fallen_lines.append(f"{self._country_name(code)}（{code}）")
         era_block = (
-            f"\n当前是第 {era_index + 1}/{len(_ERAS)} 个时代「{era_data['name']}」"
+            f"\n当前是第 {_era_depth(era_index) + 1}/{CAT_STOCK_ERA_TOTAL} 个时代「{era_data['name']}」"
             f"——{era_data['theme']}。\n"
             f"这个时代可以走的结局：{path_lines}。\n"
             f"时代固定延续 {CAT_STOCK_ERA_DAYS} 天，到 {era.get('ends', '')} 时按可能性随机选中一条走向"
@@ -8586,7 +8587,7 @@ class CatStockPlugin:
 
         head_line = f"【喵股市 · {now.strftime('%H:%M')} {head}】"
         era = market.get("era") or {}
-        era_line = (f"纪元 · 第 {int(era.get('index', 0)) + 1} 时代"
+        era_line = (f"纪元 · 第 {_era_depth(int(era.get('index', 0) or 0)) + 1}/{CAT_STOCK_ERA_TOTAL} 时代"
                     f"「{era.get('name', '')}」") if era else ""
 
         # 新闻全部发出：太长就分批续发，不再只取前 4 条

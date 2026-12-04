@@ -1477,24 +1477,30 @@ class CatStockPlugin:
         }
 
     @staticmethod
-    def _spread_country_codes(codes: List[str], alive: List[str]) -> List[str]:
-        """把企业所属国家摊到每个尚存国家上：新登场的大陆国家至少分到一家商号"""
+    def _spread_country_codes(items: List[dict], alive: List[str]) -> List[str]:
+        """把企业按标签尽量摊到每个尚存国家。
+
+        同一走向（tag）的企业优先分散到不同国家，其次再平衡各国的企业总量，
+        这样单个国家灭国时，不会把某条世界线的相关企业一锅端掉。
+        """
         if not alive:
-            return list(codes)
-        result = [c if c in alive else random.choice(alive) for c in codes]
-        counts: Dict[str, int] = {}
-        for c in result:
-            counts[c] = counts.get(c, 0) + 1
-        for code in alive:
-            if counts.get(code, 0) > 0:
-                continue
-            donors = [c for c in counts if counts[c] > 1]
-            if not donors:
-                break
-            donor = max(donors, key=lambda k: counts[k])
-            result[result.index(donor)] = code
-            counts[donor] -= 1
-            counts[code] = 1
+            return [str(item.get("country") or "") for item in items]
+        tag_counts: Dict[str, Dict[str, int]] = {}
+        totals: Dict[str, int] = {code: 0 for code in alive}
+        result: List[str] = []
+        for item in items:
+            preferred = str(item.get("country") or "")
+            tags = [str(t).strip() for t in (item.get("tags") or []) if str(t).strip()]
+            tag = tags[0] if tags else ""
+            counts = tag_counts.setdefault(tag, {code: 0 for code in alive})
+            code = min(alive, key=lambda c: (
+                counts.get(c, 0),        # 同一走向先摊开
+                totals.get(c, 0),        # 再平衡国家总量
+                0 if c == preferred else 1,  # 最后才照顾手写的国家
+            ))
+            result.append(code)
+            counts[code] = counts.get(code, 0) + 1
+            totals[code] = totals.get(code, 0) + 1
         return result
 
     def _era_pool(self, index: int, countries: Optional[dict] = None,
@@ -1510,8 +1516,7 @@ class CatStockPlugin:
         if size > 0:
             limit = min(limit, size)
         items = list((data.get("companies") or [])[:limit])
-        assigned = self._spread_country_codes(
-            [item.get("country") for item in items], alive)
+        assigned = self._spread_country_codes(items, alive)
         pool: List[dict] = []
         for item, country in zip(items, assigned):
             secs = item.get("sectors") or item.get("sector") or "综合"
@@ -1533,8 +1538,7 @@ class CatStockPlugin:
         items = list(data.get("catalog") or [])
         if size > 0:
             items = items[:size]
-        assigned = self._spread_country_codes(
-            [item.get("country") for item in items], alive)
+        assigned = self._spread_country_codes(items, alive)
         for item, country in zip(items, assigned):
             secs = item.get("sectors") or item.get("sector") or "综合"
             name = str(item.get("name") or "无名商号")[:10]

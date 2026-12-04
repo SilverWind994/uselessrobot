@@ -143,6 +143,9 @@ CAT_STOCK_ERA_LEGACY_RATE = 0.7      # 时代更迭时未延续企业按末价�
 CAT_STOCK_ERA_COUNTRY_MIN = 3        # 至少保留多少个尚存国家
 CAT_STOCK_ERA_WAR_CHANCE = 0.08      # 战事升级为亡国的概率
 CAT_STOCK_ERA_REVIVE_CHANCE = 0.35   # 时代更迭时，亡国重立国号的概率
+CAT_STOCK_ERA_REVIVE_TICK_CHANCE = 0.02   # 时代进行中，每个整点尝试道中复国的概率
+CAT_STOCK_ERA_REVIVE_LOW_CHANCE = 0.12    # 存国过少时提高道中复国概率
+CAT_STOCK_ERA_REVIVE_COMPANIES = 3        # 道中复国时重新挂牌的商号数量
 CAT_STOCK_SHORT_MARGIN = 0.1         # 开空所需保证金比例
 CAT_STOCK_SHORT_FEE = 0.0            # 开空不收手续费
 CAT_STOCK_SHORT_MIN_SHARES = 1       # 做空也不设最小股数限制
@@ -2064,6 +2067,61 @@ class CatStockPlugin:
             })
         return news
 
+    def _revive_country_now(self, market: dict, code: str) -> dict:
+        """道中复国：立刻重立国号，并从本时代名录里补几家商号重新挂牌"""
+        countries = market.setdefault("countries", {})
+        fresh = self._make_country(code)
+        fresh["revived_at"] = datetime.now().strftime("%Y-%m-%d")
+        countries[code] = fresh
+        market.setdefault("bonds", {}).setdefault(code, self._bond_default(code))
+
+        era_index = int((market.get("era") or {}).get("index", 0) or 0)
+        data = self._era_base(era_index)
+        companies = market.setdefault("companies", {})
+        catalog = market.setdefault("catalog", [])
+        used = {str(c.get("code")) for c in companies.values()}
+        used.update(str(c.get("code")) for c in catalog)
+        taken = {str(c.get("name")) for c in companies.values()}
+        taken.update(str(c.get("name")) for c in catalog)
+        candidates = [x for x in (list(data.get("companies") or [])
+                                  + list(data.get("catalog") or []))
+                      if str(x.get("name") or "") not in taken]
+        random.shuffle(candidates)
+        listed: List[str] = []
+        for item in candidates[:CAT_STOCK_ERA_REVIVE_COMPANIES]:
+            secs = item.get("sectors") or item.get("sector") or "综合"
+            name = str(item.get("name") or "无名商号")[:10]
+            comp = self._era_company(
+                self._unique_name_code(name, used), name, code, secs,
+                item.get("base") or 30, era_index,
+                item.get("intro") or "", item.get("tags"))
+            companies[comp["code"]] = comp
+            listed.append(name)
+        listing = (f"，{'、'.join(listed)} 等 {len(listed)} 家商号重新挂牌"
+                   if listed else "")
+        return {
+            "title": f"复国：{self._country_name(code)}的旧王族在废墟上重立国号",
+            "detail": (f"{fresh['monarch']}聚拢散落四方的遗民与旧部，重新插起旗号"
+                       f"{listing}"),
+        }
+
+    def _mid_era_revive(self, market: dict) -> List[dict]:
+        """道中复活：时代尚未翻页时，亡国也有机会重立国号，避免大陆越打越空"""
+        countries = market.get("countries") or {}
+        era_index = int((market.get("era") or {}).get("index", 0) or 0)
+        roster = set(_countries_for_era(era_index))
+        alive = [c for c, info in countries.items() if (info or {}).get("alive", True)]
+        dead = [c for c, info in countries.items()
+                if info and not info.get("alive", True) and c != "ci" and c in roster]
+        if not dead or len(alive) >= len(roster):
+            return []
+        chance = (CAT_STOCK_ERA_REVIVE_LOW_CHANCE
+                  if len(alive) < CAT_STOCK_ERA_COUNTRY_MIN + 2
+                  else CAT_STOCK_ERA_REVIVE_TICK_CHANCE)
+        if random.random() >= chance:
+            return []
+        return [self._revive_country_now(market, random.choice(dead))]
+
     def _era_country_actions(self, market: dict, players: dict,
                              actions: Optional[dict]) -> List[dict]:
         """列国君主的战和举动：结盟、宣战、变法、灾疫，偶尔直接灭国"""
@@ -2586,11 +2644,14 @@ class CatStockPlugin:
         index = int(era.get("index", 0) or 0) % len(_ERAS)
         data = self._era_base(index)
         paths = list(data.get("paths") or [])
+        # 道中复活：时代还没翻页时，亡国也可能重立国号，别让大陆越打越空
+        news = ([] if self._era_expired(era)
+                else self._mid_era_revive(market))
         if not paths:
             # 三阶时代只写了名字，没有继续分岔的走向：期限到了就回到最初的火塘
             if not self._era_expired(era):
-                return []
-            return self._era_rebuild(market, players, {
+                return news
+            return news + self._era_rebuild(market, players, {
                 "name": "旧世重演", "kind": "轮回",
                 "desc": "这一支世界线写到末页，史官的笔又重新蘸了墨",
                 "next": 0,
@@ -2642,7 +2703,7 @@ class CatStockPlugin:
         else:
             points[random.choice(paths)["name"]] += 1
 
-        news = self._era_country_actions(market, players, actions)
+        news.extend(self._era_country_actions(market, players, actions))
         era["points"] = points
 
         # 每满 30 天推进一个时代：按 AI 综合判断的可能性翻页

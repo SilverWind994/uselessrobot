@@ -1,15 +1,16 @@
 """B 站开播 / 下播提醒。
 
 轮询订阅列表里的直播间，状态从「未开播」变成「直播中」时通知订阅者，反向变化时同样提醒。
-每个直播间可以单独配置接收方（群 / 私聊 QQ）和推送内容（主播、标题、链接、开播时间、下播提醒）。
+支持 B 站与斗鱼；每个直播间可以单独配置接收方（群 / 私聊 QQ）和推送内容。
 
 订阅只存在 assets/bilibili_live_subs.json（启动时自动创建，运行时数据，不入库），
 不再读 config 里的房间号/通知 QQ。
 
 指令（只有 BILIBILI_LIVE_ADMIN_QQ 能用，其他人触发会被静默忽略，不会暴露订阅内容）：
     直播提醒                        查看订阅：群里只看本群订的，私聊看全部
-    直播提醒 添加房间 <房间号>        在当前群/私聊新建订阅，开播发到这里
-    直播提醒 移除房间 <房间号>        取消整个直播间的订阅
+    直播提醒 添加房间 <房间号>        在当前群/私聊新建 B 站订阅，开播发到这里
+    直播提醒 添加房间 斗鱼 <房间号>   订阅斗鱼直播间
+    直播提醒 移除房间 [B站|斗鱼] <房间号>  取消整个直播间的订阅
 
 开播状态落在 assets/bilibili_live.json，拉取失败、风控返回码、每次提醒都写到
 assets/bilibili_live.log（超过 1MB 轮转）。
@@ -181,8 +182,37 @@ def _parse_live_time(value) -> int:
     return int(stamp.timestamp()) if stamp.year > 1970 else 0
 
 
+_DOUYU_ROOM_URL = "https://open.douyucdn.cn/api/RoomApi/room/{room_id}"
+_DOUYU_HEADERS = {
+    "User-Agent": _HEADERS["User-Agent"],
+    "Referer": "https://www.douyu.com/",
+}
+_PLATFORM_LABELS = {"bili": "B站", "douyu": "斗鱼"}
+_PLATFORM_ALIASES = {
+    "b站": "bili", "bili": "bili", "bilibili": "bili", "哔哩": "bili", "哔哩哔哩": "bili",
+    "斗鱼": "douyu", "douyu": "douyu", "dy": "douyu",
+}
+
+
+def _split_room_key(room_key: str) -> tuple:
+    """把订阅键拆成 (平台, 数字房间号)；没有平台前缀的老数据按 B 站处理"""
+    raw = str(room_key or "").strip()
+    if not raw:
+        return "", ""
+    if ":" in raw:
+        head, _, tail = raw.partition(":")
+        platform = _PLATFORM_ALIASES.get(head.strip().lower(), "")
+        tail = tail.strip()
+        if platform and tail.isdigit():
+            return platform, tail
+        return "", ""
+    if raw.isdigit():
+        return "bili", raw
+    return "", ""
+
+
 class BilibiliLivePlugin:
-    """B 站开播 / 下播提醒"""
+    """B 站 / 斗鱼 开播、下播提醒"""
 
     def __init__(self, sender: MessageSender):
         self._sender = sender
@@ -197,9 +227,9 @@ class BilibiliLivePlugin:
 
     def register(self, router: CommandRouter) -> None:
         router.register(
-            ["喵直播", "直播提醒", "bili"],
+            ["喵直播", "直播提醒", "bili", "斗鱼提醒", "斗鱼直播"],
             self.cmd_live,
-            description="[隐藏]B 站开播/下播提醒：按直播间配置接收群、接收人与推送内容"
+            description="[隐藏]B 站 / 斗鱼开播、下播提醒：按直播间配置接收群、接收人与推送内容"
         )
         self._start_scheduler()
 
@@ -208,7 +238,7 @@ class BilibiliLivePlugin:
     def _room_ids(self) -> list:
         with self._lock:
             rooms = list((self._subs.get("rooms") or {}).keys())
-        return sorted(room for room in rooms if str(room).isdigit())
+        return sorted(room for room in rooms if _split_room_key(room)[0])
 
     def _get_room(self, room_id: str) -> Optional[dict]:
         with self._lock:
@@ -233,17 +263,27 @@ class BilibiliLivePlugin:
             seconds = int(getattr(Config, "BILIBILI_LIVE_POLL_SECONDS", 60) or 60)
             time.sleep(max(20, seconds))
 
-    def _fetch_room(self, room_id: str) -> Optional[dict]:
-        """拉取直播间状态；直播中为 True，轮播与未开播都算 False"""
+    def _fetch_room(self, room_key: str) -> Optional[dict]:
+        """按订阅键的平台前缀拉取对应直播间状态"""
+        platform, room_id = _split_room_key(room_key)
+        if platform == "douyu":
+            return self._fetch_douyu_room(room_id)
+        if platform == "bili":
+            return self._fetch_bili_room(room_id)
+        _log(f"skip unknown room key {room_key}")
+        return None
+
+    def _fetch_bili_room(self, room_id: str) -> Optional[dict]:
+        """拉取 B 站直播间状态；直播中为 True，轮播与未开播都算 False"""
         try:
             resp = requests.get(_ROOM_INFO_URL, params={"room_id": room_id},
                                 headers=_HEADERS, timeout=FETCH_TIMEOUT)
             data = resp.json()
         except (requests.RequestException, ValueError) as e:
-            _log(f"fetch {room_id} failed: {e}")
+            _log(f"fetch bili {room_id} failed: {e}")
             return None
         if data.get("code") != 0:
-            _log(f"fetch {room_id} code={data.get('code')}")
+            _log(f"fetch bili {room_id} code={data.get('code')}")
             return None
         info = data.get("data") or {}
         status = int(info.get("live_status", 0) or 0)
@@ -253,10 +293,37 @@ class BilibiliLivePlugin:
             "uid": int(info.get("uid", 0) or 0),
             "room_id": str(info.get("room_id") or room_id),
             "live_time": _parse_live_time(info.get("live_time")),
+            "platform": "bili",
         }
 
-    def _anchor_name(self, room_id: str) -> str:
-        """取主播昵称，取不到就返回空串"""
+    def _fetch_douyu_room(self, room_id: str) -> Optional[dict]:
+        """拉取斗鱼直播间状态；room_status=1 视为直播中，录播/轮播都算未开播"""
+        try:
+            resp = requests.get(_DOUYU_ROOM_URL.format(room_id=room_id),
+                                headers=_DOUYU_HEADERS, timeout=FETCH_TIMEOUT)
+            data = resp.json()
+        except (requests.RequestException, ValueError) as e:
+            _log(f"fetch douyu {room_id} failed: {e}")
+            return None
+        if str(data.get("error", "0")) != "0":
+            _log(f"fetch douyu {room_id} error={data.get('error')}")
+            return None
+        info = data.get("data") or {}
+        return {
+            "live": str(info.get("room_status") or "") == "1",
+            "title": str(info.get("room_name") or ""),
+            "uid": 0,
+            "room_id": str(info.get("room_id") or room_id),
+            "live_time": _parse_live_time(info.get("start_time")),
+            "anchor": str(info.get("owner_name") or ""),
+            "platform": "douyu",
+        }
+
+    def _anchor_name(self, room_key: str) -> str:
+        """取 B 站主播昵称；斗鱼昵称已经随房间状态一起返回"""
+        platform, room_id = _split_room_key(room_key)
+        if platform != "bili":
+            return ""
         try:
             resp = requests.get(_ANCHOR_URL, params={"roomid": room_id},
                                 headers=_HEADERS, timeout=FETCH_TIMEOUT)
@@ -289,7 +356,7 @@ class BilibiliLivePlugin:
                 continue
             was = old.get("live")
             now = info["live"]
-            name = old.get("name") or ""
+            name = old.get("name") or info.get("anchor") or ""
             if not name:
                 name = self._anchor_name(room_id)   # 昵称缺失才取，取到后一直复用
             if was is not None and was != now:
@@ -314,10 +381,13 @@ class BilibiliLivePlugin:
 
     def _format(self, kind: str, info: dict, name: str, options: dict) -> str:
         room_id = str(info.get("room_id") or "")
+        platform = str(info.get("platform") or "bili")
+        label = _PLATFORM_LABELS.get(platform, "直播")
         title_name = name or f"直播间 {room_id}"
-        link = f"https://live.bilibili.com/{room_id}"
+        link = (f"https://www.douyu.com/{room_id}" if platform == "douyu"
+                else f"https://live.bilibili.com/{room_id}")
         if kind == "start":
-            lines = ["【B站开播】" + (title_name if options.get("anchor") else "有主播开播了")]
+            lines = [f"【{label}开播】" + (title_name if options.get("anchor") else "有主播开播了")]
             if options.get("title") and info.get("title"):
                 lines.append(f"标题：{info['title']}")
             if options.get("time"):
@@ -327,7 +397,7 @@ class BilibiliLivePlugin:
             if options.get("link"):
                 lines.append(link)
         else:
-            lines = ["【B站下播】" + (title_name if options.get("anchor") else "一场直播结束了")]
+            lines = [f"【{label}下播】" + (title_name if options.get("anchor") else "一场直播结束了")]
             lines.append("本次直播已结束")
             start_at = info.get("live_time") or 0
             if start_at:
@@ -415,8 +485,10 @@ class BilibiliLivePlugin:
         self._sender.reply(ctx, "\n".join([
             "开播提醒用法：",
             "直播提醒 —— 查看订阅（群里只看本群，私聊看全部）",
-            "直播提醒 添加房间 <房间号>",
-            "直播提醒 移除房间 <房间号>",
+            "直播提醒 添加房间 <房间号>              默认 B 站",
+            "直播提醒 添加房间 斗鱼 <房间号>          订阅斗鱼直播间",
+            "直播提醒 添加房间 B站 <房间号>           明确订阅 B 站",
+            "直播提醒 移除房间 [斗鱼|B站] <房间号>",
             "改订阅只有指定管理员可用；新建订阅默认发给当前会话。",
             "数据文件：newbot/assets/bilibili_live_subs.json",
         ]))
@@ -451,7 +523,10 @@ class BilibiliLivePlugin:
             groups = entry.get("groups") or []
             users = entry.get("users") or []
             options = entry.get("options") or dict(DEFAULT_OPTIONS)
-            label = f"{name}（{room_id}）" if name else f"直播间 {room_id}"
+            platform, rid = _split_room_key(room_id)
+            plabel = _PLATFORM_LABELS.get(platform, "直播")
+            label = (f"{plabel}·{name}（{rid or room_id}）" if name
+                     else f"{plabel}直播间 {rid or room_id}")
             lines.append(f"· {label}｜{status}")
             if scoped:
                 lines.append(f"  群：{group_id}（本群）")
@@ -468,33 +543,37 @@ class BilibiliLivePlugin:
     # ---------- 各种修改 ----------
 
     def _add_room(self, ctx: CommandContext, rest: list) -> None:
-        room_id = self._pick_room_arg(ctx, rest)
-        if not room_id:
+        parsed = self._pick_room_arg(ctx, rest)
+        if not parsed:
             return
+        room_key, platform, room_id = parsed
+        label = _PLATFORM_LABELS.get(platform, "直播")
         key = "groups" if ctx.is_group else "users"
         target = int(ctx.group_id) if ctx.is_group else int(ctx.user_id)
         where = f"本群 {target}" if ctx.is_group else f"你的私聊 {target}"
         with self._lock:
             rooms = self._subs.setdefault("rooms", {})
-            entry = _normalize_room(rooms.get(room_id))
+            entry = _normalize_room(rooms.get(room_key))
             exists = target in entry[key]
             if not exists:
                 entry[key] = sorted(entry[key] + [target])
-                rooms[room_id] = entry
+                rooms[room_key] = entry
         if exists:
-            self._sender.reply(ctx, f"直播间 {room_id} 已经会发到 {where} 了。")
+            self._sender.reply(ctx, f"{label}直播间 {room_id} 已经会发到 {where} 了。")
             return
         self._save()
-        self._sender.reply(ctx, f"已订阅直播间 {room_id}，开播会发到{where}。")
+        self._sender.reply(ctx, f"已订阅{label}直播间 {room_id}，开播会发到{where}。")
 
     def _remove_room(self, ctx: CommandContext, rest: list) -> None:
-        room_id = self._pick_room_arg(ctx, rest, must_exist=True)
-        if not room_id:
+        parsed = self._pick_room_arg(ctx, rest, must_exist=True)
+        if not parsed:
             return
+        room_key, platform, room_id = parsed
+        label = _PLATFORM_LABELS.get(platform, "直播")
         with self._lock:
-            (self._subs.get("rooms") or {}).pop(room_id, None)
+            (self._subs.get("rooms") or {}).pop(room_key, None)
         self._save()
-        self._sender.reply(ctx, f"已取消直播间 {room_id} 的全部提醒。")
+        self._sender.reply(ctx, f"已取消{label}直播间 {room_id} 的全部提醒。")
 
     # ---------- 解析小工具 ----------
 
@@ -508,12 +587,30 @@ class BilibiliLivePlugin:
             return False
 
     def _pick_room_arg(self, ctx: CommandContext, rest: list, must_exist: bool = False):
-        if not rest or not str(rest[0]).isdigit():
+        args = list(rest)
+        platform = "bili"
+        if args:
+            alias = _PLATFORM_ALIASES.get(str(args[0]).strip().lower())
+            if alias:
+                platform = alias
+                args = args[1:]
+        if not args:
             self._sender.reply(ctx, "要带上直播间号（数字，不是 UID）喵，例如："
-                                    "直播提醒 添加房间 123456")
+                                    "直播提醒 添加房间 123456，或 直播提醒 添加房间 斗鱼 123456")
             return None
-        room_id = str(rest[0])
-        if must_exist and not self._get_room(room_id):
-            self._sender.reply(ctx, f"直播间 {room_id} 还没订阅，先用「添加房间」建一个。")
+        raw = str(args[0]).strip()
+        if ":" in raw:
+            plat, rid = _split_room_key(raw)
+            if plat:
+                platform, raw = plat, rid
+        if not raw.isdigit():
+            self._sender.reply(ctx, "要带上直播间号（数字，不是 UID）喵，例如："
+                                    "直播提醒 添加房间 123456，或 直播提醒 添加房间 斗鱼 123456")
             return None
-        return room_id
+        room_id = raw
+        room_key = f"douyu:{room_id}" if platform == "douyu" else room_id
+        if must_exist and not self._get_room(room_key):
+            label = _PLATFORM_LABELS.get(platform, "直播")
+            self._sender.reply(ctx, f"{label}直播间 {room_id} 还没订阅，先用「添加房间」建一个。")
+            return None
+        return room_key, platform, room_id

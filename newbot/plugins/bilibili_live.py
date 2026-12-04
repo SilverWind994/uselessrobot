@@ -22,7 +22,6 @@ assets/bilibili_live.log（超过 1MB 轮转）。
 
 import json
 import os
-import re
 import threading
 import time
 from datetime import datetime
@@ -298,48 +297,7 @@ class BilibiliLivePlugin:
         }
 
     def _fetch_douyu_room(self, room_id: str) -> Optional[dict]:
-        """优先解析斗鱼房间页：6657 这类靓号会映射到另一个真实房间，开放接口给的是脏数据"""
-        info = self._fetch_douyu_page(room_id)
-        if info:
-            return info
-        return self._fetch_douyu_api(room_id)
-
-    def _fetch_douyu_page(self, room_id: str) -> Optional[dict]:
-        try:
-            resp = requests.get(f"https://www.douyu.com/{room_id}",
-                                headers=_DOUYU_HEADERS, timeout=FETCH_TIMEOUT)
-            text = resp.text
-        except requests.RequestException as e:
-            _log(f"fetch douyu page {room_id} failed: {e}")
-            return None
-        pos = text.find("roomInfo")
-        block = text[pos:pos + 20000] if pos >= 0 else text
-
-        def pick(key: str) -> str:
-            m = re.search(r'\\?"' + re.escape(key) + r'\\?":\\?"([^"\\]+)', block)
-            return m.group(1) if m else ""
-
-        def pick_int(key: str) -> int:
-            m = re.search(r'\\?"' + re.escape(key) + r'\\?":(\d+)', block)
-            return int(m.group(1)) if m else 0
-
-        owner = pick("owner_name") or pick("nickname")
-        if not owner:
-            return None
-        status = pick_int("show_status")
-        loop = pick_int("videoLoop")
-        return {
-            "live": status == 1 and loop == 0,
-            "title": pick("room_name"),
-            "uid": pick_int("owner_uid"),
-            "room_id": room_id,
-            "live_time": pick_int("show_time"),
-            "anchor": owner,
-            "platform": "douyu",
-        }
-
-    def _fetch_douyu_api(self, room_id: str) -> Optional[dict]:
-        """开放接口兜底；部分靓号房间会返回脱敏主播名"""
+        """拉取斗鱼直播间状态；room_status=1 视为直播中，录播/轮播都算未开播"""
         try:
             resp = requests.get(_DOUYU_ROOM_URL.format(room_id=room_id),
                                 headers=_DOUYU_HEADERS, timeout=FETCH_TIMEOUT)
@@ -398,7 +356,7 @@ class BilibiliLivePlugin:
                 continue
             was = old.get("live")
             now = info["live"]
-            name = info.get("anchor") or old.get("name") or ""
+            name = old.get("name") or info.get("anchor") or ""
             if not name:
                 name = self._anchor_name(room_id)   # 昵称缺失才取，取到后一直复用
             if was is not None and was != now:

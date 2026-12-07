@@ -681,6 +681,8 @@ class Room:
             "can_reroll_float": (self.phase == "keep"
                                  and not self.float_rerolled
                                  and any(d.get("kind") == DICE_FLOAT for d in self.hand)),
+            "float_in_hand": any(d.get("kind") == DICE_FLOAT for d in self.hand),
+            "float_used": self.float_rerolled,
             "winner": self.winner,
             "settle_lines": self.settle_lines,
             "bust_seq": self.bust_seq,

@@ -774,14 +774,17 @@ function renderTable(state) {
   const rollBtn = document.getElementById('fk-roll');
   const bankBtn = document.getElementById('fk-bank');
   const rerollBtn = document.getElementById('fk-reroll-float');
+  const floatInHand = (state.hand || []).some(d => d.kind === 'float');
+  const canRerollFloat = isKeep && floatInHand && state.can_reroll_float !== false;
   lockBtn.classList.toggle('hidden', !isKeep);
   rollBtn.classList.toggle('hidden', !isDecide);
   bankBtn.classList.toggle('hidden', !canBank);
-  rerollBtn.classList.toggle('hidden', !(isKeep && state.can_reroll_float));
+  rerollBtn.classList.toggle('hidden', !(isKeep && floatInHand));
   lockBtn.disabled = !myTurn || !fkSelected.size;
   rollBtn.disabled = !myTurn;
   bankBtn.disabled = !myTurn || !canBank;
-  rerollBtn.disabled = !myTurn;
+  rerollBtn.disabled = !myTurn || !canRerollFloat;
+  rerollBtn.textContent = canRerollFloat ? '重投浮骰' : '本次已重投';
 
   const shakuniBox = document.getElementById('fk-shakuni');
   shakuniBox.classList.toggle('hidden', !isShakuni);
@@ -803,16 +806,25 @@ function renderTable(state) {
     }
   }
 
-  document.getElementById('fk-table-hint').textContent = myTurn
-    ? (isShakuni
-      ? '先选沙恭尼骰的点数，再摇剩下 2 颗普通骰'
-      : isKeep
-        ? (state.suggest_score != null
-          ? '已按最优组合预选，可直接「锁定选中」，也可手动增减'
-          : '选中后点「锁定选中」')
-        : (isDecide && !canBank ? '赌怪骰还在桌上，必须先锁定它才能入账'
-          : '掷有爆骰风险，入账则收下本回合分'))
-    : '等待对方行动……';
+  let hint;
+  if (!myTurn) {
+    hint = '等待对方行动……';
+  } else if (isShakuni) {
+    hint = '先选沙恭尼骰的点数，再摇剩下 2 颗普通骰';
+  } else if (isKeep && floatInHand) {
+    hint = state.float_used
+      ? '浮骰本次已重投过，不能再次重投；锁定后继续掷会重新获得一次'
+      : '可点「重投浮骰」免费重投它一次；也可先锁定计分骰';
+  } else if (isKeep) {
+    hint = state.suggest_score != null
+      ? '已按最优组合预选，可直接「锁定选中」，也可手动增减'
+      : '选中后点「锁定选中」';
+  } else if (isDecide && !canBank) {
+    hint = '赌怪骰还在桌上，必须先锁定它才能入账';
+  } else {
+    hint = '掷有爆骰风险，入账则收下本回合分';
+  }
+  document.getElementById('fk-table-hint').textContent = hint;
 }
 
 function renderResult(state) {

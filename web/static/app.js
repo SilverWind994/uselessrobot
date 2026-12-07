@@ -207,13 +207,13 @@ function dieEl(die, opts) {
     }
     return el;
   }
-  if (die.wild || !die.value) {
+  if (die.wild || die.even_wild || !die.value) {
     el.style.display = 'flex';
     el.style.alignItems = 'center';
     el.style.justifyContent = 'center';
     const span = document.createElement('span');
-    span.className = die.wild ? 'wild' : 'blank';
-    span.textContent = die.wild ? '万' : '?';
+    span.className = die.wild || die.even_wild ? 'wild' : 'blank';
+    span.textContent = die.even_wild ? '8万' : (die.wild ? '万' : '?');
     el.appendChild(span);
     return el;
   }
@@ -578,9 +578,11 @@ function buildRoomDom() {
       <div id="fk-locked-label" class="locked-label hidden">已锁定</div>
       <div id="fk-locked" class="dice-row locked"></div>
       <div id="fk-hand" class="dice-row"></div>
+      <div id="fk-shakuni" class="actions hidden"></div>
       <div id="fk-table-actions" class="actions">
         <button id="fk-lock" class="btn btn-primary btn-sm">锁定选中</button>
         <button id="fk-roll" class="btn btn-ghost btn-sm">继续掷</button>
+        <button id="fk-reroll-float" class="btn btn-ghost btn-sm hidden">重投浮骰</button>
         <button id="fk-bank" class="btn btn-ghost btn-sm">入账</button>
         <span id="fk-table-hint" class="hint"></span>
       </div>
@@ -613,6 +615,7 @@ function buildRoomDom() {
     fkAct('lock', { indices: Array.from(fkSelected) });
   });
   document.getElementById('fk-roll').addEventListener('click', () => fkAct('roll'));
+  document.getElementById('fk-reroll-float').addEventListener('click', () => fkAct('reroll_float'));
   document.getElementById('fk-bank').addEventListener('click', () => fkAct('bank'));
   document.getElementById('fk-surrender').addEventListener('click', () => {
     if (window.confirm('确定投降吗？对方将直接获胜喵')) fkAct('surrender');
@@ -645,7 +648,8 @@ function renderRoom(state) {
 
   const isWaiting = state.phase === 'waiting';
   const isAuction = state.phase === 'auction';
-  const isPlay = state.phase === 'keep' || state.phase === 'decide';
+  const isPlay = state.phase === 'keep' || state.phase === 'decide'
+    || state.phase === 'shakuni';
   const isOver = state.phase === 'finished';
 
   fkToggle('fk-waiting', isWaiting);
@@ -728,7 +732,11 @@ function renderTable(state) {
   const p = state.players[state.turn] || {};
   const myTurn = state.is_turn;
   const label = document.getElementById('fk-turn-label');
-  if (state.phase === 'keep') {
+  if (state.phase === 'shakuni') {
+    label.textContent = myTurn
+      ? '轮到你：选择沙恭尼骰的点数'
+      : `${p.name} 正在选择沙恭尼点数……`;
+  } else if (state.phase === 'keep') {
     label.textContent = myTurn ? '轮到你：点选计分骰后锁定' : `${p.name} 正在锁定骰子……`;
   } else {
     label.textContent = myTurn ? '轮到你：继续掷 或 入账' : `${p.name} 正在决定……`;
@@ -760,23 +768,50 @@ function renderTable(state) {
 
   const isKeep = state.phase === 'keep';
   const isDecide = state.phase === 'decide';
+  const isShakuni = state.phase === 'shakuni';
   const canBank = isDecide && state.can_bank !== false;
   const lockBtn = document.getElementById('fk-lock');
   const rollBtn = document.getElementById('fk-roll');
   const bankBtn = document.getElementById('fk-bank');
+  const rerollBtn = document.getElementById('fk-reroll-float');
   lockBtn.classList.toggle('hidden', !isKeep);
   rollBtn.classList.toggle('hidden', !isDecide);
   bankBtn.classList.toggle('hidden', !canBank);
+  rerollBtn.classList.toggle('hidden', !(isKeep && state.can_reroll_float));
   lockBtn.disabled = !myTurn || !fkSelected.size;
   rollBtn.disabled = !myTurn;
   bankBtn.disabled = !myTurn || !canBank;
+  rerollBtn.disabled = !myTurn;
+
+  const shakuniBox = document.getElementById('fk-shakuni');
+  shakuniBox.classList.toggle('hidden', !isShakuni);
+  if (isShakuni) {
+    shakuniBox.innerHTML = '';
+    if (myTurn) {
+      const tip = document.createElement('span');
+      tip.textContent = '选择沙恭尼点数：';
+      shakuniBox.appendChild(tip);
+      for (let face = 1; face <= 6; face += 1) {
+        const btn = document.createElement('button');
+        btn.className = 'btn btn-primary btn-sm';
+        btn.textContent = face;
+        btn.addEventListener('click', () => fkAct('choose_shakuni', { face }));
+        shakuniBox.appendChild(btn);
+      }
+    } else {
+      shakuniBox.textContent = '等待对方选择沙恭尼点数……';
+    }
+  }
+
   document.getElementById('fk-table-hint').textContent = myTurn
-    ? (isKeep
-      ? (state.suggest_score != null
-        ? '已按最优组合预选，可直接「锁定选中」，也可手动增减'
-        : '选中后点「锁定选中」')
-      : (isDecide && !canBank ? '赌怪骰还在桌上，必须先锁定它才能入账'
-        : '掷有爆骰风险，入账则收下本回合分'))
+    ? (isShakuni
+      ? '先选沙恭尼骰的点数，再摇剩下 2 颗普通骰'
+      : isKeep
+        ? (state.suggest_score != null
+          ? '已按最优组合预选，可直接「锁定选中」，也可手动增减'
+          : '选中后点「锁定选中」')
+        : (isDecide && !canBank ? '赌怪骰还在桌上，必须先锁定它才能入账'
+          : '掷有爆骰风险，入账则收下本回合分'))
     : '等待对方行动……';
 }
 

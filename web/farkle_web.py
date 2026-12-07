@@ -13,6 +13,7 @@ import time
 
 from plugins.farkle import (
     DICE_NORMAL, DICE_GAMBLER, DICE_KAIJI, DICE_NUM, PLAYER_NUM, DEFAULT_TARGET,
+    DICE_SHAKUNI, DICE_FLOAT, DICE_TWIN, DICE_SICH_B,
     MIN_TARGET, MAX_TARGET, MAX_STONES, MAX_BOT_STONES, BID_STEP, BID_LIMIT,
     IDLE_SECONDS, DICE_D20_BONUS,
     BOT_ID, BOT_NAME, BOT_DUMB_ID, BOT_DUMB_NAME, BOT_DUMB_MISTAKE_P,
@@ -21,9 +22,11 @@ from plugins.farkle import (
     _bot_week_all_rows, _rank_rewards, _dumb_week_ensure, _dumb_week_record,
     BOT_WEEKLY_MIN_GAMES, BOT_WEEKLY_REWARDS,
     _bot_stats_rows, _record_bot_stats, _load_bot_stats,
-    _roll_dice_hand, _is_wild, _new_die, _faces_text, _dice_set_desc,
+    _roll_dice_hand, _is_wild, _is_even_wild, _new_die, _faces_text, _dice_set_desc,
     _random_dice_set, _score_dice, _DIE_NAMES, _DIE_COLORS,
     DICE_LOADOUTS,
+    _roll_shakuni_first, _roll_shakuni_rest, _roll_float_again,
+    _bot_pick_special, _bot_pick_shakuni,
 )
 
 _FINISHED_KEEP_SECONDS = 120   # 已结束的房间保留一会儿，供客户端看到结算结果
@@ -68,6 +71,7 @@ def _die_view(die: dict) -> dict:
         "kind": kind,
         "name": _DIE_NAMES.get(kind, "普通"),
         "wild": _is_wild(die),
+        "even_wild": _is_even_wild(die),
         "fill": _hex(colors["fill"]),
         "outline": _hex(colors["outline"]),
     }
@@ -83,12 +87,17 @@ def _suggest_lock(hand) -> tuple:
         return [], None
     total = len(hand)
     kaiji = [i for i, die in enumerate(hand) if die.get("kind") == DICE_KAIJI]
+    twin = [i for i, die in enumerate(hand) if die.get("kind") == DICE_TWIN]
     full = _score_dice(hand)
     if full is not None:
         return list(range(total)), full
     best = None
     options = []
     for mask in range(1, 1 << total):
+        if twin:
+            cnt = sum(1 for i in twin if mask & (1 << i))
+            if cnt not in (0, len(twin)):
+                continue
         idxs = [i for i in range(total) if mask & (1 << i)]
         if any(i not in idxs for i in kaiji):
             continue
@@ -126,6 +135,9 @@ class Room:
         self.hand = []
         self.locked = []
         self.turn_score = 0
+        self.roll_count = 0
+        self.float_rerolled = False
+        self.shakuni_pending = False
         self.auction = None
         self.winner = None
         self.settle_lines = []
@@ -254,6 +266,15 @@ class Room:
         self._touch()
         self._run_bot()
 
+    def _web_bot_pick(self, hand, p: dict):
+        """网页机器人选骰：普通骰组走胜率最优，双生/西克曼走带约束的枚举。"""
+        my_dice = p.get("dice") or [DICE_NORMAL] * DICE_NUM
+        if any(k in (DICE_TWIN, DICE_SICH_B) for k in my_dice):
+            return _bot_pick_special(hand, self.turn_score, my_dice, self.target)
+        opp = self.players[1 - self.turn]
+        return _bot_best_lock(hand, self.turn_score, p["total"], self.target,
+                              my_dice, opp["dice"], opp["total"])
+
     def _run_bot(self) -> None:
         """当前该机器人行动时让它自动走完：拍卖出价/接受，或整轮掷骰、锁定与入账。
 
@@ -285,12 +306,34 @@ class Room:
                 continue
             if self.players[self.turn]["qq"] != bot_id:
                 return
+            if self.phase == "shakuni":
+                face = _bot_pick_shakuni(self.hand)
+                self.choose_shakuni(bot_id, face)
+                continue
             if self.phase == "keep":
                 p = self.players[self.turn]
-                opp = self.players[1 - self.turn]
-                pick = _bot_best_lock(self.hand, self.turn_score, p["total"], self.target,
-                                      p["dice"], opp["dice"], opp["total"])
-                if pick is not None and self.bot_dumb and _bot_mistake():
+                pick = None
+                if (any(d.get("kind") == DICE_FLOAT for d in self.hand)
+                        and not self.float_rerolled):
+                    pick = self._web_bot_pick(self.hand, p)
+                    float_idx = next(i for i, d in enumerate(self.hand)
+                                     if d.get("kind") == DICE_FLOAT)
+                    if pick is None or float_idx not in pick[1]:
+                        bust = _roll_float_again(self.hand)
+                        self.float_rerolled = True
+                        if bust:
+                            self.bust_seq += 1
+                            self._log(f"{p['name']} 重投浮骰，摇出 "
+                                      f"{_faces_text(self.hand)}，爆骰！本回合没有得分")
+                            self.turn = (self.turn + 1) % PLAYER_NUM
+                            self._start_turn()
+                            continue
+                        self._log(f"{p['name']} 重投浮骰：{_faces_text(self.hand)}")
+                        pick = None
+                if pick is None:
+                    pick = self._web_bot_pick(self.hand, p)
+                if (pick is not None and self.bot_dumb and _bot_mistake()
+                        and DICE_TWIN not in (p.get("dice") or [])):
                     pick = _dumb_lock(self.hand, pick)
                 if pick is None:    # 兜底：无任何可计分组合时按爆骰处理
                     self.bust_seq += 1
@@ -328,7 +371,18 @@ class Room:
             self.locked = []
             self.turn_score = 0
             self.hand = [_new_die(k) for k in p["dice"]]
+            self.roll_count = 0
+            self.float_rerolled = False
+            self.shakuni_pending = False
             self._log(f"—— 轮到 {p['name']} ——")
+            if any(d["kind"] == DICE_SHAKUNI for d in self.hand):
+                _roll_shakuni_first(self.hand)
+                self.phase = "shakuni"
+                self.shakuni_pending = True
+                self._log(f"{p['name']} 沙恭尼骰发动：先摇出 {_faces_text(self.hand)}，"
+                          "请选择它的点数")
+                break
+            self.roll_count = 1
             bust, jackpot = _roll_dice_hand(self.hand)
             faces = _faces_text(self.hand)
             if jackpot:
@@ -365,6 +419,8 @@ class Room:
             return err
         if self.phase != "decide":
             return "现在要先锁定至少一颗计分骰喵"
+        self.roll_count += 1
+        self.float_rerolled = False
         bust, jackpot = self._roll_hand()
         faces = _faces_text(self.hand)
         if jackpot:
@@ -383,6 +439,58 @@ class Room:
         self._touch()
         return None
 
+    def choose_shakuni(self, qq: int, face):
+        """沙恭尼首掷第二步：选择点数并摇剩下 2 颗普通骰"""
+        err, p = self._guard_turn(qq)
+        if err:
+            return err
+        if self.phase != "shakuni":
+            return "现在没有等待沙恭尼选点喵"
+        try:
+            face = int(face)
+        except (TypeError, ValueError):
+            return "沙恭尼点数要是 1~6 的数字喵"
+        if not (1 <= face <= 6):
+            return "沙恭尼点数要是 1~6 的数字喵"
+        bust = _roll_shakuni_rest(self.hand, face)
+        self.shakuni_pending = False
+        self.roll_count = 1
+        faces = _faces_text(self.hand)
+        if bust:
+            self.bust_seq += 1
+            self._log(f"{p['name']} 沙恭尼设为 {face}，摇出 {faces}，爆骰！本回合没有得分")
+            self.turn = (self.turn + 1) % PLAYER_NUM
+            self._start_turn()
+            return None
+        self.phase = "keep"
+        self._log(f"{p['name']} 沙恭尼设为 {face}，摇出 {faces}，请锁定计分骰")
+        self._touch()
+        return None
+
+    def reroll_float(self, qq: int):
+        """每次掷骰后免费重投一次浮骰"""
+        err, p = self._guard_turn(qq)
+        if err:
+            return err
+        if self.phase != "keep":
+            return "现在不是掷骰后的锁定阶段喵"
+        if self.float_rerolled:
+            return "这次掷骰已经重投过浮骰了喵"
+        if not any(d.get("kind") == DICE_FLOAT for d in self.hand):
+            return "手里没有浮骰可以重投喵"
+        bust = _roll_float_again(self.hand)
+        self.float_rerolled = True
+        faces = _faces_text(self.hand)
+        if bust:
+            self.bust_seq += 1
+            self._log(f"{p['name']} 重投浮骰，摇出 {faces}，爆骰！本回合没有得分")
+            self.turn = (self.turn + 1) % PLAYER_NUM
+            self._start_turn()
+            return None
+        self._log(f"{p['name']} 重投浮骰：{faces}，请锁定计分骰")
+        self._touch()
+        return None
+
     def lock(self, qq: int, indices):
         """锁定选中下标对应的骰子"""
         err, p = self._guard_turn(qq)
@@ -396,6 +504,15 @@ class Room:
             return "选择的骰子不对喵"
         if not idxs or idxs[0] < 0 or idxs[-1] >= len(self.hand):
             return "选择的骰子不对喵"
+
+        # 双生骰必须同时锁定：只选了一颗时自动补上另一颗
+        twin_idxs = [i for i in idxs if self.hand[i].get("kind") == DICE_TWIN]
+        if len(twin_idxs) == 1:
+            mate = next((i for i, d in enumerate(self.hand)
+                         if d.get("kind") == DICE_TWIN and i not in set(idxs)), None)
+            if mate is None:
+                return "双生骰必须同时锁定或同时留下喵"
+            idxs = sorted(set(idxs) | {mate})
 
         picked = [self.hand[i] for i in idxs]
         # 开司骰每次掷出都必须计分：未选中时自动补选
@@ -552,6 +669,9 @@ class Room:
             "suggest_score": suggest_score,
             "can_bank": (self.phase == "decide"
                          and not any(d.get("kind") == DICE_GAMBLER for d in self.hand)),
+            "can_reroll_float": (self.phase == "keep"
+                                 and not self.float_rerolled
+                                 and any(d.get("kind") == DICE_FLOAT for d in self.hand)),
             "winner": self.winner,
             "settle_lines": self.settle_lines,
             "bust_seq": self.bust_seq,
@@ -851,6 +971,10 @@ def act(code: str, qq: int, action: str, payload: dict):
             err = room.accept(qq)
         elif action == "roll":
             err = room.roll(qq)
+        elif action == "choose_shakuni":
+            err = room.choose_shakuni(qq, (payload or {}).get("face"))
+        elif action == "reroll_float":
+            err = room.reroll_float(qq)
         elif action == "lock":
             err = room.lock(qq, (payload or {}).get("indices") or [])
         elif action == "bank":

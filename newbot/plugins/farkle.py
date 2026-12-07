@@ -62,6 +62,8 @@ _SUB_ALIASES = {
     "出价": "bid", "竞叫": "bid", "bid": "bid",
     "接受": "accept", "成交": "accept", "accept": "accept",
     "掷": "roll", "掷骰": "roll", "roll": "roll",
+    "选": "choose", "选点": "choose", "choose": "choose",
+    "重投": "reroll", "重投浮骰": "reroll", "reroll": "reroll",
     "留": "keep", "锁定": "keep", "keep": "keep",
     "入账": "bank", "收": "bank", "收分": "bank", "停": "bank", "bank": "bank",
     "状态": "status", "查看": "status", "status": "status",
@@ -111,6 +113,11 @@ DICE_ANTIOCH = "antioch"  # 圣安提阿克斯骰：只会掷出 3
 DICE_ADV = "adv"          # 优势骰：掷两颗取较大的一颗
 DICE_D4 = "d4"            # 四面骰：只会掷出 1~4
 DICE_GAMBLER = "gambler"  # 赌怪骰：出 1 的概率为手牌数分之一；在桌上时不能入账
+DICE_SHAKUNI = "shakuni"  # 沙恭尼骰：每轮首掷先看 3 颗普通骰，再自选它的点数
+DICE_FLOAT = "float"      # 浮骰：每次掷骰后可以免费重投它一次
+DICE_SICH_A = "sich_a"    # 西克曼 A：1/2/2/3/3/4
+DICE_SICH_B = "sich_b"    # 西克曼 B：1/3/4/5/6/8，8 当偶数万能（2/4/6）
+DICE_TWIN = "twin"        # 双生骰：两颗永远同点，必须同时锁定
 
 # 仙贝骰：本次计分中，每颗仙贝为每颗非仙贝骰额外 +50 分（草莓奶油味）
 SENBEI_BONUS = 50
@@ -149,6 +156,12 @@ _DIE_DIST = {
     DICE_D4: (0.25, 0.25, 0.25, 0.25, 0.0, 0.0),
     # 赌怪骰的概率随手牌数变化，这里只占位（实际由 _roll_die/_probs_of 动态计算）
     DICE_GAMBLER: (1 / 6,) * 6,
+    DICE_SHAKUNI: (1 / 6,) * 6,
+    DICE_FLOAT: (1 / 6,) * 6,
+    DICE_TWIN: (1 / 6,) * 6,
+    DICE_SICH_A: (1 / 6, 2 / 6, 2 / 6, 1 / 6, 0.0, 0.0),
+    # 西克曼 B 的 8 在 DP 里近似成 6（8 点本身由 _roll_die 单独返回）
+    DICE_SICH_B: (1 / 6, 0.0, 1 / 6, 1 / 6, 1 / 6, 2 / 6),
 }
 
 _DIE_NAMES = {
@@ -157,7 +170,8 @@ _DIE_NAMES = {
     DICE_TRICKY: "骗子", DICE_KAIJI: "开司", DICE_BANCHOU: "班长",
     DICE_SENBEI: "仙贝", DICE_FIN: "fin", DICE_D20: "二十面",
     DICE_ANTIOCH: "圣安提", DICE_ADV: "优势", DICE_D4: "四面",
-    DICE_GAMBLER: "赌怪",
+    DICE_GAMBLER: "赌怪", DICE_SHAKUNI: "沙恭尼", DICE_FLOAT: "浮骰",
+    DICE_SICH_A: "西克A", DICE_SICH_B: "西克B", DICE_TWIN: "双生",
 }
 
 # 特制骰子的效果说明（公告与图例用）
@@ -180,12 +194,18 @@ DICE_INFO = {
                   "它在桌上时本回合不能入账",
     DICE_SENBEI: f"仙贝骰：本次计分中每颗仙贝骰为每颗非仙贝骰额外 +{SENBEI_BONUS} 分"
                   f"（仙贝数 × 其他骰数 × {SENBEI_BONUS}，草莓奶油味）",
+    DICE_SHAKUNI: "沙恭尼骰：每轮首掷先摇 3 颗普通骰，再自选它的点数，然后摇剩下 2 颗",
+    DICE_FLOAT: "浮骰：每次掷骰后若它没被选中，可以免费重投它一次",
+    DICE_SICH_A: "西克曼A骰：面为 1/2/2/3/3/4",
+    DICE_SICH_B: "西克曼B骰：面为 1/3/4/5/6/8，8 可当偶数万能（2/4/6）",
+    DICE_TWIN: "双生骰：两颗永远同点，必须同时锁定或同时留下",
 }
 
 # 骰组构成里各骰子的展示顺序
 _LOADOUT_ORDER = (DICE_D20, DICE_GAMBLER, DICE_DEVIL, DICE_LOADED, DICE_GROZAV,
                   DICE_TRICKY, DICE_KAIJI, DICE_BANCHOU, DICE_ANTIOCH, DICE_ADV,
                   DICE_D4, DICE_ODD, DICE_EVEN, DICE_SENBEI, DICE_FIN,
+                  DICE_SHAKUNI, DICE_FLOAT, DICE_SICH_A, DICE_SICH_B, DICE_TWIN,
                   DICE_NORMAL)
 
 # 骰组池：先手位/后手位各从这里等概率抽一组（含全普通）
@@ -206,6 +226,10 @@ DICE_LOADOUTS = {
     "d4x6":    [DICE_D4] * 6,                                      # 6四面
     "gambler1": [DICE_GAMBLER] + [DICE_NORMAL] * 5,                # 1赌怪+5普通
     "senbei3": [DICE_SENBEI] * 3 + [DICE_NORMAL] * 3,              # 3仙贝+3普通
+    "shakuni1": [DICE_SHAKUNI] + [DICE_NORMAL] * 5,                # 1沙恭尼+5普通
+    "float1": [DICE_FLOAT] + [DICE_NORMAL] * 5,                    # 1浮骰+5普通
+    "sich3": [DICE_SICH_A] * 3 + [DICE_SICH_B] * 3,                # 3西克A+3西克B
+    "twin2": [DICE_TWIN] * 2 + [DICE_NORMAL] * 4,                  # 2双生+4普通
 }
 
 # 渲染配色（棋盘上按骰子类型着色）
@@ -226,6 +250,11 @@ _DIE_COLORS = {
     DICE_ADV:     {"fill": (206, 240, 226), "outline": (70, 160, 130)},
     DICE_D4:      {"fill": (222, 230, 238), "outline": (100, 125, 150)},
     DICE_GAMBLER: {"fill": (238, 208, 244), "outline": (150, 70, 180)},
+    DICE_SHAKUNI: {"fill": (244, 226, 190), "outline": (190, 140, 60)},
+    DICE_FLOAT:   {"fill": (198, 236, 244), "outline": (70, 155, 180)},
+    DICE_SICH_A:  {"fill": (222, 234, 206), "outline": (110, 150, 80)},
+    DICE_SICH_B:  {"fill": (232, 220, 244), "outline": (130, 100, 180)},
+    DICE_TWIN:    {"fill": (250, 222, 222), "outline": (190, 100, 100)},
 }
 
 
@@ -274,6 +303,15 @@ def _draw_die(draw: ImageDraw.ImageDraw, x: int, y: int, size: int, value: int,
             _center_text(draw, (x, y + int(size * 0.60), x + size, y + size),
                          f"={value}", _font(int(size * 0.24)), (150, 80, 20))
         return
+    if value == 0:
+        _center_text(draw, (x, y, x + size, y + size), "?",
+                     _font(int(size * 0.42)), (150, 140, 128))
+        return
+    if kind == DICE_SICH_B and value == 8:
+        # 西克曼 B 的 8 点：偶数万能
+        _center_text(draw, (x, y, x + size, y + size), "8万",
+                     _font(int(size * 0.36)), (110, 60, 160))
+        return
     if wild:
         # 恶魔骰的万能面：中央一个「万」字
         _center_text(draw, (x, y, x + size, y + size), "万",
@@ -307,6 +345,10 @@ def _faces_text(dice) -> str:
                 parts.append(str(d["raw"]))
         elif _is_wild(d):
             parts.append(f"{d['value']}万")
+        elif _is_even_wild(d):
+            parts.append("8万")
+        elif d.get("value", 0) == 0:
+            parts.append("?")
         else:
             parts.append(str(d.get("value", 0)))
     return " ".join(parts)
@@ -330,6 +372,9 @@ def _roll_die(kind: str, hand_size: int = 1) -> int:
             return 1
         rest = (r - p1) / (1.0 - p1)          # 0~1，均分给 2~6
         return min(6, 2 + int(rest * 5))
+    if kind == DICE_SICH_B:
+        # 8 点不在 6 面表里，单独掷；8 在计分时当偶数万能
+        return random.choice((1, 3, 4, 5, 6, 8))
     dist = _DIE_DIST.get(kind, _DIE_DIST[DICE_NORMAL])
     r = random.random()
     acc = 0.0
@@ -347,9 +392,17 @@ def _roll_dice_hand(dice) -> tuple:
     按 (点数 % 6) + 1 当 1~6 点计分；原始点数记在 raw 里供展示。
     """
     hand_size = len(dice)
+    twin_value = None
     for die in dice:
-        raw = _roll_die(die.get("kind"), hand_size)
-        if die.get("kind") == DICE_D20:
+        kind = die.get("kind")
+        if kind == DICE_TWIN:
+            # 双生骰永远同点：整组只摇一次
+            if twin_value is None:
+                twin_value = random.randint(1, 6)
+            raw = twin_value
+        else:
+            raw = _roll_die(kind, hand_size)
+        if kind == DICE_D20:
             die["raw"] = raw
             die["value"] = (0 if raw in (DICE_D20_BUST, DICE_D20_JACKPOT)
                             else (raw % 6) + 1)
@@ -363,6 +416,38 @@ def _roll_dice_hand(dice) -> tuple:
     if jackpot:
         return False, True
     return (not _roll_has_score(dice)), False
+
+
+def _is_even_wild(die: dict) -> bool:
+    """西克曼 B 的 8 点可以当偶数万能（2/4/6）"""
+    return die.get("kind") == DICE_SICH_B and die.get("value") == 8
+
+
+def _roll_shakuni_first(hand) -> None:
+    """沙恭尼首掷：只摇 3 颗普通骰，沙恭尼和剩下 2 颗保持未掷（value=0）"""
+    normals = [d for d in hand if d.get("kind") != DICE_SHAKUNI]
+    for d in normals[:3]:
+        d["value"] = _roll_die(DICE_NORMAL)
+
+
+def _roll_shakuni_rest(hand, face: int) -> bool:
+    """沙恭尼首掷第二步：设定沙恭尼点数，再摇剩下未掷的普通骰；返回是否爆骰"""
+    for d in hand:
+        if d.get("kind") == DICE_SHAKUNI:
+            d["value"] = int(face)
+    for d in hand:
+        if d.get("value") == 0:
+            d["value"] = _roll_die(d.get("kind"))
+    return not _roll_has_score(hand)
+
+
+def _roll_float_again(hand) -> bool:
+    """重投浮骰（只重投一颗）；返回重投后是否爆骰"""
+    for d in hand:
+        if d.get("kind") == DICE_FLOAT:
+            d["value"] = _roll_die(DICE_FLOAT)
+            break
+    return not _roll_has_score(hand)
 
 
 def _is_wild(die: dict) -> bool:
@@ -464,30 +549,48 @@ def _score_selection(counts: dict, fin_counts: dict = None) -> int:
     return best
 
 
+def _score_with_wilds(reals: Counter, fins: Counter, even_wilds: int, devil_wilds: int):
+    """同时处理西克曼偶数万能（8→2/4/6）和恶魔万能面，返回最高分。"""
+    best = None
+    for combo in itertools.product((2, 4, 6), repeat=even_wilds):
+        merged = Counter(reals)
+        merged.update(combo)
+        if combo and not all(merged[f] >= 3 or len(merged) >= 5 for f in combo):
+            continue
+        if devil_wilds:
+            for dcombo in itertools.combinations_with_replacement(range(1, 7), devil_wilds):
+                m2 = Counter(merged)
+                m2.update(dcombo)
+                score = _score_selection(m2, fins)
+                if score is None:
+                    continue
+                if all(m2[f] >= 3 or len(m2) >= 5 for f in dcombo):
+                    best = score if best is None else max(best, score)
+        else:
+            score = _score_selection(merged, fins)
+            if score is not None:
+                best = score if best is None else max(best, score)
+    return best
+
+
 def _score_dice(selected) -> int:
     """按骰子对象计算一组锁定骰子的得分；不可计分返回 None。
 
     恶魔骰的万能面必须参与组合（三张同点或顺子），不能单独当 1/5 散点；
+    西克曼 B 的 8 点当偶数万能（2/4/6），同样必须参与三张或顺子；
     fin 骰的 2、2、3 组合按 223 分计；每颗仙贝骰为每颗非仙贝骰额外加分。
     """
     wilds = [d for d in selected if _is_wild(d)]
-    reals = Counter(d["value"] for d in selected if not _is_wild(d))
+    even_wilds = [d for d in selected if _is_even_wild(d)]
+    reals = Counter(d["value"] for d in selected
+                    if not _is_wild(d) and not _is_even_wild(d))
     fins = Counter(d["value"] for d in selected
-                   if not _is_wild(d) and d.get("kind") == DICE_FIN)
-    if not wilds:
+                   if not _is_wild(d) and not _is_even_wild(d)
+                   and d.get("kind") == DICE_FIN)
+    if not wilds and not even_wilds:
         best = _score_selection(reals, fins)
     else:
-        best = None
-        for combo in itertools.combinations_with_replacement(range(1, 7), len(wilds)):
-            assign = Counter(combo)
-            merged = Counter(reals)
-            merged.update(assign)
-            score = _score_selection(merged, fins)
-            if score is None:
-                continue
-            if all(merged[f] >= 3 or len(merged) >= 5 for f in assign):
-                if best is None or score > best:
-                    best = score
+        best = _score_with_wilds(reals, fins, len(even_wilds), len(wilds))
     if best is None:
         return None
     # 仙贝骰：每颗仙贝为本次计分里的每颗非仙贝骰额外 +SENBEI_BONUS 分
@@ -501,6 +604,14 @@ def _roll_has_score(dice) -> bool:
 
     dice 为骰子对象列表。万能面不能单独当 1/5 散点用，
     只有能参与组合（三张同点/顺子/小顺子）时才算可计分。"""
+    if any(_is_even_wild(d) for d in dice):
+        # 8 的偶数万能组合不固定，直接枚举子集判断
+        for r in range(1, len(dice) + 1):
+            for combo in itertools.combinations(range(len(dice)), r):
+                score = _score_dice([dice[i] for i in combo])
+                if score is not None and score > 0:
+                    return True
+        return False
     wilds = sum(1 for d in dice if _is_wild(d))
     real = Counter(d["value"] for d in dice if not _is_wild(d))
     # fin 骰的 2、2、3 组合
@@ -680,6 +791,82 @@ def _bot_should_bank(my_total: int, target: int, my_dice, opp_dice, opp_total: i
     win = _bot_win_turn(my_total, target, my_dice, opp_dice, opp_total)
     # 与 _bot_best_lock 一样按实际骰型判断：仙贝骰在策略表里是独立骰型
     return win.should_bank([d["kind"] for d in hand], turn_score)
+
+
+_SHAKUNI_CHOICE_CACHE = {}
+
+
+def _best_immediate_score(hand) -> int:
+    """枚举子集，返回这手牌当前能锁定的最高分（不做后续估值）"""
+    best = 0
+    n = len(hand)
+    for mask in range(1, 1 << n):
+        selected = [hand[i] for i in range(n) if mask & (1 << i)]
+        score = _score_dice(selected)
+        if score and score > best:
+            best = score
+    return best
+
+
+def _bot_pick_shakuni(hand) -> int:
+    """沙恭尼首掷：按剩下 2 颗普通骰的期望，选择最优点数"""
+    first3 = tuple(sorted(d["value"] for d in hand
+                          if d.get("kind") != DICE_SHAKUNI and d.get("value", 0) != 0))
+    hit = _SHAKUNI_CHOICE_CACHE.get(first3)
+    if hit is not None:
+        return hit
+    best_face, best_ev = 1, -1.0
+    for face in range(1, 7):
+        ev = 0.0
+        for r1 in range(1, 7):
+            for r2 in range(1, 7):
+                trial = [dict(d) for d in hand]
+                for d in trial:
+                    if d.get("kind") == DICE_SHAKUNI:
+                        d["value"] = face
+                vals = iter((r1, r2))
+                for d in trial:
+                    if d.get("kind") != DICE_SHAKUNI and d.get("value", 0) == 0:
+                        d["value"] = next(vals)
+                ev += _best_immediate_score(trial)
+        ev /= 36
+        if ev > best_ev:
+            best_face, best_ev = face, ev
+    _SHAKUNI_CHOICE_CACHE[first3] = best_face
+    return best_face
+
+
+def _bot_pick_special(hand, turn_score: int, my_dice, target: int):
+    """双生/西克曼骰组的机器人选骰：枚举合法子集，用 DP 价值函数估值。"""
+    pol = _bot_policy(my_dice, target)
+    n = len(hand)
+    twin_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_TWIN]
+    kaiji_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_KAIJI]
+    best = None
+    for mask in range(1, 1 << n):
+        combo = [i for i in range(n) if mask & (1 << i)]
+        if twin_idx and sum(1 for i in combo if i in twin_idx) not in (0, len(twin_idx)):
+            continue
+        if kaiji_idx and any(i not in combo for i in kaiji_idx):
+            continue
+        score = _score_dice([hand[i] for i in combo])
+        if not score or score <= 0:
+            continue
+        rem = [hand[i]["kind"] for i in range(n) if i not in combo] or list(my_dice)
+        value = pol.value(rem, turn_score + score)
+        if best is None or value > best[2] or (value == best[2] and len(combo) < len(best[1])):
+            best = (score, combo, value)
+    return None if best is None else (best[0], best[1])
+
+
+def _bot_pick(hand, turn_score: int, player: dict, game: dict):
+    """机器人选骰：普通骰组走胜率最优，双生/西克曼走带约束的枚举。"""
+    my_dice = player.get("dice") or [DICE_NORMAL] * DICE_NUM
+    if any(k in (DICE_TWIN, DICE_SICH_B) for k in my_dice):
+        return _bot_pick_special(hand, turn_score, my_dice, game["target"])
+    opp = game["players"][1 - game["turn"]]
+    return _bot_best_lock(hand, turn_score, player["total"], game["target"],
+                          my_dice, opp.get("dice"), opp["total"])
 
 
 _BOT_STATS_SCHEMA = 2
@@ -960,7 +1147,7 @@ class FarklePlugin:
         router.register(
             ["farkle", "骰子对决", ".farkle", "/farkle"],
             self.cmd_entry,
-            description="Farkle骰子·群里两人对战（子指令：开局/加入/出价/接受/掷/留/入账/人机/笨蛋/胜率/投降）"
+            description="Farkle骰子·群里两人对战（子指令：开局/加入/出价/接受/掷/选/重投/留/入账/人机/笨蛋/胜率/投降）"
         )
 
     def cmd_entry(self, ctx: CommandContext) -> None:
@@ -1004,6 +1191,10 @@ class FarklePlugin:
             self._cmd_accept(ctx)
         elif action == "roll":
             self._cmd_roll(ctx)
+        elif action == "choose":
+            self._cmd_choose(ctx, rest)
+        elif action == "reroll":
+            self._cmd_reroll_float(ctx)
         elif action == "keep":
             self._cmd_keep(ctx, rest)
         elif action == "bank":
@@ -1477,6 +1668,20 @@ class FarklePlugin:
             # 轮到机器人：由机器人自动走完一整轮，不等待玩家指令
             self._bot_play_turn(ctx, gid, game)
             return
+        if (game.get("roll_count", 0) == 0
+                and any(d.get("kind") == DICE_SHAKUNI for d in game["hand"])):
+            hand = game["hand"]
+            _roll_shakuni_first(hand)
+            game["phase"] = "shakuni"
+            game["shakuni_pending"] = True
+            self._save_game(gid, game)
+            self._sender.reply(
+                ctx, f"{player['name']} 沙恭尼骰发动：先摇出 {_faces_text(hand)}。\n"
+                     f"发送「farkle 选 <1-6>」指定沙恭尼骰的点数，再摇剩下 2 颗")
+            self._send_board(ctx, game)
+            return
+        game["roll_count"] = game.get("roll_count", 0) + 1
+        game["float_rerolled"] = False
         hand = game["hand"]
         bust, jackpot = _roll_dice_hand(hand)
         faces = _faces_text(hand)
@@ -1525,6 +1730,9 @@ class FarklePlugin:
         if err:
             self._sender.reply(ctx, err)
             return
+        if game["phase"] == "shakuni":
+            self._sender.reply(ctx, "先发送「farkle 选 <1-6>」指定沙恭尼骰的点数喵")
+            return
         if game["phase"] not in ("roll", "decide"):
             self._sender.reply(ctx, "现在要先发「farkle 留 <点数>」锁定计分骰喵")
             return
@@ -1539,6 +1747,9 @@ class FarklePlugin:
         err = self._play_guard(ctx, game)
         if err:
             self._sender.reply(ctx, err)
+            return
+        if game["phase"] == "shakuni":
+            self._sender.reply(ctx, "先发送「farkle 选 <1-6>」指定沙恭尼骰的点数喵")
             return
         if game["phase"] != "keep":
             self._sender.reply(ctx, "现在没有刚掷出的骰子可以锁定喵")
@@ -1578,7 +1789,6 @@ class FarklePlugin:
             return taken, left, n
 
         selected = []
-        wild_faces = []   # 万能面顶替到的点数（用于组合校验）
         for face in sorted(counts, reverse=True):
             need = counts[face]
             # 加了字母的名额先挑特制骰（万能面也算特制骰的一种）
@@ -1588,7 +1798,6 @@ class FarklePlugin:
                     lambda d, f=face: d.get("kind") != DICE_NORMAL and d["value"] == f,
                     want)
                 selected += taken
-                wild_faces += [face] * sum(1 for d in taken if _is_wild(d))
                 need -= len(taken)
             if need:
                 taken, hand, need = _take(
@@ -1608,37 +1817,28 @@ class FarklePlugin:
                              f"（本次掷出 {_faces_text(game['hand'])}）")
                     return
                 selected += taken
-                wild_faces += [face] * len(taken)
 
-        fin_counts = Counter(d["value"] for d in selected if d.get("kind") == DICE_FIN)
-        score = _score_selection(counts, fin_counts)
-        if score is None:
-            self._sender.reply(
-                ctx, "这组骰子无法计分喵：散落的 2/3/4/6 点要凑成三张及以上才能算")
-            return
-
-        # 万能面不能单独使用：顶替到的点数必须参与组合（三张同点或顺子），
-        # 不能单独当 1/5 散点
-        for face in wild_faces:
-            if counts[face] < 3 and len(counts) < 5:
-                self._sender.reply(
-                    ctx, f"恶魔骰的万能面必须用于组合（三张同点/顺子），"
-                         f"不能单独顶替 {face} 点当散分喵")
+        # 双生骰必须同时锁定：只选了一颗时自动补上另一颗
+        twins_sel = [d for d in selected if d.get("kind") == DICE_TWIN]
+        if len(twins_sel) == 1:
+            mate = next((d for d in hand if d.get("kind") == DICE_TWIN), None)
+            if mate is None or mate.get("value") != twins_sel[0].get("value"):
+                self._sender.reply(ctx, "双生骰必须同时锁定或同时留下喵")
                 return
+            selected.append(mate)
+            hand.remove(mate)
 
-        # 仙贝骰：每颗仙贝为本次计分里的每颗非仙贝骰额外 +SENBEI_BONUS 分
-        n_senbei = sum(1 for d in selected if d.get("kind") == DICE_SENBEI)
-        score += SENBEI_BONUS * n_senbei * (len(selected) - n_senbei)
-
-        # 开司骰每次掷出都必须计分：玩家没锁它时自动补选并重新计分
+        # 开司骰每次掷出都必须计分：玩家没锁它时自动补选
         forced = [d for d in hand if d.get("kind") == DICE_KAIJI]
         if forced:
             selected += forced
             hand = [d for d in hand if d.get("kind") != DICE_KAIJI]
-            score = _score_dice(selected)
-            if score is None:
-                self._sender.reply(ctx, "这组骰子无法计分喵")
-                return
+
+        score = _score_dice(selected)
+        if score is None:
+            self._sender.reply(
+                ctx, "这组骰子无法计分喵：散落的 2/3/4/6 点要凑成三张及以上才能算")
+            return
         game["hand"] = hand
 
         player = game["players"][game["turn"]]
@@ -1664,6 +1864,81 @@ class FarklePlugin:
             self._cmd_roll(ctx)
         elif followup == "bank":
             self._cmd_bank(ctx)
+
+    def _cmd_choose(self, ctx: CommandContext, rest: str) -> None:
+        """沙恭尼首掷第二步：玩家指定沙恭尼点数，然后摇剩下 2 颗普通骰"""
+        gid = ctx.group_id
+        game = self._load_game(gid)
+        if game is None or not game["started"]:
+            self._sender.reply(ctx, "当前没有进行中的 Farkle 喵")
+            return
+        err = self._play_guard(ctx, game)
+        if err:
+            self._sender.reply(ctx, err)
+            return
+        if game["phase"] != "shakuni":
+            self._sender.reply(ctx, "现在没有等待沙恭尼选点喵")
+            return
+        raw = rest.strip()
+        if not raw.isdigit() or not (1 <= int(raw) <= 6):
+            self._sender.reply(ctx, "沙恭尼点数要填 1~6 的数字，例如「farkle 选 5」")
+            return
+        face = int(raw)
+        player = game["players"][game["turn"]]
+        bust = _roll_shakuni_rest(game["hand"], face)
+        game["roll_count"] = 1
+        game["shakuni_pending"] = False
+        faces = _faces_text(game["hand"])
+        if bust:
+            lost = game["turn_score"]
+            self._sender.reply(
+                ctx, f"{player['name']} 沙恭尼骰设为 {face}，摇出 {faces}，无法计分——爆骰！"
+                     + (f"本回合累计的 {lost} 分全部作废" if lost > 0 else "本回合没有得分"))
+            self._end_turn(ctx, gid, game)
+            return
+        game["phase"] = "keep"
+        self._save_game(gid, game)
+        self._sender.reply(
+            ctx, f"{player['name']} 沙恭尼骰设为 {face}，最终摇出 {faces}。\n"
+                 f"发送「farkle 留 <点数>」锁定计分骰")
+        self._send_board(ctx, game)
+
+    def _cmd_reroll_float(self, ctx: CommandContext) -> None:
+        """每次掷骰后可以免费重投一次浮骰"""
+        gid = ctx.group_id
+        game = self._load_game(gid)
+        if game is None or not game["started"]:
+            self._sender.reply(ctx, "当前没有进行中的 Farkle 喵")
+            return
+        err = self._play_guard(ctx, game)
+        if err:
+            self._sender.reply(ctx, err)
+            return
+        if game["phase"] != "keep":
+            self._sender.reply(ctx, "现在不是掷骰后的锁定阶段喵")
+            return
+        if game.get("float_rerolled"):
+            self._sender.reply(ctx, "这次掷骰已经重投过浮骰了喵")
+            return
+        if not any(d.get("kind") == DICE_FLOAT for d in game["hand"]):
+            self._sender.reply(ctx, "手里没有浮骰可以重投喵")
+            return
+        player = game["players"][game["turn"]]
+        bust = _roll_float_again(game["hand"])
+        game["float_rerolled"] = True
+        faces = _faces_text(game["hand"])
+        if bust:
+            lost = game["turn_score"]
+            self._sender.reply(
+                ctx, f"{player['name']} 重投浮骰，摇出 {faces}，无法计分——爆骰！"
+                     + (f"本回合累计的 {lost} 分全部作废" if lost > 0 else "本回合没有得分"))
+            self._end_turn(ctx, gid, game)
+            return
+        self._save_game(gid, game)
+        self._sender.reply(
+            ctx, f"{player['name']} 重投浮骰：{faces}。\n"
+                 f"发送「farkle 留 <点数>」锁定计分骰")
+        self._send_board(ctx, game)
 
     def _cmd_bank(self, ctx: CommandContext) -> None:
         gid = ctx.group_id
@@ -1703,6 +1978,9 @@ class FarklePlugin:
         game["locked"] = []
         game["turn_score"] = 0
         game["hand"] = [_new_die(k) for k in player.get("dice") or [DICE_NORMAL] * DICE_NUM]
+        game["roll_count"] = 0
+        game["float_rerolled"] = False
+        game["shakuni_pending"] = False
 
     def _end_turn(self, ctx: CommandContext, gid: int, game: dict) -> None:
         """换手给另一位玩家并重置回合状态，随后自动进行新回合的首掷"""
@@ -1719,8 +1997,22 @@ class FarklePlugin:
         while True:
             game["phase"] = "roll"
             hand = game["hand"]
-            bust, jackpot = _roll_dice_hand(hand)
-            faces = _faces_text(hand)
+            game["float_rerolled"] = False
+            if (game.get("roll_count", 0) == 0
+                    and any(d.get("kind") == DICE_SHAKUNI for d in hand)):
+                _roll_shakuni_first(hand)
+                face = _bot_pick_shakuni(hand)
+                bust = _roll_shakuni_rest(hand, face)
+                jackpot = False
+                game["roll_count"] = 1
+                game["shakuni_pending"] = False
+                faces = _faces_text(hand)
+                self._sender.reply(
+                    ctx, f"{player['name']} 沙恭尼骰设为 {face}，摇出 {faces}")
+            else:
+                game["roll_count"] = game.get("roll_count", 0) + 1
+                bust, jackpot = _roll_dice_hand(hand)
+                faces = _faces_text(hand)
             if jackpot:
                 # 20 面大成功：加奖励分并拿回整副骰子，继续按入账判断
                 game["turn_score"] += DICE_D20_BONUS
@@ -1755,10 +2047,30 @@ class FarklePlugin:
                 return
 
             game["phase"] = "keep"
-            opp = game["players"][1 - game["turn"]]
-            pick = _bot_best_lock(hand, game["turn_score"], player["total"], game["target"],
-                                  player.get("dice"), opp.get("dice"), opp["total"])
-            if (pick is not None and player["id"] == BOT_DUMB_ID and _bot_mistake()):
+            pick = None
+            if (any(d.get("kind") == DICE_FLOAT for d in hand)
+                    and not game.get("float_rerolled")):
+                pick = _bot_pick(hand, game["turn_score"], player, game)
+                float_idx = next(i for i, d in enumerate(hand)
+                                 if d.get("kind") == DICE_FLOAT)
+                if pick is None or float_idx not in pick[1]:
+                    bust2 = _roll_float_again(hand)
+                    game["float_rerolled"] = True
+                    faces = _faces_text(hand)
+                    if bust2:
+                        lost = game["turn_score"]
+                        self._sender.reply(
+                            ctx, f"{player['name']} 重投浮骰，摇出 {faces}，无法计分——爆骰！"
+                                 + (f"本回合累计的 {lost} 分全部作废" if lost > 0
+                                    else "本回合没有得分"))
+                        self._end_turn(ctx, gid, game)
+                        return
+                    self._sender.reply(ctx, f"{player['name']} 重投浮骰：{faces}")
+                    pick = None
+            if pick is None:
+                pick = _bot_pick(hand, game["turn_score"], player, game)
+            if (pick is not None and player["id"] == BOT_DUMB_ID and _bot_mistake()
+                    and DICE_TWIN not in (player.get("dice") or [])):
                 # 笨笨机器人走错：换一个合法但不是最优的锁定组合
                 pick = _dumb_lock(hand, pick)
             if pick is None:     # 兜底：无任何可计分组合时按爆骰处理，避免死循环
@@ -1924,6 +2236,9 @@ class FarklePlugin:
             "locked": [],
             "turn_score": 0,
             "hand": [],
+            "roll_count": 0,
+            "float_rerolled": False,
+            "shakuni_pending": False,
             "players": [],
         }
 
@@ -1955,6 +2270,9 @@ class FarklePlugin:
                              for _ in range(g.get("remaining", DICE_NUM))]
         g.pop("pool", None)
         g.pop("remaining", None)
+        g.setdefault("roll_count", 0)
+        g.setdefault("float_rerolled", False)
+        g.setdefault("shakuni_pending", False)
         locked = g.get("locked", [])
         if locked and isinstance(locked[0], int):
             g["locked"] = [{"kind": DICE_NORMAL, "value": v} for v in locked]
@@ -2016,12 +2334,14 @@ class FarklePlugin:
         i = 0
         while i < len(cleaned):
             c = cleaned[i]
-            if c not in "123456":
-                return None, None, "只能锁定 1~6 点的骰子喵"
+            if c not in "1234568":
+                return None, None, "只能锁定 1~6 点（西克曼的 8 可以写 8）喵"
             face = int(c)
+            if face == 8 and DICE_SICH_B not in hand_kinds:
+                return None, None, "手里没有 8 点的西克曼骰喵"
             i += 1
             mark = ""
-            if i < len(cleaned) and cleaned[i] not in "123456":
+            if i < len(cleaned) and cleaned[i] not in "1234568":
                 mark = cleaned[i]
                 i += 1
             counts[face] = counts.get(face, 0) + 1
@@ -2065,8 +2385,8 @@ class FarklePlugin:
             _center_text(draw, (0, y, width, y + 40),
                          f"{p['name']}{tag}：{p['total']} 分", _font(30), color)
 
-        # 只画刚投出的那一下（keep 阶段），按骰子类型着色
-        if game["phase"] == "keep" and game["hand"]:
+        # 只画刚投出的那一下（keep/shakuni 阶段），按骰子类型着色
+        if game["phase"] in ("keep", "shakuni") and game["hand"]:
             pool = game["hand"]
             size, gap = 76, 16
             row_w = len(pool) * (size + gap) - gap
@@ -2092,6 +2412,7 @@ class FarklePlugin:
 
         hint = {
             "keep": "「farkle 留 <点数>」锁定，末尾可加 r/b（如 留 15 b），点数后加 s 优先用特制骰（如 留 1s1s55）",
+            "shakuni": "「farkle 选 <1-6>」指定沙恭尼骰的点数，然后自动摇剩下 2 颗",
             "decide": ("赌怪骰还在桌上，本轮不能入账｜「farkle 掷」继续"
                        if any(d.get("kind") == DICE_GAMBLER for d in game["hand"])
                        else "「farkle 掷」继续博分，或「farkle 入账」收分"),
@@ -2124,7 +2445,8 @@ class FarklePlugin:
             "  6普通 / 6偶数 / 1灌铅+5普通 / 1恶魔+5普通 / 2奇数+4普通 /\n"
             "  5格罗扎夫+1普通 / 3普通+3骗子 / 2普通+4班长 / 6fin / 1开司+5普通 /\n"
             "  1二十面+5普通 / 2圣安提+4普通 / 6优势 / 6四面 / 1赌怪+5普通 /\n"
-            "  3仙贝+3普通\n"
+            "  3仙贝+3普通 / 1沙恭尼+5普通 / 1浮骰+5普通 /\n"
+            "  3西克A+3西克B / 2双生+4普通\n"
             "· 每颗特制骰的掷骰概率、计分特效与棋盘配色，见网页端「小游戏 → Farkle」大厅\n"
             "【先手拍卖】（正式掷骰前，骰组公告后进行）\n"
             f"· 由后加入的人先出价；出价必须是 {BID_STEP} 的倍数，可为 0 或负数，"
@@ -2142,6 +2464,12 @@ class FarklePlugin:
             "· 也可把后续动作写在点数末尾，省一条指令："
             "末尾加 r 继续掷（如「farkle 留 14445 r」）、加 b 入账（如「farkle 留 14445 b」）\n"
             "· 锁定后可「farkle 掷」继续博更多分（有爆骰风险），或「farkle 入账」收分换手\n"
+            "【特殊骰组操作】\n"
+            "· 沙恭尼骰：每轮首掷先摇 3 颗普通骰，再发「farkle 选 <1-6>」指定它的点数，"
+            "随后自动摇剩下 2 颗\n"
+            "· 浮骰：每次掷骰后可发「farkle 重投」免费重投它一次，重投后仍可正常锁定\n"
+            "· 西克曼 B 的 8 点：可当偶数万能（2/4/6），锁定时写 8，如「farkle 留 18」\n"
+            "· 双生骰：两颗永远同点，必须同时锁定或同时留下；只写一颗会自动补上另一颗\n"
             "【爆骰】\n"
             "· 掷出的骰子完全无法计分 → 爆骰，本回合已累计的分全部作废，回合结束并换手\n"
             "【热骰】\n"

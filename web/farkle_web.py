@@ -26,7 +26,7 @@ from plugins.farkle import (
     _random_dice_set, _score_dice, _DIE_NAMES, _DIE_COLORS,
     DICE_LOADOUTS,
     _roll_shakuni_first, _roll_shakuni_rest, _roll_float_again,
-    _bot_pick_special, _bot_pick_shakuni,
+    _bot_pick_special, _bot_pick_shakuni, _bot_should_reroll_float,
 )
 
 _FINISHED_KEEP_SECONDS = 120   # 已结束的房间保留一会儿，供客户端看到结算结果
@@ -312,26 +312,23 @@ class Room:
                 continue
             if self.phase == "keep":
                 p = self.players[self.turn]
-                pick = None
                 if (any(d.get("kind") == DICE_FLOAT for d in self.hand)
-                        and not self.float_rerolled):
-                    pick = self._web_bot_pick(self.hand, p)
-                    float_idx = next(i for i, d in enumerate(self.hand)
-                                     if d.get("kind") == DICE_FLOAT)
-                    if pick is None or float_idx not in pick[1]:
-                        bust = _roll_float_again(self.hand)
-                        self.float_rerolled = True
-                        if bust:
-                            self.bust_seq += 1
-                            self._log(f"{p['name']} 重投浮骰，摇出 "
-                                      f"{_faces_text(self.hand)}，爆骰！本回合没有得分")
-                            self.turn = (self.turn + 1) % PLAYER_NUM
-                            self._start_turn()
-                            continue
-                        self._log(f"{p['name']} 重投浮骰：{_faces_text(self.hand)}")
-                        pick = None
-                if pick is None:
-                    pick = self._web_bot_pick(self.hand, p)
+                        and not self.float_rerolled
+                        and _bot_should_reroll_float(
+                            self.hand, self.turn_score,
+                            p.get("dice") or [DICE_NORMAL] * DICE_NUM,
+                            self.target)):
+                    bust = _roll_float_again(self.hand)
+                    self.float_rerolled = True
+                    if bust:
+                        self.bust_seq += 1
+                        self._log(f"{p['name']} 重投浮骰，摇出 "
+                                  f"{_faces_text(self.hand)}，爆骰！本回合没有得分")
+                        self.turn = (self.turn + 1) % PLAYER_NUM
+                        self._start_turn()
+                        continue
+                    self._log(f"{p['name']} 重投浮骰：{_faces_text(self.hand)}")
+                pick = self._web_bot_pick(self.hand, p)
                 if (pick is not None and self.bot_dumb and _bot_mistake()
                         and DICE_TWIN not in (p.get("dice") or [])):
                     pick = _dumb_lock(self.hand, pick)

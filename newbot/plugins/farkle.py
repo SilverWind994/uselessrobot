@@ -859,6 +859,44 @@ def _bot_pick_special(hand, turn_score: int, my_dice, target: int):
     return None if best is None else (best[0], best[1])
 
 
+def _best_pick_value(hand, turn_score: int, my_dice, target: int) -> float:
+    """用单机 DP 价值函数估计这手牌最优锁定的继续价值（不做胜率对手修正）"""
+    pol = _bot_policy(my_dice, target)
+    n = len(hand)
+    twin_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_TWIN]
+    kaiji_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_KAIJI]
+    best = None
+    for mask in range(1, 1 << n):
+        combo = [i for i in range(n) if mask & (1 << i)]
+        if twin_idx and sum(1 for i in combo if i in twin_idx) not in (0, len(twin_idx)):
+            continue
+        if kaiji_idx and any(i not in combo for i in kaiji_idx):
+            continue
+        score = _score_dice([hand[i] for i in combo])
+        if not score or score <= 0:
+            continue
+        rem = [hand[i]["kind"] for i in range(n) if i not in combo] or list(my_dice)
+        value = pol.value(rem, turn_score + score)
+        if best is None or value > best:
+            best = value
+    return 0.0 if best is None else best
+
+
+def _bot_should_reroll_float(hand, turn_score: int, my_dice, target: int) -> bool:
+    """浮骰是否值得重投：比较保留当前点数与重投 6 种结果的期望价值。"""
+    float_idx = next((i for i, d in enumerate(hand)
+                      if d.get("kind") == DICE_FLOAT), None)
+    if float_idx is None:
+        return False
+    keep = _best_pick_value(hand, turn_score, my_dice, target)
+    total = 0.0
+    for face in range(1, 7):
+        trial = [dict(d) for d in hand]
+        trial[float_idx]["value"] = face
+        total += _best_pick_value(trial, turn_score, my_dice, target)
+    return (total / 6.0) > keep + 1e-9
+
+
 def _bot_pick(hand, turn_score: int, player: dict, game: dict):
     """机器人选骰：普通骰组走胜率最优，双生/西克曼走带约束的枚举。"""
     my_dice = player.get("dice") or [DICE_NORMAL] * DICE_NUM
@@ -2063,28 +2101,25 @@ class FarklePlugin:
                 return
 
             game["phase"] = "keep"
-            pick = None
             if (any(d.get("kind") == DICE_FLOAT for d in hand)
-                    and not game.get("float_rerolled")):
-                pick = _bot_pick(hand, game["turn_score"], player, game)
-                float_idx = next(i for i, d in enumerate(hand)
-                                 if d.get("kind") == DICE_FLOAT)
-                if pick is None or float_idx not in pick[1]:
-                    bust2 = _roll_float_again(hand)
-                    game["float_rerolled"] = True
-                    faces = _faces_text(hand)
-                    if bust2:
-                        lost = game["turn_score"]
-                        self._sender.reply(
-                            ctx, f"{player['name']} 重投浮骰，摇出 {faces}，无法计分——爆骰！"
-                                 + (f"本回合累计的 {lost} 分全部作废" if lost > 0
-                                    else "本回合没有得分"))
-                        self._end_turn(ctx, gid, game)
-                        return
-                    self._sender.reply(ctx, f"{player['name']} 重投浮骰：{faces}")
-                    pick = None
-            if pick is None:
-                pick = _bot_pick(hand, game["turn_score"], player, game)
+                    and not game.get("float_rerolled")
+                    and _bot_should_reroll_float(
+                        hand, game["turn_score"],
+                        player.get("dice") or [DICE_NORMAL] * DICE_NUM,
+                        game["target"])):
+                bust2 = _roll_float_again(hand)
+                game["float_rerolled"] = True
+                faces = _faces_text(hand)
+                if bust2:
+                    lost = game["turn_score"]
+                    self._sender.reply(
+                        ctx, f"{player['name']} 重投浮骰，摇出 {faces}，无法计分——爆骰！"
+                             + (f"本回合累计的 {lost} 分全部作废" if lost > 0
+                                else "本回合没有得分"))
+                    self._end_turn(ctx, gid, game)
+                    return
+                self._sender.reply(ctx, f"{player['name']} 重投浮骰：{faces}")
+            pick = _bot_pick(hand, game["turn_score"], player, game)
             if (pick is not None and player["id"] == BOT_DUMB_ID and _bot_mistake()
                     and DICE_TWIN not in (player.get("dice") or [])):
                 # 笨笨机器人走错：换一个合法但不是最优的锁定组合

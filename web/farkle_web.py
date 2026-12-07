@@ -384,6 +384,12 @@ class Room:
                 break
             self.roll_count = 1
             bust, jackpot = _roll_dice_hand(self.hand)
+            # 浮骰保命：直接爆骰时先自动重投一次浮骰
+            if (bust and not jackpot and not self.float_rerolled
+                    and any(d.get("kind") == DICE_FLOAT for d in self.hand)):
+                bust = _roll_float_again(self.hand)
+                self.float_rerolled = True
+                self._log(f"{p['name']} 浮骰自动重投：{_faces_text(self.hand)}")
             faces = _faces_text(self.hand)
             if jackpot:
                 self._apply_jackpot(p, faces)
@@ -422,6 +428,12 @@ class Room:
         self.roll_count += 1
         self.float_rerolled = False
         bust, jackpot = self._roll_hand()
+        # 浮骰保命：直接爆骰时先自动重投一次浮骰
+        if (bust and not jackpot and not self.float_rerolled
+                and any(d.get("kind") == DICE_FLOAT for d in self.hand)):
+            bust = _roll_float_again(self.hand)
+            self.float_rerolled = True
+            self._log(f"{p['name']} 浮骰自动重投：{_faces_text(self.hand)}")
         faces = _faces_text(self.hand)
         if jackpot:
             self._apply_jackpot(p, faces)

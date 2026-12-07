@@ -195,7 +195,7 @@ DICE_INFO = {
     DICE_SENBEI: f"仙贝骰：本次计分中每颗仙贝骰为每颗非仙贝骰额外 +{SENBEI_BONUS} 分"
                   f"（仙贝数 × 其他骰数 × {SENBEI_BONUS}，草莓奶油味）",
     DICE_SHAKUNI: "沙恭尼骰：每轮首掷先摇 3 颗普通骰，再自选它的点数，然后摇剩下 2 颗",
-    DICE_FLOAT: "浮骰：每次掷骰后若它没被选中，可以免费重投它一次",
+    DICE_FLOAT: "浮骰：每次掷骰后可以免费重投它一次；若这手直接爆骰，会先自动重投浮骰，只有仍爆骰才算真爆",
     DICE_SICH_A: "西克曼A骰：面为 1/2/2/3/3/4",
     DICE_SICH_B: "西克曼B骰：面为 1/3/4/5/6/8，8 可当偶数万能（2/4/6）",
     DICE_TWIN: "双生骰：两颗永远同点，必须同时锁定或同时留下",
@@ -1685,6 +1685,13 @@ class FarklePlugin:
         hand = game["hand"]
         bust, jackpot = _roll_dice_hand(hand)
         faces = _faces_text(hand)
+        # 浮骰是保命骰：这一手直接爆骰时，先自动重投一次浮骰再判定
+        if (bust and not jackpot and not game.get("float_rerolled")
+                and any(d.get("kind") == DICE_FLOAT for d in hand)):
+            bust = _roll_float_again(hand)
+            game["float_rerolled"] = True
+            faces = _faces_text(hand)
+            self._sender.reply(ctx, f"{player['name']} 浮骰自动重投：{faces}")
 
         if jackpot:
             game["turn_score"] += DICE_D20_BONUS
@@ -1712,12 +1719,14 @@ class FarklePlugin:
         # 只有手里真有恶魔骰的万能面时才提示可以顶替，避免其他骰组被误导
         wild_hint = ("；点数不够的部分会自动用恶魔骰的万能面顶替"
                      if any(_is_wild(d) for d in hand) else "")
+        float_hint = ("；浮骰还在手里，可发「farkle 重投」重投它一次"
+                      if any(d.get("kind") == DICE_FLOAT for d in hand) else "")
         self._sender.reply(
             ctx, f"{player['name']} 掷出 {faces}。\n"
                  f"发送「farkle 留 <点数>」锁定至少一颗计分骰，例如「farkle 留 15」；"
                  f"默认优先用普通骰，点数后加 s 可优先用特制骰，如「farkle 留 1s1s55」；"
                  f"也可在点数后直接加 r（继续掷）或 b（入账），如「farkle 留 14445 b」"
-                 + wild_hint)
+                 + wild_hint + float_hint)
         self._send_board(ctx, game)
 
     def _cmd_roll(self, ctx: CommandContext) -> None:
@@ -2013,6 +2022,13 @@ class FarklePlugin:
                 game["roll_count"] = game.get("roll_count", 0) + 1
                 bust, jackpot = _roll_dice_hand(hand)
                 faces = _faces_text(hand)
+            # 浮骰保命：直接爆骰时先自动重投一次浮骰
+            if (bust and not jackpot and not game.get("float_rerolled")
+                    and any(d.get("kind") == DICE_FLOAT for d in hand)):
+                bust = _roll_float_again(hand)
+                game["float_rerolled"] = True
+                faces = _faces_text(hand)
+                self._sender.reply(ctx, f"{player['name']} 浮骰自动重投：{faces}")
             if jackpot:
                 # 20 面大成功：加奖励分并拿回整副骰子，继续按入账判断
                 game["turn_score"] += DICE_D20_BONUS
@@ -2467,7 +2483,8 @@ class FarklePlugin:
             "【特殊骰组操作】\n"
             "· 沙恭尼骰：每轮首掷先摇 3 颗普通骰，再发「farkle 选 <1-6>」指定它的点数，"
             "随后自动摇剩下 2 颗\n"
-            "· 浮骰：每次掷骰后可发「farkle 重投」免费重投它一次，重投后仍可正常锁定\n"
+            "· 浮骰：每次掷骰后可发「farkle 重投」免费重投它一次；"
+            "如果这手直接爆骰，会先自动重投浮骰再判定，只有仍爆骰才算真爆\n"
             "· 西克曼 B 的 8 点：可当偶数万能（2/4/6），锁定时写 8，如「farkle 留 18」\n"
             "· 双生骰：两颗永远同点，必须同时锁定或同时留下；只写一颗会自动补上另一颗\n"
             "【爆骰】\n"

@@ -6586,7 +6586,9 @@ class CatStockPlugin:
                 ts = float(lot.get("ts", 0) or 0)
                 lot_rows.append({
                     "shares": lot_shares,
-                    "cost": round(lot_cost, 2),
+                    "cost": round(self._lot_margin_cost(lot) / lot_shares, 2)
+                            if lot_shares else 0,
+                    "entry": round(lot_cost, 2),
                     "leverage": int(lot.get("lev", 1) or 1),
                     "debt": round(self._lot_debt(lot), 0),
                     "margin": round(self._lot_margin_cost(lot), 0),

@@ -4739,6 +4739,12 @@ function renderStock(data) {
     + `${r.catnip_to_stone} 猫薄荷 = 1 猫眼石｜`
     + (Number(r.buy_fee || 0) > 0
       ? `手续费 ${Math.round(r.buy_fee * 100)}%｜` : '买卖不收手续费｜')
+    + `持股满 ${Number(r.dividend_days || 1) + 1} 天每日分红（前一日涨幅 `
+    + `${Math.round(Number(r.dividend_rate || 0.2) * 100)}%）｜`
+    + `买入杠杆 ${r.buy_leverage_min || 2}~${r.buy_leverage_max || 5}x（杠杆无分红）｜`
+    + `做空保证金 ${Math.round(Number(r.short_margin || 0.2) * 100)}%｜`
+    + `退市清算 ${Math.round(Number(r.delist_rate || 0.85) * 100)}%｜`
+    + `灭国/时代更替 ${Math.round(Number(r.era_legacy_rate || 0.75) * 100)}%｜`
     + `当天买入的股份要到第二天才能卖｜开盘 8 点不出新闻，20 点发收盘盘点｜休市可挂单到次日开盘`;
   stockExchangeEl.textContent =
     `充值 1 猫眼石 → ${r.stone_to_catnip} 猫薄荷，提现 ${r.catnip_to_stone} 猫薄荷 → 1 猫眼石；`
@@ -4754,6 +4760,7 @@ function renderStock(data) {
     [`总收益（${Number(p.profit_pct || 0) >= 0 ? '+' : ''}${Number(p.profit_pct || 0).toFixed(1)}%）`,
      `${profit >= 0 ? '+' : ''}${stockMoney(profit)}`, profit],
     ['今日盈亏', `${dayPnl >= 0 ? '+' : ''}${stockMoney(dayPnl)}`, dayPnl],
+    ['累计分红', stockMoney(p.dividend_income || 0)],
   ].map(([label, val, tone]) => `
     <div class="stat"><div class="stat-num${typeof tone === 'number' ? (tone >= 0 ? ' stock-up' : ' stock-down') : ''}">${esc(val)}</div><div class="stat-label">${esc(label)}</div></div>`).join('');
 
@@ -4878,6 +4885,8 @@ function renderStock(data) {
         return `<div class="stock-lot">
           <span class="stock-lot-time">${esc(l.time || '—')}</span>
           <span>${l.shares} 股</span>
+          ${Number(l.leverage || 1) > 1
+            ? `<span class="stock-major-tag">${Number(l.leverage)}x</span>` : ''}
           <span>成本 ${Number(l.cost).toFixed(1)}</span>
           <span class="${pnl >= 0 ? 'stock-up' : 'stock-down'}">${pnl >= 0 ? '+' : ''}${stockMoney(pnl)}</span>
           <span class="stock-lot-state">${l.sellable ? '可卖' : '锁定'}</span>
@@ -4886,7 +4895,7 @@ function renderStock(data) {
       return `
       <tr>
         <td><button class="stock-detail-btn" type="button" data-code="${esc(h.code)}" title="查看K线与买卖记录">${esc(h.code)}</button></td>
-        <td>${esc(h.name)}${h.major ? ' <span class="stock-major-tag">重点</span>' : ''}</td>
+        <td>${esc(h.name)}${h.major ? ' <span class="stock-major-tag">重点</span>' : ''}${h.has_debt ? ` <span class="stock-major-tag">${Number(h.leverage || 1)}x</span>` : ''}</td>
         <td>${h.shares}</td>
         <td>${h.sellable}</td>
         <td>${h.locked}</td>
@@ -4972,7 +4981,7 @@ function renderStock(data) {
   if (!history.length) {
     stockHistoryEl.innerHTML = '<p class="room-empty">最近 30 天还没有交易记录喵</p>';
   } else {
-    const kindLabel = { buy: '买入', sell: '卖出', short: '做空', cover: '平空' };
+    const kindLabel = { buy: '买入', sell: '卖出', short: '做空', cover: '平空', dividend: '分红' };
     stockHistoryEl.innerHTML = `
       <div class="stock-table-wrap">
         <table class="stock-table">
@@ -5033,6 +5042,12 @@ async function loadStock() {
   stockMsgEl.textContent = '';
   stockMsgEl.classList.remove('ok');
   renderStock(data);
+}
+
+function stockLeverage() {
+  const el = document.getElementById('stock-leverage');
+  const value = el ? Number(el.value || 1) : 1;
+  return Number.isFinite(value) && value >= 2 && value <= 5 ? value : 1;
 }
 
 async function stockAction(path, body, actionName) {
@@ -5427,11 +5442,12 @@ function fillMaxShares(btn) {
     const price = Number(company.price || 0);
     const fee = Number(rules.buy_fee || 0);
     const catnip = Number(p.catnip || 0);
-    let byCash = price > 0 ? Math.floor(catnip / (price * (1 + fee))) : 0;
+    const lev = stockLeverage();
+    let byCash = price > 0 ? Math.floor(catnip * lev / (price * (1 + fee))) : 0;
     // 手续费大于 0 时按「最低 1 猫薄荷」保底，逐股回退到真正买得起的股数
     let guard = 0;
     while (byCash > 0 && guard < 1000) {
-      const cost = Math.round(byCash * price);
+      const cost = Math.round(byCash * price / lev);
       const realFee = fee > 0 ? Math.max(1, Math.round(cost * fee)) : 0;
       if (cost + realFee <= catnip) break;
       byCash -= 1;
@@ -5485,7 +5501,8 @@ stockMarketBodyEl.addEventListener('click', (e) => {
     return;
   }
   const isBuy = btn.classList.contains('stock-buy');
-  stockAction(`/api/stock/${isBuy ? 'buy' : 'sell'}`, { code, shares },
+  const body = isBuy ? { code, shares, leverage: stockLeverage() } : { code, shares };
+  stockAction(`/api/stock/${isBuy ? 'buy' : 'sell'}`, body,
     isBuy ? '买入' : '卖出');
 });
 
@@ -5548,8 +5565,9 @@ stockModalBodyEl.addEventListener('click', async (e) => {
       return;
     }
     const isBuy = tradeBtn.classList.contains('stock-detail-buy');
+    const body = isBuy ? { code, shares, leverage: stockLeverage() } : { code, shares };
     const ok = await stockAction(`/api/stock/${isBuy ? 'buy' : 'sell'}`,
-      { code, shares }, isBuy ? '买入' : '卖出');
+      body, isBuy ? '买入' : '卖出');
     if (ok) openStockDetail(code);
     return;
   }

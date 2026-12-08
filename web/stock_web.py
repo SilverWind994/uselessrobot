@@ -67,8 +67,15 @@ def map_url() -> str:
     return _plugin.era_map_url(_plugin._load_market())
 
 
-def buy(qq: int, code, shares) -> str:
-    return _run(_plugin._buy, qq, [str(code or "").strip(), str(shares).strip()])
+def buy(qq: int, code, shares, leverage=1) -> str:
+    rest = [str(code or "").strip(), str(shares).strip()]
+    try:
+        lev = int(leverage or 1)
+    except (TypeError, ValueError):
+        lev = 1
+    if lev > 1:
+        rest.append(str(lev))
+    return _run(_plugin._buy, qq, rest)
 
 
 def sell(qq: int, code, shares) -> str:

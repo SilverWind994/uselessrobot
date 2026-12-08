@@ -1387,7 +1387,9 @@ def stock_buy(payload: dict, cat_token: str = Cookie(default="")) -> JSONRespons
     qq = _auth_qq(cat_token)
     if qq is None:
         return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
-    return _stock_action(stock_web.buy(qq, payload.get("code"), payload.get("shares")), qq)
+    return _stock_action(stock_web.buy(
+        qq, payload.get("code"), payload.get("shares"),
+        payload.get("leverage", 1)), qq)
 
 
 @app.post("/api/stock/sell")

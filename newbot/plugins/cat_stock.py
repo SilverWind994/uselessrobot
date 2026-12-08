@@ -49,7 +49,7 @@ CAT_STOCK_OPEN_HOUR = 8              # 每日 08:00 开市
 CAT_STOCK_CLOSE_HOUR = 20            # 每日 20:00 收市
 CAT_STOCK_MAX_SHARES = 1_000_000     # 单笔最大股数
 CAT_STOCK_MIN_SHARES = 1             # 不设最小购入限制，单笔至少 1 股即可
-CAT_STOCK_DELIST_RATE = 0.7          # 退市清算按最新价的 70% 赔付
+CAT_STOCK_DELIST_RATE = 0.85         # 退市清算按最新价的 85% 赔付
 CAT_STOCK_DELIST_CHANCE = 0.02       # 每个整点的退市概率（偶发，不要太频繁）
 CAT_STOCK_LIST_CHANCE = 0.02         # 每个整点的新上市概率（偶发，不要太频繁）
 CAT_STOCK_TICK_NOISE = 0.015         # 每个整点的基础随机波动标准差
@@ -138,15 +138,30 @@ CAT_STOCK_ERA_TOTAL = 12             # 策划中的总世代数（界面显示�
 CAT_STOCK_ERA_CAPITAL_DAYS = 14      # 玩家买入额只统计最近 14 天，避免老资金永久左右走向
 CAT_STOCK_ERA_CAPITAL_PER_POINT = 2000  # 累计 2000 猫薄荷买入推进 1 点时代走向
 CAT_STOCK_ERA_CAPITAL_POINT_MAX = 2  # 单个走向每整点最多因资金推进 2 点
-CAT_STOCK_ERA_COLLAPSE_RATE = 0.5    # 亡国时该国企业持仓的清算比例
-CAT_STOCK_ERA_LEGACY_RATE = 0.7      # 时代更迭时未延续企业按末价的比例折成猫薄荷（选错方向要有损失）
+CAT_STOCK_ERA_COLLAPSE_RATE = 0.75   # 亡国时该国企业持仓的清算比例
+CAT_STOCK_ERA_LEGACY_RATE = 0.75     # 时代更迭时未延续企业按末价的比例折成猫薄荷（选错方向要有损失）
 CAT_STOCK_ERA_COUNTRY_MIN = 3        # 至少保留多少个尚存国家
 CAT_STOCK_ERA_WAR_CHANCE = 0.08      # 战事升级为亡国的概率
 CAT_STOCK_ERA_REVIVE_CHANCE = 0.35   # 时代更迭时，亡国重立国号的概率
 CAT_STOCK_ERA_REVIVE_TICK_CHANCE = 0.02   # 时代进行中，每个整点尝试道中复国的概率
 CAT_STOCK_ERA_REVIVE_LOW_CHANCE = 0.12    # 存国过少时提高道中复国概率
 CAT_STOCK_ERA_REVIVE_COMPANIES = 3        # 道中复国时重新挂牌的商号数量
-CAT_STOCK_SHORT_MARGIN = 0.1         # 开空所需保证金比例
+CAT_STOCK_SHORT_MARGIN = 0.2         # 开空所需保证金比例
+CAT_STOCK_DIVIDEND_RATE = 0.2        # 每日分红：前一日涨幅的 20%
+CAT_STOCK_DIVIDEND_DAYS = 1          # 持股满几天开始分红（买入当天不算，次日无，第三日才有）
+CAT_STOCK_BUY_LEV_MIN = 2            # 买入杠杆下限
+CAT_STOCK_BUY_LEV_MAX = 5            # 买入杠杆上限
+CAT_STOCK_UPDATE_NOTICE = (
+    "【喵股市 · 本次更新】\n"
+    "1. 持股分红：持股超过 1 天后开始每日分红，按前一日涨幅的 20% 发放；"
+    "股价不除权。第一天买入，第二天不分红，第三天才开始。\n"
+    "2. 分红只发给普通买入的股份；杠杆买入的股份不参与分红。\n"
+    "3. 清算比例：破产退市按 85% 清算；灭国或时代更替按 75% 清算。\n"
+    "4. 做多杠杆：买入时可选择 2~5 倍杠杆，最低 2 倍；只需支付保证金，"
+    "卖出时先归还借款，剩余部分才归你。\n"
+    "5. 做空保证金：由 10% 提高到 20%，做空成本更高。\n"
+    f"用法：喵股市 买 <代码/名称> <股数> [2~5]；不写倍数就是普通买入。"
+)
 CAT_STOCK_SHORT_FEE = 0.0            # 开空不收手续费
 CAT_STOCK_SHORT_MIN_SHARES = 1       # 做空也不设最小股数限制
 CAT_STOCK_ERA_MAP_PATH = os.path.join(STOCK_DIR, "era_map.png")
@@ -2026,13 +2041,15 @@ class CatStockPlugin:
         for comp in list(companies.values()):
             if comp.get("country") != code:
                 continue
-            payout = int(round(float(comp.get("price", 0)) * CAT_STOCK_ERA_COLLAPSE_RATE))
+            price = float(comp.get("price", 0) or 0)
+            payout = price * CAT_STOCK_ERA_COLLAPSE_RATE
             for st in players.values():
                 lots = (st.get("holdings") or {}).pop(comp["code"], None)
                 if lots:
-                    shares = self._shares_of(lots)
-                    if shares > 0:
-                        st["catnip"] = int(st.get("catnip", 0)) + shares * payout
+                    back = sum(self._lot_liquidation_value(
+                        lot, price, CAT_STOCK_ERA_COLLAPSE_RATE) for lot in lots)
+                    if back > 0:
+                        st["catnip"] = int(st.get("catnip", 0)) + back
                 self._close_shorts_for(st, comp["code"], float(payout),
                                        "亡国清算")
             companies.pop(comp["code"], None)
@@ -2234,7 +2251,9 @@ class CatStockPlugin:
                 if comp:
                     # 时代企业退场按折扣清算；与时代无关的企业按原价清算
                     rate = self._era_legacy_rate(comp)
-                    total += self._shares_of(lots) * float(comp.get("price", 0)) * rate
+                    price = float(comp.get("price", 0) or 0)
+                    total += sum(self._lot_liquidation_value(lot, price, rate)
+                                 for lot in lots)
             for short in st.get("shorts") or []:
                 code = short.get("code")
                 comp = companies.get(code)
@@ -2843,6 +2862,41 @@ class CatStockPlugin:
     def _shares_of(self, lots: List[dict]) -> int:
         return sum(int(lot.get("shares", 0)) for lot in lots)
 
+    @staticmethod
+    def _lot_debt(lot: dict) -> float:
+        """杠杆持仓的借款额；普通持仓为 0"""
+        try:
+            return max(0.0, float(lot.get("debt", 0) or 0))
+        except (TypeError, ValueError):
+            return 0.0
+
+    def _lot_margin_cost(self, lot: dict) -> float:
+        """这笔持仓实际投入的保证金（普通持仓就是成交额）"""
+        shares = int(lot.get("shares", 0) or 0)
+        return max(0.0, shares * float(lot.get("price", 0) or 0)
+                   - self._lot_debt(lot))
+
+    def _lot_equity(self, lot: dict, price: float) -> float:
+        """按现价计算的持仓权益，最低为 0，亏损不超过保证金"""
+        shares = int(lot.get("shares", 0) or 0)
+        return max(0.0, shares * float(price) - self._lot_debt(lot))
+
+    def _lot_sell_net(self, lot: dict, take: int, price: float) -> int:
+        """卖出部分股份到手现金：先按比例归还借款"""
+        shares = int(lot.get("shares", 0) or 0)
+        if shares <= 0 or take <= 0:
+            return 0
+        debt_part = self._lot_debt(lot) * take / shares
+        return max(0, int(round(take * float(price) - debt_part)))
+
+    def _lot_liquidation_value(self, lot: dict, price: float, rate: float) -> int:
+        """清算到手现金：按比例清算价先归还借款"""
+        shares = int(lot.get("shares", 0) or 0)
+        if shares <= 0:
+            return 0
+        gross = shares * float(price) * float(rate)
+        return max(0, int(round(gross - self._lot_debt(lot))))
+
     def _show_history(self, target: Target, qq: int, rest: List[str]) -> None:
         """查看最近 30 天的交易记录"""
         limit = 20
@@ -2861,14 +2915,18 @@ class CatStockPlugin:
         if not items:
             self._sender.send_text(target, f"最近 {CAT_STOCK_HISTORY_DAYS} 天还没有交易记录喵")
             return
-        label = {"buy": "买入", "sell": "卖出", "short": "做空", "cover": "平空"}
+        label = {"buy": "买入", "sell": "卖出", "short": "做空",
+                 "cover": "平空", "dividend": "分红"}
         shown = items[-limit:][::-1]
         lines = [f"最近 {CAT_STOCK_HISTORY_DAYS} 天交易记录（共 {len(items)} 笔，"
                  f"显示最近 {len(shown)} 笔）："]
         for item in shown:
             at = datetime.fromtimestamp(float(item.get("ts", 0))).strftime("%m-%d %H:%M")
             kind = label.get(item.get("kind"), item.get("kind", ""))
-            extra = f"｜盈亏 {int(item['pnl']):+d}" if "pnl" in item else ""
+            if item.get("kind") == "dividend":
+                extra = f"｜分红 {int(item.get('pnl', 0) or 0):+d}"
+            else:
+                extra = f"｜盈亏 {int(item['pnl']):+d}" if "pnl" in item else ""
             lines.append(f"  {at} {kind} {item.get('code')} {item.get('name')} "
                          f"{int(item.get('shares', 0) or 0)} 股"
                          f"｜{self._fmt_price(float(item.get('price', 0) or 0))}{extra}")
@@ -2918,6 +2976,8 @@ class CatStockPlugin:
 
         if sub in ("帮助", "help", "说明"):
             self._sender.send_text(target, self._help_text())
+        elif sub in ("更新", "公告", "update", "版本"):
+            self._sender.send_text(target, CAT_STOCK_UPDATE_NOTICE)
         elif sub in ("大盘", "行情", "市场"):
             self._show_market(target, full=True)
         elif sub in ("新闻", "快报", "消息"):
@@ -3449,22 +3509,27 @@ class CatStockPlugin:
         for code, lots in holdings.items():
             comp = market["companies"].get(code)
             shares = self._shares_of(lots)
-            cost = sum(float(l.get("price", 0)) * int(l.get("shares", 0)) for l in lots)
+            cost = sum(self._lot_margin_cost(lot) for lot in lots)
             if not comp:
                 lines.append(f"{code}：{shares} 股（已退市，待清算）")
                 continue
-            value = shares * comp["price"]
+            value = sum(self._lot_equity(lot, float(comp["price"])) for lot in lots)
             total_value += value
             total_cost += cost
             sellable = sum(int(l.get("shares", 0)) for l in lots if _lot_sellable(l))
             locked = shares - sellable
             avg = cost / shares if shares else 0
             pnl = value - cost
+            lev_note = ("｜杠杆 " + "/".join(
+                f"{int(l.get('lev', 1))}x" for l in lots
+                if self._lot_debt(l) > 0)) if any(
+                    self._lot_debt(l) > 0 for l in lots) else ""
             lock_text = f"｜可卖 {sellable}，锁定 {locked}" if locked else "｜全部可卖"
+            value_label = "权益" if lev_note else "市值"
             lines.append(
-                f"{code} {comp['name']}：{shares} 股\n"
+                f"{code} {comp['name']}：{shares} 股{lev_note}\n"
                 f"  成本 {avg:.1f}｜现价 {self._fmt_price(comp['price'])}｜"
-                f"市值 {value:.0f}｜浮动 {pnl:+.0f}{lock_text}"
+                f"{value_label} {value:.0f}｜浮动 {pnl:+.0f}{lock_text}"
             )
         for country, lots in bond_lots.items():
             bond = (market.get("bonds") or {}).get(country)
@@ -3507,12 +3572,18 @@ class CatStockPlugin:
             for item in pending:
                 kind = {"buy": "买入", "cover": "平空"}.get(item.get("kind"), "卖出")
                 shares = int(item.get("shares", 0) or 0)
+                lev = int(item.get("leverage", 1) or 1)
                 amount = f"{shares} 股" if shares else "全部"
+                if lev > 1:
+                    amount += f"（{lev}x 杠杆）"
                 lines.append(f"  {item.get('code', '')} {item.get('name', '')} "
                              f"{amount}{kind}")
             lines.append("")
         assets = self._assets_of(st, market["companies"], market.get("bonds") or {})
         day_pnl = self._day_pnl_of(st, assets, day_asset)
+        dividend_income = int(st.get("dividend_income", 0) or 0)
+        if dividend_income > 0:
+            lines.append(f"累计分红：{dividend_income}")
         lines.append(f"总资产：{assets:.0f}｜今日盈亏：{day_pnl:+.0f}"
                      f"｜总市值：{total_value:.0f}｜总浮动：{total_pnl:+.0f}｜猫薄荷：{catnip}")
         lines.append("（当天买入的股份要到第二天才能卖出，当天开的空单要到第二天才能平空）\n"
@@ -3575,7 +3646,10 @@ class CatStockPlugin:
     def _buy(self, target: Target, qq: int, rest: List[str]) -> None:
         now = datetime.now()
         if len(rest) < 2:
-            self._sender.send_text(target, "用法：喵股市 买 <股票代码/名称> <股数>")
+            self._sender.send_text(
+                target,
+                "用法：喵股市 买 <股票代码/名称> <股数> [2~5 倍杠杆]\n"
+                "不写倍数就是普通买入；杠杆买入只付保证金，但股份不参与分红。")
             return
 
         market = self._load_market()
@@ -3600,13 +3674,36 @@ class CatStockPlugin:
                 target, f"单笔最少买 {CAT_STOCK_MIN_SHARES} 股喵～")
             return
 
+        leverage = 1
+        if len(rest) >= 3:
+            try:
+                leverage = int(rest[2])
+            except (TypeError, ValueError):
+                self._sender.send_text(
+                    target, f"杠杆倍数要写整数：{CAT_STOCK_BUY_LEV_MIN}~{CAT_STOCK_BUY_LEV_MAX} 倍")
+                return
+            if leverage == 1:
+                leverage = 1
+            elif not (CAT_STOCK_BUY_LEV_MIN <= leverage <= CAT_STOCK_BUY_LEV_MAX):
+                self._sender.send_text(
+                    target,
+                    f"杠杆只能是 {CAT_STOCK_BUY_LEV_MIN}~{CAT_STOCK_BUY_LEV_MAX} 倍喵；"
+                    "不写倍数就是普通买入。")
+                return
+
         if not self._is_open(now):
             # 休市期间的买入挂到次日开盘，按开盘价成交
-            self._queue_order(target, qq, comp, shares, "buy")
+            self._queue_order(target, qq, comp, shares, "buy", leverage=leverage)
             return
 
         price = float(comp["price"])
-        cost = int(round(price * shares))
+        notional = int(round(price * shares))
+        if leverage > 1:
+            cost = int(round(notional / leverage))
+            debt = notional - cost
+        else:
+            cost = notional
+            debt = 0
         fee = int(round(cost * CAT_STOCK_BUY_FEE))
         total = cost + fee
 
@@ -3622,17 +3719,29 @@ class CatStockPlugin:
             catnip = int(st.get("catnip", 0))
             if catnip < total:
                 self._save_stock_players(players)
-                self._sender.send_text(
-                    target,
-                    f"猫薄荷不足喵：{shares} 股 × {self._fmt_price(price)} = {total}，"
-                    f"你只有 {catnip}\n可用「喵股市 充值 <猫眼石数>」按 1:95 兑换猫薄荷"
-                )
+                if leverage > 1:
+                    self._sender.send_text(
+                        target,
+                        f"保证金不足喵：{shares} 股 × {self._fmt_price(price)} 的 "
+                        f"{leverage} 倍杠杆需要保证金 {total}，你只有 {catnip}\n"
+                        f"可用「喵股市 充值 <猫眼石数>」按 1:95 兑换猫薄荷"
+                    )
+                else:
+                    self._sender.send_text(
+                        target,
+                        f"猫薄荷不足喵：{shares} 股 × {self._fmt_price(price)} = {total}，"
+                        f"你只有 {catnip}\n"
+                        f"可用「喵股市 充值 <猫眼石数>」按 1:95 兑换猫薄荷"
+                    )
                 return
             st["catnip"] = catnip - total
             lots = st["holdings"].setdefault(comp["code"], [])
-            # 成本价记录实际成交价，浮动盈亏即真正到手的盈亏
-            lots.append({"shares": shares, "price": round((cost + fee) / shares, 4),
-                         "ts": time.time()})
+            # 成本价记录实际成交价；杠杆持仓额外记录借款，卖出/清算时先还债
+            lot = {"shares": shares, "price": round(price, 4), "ts": time.time()}
+            if leverage > 1:
+                lot["lev"] = leverage
+                lot["debt"] = round(debt, 2)
+            lots.append(lot)
             self._add_era_invest(st, comp["code"], cost)
             self._log_trade(st, comp["code"], "buy", shares, price, comp.get("name", ""))
             self._save_stock_players(players)
@@ -3640,10 +3749,14 @@ class CatStockPlugin:
 
         self._sender.send_text(
             target,
-            f"买入成交：{comp['code']} {comp['name']} {shares} 股\n"
-            f"成交价 {self._fmt_price(price)}｜成交额 {cost}\n"
-            f"剩余猫薄荷 {new_balance}\n"
-            f"（当天买入的股份要到第二天才能卖出）"
+            (f"买入成交：{comp['code']} {comp['name']} {shares} 股\n"
+             f"成交价 {self._fmt_price(price)}｜成交额 {notional}\n"
+             f"{leverage} 倍杠杆｜保证金 {cost}｜借款 {debt}｜不参与分红\n"
+             if leverage > 1 else
+             f"买入成交：{comp['code']} {comp['name']} {shares} 股\n"
+             f"成交价 {self._fmt_price(price)}｜成交额 {cost}\n")
+            + f"剩余猫薄荷 {new_balance}\n"
+              f"（当天买入的股份要到第二天才能卖出）"
         )
 
     def _sell(self, target: Target, qq: int, rest: List[str]) -> None:
@@ -3703,6 +3816,7 @@ class CatStockPlugin:
 
             remaining = shares
             kept_lots = []
+            net_proceeds = 0
             for lot in lots:
                 if remaining <= 0:
                     kept_lots.append(lot)
@@ -3713,9 +3827,13 @@ class CatStockPlugin:
                     continue
                 take = min(remaining, lot_shares)
                 remaining -= take
+                net_proceeds += self._lot_sell_net(lot, take, price)
                 if lot_shares > take:
                     kept = dict(lot)
                     kept["shares"] = lot_shares - take
+                    debt = self._lot_debt(lot)
+                    if debt > 0:
+                        kept["debt"] = round(debt * (lot_shares - take) / lot_shares, 2)
                     kept_lots.append(kept)
             if remaining > 0:
                 self._save_stock_players(players)
@@ -3728,7 +3846,7 @@ class CatStockPlugin:
 
             proceeds = int(round(price * shares))
             fee = int(round(proceeds * CAT_STOCK_SELL_FEE))
-            net = proceeds - fee
+            net = net_proceeds - fee
             st["catnip"] = int(st.get("catnip", 0)) + net
             self._log_trade(st, comp["code"], "sell", shares, price, comp.get("name", ""))
             self._save_stock_players(players)
@@ -3744,7 +3862,7 @@ class CatStockPlugin:
     # ==================== 休市挂单 ====================
 
     def _queue_order(self, target: Target, qq: int, comp: dict,
-                     shares: int, kind: str) -> None:
+                     shares: int, kind: str, leverage: int = 1) -> None:
         """休市期间下的买卖单不立即成交，挂到下一个开市整点按开盘价执行"""
         code = comp["code"]
         name = comp.get("name", code)
@@ -3781,7 +3899,8 @@ class CatStockPlugin:
                         f"{max(0, held - queued)} 股（已挂单的不重复计入）")
                     return
             pending.append({"kind": kind, "code": code, "name": name,
-                            "shares": int(shares), "ts": time.time()})
+                            "shares": int(shares), "leverage": int(leverage or 1),
+                            "ts": time.time()})
             self._save_stock_players(players)
 
         action = "买入" if kind == "buy" else "卖出"
@@ -3905,7 +4024,14 @@ class CatStockPlugin:
                     continue
                 price = float(comp["price"])
                 if order.get("kind") == "buy":
-                    cost = int(round(price * shares))
+                    lev = int(order.get("leverage", 1) or 1)
+                    notional = int(round(price * shares))
+                    if lev > 1:
+                        cost = int(round(notional / lev))
+                        debt = notional - cost
+                    else:
+                        cost = notional
+                        debt = 0
                     fee = int(round(cost * CAT_STOCK_BUY_FEE))
                     total = cost + fee
                     if shares <= 0 or int(st.get("catnip", 0)) < total:
@@ -3916,13 +4042,16 @@ class CatStockPlugin:
                         failed.append(f"{code} {shares} 股买入（超出持股上限，挂单作废）")
                         continue
                     st["catnip"] = int(st["catnip"]) - total
-                    st["holdings"].setdefault(code, []).append(
-                        {"shares": shares,
-                         "price": round((cost + fee) / shares, 4), "ts": time.time()})
+                    lot = {"shares": shares, "price": round(price, 4), "ts": time.time()}
+                    if lev > 1:
+                        lot["lev"] = lev
+                        lot["debt"] = round(debt, 2)
+                    st["holdings"].setdefault(code, []).append(lot)
                     self._add_era_invest(st, code, cost)
                     self._log_trade(st, code, "buy", shares, price, comp.get("name", ""))
+                    lev_text = f"｜{lev} 倍杠杆，保证金 {cost}" if lev > 1 else ""
                     done.append(f"买入 {code} {comp.get('name', code)} {shares} 股"
-                                f"｜成交价 {self._fmt_price(price)}")
+                                f"｜成交价 {self._fmt_price(price)}{lev_text}")
                 elif order.get("kind") == "cover":
                     _ensure_short_ids(st)
                     shorts = st.get("shorts") or []
@@ -4005,6 +4134,7 @@ class CatStockPlugin:
                         continue
                     remaining = shares
                     kept_lots = []
+                    net_proceeds = 0
                     for lot in lots:
                         if remaining <= 0:
                             kept_lots.append(lot)
@@ -4015,9 +4145,14 @@ class CatStockPlugin:
                             continue
                         take = min(remaining, lot_shares)
                         remaining -= take
+                        net_proceeds += self._lot_sell_net(lot, take, price)
                         if lot_shares > take:
                             kept = dict(lot)
                             kept["shares"] = lot_shares - take
+                            debt = self._lot_debt(lot)
+                            if debt > 0:
+                                kept["debt"] = round(
+                                    debt * (lot_shares - take) / lot_shares, 2)
                             kept_lots.append(kept)
                     if remaining > 0:
                         failed.append(f"{code} {shares} 股卖出（核对异常，挂单作废）")
@@ -4028,7 +4163,7 @@ class CatStockPlugin:
                         st["holdings"].pop(code, None)
                     proceeds = int(round(price * shares))
                     fee = int(round(proceeds * CAT_STOCK_SELL_FEE))
-                    net = proceeds - fee
+                    net = net_proceeds - fee
                     st["catnip"] = int(st.get("catnip", 0)) + net
                     self._log_trade(st, code, "sell", shares, price, comp.get("name", ""))
                     done.append(f"卖出 {code} {comp.get('name', code)} {shares} 股"
@@ -5755,7 +5890,8 @@ class CatStockPlugin:
                 if lots:
                     shares = self._shares_of(lots)
                     if shares > 0:
-                        holders.append((st, shares))
+                        debt = sum(self._lot_debt(lot) for lot in lots)
+                        holders.append((st, shares, debt))
                         lose_shares += shares
                         lose_value += int(round(shares * lose_price))
                 self._close_shorts_for(st, lose_code, lose_price, "商战吞并清算")
@@ -5771,8 +5907,9 @@ class CatStockPlugin:
             # 破产清算：败方股东拿回被清空市值的五成，胜方股东同样只拿五成
             payout = int(round(CAT_STOCK_WAR_REFUND * lose_value))
             refund_win = int(round(CAT_STOCK_WAR_REFUND * cost_total))
-            for st, shares in holders:
-                back = int(round(shares * lose_price * CAT_STOCK_WAR_REFUND))
+            for st, shares, debt in holders:
+                back = max(0, int(round(
+                    shares * lose_price * CAT_STOCK_WAR_REFUND - debt)))
                 if lose_shares > 0:
                     back += int(round(refund_win * shares / lose_shares))
                 st["catnip"] = int(st.get("catnip", 0) or 0) + back
@@ -6345,6 +6482,12 @@ class CatStockPlugin:
                 "lock_note": "当天买入的股份要到第二天才能卖出",
                 "max_shares": CAT_STOCK_MAX_SHARES,
                 "delist_rate": CAT_STOCK_DELIST_RATE,
+                "era_collapse_rate": CAT_STOCK_ERA_COLLAPSE_RATE,
+                "era_legacy_rate": CAT_STOCK_ERA_LEGACY_RATE,
+                "dividend_rate": CAT_STOCK_DIVIDEND_RATE,
+                "dividend_days": CAT_STOCK_DIVIDEND_DAYS,
+                "buy_leverage_min": CAT_STOCK_BUY_LEV_MIN,
+                "buy_leverage_max": CAT_STOCK_BUY_LEV_MAX,
                 "small_holding_max": CAT_STOCK_SMALL_HOLDING_MAX,
                 "major_companies_max": CAT_STOCK_MAJOR_COMPANIES_MAX,
                 "meeting_min_shares": CAT_STOCK_MEETING_MIN_SHARES,
@@ -6373,7 +6516,8 @@ class CatStockPlugin:
         for code, lots in (st.get("holdings") or {}).items():
             comp = companies.get(code)
             if comp:
-                total += self._shares_of(lots) * float(comp["price"])
+                total += sum(self._lot_equity(lot, float(comp["price"]))
+                             for lot in lots)
         for country, lots in (st.get("bonds") or {}).items():
             bond = bonds.get(country)
             if bond:
@@ -6433,7 +6577,7 @@ class CatStockPlugin:
         for code, lots in raw.items():
             comp = companies.get(code)
             shares = self._shares_of(lots)
-            cost = sum(float(lot.get("price", 0)) * int(lot.get("shares", 0)) for lot in lots)
+            cost = sum(self._lot_margin_cost(lot) for lot in lots)
             cur_price = float(comp["price"]) if comp else 0.0
             lot_rows = []
             for lot in lots:
@@ -6443,7 +6587,11 @@ class CatStockPlugin:
                 lot_rows.append({
                     "shares": lot_shares,
                     "cost": round(lot_cost, 2),
-                    "pnl": round((cur_price - lot_cost) * lot_shares, 0) if comp else 0,
+                    "leverage": int(lot.get("lev", 1) or 1),
+                    "debt": round(self._lot_debt(lot), 0),
+                    "margin": round(self._lot_margin_cost(lot), 0),
+                    "pnl": round(self._lot_equity(lot, cur_price)
+                                 - self._lot_margin_cost(lot), 0) if comp else 0,
                     "sellable": _lot_sellable(lot),
                     "time": (datetime.fromtimestamp(ts).strftime("%m-%d %H:%M")
                              if ts else ""),
@@ -6466,7 +6614,7 @@ class CatStockPlugin:
                              "trades": trade_rows,
                              "major": shares > CAT_STOCK_SMALL_HOLDING_MAX})
                 continue
-            value = shares * comp["price"]
+            value = sum(self._lot_equity(lot, float(comp["price"])) for lot in lots)
             total_value += value
             total_cost += cost
             sellable = sum(int(lot.get("shares", 0)) for lot in lots if _lot_sellable(lot))
@@ -6481,6 +6629,9 @@ class CatStockPlugin:
                 "price": round(float(comp["price"]), 2),
                 "value": round(value, 0),
                 "pnl": round(value - cost, 0),
+                "leverage": max((int(l.get("lev", 1) or 1) for l in lots
+                                 if self._lot_debt(l) > 0), default=1),
+                "has_debt": any(self._lot_debt(l) > 0 for l in lots),
                 "delisted": False,
                 "lots": lot_rows,
                 "trades": trade_rows,
@@ -6554,6 +6705,7 @@ class CatStockPlugin:
         profit = assets - net_in
         return {
             "catnip": catnip,
+            "dividend_income": int(st.get("dividend_income", 0) or 0),
             "net_in": int(net_in),
             "profit": round(profit, 0),
             "profit_pct": round(profit / net_in * 100, 1) if net_in > 0 else 0.0,
@@ -6570,6 +6722,7 @@ class CatStockPlugin:
                 "code": item.get("code", ""),
                 "name": item.get("name", ""),
                 "shares": int(item.get("shares", 0) or 0),
+                "leverage": int(item.get("leverage", 1) or 1),
                 "time": (datetime.fromtimestamp(float(item.get("ts", 0))).strftime("%m-%d %H:%M")
                          if item.get("ts") else ""),
             } for item in raw_pending],
@@ -6611,18 +6764,26 @@ class CatStockPlugin:
             "交易：买入与卖出都不收手续费，按现价成交；"
             f"当天买入的股份要到第二天才能卖出；"
             f"单笔最多 {CAT_STOCK_MAX_SHARES} 股，不设最少购入限制。\n"
+            f"分红：持股超过 1 天后开始每日分红，按前一日涨幅的 "
+            f"{CAT_STOCK_DIVIDEND_RATE:.0%} 发放，股价不除权；"
+            "第一天买入，第二天不分红，第三天才开始；杠杆买入的股份不参与分红。\n"
+            f"杠杆：买入时可选择 {CAT_STOCK_BUY_LEV_MIN}~{CAT_STOCK_BUY_LEV_MAX} 倍杠杆，"
+            "只付保证金，卖出时先归还借款；杠杆持仓不参与分红。\n"
             "行情：经营崩坏或遭遇意外的企业，可以直接被摘牌清盘，"
-            "持仓按最新价的七成折算，摘牌企业也可能改日重新挂牌。\n"
+            f"持仓按最新价的 {CAT_STOCK_DELIST_RATE:.0%} 折算，摘牌企业也可能改日重新挂牌；"
+            f"灭国或时代更替时，持仓按 {CAT_STOCK_ERA_LEGACY_RATE:.0%} 清算。\n"
             "持股：一位股东最多深度介入两家公司的经营，其他公司只允许保留一小把零散股份。\n"
             "同业竞争：同一门生意里的企业会互相抢客，跑赢同行的涨幅会被对手分流一部分，"
             "落后的一方反而容易补涨，同事不同命。\n"
-            "做空：押注某家企业会跌，需先付一成保证金，不收手续费，不设固定期限；"
+            "做空：押注某家企业会跌，需先付两成保证金，不收手续费，不设固定期限；"
             "开空后随时可「平空」了结，但开仓当天不能平，要到第二天才能平空。\n"
             "经营方向：企业可以同时做几门营生，最大股东在开市时段可「拓展」新方向或「改营」整体换向。\n"
-            "买卖：喵股市 买 <代码> <股数>｜喵股市 卖 <代码> <股数>（休市期间下单会挂到次日开盘）\n"
+            "买卖：喵股市 买 <代码> <股数> [2~5 倍杠杆]｜喵股市 卖 <代码> <股数>"
+            "（休市期间下单会挂到次日开盘）\n"
             "　　　喵股市 做空 <代码> <股数>｜喵股市 平空 [代码] [股数]（不填则全部了结）\n"
             "　　　平空 #序号 [股数] —— 只平空头仓位里的某一笔\n"
             "查看：喵股市 大盘 / 新闻 / 持仓 / 排行 / 记录 / 国家 / 代码或名称\n"
+            "更新：喵股市 更新 查看本次分红、清算与杠杆调整。\n"
             "国家：喵股市 国家 查看列国，喵股市 国家 <代码或国名> 查看制度、君主与起源。\n"
             "董事会：持股最多且股份够多时，可在网页召集股东大会，"
             "先讨论十分钟，再由大股东定稿一份方针、书记员汇总一份，连同旧方针一起交股东确认；"
@@ -6897,8 +7058,10 @@ class CatStockPlugin:
                 market["important_events"] = ai_meta["important_events"]
             if ai_meta.get("news_effects"):
                 market["news_effects"] = ai_meta["news_effects"]
+            dividend_events: List[dict] = []
             if market.get("day") != today:
-                # 新的一天：记下昨收作为当日涨跌幅基准
+                # 新的一天：先按刚结束那一天的涨幅发分红，再把昨收记为当日基准
+                dividend_events = self._pay_dividends(market, players, now)
                 for comp in companies.values():
                     comp["prev_close"] = comp["price"]
                 for bond in (market.get("bonds") or {}).values():
@@ -7014,6 +7177,7 @@ class CatStockPlugin:
 
             # 4) 退市 / 新上市
             event_news = []
+            event_news.extend(dividend_events)
             delisted = self._maybe_delist(market, players)
             event_news.extend(delisted)
             listed = self._maybe_list(market)
@@ -7264,6 +7428,66 @@ class CatStockPlugin:
             "detail": f"盘中一度下挫约 {abs(pct) * 100:.0f}%，监管机构表示正在调查",
         }]
 
+    def _pay_dividends(self, market: dict, players: dict, now: datetime) -> List[dict]:
+        """每日分红：按前一日涨幅的 20% 发给持有超过 1 天的普通持仓。
+
+        在日切、更新 prev_close 之前调用；此时 comp.price 是昨日收盘，
+        comp.prev_close 是前日收盘，两者之差就是刚结束那一天的涨幅。
+        杠杆持仓不参与分红。"""
+        companies = market.get("companies") or {}
+        yesterday = (now - timedelta(days=1)).date()
+        total_paid = 0
+        paid_lots = 0
+        for st in players.values():
+            for code, lots in (st.get("holdings") or {}).items():
+                comp = companies.get(code)
+                if not comp:
+                    continue
+                try:
+                    prev = float(comp.get("prev_close") or 0)
+                    price = float(comp.get("price") or 0)
+                except (TypeError, ValueError):
+                    continue
+                gain = price - prev
+                if prev <= 0 or gain <= 0:
+                    continue
+                per_share = gain * CAT_STOCK_DIVIDEND_RATE
+                eligible = 0
+                for lot in lots:
+                    if self._lot_debt(lot) > 0:
+                        continue
+                    shares = int(lot.get("shares", 0) or 0)
+                    if shares <= 0:
+                        continue
+                    ts = float(lot.get("ts", 0) or 0)
+                    if ts <= 0:
+                        continue
+                    try:
+                        bought = datetime.fromtimestamp(ts).date()
+                    except (OSError, ValueError, OverflowError):
+                        continue
+                    if (yesterday - bought).days >= CAT_STOCK_DIVIDEND_DAYS:
+                        eligible += shares
+                if eligible <= 0:
+                    continue
+                amount = int(round(eligible * per_share))
+                if amount <= 0:
+                    continue
+                st["catnip"] = int(st.get("catnip", 0) or 0) + amount
+                st["dividend_income"] = int(st.get("dividend_income", 0) or 0) + amount
+                self._log_history(st, "dividend", code, comp.get("name", ""),
+                                  eligible, round(per_share, 4), amount, "每日分红")
+                total_paid += amount
+                paid_lots += 1
+        if total_paid <= 0:
+            return []
+        return [{
+            "title": f"每日分红：{total_paid} 猫薄荷已发放",
+            "detail": (f"共 {paid_lots} 笔满 "
+                       f"{CAT_STOCK_DIVIDEND_DAYS + 1} 天的普通持仓获得分红，"
+                       f"按前一日涨幅的 {CAT_STOCK_DIVIDEND_RATE:.0%} 计算，股价不除权。"),
+        }]
+
     def _settle_positions(self, companies: dict, players: dict) -> None:
         """按市场净头寸温和回收利润：多头浮盈压低价格，空头浮盈抬高价格。
 
@@ -7342,7 +7566,8 @@ class CatStockPlugin:
                     long_wealth[code] = long_wealth.get(code, 0.0) + shares
                     comp = companies.get(code)
                     if comp:
-                        stock_value += shares * float(comp["price"])
+                        stock_value += sum(
+                            self._lot_equity(lot, float(comp["price"])) for lot in lots)
                 bond_value = 0.0
                 bond_shares = 0.0
                 for country, lots in bond_lots.items():
@@ -7635,14 +7860,16 @@ class CatStockPlugin:
     def _do_delist(self, market: dict, players: dict, comp: dict, forced: bool) -> dict:
         """摘牌一家企业：按退市比例清算持仓，并把企业回收进候补名单"""
         code = comp["code"]
-        payout = int(round(comp["price"] * CAT_STOCK_DELIST_RATE))
+        price = float(comp["price"])
+        payout = price * CAT_STOCK_DELIST_RATE
         paid = False
         for st in players.values():
             lots = st.get("holdings", {}).pop(code, None)
             if lots:
-                shares = self._shares_of(lots)
-                if shares > 0:
-                    st["catnip"] = int(st.get("catnip", 0)) + shares * payout
+                back = sum(self._lot_liquidation_value(
+                    lot, price, CAT_STOCK_DELIST_RATE) for lot in lots)
+                if back > 0:
+                    st["catnip"] = int(st.get("catnip", 0)) + back
                     paid = True
             self._close_shorts_for(st, code, float(payout), "摘牌清算")
         market["companies"].pop(code, None)
@@ -7999,13 +8226,17 @@ class CatStockPlugin:
     def _force_delist(self, market: dict, players: dict, comp: dict, reason: str) -> dict:
         """按局势设定强制摘牌，持仓按退市比例清算"""
         code = comp["code"]
-        payout = int(round(float(comp["price"]) * CAT_STOCK_DELIST_RATE))
+        price = float(comp["price"])
+        payout = price * CAT_STOCK_DELIST_RATE
         paid = False
         for st in players.values():
             lots = st.get("holdings", {}).pop(code, None)
-            if lot_shares := (self._shares_of(lots) if lots else 0):
-                st["catnip"] = int(st.get("catnip", 0)) + lot_shares * payout
-                paid = True
+            if lots:
+                back = sum(self._lot_liquidation_value(
+                    lot, price, CAT_STOCK_DELIST_RATE) for lot in lots)
+                if back > 0:
+                    st["catnip"] = int(st.get("catnip", 0)) + back
+                    paid = True
             self._close_shorts_for(st, code, float(payout), "摘牌清算")
         market["companies"].pop(code, None)
         market.setdefault("catalog", []).append({

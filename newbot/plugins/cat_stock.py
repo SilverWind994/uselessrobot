@@ -87,9 +87,9 @@ CAT_STOCK_WEEKLY_UP = 0.10           # 全市场加权总涨跌的当周上沿�
 CAT_STOCK_WEEKLY_DOWN = 0.10         # 全市场加权总涨跌的当周下沿（当日下沿的 5 倍）
 CAT_STOCK_STOCK_DAILY_CAP = 0.10     # 单只股票当日相对昨收的涨跌停幅度（±10%）
 CAT_STOCK_HOURLY_CAP = 0.02          # 单只股票每小时相对上一整点的最大波动（±2%）
-CAT_STOCK_SMALL_HOLDING_MAX = 100    # 非重点持股公司的持股上限
+CAT_STOCK_SMALL_HOLDING_MAX = 300    # 非重点持股公司的持股上限（301 股起算重点持股）
 CAT_STOCK_MAJOR_COMPANIES_MAX = 2    # 最多深度持股几家公司
-CAT_STOCK_MEETING_MIN_SHARES = 100   # 可参与股东大会的最低持股
+CAT_STOCK_MEETING_MIN_SHARES = 300   # 可参与股东大会的最低持股（持 301 股以上才够）
 CAT_STOCK_MEETING_HOST_SHARES = 1000 # 可召开股东大会的最低持股
 CAT_STOCK_MEETING_MINUTES = 10       # 股东大会讨论时长（分钟）
 CAT_STOCK_MEETING_VOTE_MINUTES = 30  # 讨论结束后给股东确认三套方针的时长（分钟）
@@ -3000,6 +3000,8 @@ class CatStockPlugin:
             self._buy(target, ctx.user_id, rest)
         elif sub in ("卖", "卖出", "抛", "抛售", "sell"):
             self._sell(target, ctx.user_id, rest)
+        elif sub in ("清仓", "一键清仓", "全清", "sellall", "empty"):
+            self._sell_all(target, ctx.user_id)
         elif sub in ("做空", "空", "short", "开空"):
             self._short(target, ctx.user_id, rest)
         elif sub in ("平空", "回补", "cover"):
@@ -3037,7 +3039,7 @@ class CatStockPlugin:
             else:
                 self._sender.send_text(
                     target,
-                    "没有这个子命令喵～ 可用：大盘 / 新闻 / 持仓 / 买 / 卖 / 充值 / 提现 / 排行\n"
+                    "没有这个子命令喵～ 可用：大盘 / 新闻 / 持仓 / 买 / 卖 / 清仓 / 充值 / 提现 / 排行\n"
                     "发送「喵股市 帮助」查看完整说明"
                 )
 
@@ -3858,6 +3860,111 @@ class CatStockPlugin:
             f"成交价 {self._fmt_price(price)}｜成交额 {proceeds}｜到手 {net}\n"
             f"剩余猫薄荷 {new_balance}"
         )
+
+    def _sell_all(self, target: Target, qq: int) -> None:
+        """一键清仓：把所有可卖出的多头持仓按现价全部卖掉。
+
+        T+1 未解禁的股份、商战冻结的股份都跳过，并在回复里说明；
+        空单不在此处理（空单请用「喵股市 平空」）。
+        """
+        now = datetime.now()
+        if not self._is_open(now):
+            self._sender.send_text(
+                target,
+                "现在是休市时间喵～ 一键清仓只在开市时执行，"
+                "开盘后再发一次「喵股市 清仓」")
+            return
+
+        market = self._load_market()
+        sold_lines = []
+        frozen, locked, missing = [], [], []
+        total_shares = 0
+        total_net = 0
+        with self._lock:
+            players = self._load_stock_players()
+            st = self._stock_player(qq, players)
+            holdings = st.get("holdings") or {}
+            if not holdings:
+                self._save_stock_players(players)
+                msg = "你现在没有任何持仓喵～"
+                if st.get("shorts"):
+                    msg += "\n空单请用「喵股市 平空」了结"
+                self._sender.send_text(target, msg)
+                return
+
+            for code, lots in list(holdings.items()):
+                comp = self._resolve_company(market, code)
+                if not comp:
+                    missing.append(code)
+                    continue
+                if self._war_for_code(market, code):
+                    frozen.append(code)
+                    continue
+
+                sellable = sum(int(l.get("shares", 0)) for l in lots if _lot_sellable(l))
+                locked_shares = self._shares_of(lots) - sellable
+                if locked_shares > 0:
+                    locked.append(f"{code} {locked_shares} 股")
+                if sellable <= 0:
+                    continue
+
+                price = float(comp["price"])
+                kept_lots = []
+                net_proceeds = 0
+                for lot in lots:
+                    lot_shares = int(lot.get("shares", 0))
+                    if lot_shares <= 0:
+                        continue
+                    if not _lot_sellable(lot):
+                        kept_lots.append(lot)
+                        continue
+                    net_proceeds += self._lot_sell_net(lot, lot_shares, price)
+                if kept_lots:
+                    holdings[code] = kept_lots
+                else:
+                    holdings.pop(code, None)
+
+                proceeds = int(round(price * sellable))
+                fee = int(round(proceeds * CAT_STOCK_SELL_FEE))
+                net = net_proceeds - fee
+                st["catnip"] = int(st.get("catnip", 0)) + net
+                self._log_trade(st, code, "sell", sellable, price, comp.get("name", ""))
+                sold_lines.append(
+                    f"  {code} {comp.get('name', code)} {sellable} 股"
+                    f" @{self._fmt_price(price)} → 到手 {net}")
+                total_shares += sellable
+                total_net += net
+
+            st["holdings"] = holdings
+            self._save_stock_players(players)
+            balance = int(st.get("catnip", 0))
+            short_count = len(st.get("shorts") or [])
+
+        if not sold_lines:
+            msg = ["当前没有可卖出的股份喵～"]
+            if locked:
+                msg.append(f"当天买入未解禁：{'、'.join(locked)}")
+            if frozen:
+                msg.append(f"商战冻结中：{'、'.join(frozen)}")
+            if missing:
+                msg.append(f"已不在市场：{'、'.join(missing)}")
+            if short_count:
+                msg.append("空单请用「喵股市 平空」了结")
+            self._sender.send_text(target, "\n".join(msg))
+            return
+
+        lines = ["【喵股市 · 一键清仓】"] + sold_lines
+        lines.append(f"共卖出 {len(sold_lines)} 只 {total_shares} 股，到手 {total_net}")
+        lines.append(f"猫薄荷余额 {balance}")
+        if locked:
+            lines.append(f"（当天买入未解禁：{'、'.join(locked)}）")
+        if frozen:
+            lines.append(f"（商战冻结跳过：{'、'.join(frozen)}）")
+        if missing:
+            lines.append(f"（已不在市场：{'、'.join(missing)}）")
+        if short_count:
+            lines.append("（空单未处理，需要时发「喵股市 平空」）")
+        self._sender.send_text(target, "\n".join(lines))
 
     # ==================== 休市挂单 ====================
 
@@ -4785,7 +4892,7 @@ class CatStockPlugin:
             mine = self._shares_in(players, qq, code)
             if mine <= CAT_STOCK_MEETING_MIN_SHARES:
                 return {"ok": False,
-                        "msg": f"持有 {CAT_STOCK_MEETING_MIN_SHARES} 股以上才能列席董事会喵"}
+                        "msg": f"持有超过 {CAT_STOCK_MEETING_MIN_SHARES} 股才能列席董事会喵"}
             meeting["messages"].append({
                 "role": "host" if int(qq) == int(meeting.get("host", 0)) else "holder",
                 "name": self._player_nick(qq), "text": text, "ts": time.time(),
@@ -4866,7 +4973,7 @@ class CatStockPlugin:
                 mine = self._shares_in(players, qq, code)
                 if mine <= CAT_STOCK_MEETING_MIN_SHARES:
                     return {"ok": False,
-                            "msg": f"持有 {CAT_STOCK_MEETING_MIN_SHARES} 股以上才有确认权喵"}
+                            "msg": f"持有超过 {CAT_STOCK_MEETING_MIN_SHARES} 股才有确认权喵"}
                 meeting.setdefault("votes", {})[str(qq)] = keys
                 self._save_market(market)
         return self.meeting_state(qq, code)
@@ -4927,6 +5034,34 @@ class CatStockPlugin:
             players = self._load_stock_players()
             return {"ok": True, "active": True,
                     "meeting": self._meeting_view(market, meeting, players, qq)}
+
+    def advance_meetings(self) -> None:
+        """推进今天所有到点的董事会：讨论时间到就汇总，确认时间到就定案
+
+        网页每次读取行情前都会调用，避免没人再打开会议页时决议一直不生效。
+        """
+        now_ts = time.time()
+        today = datetime.now().strftime("%Y-%m-%d")
+        due = []
+        with self._lock:
+            market = self._load_market()
+            for code, meeting in (market.get("meetings") or {}).items():
+                if not isinstance(meeting, dict) or meeting.get("day") != today:
+                    continue
+                status = meeting.get("status")
+                if status == "open" and now_ts >= float(meeting.get("end_ts") or 0):
+                    due.append((code, True, {
+                        "messages": [dict(m) for m in meeting.get("messages") or []],
+                        "comp": dict(market["companies"].get(code) or {}),
+                        "host_policy": str(meeting.get("host_policy") or ""),
+                    }))
+                elif status == "confirm" and now_ts >= float(meeting.get("confirm_end") or 0):
+                    due.append((code, False, None))
+        for code, is_summary, snapshot in due:
+            if is_summary:
+                self._summarize_meeting(code, snapshot)
+            else:
+                self._finalize_meeting(code)
 
     def _meeting_ballots(self, meeting: dict, holders: List[dict],
                          ai_board: List[dict], comp: dict) -> dict:
@@ -6492,6 +6627,7 @@ class CatStockPlugin:
                 "major_companies_max": CAT_STOCK_MAJOR_COMPANIES_MAX,
                 "meeting_min_shares": CAT_STOCK_MEETING_MIN_SHARES,
                 "meeting_host_shares": CAT_STOCK_MEETING_HOST_SHARES,
+                "policy_min_shares": CAT_STOCK_POLICY_MIN_SHARES,
                 "meeting_minutes": CAT_STOCK_MEETING_MINUTES,
                 "meeting_vote_minutes": CAT_STOCK_MEETING_VOTE_MINUTES,
                 "bond_min_shares": CAT_STOCK_BOND_MIN_SHARES,
@@ -6782,6 +6918,7 @@ class CatStockPlugin:
             "经营方向：企业可以同时做几门营生，最大股东在开市时段可「拓展」新方向或「改营」整体换向。\n"
             "买卖：喵股市 买 <代码> <股数> [2~5 倍杠杆]｜喵股市 卖 <代码> <股数>"
             "（休市期间下单会挂到次日开盘）\n"
+            "　　　喵股市 清仓 —— 一键卖出全部可卖持仓（当天买入与商战冻结的跳过，空单请用平空）\n"
             "　　　喵股市 做空 <代码> <股数>｜喵股市 平空 [代码] [股数]（不填则全部了结）\n"
             "　　　平空 #序号 [股数] —— 只平空头仓位里的某一笔\n"
             "查看：喵股市 大盘 / 新闻 / 持仓 / 排行 / 记录 / 国家 / 代码或名称\n"

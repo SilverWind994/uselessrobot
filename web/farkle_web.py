@@ -13,20 +13,22 @@ import time
 
 from plugins.farkle import (
     DICE_NORMAL, DICE_GAMBLER, DICE_KAIJI, DICE_NUM, PLAYER_NUM, DEFAULT_TARGET,
-    DICE_SHAKUNI, DICE_FLOAT, DICE_TWIN, DICE_SICH_B,
+    DICE_SHAKUNI, DICE_FLOAT, DICE_TWIN,
     MIN_TARGET, MAX_TARGET, MAX_STONES, MAX_BOT_STONES, BID_STEP, BID_LIMIT,
     IDLE_SECONDS, DICE_D20_BONUS,
     BOT_ID, BOT_NAME, BOT_DUMB_ID, BOT_DUMB_NAME, BOT_DUMB_MISTAKE_P,
     _bot_best_lock, _bot_should_bank, _bot_fair_bid,
     _bot_mistake, _dumb_lock, _dumb_bank, _dumb_bid,
-    _bot_week_all_rows, _rank_rewards, _dumb_week_ensure, _dumb_week_record,
+    _bot_week_all_rows, _bot_week_new_rule, _rank_rewards,
+    _dumb_week_ensure, _dumb_week_record,
     BOT_WEEKLY_MIN_GAMES, BOT_WEEKLY_REWARDS,
+    BOT_WEEKLY_REWARD_GAMES, BOT_WEEKLY_PLAY_REWARD, BOT_WEEKLY_WIN_REWARD,
     _bot_stats_rows, _record_bot_stats, _load_bot_stats,
     _roll_dice_hand, _is_wild, _is_even_wild, _new_die, _faces_text, _dice_set_desc,
     _random_dice_set, _score_dice, _DIE_NAMES, _DIE_COLORS,
     DICE_LOADOUTS,
     _roll_shakuni_first, _roll_shakuni_rest, _roll_float_again,
-    _bot_pick_special, _bot_pick_shakuni, _bot_should_reroll_float,
+    _bot_pick_shakuni, _bot_should_reroll_float,
 )
 
 _FINISHED_KEEP_SECONDS = 120   # 已结束的房间保留一会儿，供客户端看到结算结果
@@ -267,10 +269,8 @@ class Room:
         self._run_bot()
 
     def _web_bot_pick(self, hand, p: dict):
-        """网页机器人选骰：普通骰组走胜率最优，双生/西克曼走带约束的枚举。"""
+        """网页机器人选骰：一律按胜率最优（含双生/西克曼的锁定约束）"""
         my_dice = p.get("dice") or [DICE_NORMAL] * DICE_NUM
-        if any(k in (DICE_TWIN, DICE_SICH_B) for k in my_dice):
-            return _bot_pick_special(hand, self.turn_score, my_dice, self.target)
         opp = self.players[1 - self.turn]
         return _bot_best_lock(hand, self.turn_score, p["total"], self.target,
                               my_dice, opp["dice"], opp["total"])
@@ -883,31 +883,46 @@ def bot_rank(qq: int) -> dict:
 
 
 def dumb_week(qq: int) -> dict:
-    """笨笨机器人周榜：本周满 10 局的玩家按胜率排名领奖，未满的只展示不领奖"""
+    """笨笨机器人周榜：本周满 10 局的玩家按胜率排名
+
+    新规则周次改为每局即时发鱼干（每局 50、赢局再 +100），榜单只展示不再按名次发奖。
+    """
     weekly = _dumb_week_ensure(_add_fish)
+    new_rule = _bot_week_new_rule(weekly.get("week"))
     all_rows = _bot_week_all_rows(weekly)
     full = [r for r in all_rows if r["qualified"]]
     rest = [r for r in all_rows if not r["qualified"]]
-    tiers = _rank_rewards(full, BOT_WEEKLY_REWARDS)
+    tiers = [] if new_rule else _rank_rewards(full, BOT_WEEKLY_REWARDS)
+    rows = []
+    for i, r in enumerate(full):
+        rows.append({"rank": i + 1 if new_rule else tiers[i][0], "qq": r["qq"],
+                     "name": r["name"], "wins": r["wins"], "losses": r["losses"],
+                     "games": r["games"], "rate": r["rate"],
+                     "reward": 0 if new_rule else tiers[i][1],
+                     "earned": r["earned"], "paid": r["paid"]})
     rec = (weekly.get("players") or {}).get(str(qq))
     mine = None
     if isinstance(rec, dict):
         wins = int(rec.get("wins", 0))
         losses = int(rec.get("losses", 0))
         games = wins + losses
+        paid = int(rec.get("paid", 0))
         mine = {"wins": wins, "losses": losses, "games": games,
                 "rate": (wins / games) if games else 0.0,
-                "left": max(0, BOT_WEEKLY_MIN_GAMES - games)}
+                "left": max(0, (BOT_WEEKLY_REWARD_GAMES - paid) if new_rule
+                            else (BOT_WEEKLY_MIN_GAMES - games)),
+                "paid": paid, "earned": int(rec.get("earned", 0))}
     return {
         "name": BOT_DUMB_NAME,
         "week": weekly.get("week", ""),
         "min_games": BOT_WEEKLY_MIN_GAMES,
         "mistake_p": BOT_DUMB_MISTAKE_P,
         "basis": "本周胜率",
-        "rows": [{"rank": rank, "qq": r["qq"], "name": r["name"], "wins": r["wins"],
-                  "losses": r["losses"], "games": r["games"], "rate": r["rate"],
-                  "reward": reward}
-                 for (rank, reward), r in zip(tiers, full)],
+        "new_rule": new_rule,
+        "reward_games": BOT_WEEKLY_REWARD_GAMES,
+        "play_reward": BOT_WEEKLY_PLAY_REWARD,
+        "win_reward": BOT_WEEKLY_WIN_REWARD,
+        "rows": rows,
         "rest": [{"qq": r["qq"], "name": r["name"], "wins": r["wins"], "losses": r["losses"],
                   "games": r["games"], "rate": r["rate"]} for r in rest[:10]],
         "mine": mine,

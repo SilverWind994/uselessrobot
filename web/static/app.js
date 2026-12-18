@@ -374,15 +374,16 @@ async function loadDumbWeek() {
   const { status, data } = await api('/api/farkle/dumb_week');
   if (status === 401) { fkPanel.classList.add('hidden'); showLogin(); return; }
   if (status !== 200 || !data.ok) return;
-  document.getElementById('fk-dumb-week-sub').textContent =
-    `本周（${data.week}）· 排行依据：${data.basis} · 满 ${data.min_games} 局才领奖 · 周三 00:00 刷新`;
+  document.getElementById('fk-dumb-week-sub').textContent = data.new_rule
+    ? `本周（${data.week}）· 排行依据：${data.basis} · 前 ${data.reward_games} 局每局 ${data.play_reward} 鱼干，赢局再 +${data.win_reward} · 周三 00:00 刷新`
+    : `本周（${data.week}）· 排行依据：${data.basis} · 满 ${data.min_games} 局才领奖 · 周三 00:00 刷新`;
   const rows = data.rows.map((r) => `
     <div class="rank-row">
       <span class="rank-no">${r.rank}</span>
       ${avatarHtml(r)}
       <span class="rank-name">${esc(r.name)}</span>
       <span class="rank-val">${r.wins} 胜 ${r.losses} 负（${r.games} 局）· 胜率 ${(r.rate * 100).toFixed(1)}%</span>
-      <span class="rank-reward">奖励 ${r.reward} 鱼干</span>
+      <span class="rank-reward">${data.new_rule ? `已领 ${r.earned} 鱼干` : `奖励 ${r.reward} 鱼干`}</span>
     </div>`).join('');
   const restRows = (data.rest || []).map((r) => `
     <div class="rank-row">
@@ -390,17 +391,24 @@ async function loadDumbWeek() {
       ${avatarHtml(r)}
       <span class="rank-name">${esc(r.name)}</span>
       <span class="rank-val">${r.wins} 胜 ${r.losses} 负（${r.games} 局）· 胜率 ${(r.rate * 100).toFixed(1)}%</span>
-      <span class="rank-reward">不满 ${data.min_games} 局，不领奖</span>
+      <span class="rank-reward">不满 ${data.min_games} 局，${data.new_rule ? '不计入排名' : '不领奖'}</span>
     </div>`).join('');
   const restBlock = restRows
-    ? `<p class="hint">本周不满 ${data.min_games} 局（不参与领奖）</p>${restRows}`
+    ? `<p class="hint">本周不满 ${data.min_games} 局（${data.new_rule ? '不计入排名' : '不参与领奖'}）</p>${restRows}`
     : '';
+  const leftText = data.new_rule
+    ? (data.mine.left > 0 ? `，还能领 ${data.mine.left} 局奖励` : '，本周奖励局数已打满')
+    : (data.mine.left > 0 ? `，还差 ${data.mine.left} 局上榜` : '，已上榜');
   const mine = data.mine
     ? `<p class="hint">你对${data.name}：${data.mine.wins} 胜 ${data.mine.losses} 负（${data.mine.games} 局）`
-      + `${data.mine.left > 0 ? `，还差 ${data.mine.left} 局上榜` : '，已上榜'}</p>`
+      + `${leftText}${data.new_rule ? ` · 已领 ${data.mine.earned} 鱼干` : ''}</p>`
     : `<p class="hint">你本周还没和${data.name}对战过，挑战一次吧</p>`;
-  const note = `<p class="hint">每周按胜率排名发鱼干：第1名 ${data.rewards[0]}，逐名 -100，`
-    + `发到第 ${data.rewards.length} 名 ${data.rewards[data.rewards.length - 1]}；同分并列领同一档</p>`;
+  const note = data.new_rule
+    ? `<p class="hint">每局打完即时到账：每局 ${data.play_reward} 鱼干，赢局再 +${data.win_reward}`
+      + `（每周前 ${data.reward_games} 局，全胜最多 `
+      + `${data.reward_games * (data.play_reward + data.win_reward)}），不用等下周</p>`
+    : `<p class="hint">每周按胜率排名发鱼干：第1名 ${data.rewards[0]}，逐名 -100，`
+      + `发到第 ${data.rewards.length} 名 ${data.rewards[data.rewards.length - 1]}；同分并列领同一档</p>`;
   const empty = `<p class="room-empty">本周还没有人打满 ${data.min_games} 局，去挑战吧</p>`;
   box.innerHTML = (rows || empty) + restBlock + mine + note;
 }
@@ -5301,7 +5309,7 @@ function openStockDetail(code) {
     </div>
     <div class="stock-short-box">
       <div class="section-title">改换经营方向</div>
-      <p class="hint">持有 ≥${stockMoney((((stockLastData || {}).rules || {}).meeting_min_shares) || 1000)} 股且为最大股东，可在开市时段操作；方向用两到四个字，多个方向用空格隔开。</p>
+      <p class="hint">持有 ≥${stockMoney((((stockLastData || {}).rules || {}).policy_min_shares) || 1000)} 股且为最大股东，可在开市时段操作；方向用两到四个字，多个方向用空格隔开。</p>
       <div class="stock-short-row">
         <input id="stock-sector-input" class="stock-sector-input" maxlength="20" placeholder="例：物流 航运">
         <button class="btn btn-primary btn-sm stock-sector-replace" type="button" data-code="${esc(c.code)}">改营</button>
@@ -5759,6 +5767,7 @@ async function refreshStockMeeting() {
     return;
   }
   renderStockMeeting(data.meeting || {});
+  if (data.overview) renderStock(data.overview);   // 散会后同步刷新公司方针
   if ((data.meeting || {}).status === 'closed') stopStockMeetingPolling();
 }
 

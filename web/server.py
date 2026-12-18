@@ -275,7 +275,7 @@ def farkle_bot_rank(cat_token: str = Cookie(default="")) -> JSONResponse:
 
 @app.get("/api/farkle/dumb_week")
 def farkle_dumb_week(cat_token: str = Cookie(default="")) -> JSONResponse:
-    """笨笨机器人周榜（周三 00:00 刷新，本周满 10 局才上榜）"""
+    """笨笨机器人周榜（周三 00:00 刷新；新规则周次每局即时发鱼干，榜单只展示）"""
     qq = _auth_qq(cat_token)
     if qq is None:
         return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
@@ -1485,7 +1485,11 @@ def stock_meeting_state(code: str = "", cat_token: str = Cookie(default="")) -> 
     qq = _auth_qq(cat_token)
     if qq is None:
         return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
-    return JSONResponse(stock_web.meeting_state(qq, code))
+    data = stock_web.meeting_state(qq, code)
+    # 散会时顺带带回最新行情，前端据此刷新公司方针，不用退出重进
+    if not data.get("active") or (data.get("meeting") or {}).get("status") == "closed":
+        data["overview"] = stock_web.overview(qq)
+    return JSONResponse(data)
 
 
 @app.post("/api/stock/meeting/start")

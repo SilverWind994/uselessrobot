@@ -88,10 +88,16 @@ BOT_DUMB_MISTAKE_P = 0.05        # 笨笨机器人每一步走错的概率
 BOT_IDS = (BOT_ID, BOT_DUMB_ID)
 _BOT_STATS_PATH = os.path.join(FARKLE_DIR, "bot_stats.json")   # 人机战绩（按 QQ 存 wins/losses）
 
-# 笨笨机器人周榜：以周三 00:00 为分界，每周刷新；满 10 局才进榜，按胜率排名发鱼干
+# 笨笨机器人周榜：以周三 00:00 为分界，每周刷新
 _BOT_WEEKLY_PATH = os.path.join(FARKLE_DIR, "bot_weekly.json")
 BOT_WEEKLY_MIN_GAMES = 10
 BOT_WEEKLY_REWARDS = [1000 - 100 * i for i in range(10)]
+# 新规则：从该周（含）起，每人每周前 10 局每局即时发 50 鱼干、赢局再 +100，
+# 打完立刻到账（不用跨周结算），周榜只展示不再按名次发奖；更早的周次沿用旧规则
+FARKLE_WEEKLY_NEW_FROM = "2026-12-23"
+BOT_WEEKLY_REWARD_GAMES = 10
+BOT_WEEKLY_PLAY_REWARD = 50
+BOT_WEEKLY_WIN_REWARD = 100
 
 # ==================== 骰子与骰组 ====================
 # 新增骰子类型：在 _roll_die 加分支、_DIE_NAMES/_DICE_INFO/_DIE_COLORS 各补一条即可；
@@ -865,7 +871,9 @@ def _best_immediate_score(hand) -> int:
 
 
 def _bot_pick_shakuni(hand) -> int:
-    """沙恭尼首掷：按剩下 2 颗普通骰的期望，选择最优点数"""
+    """沙恭尼首掷：按剩下 2 颗普通骰的期望，选择最优点数。
+
+    口径与 docs/farkle_shakuni_guide.md 一致：对 36 种结果取「当前能锁的最高分」平均。"""
     first3 = tuple(sorted(d["value"] for d in hand
                           if d.get("kind") != DICE_SHAKUNI and d.get("value", 0) != 0))
     hit = _SHAKUNI_CHOICE_CACHE.get(first3)
@@ -890,29 +898,6 @@ def _bot_pick_shakuni(hand) -> int:
             best_face, best_ev = face, ev
     _SHAKUNI_CHOICE_CACHE[first3] = best_face
     return best_face
-
-
-def _bot_pick_special(hand, turn_score: int, my_dice, target: int):
-    """双生/西克曼骰组的机器人选骰：枚举合法子集，用 DP 价值函数估值。"""
-    pol = _bot_policy(my_dice, target)
-    n = len(hand)
-    twin_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_TWIN]
-    kaiji_idx = [i for i, d in enumerate(hand) if d.get("kind") == DICE_KAIJI]
-    best = None
-    for mask in range(1, 1 << n):
-        combo = [i for i in range(n) if mask & (1 << i)]
-        if twin_idx and sum(1 for i in combo if i in twin_idx) not in (0, len(twin_idx)):
-            continue
-        if kaiji_idx and any(i not in combo for i in kaiji_idx):
-            continue
-        score = _score_dice([hand[i] for i in combo])
-        if not score or score <= 0:
-            continue
-        rem = [hand[i]["kind"] for i in range(n) if i not in combo] or list(my_dice)
-        value = pol.value(rem, turn_score + score)
-        if best is None or value > best[2] or (value == best[2] and len(combo) < len(best[1])):
-            best = (score, combo, value)
-    return None if best is None else (best[0], best[1])
 
 
 def _best_pick_value(hand, turn_score: int, my_dice, target: int) -> float:
@@ -954,10 +939,8 @@ def _bot_should_reroll_float(hand, turn_score: int, my_dice, target: int) -> boo
 
 
 def _bot_pick(hand, turn_score: int, player: dict, game: dict):
-    """机器人选骰：普通骰组走胜率最优，双生/西克曼走带约束的枚举。"""
+    """机器人选骰：一律按胜率最优（含双生/西克曼的锁定约束）"""
     my_dice = player.get("dice") or [DICE_NORMAL] * DICE_NUM
-    if any(k in (DICE_TWIN, DICE_SICH_B) for k in my_dice):
-        return _bot_pick_special(hand, turn_score, my_dice, game["target"])
     opp = game["players"][1 - game["turn"]]
     return _bot_best_lock(hand, turn_score, player["total"], game["target"],
                           my_dice, opp.get("dice"), opp["total"])
@@ -1039,6 +1022,11 @@ def _farkle_week_key() -> str:
     return (today - timedelta(days=(today.weekday() - 2) % 7)).isoformat()
 
 
+def _bot_week_new_rule(week) -> bool:
+    """该周（周三起始日）是否按新规则：前 10 局即时发鱼干，跨周不再按名次结算"""
+    return bool(week) and str(week) >= FARKLE_WEEKLY_NEW_FROM
+
+
 def _bot_week_all_rows(weekly: dict) -> list:
     """周榜全部玩家行（满 10 局的排前面），带 qualified 标记"""
     rows = []
@@ -1052,6 +1040,7 @@ def _bot_week_all_rows(weekly: dict) -> list:
             continue
         rows.append({"qq": qq, "name": rec.get("name") or qq, "wins": wins,
                      "losses": losses, "games": games, "rate": wins / games,
+                     "paid": int(rec.get("paid", 0)), "earned": int(rec.get("earned", 0)),
                      "qualified": games >= BOT_WEEKLY_MIN_GAMES})
     rows.sort(key=lambda r: (0 if r["qualified"] else 1,
                              -r["rate"], -r["games"], -r["wins"]))
@@ -1149,6 +1138,8 @@ def _dumb_week_settle(weekly: dict, add_fish=None) -> None:
     prev = weekly.get("week")
     if not prev:
         return
+    if _bot_week_new_rule(prev):
+        return   # 新规则周次在每局打完时就已即时发奖，跨周不再结算
     settled = weekly.setdefault("settled", [])
     if prev in settled:
         return
@@ -1169,13 +1160,24 @@ def _dumb_week_settle(weekly: dict, add_fish=None) -> None:
 
 
 def _dumb_week_record(uid: int, name: str, human_won: bool, add_fish=None) -> None:
-    """记录一局与笨笨机器人的对战（本周周榜用）"""
+    """记录一局与笨笨机器人的对战（本周周榜用）
+
+    新规则周次：每人本周前 BOT_WEEKLY_REWARD_GAMES 局，每局即时发
+    BOT_WEEKLY_PLAY_REWARD 鱼干，赢局再 +BOT_WEEKLY_WIN_REWARD，打完立刻到账。
+    """
     weekly = _dumb_week_ensure(add_fish)
     rec = (weekly.setdefault("players", {})
                 .setdefault(str(uid), {"name": name, "wins": 0, "losses": 0}))
     rec["name"] = name
     key = "wins" if human_won else "losses"
     rec[key] = int(rec.get(key, 0)) + 1
+    if add_fish is not None and _bot_week_new_rule(weekly.get("week")):
+        paid = int(rec.get("paid", 0))
+        if paid < BOT_WEEKLY_REWARD_GAMES:
+            reward = BOT_WEEKLY_PLAY_REWARD + (BOT_WEEKLY_WIN_REWARD if human_won else 0)
+            rec["paid"] = paid + 1
+            rec["earned"] = int(rec.get("earned", 0)) + reward
+            add_fish(int(uid), reward)
     _save_json(_BOT_WEEKLY_PATH, weekly)
 
 
@@ -1407,12 +1409,17 @@ class FarklePlugin:
         match_text = (f"猫眼石局（{stones} 猫眼石）" if stones > 0 else "普通局")
         style = (f"{bot_name} 每一步有 {BOT_DUMB_MISTAKE_P * 100:g}% 概率走错一步"
                  if dumb else f"{bot_name} 用最优决策自动对局")
+        if not dumb:
+            tip = ""
+        elif _bot_week_new_rule(_farkle_week_key()):
+            tip = (f"\n本周前 {BOT_WEEKLY_REWARD_GAMES} 局每局 {BOT_WEEKLY_PLAY_REWARD} 鱼干，"
+                   f"赢局再 +{BOT_WEEKLY_WIN_REWARD}，打完即时到账")
+        else:
+            tip = f"\n本周对战满 {BOT_WEEKLY_MIN_GAMES} 局可进「farkle 胜率」周榜"
         self._sender.reply(
             ctx, f"🎲 你向 {bot_name} 发起 Farkle 挑战：目标 {target} 分，{match_text}。\n"
                  f"{self._dice_announce(game)}\n"
-                 f"{style}，由它先出价。"
-                 + (f"\n本周对战满 {BOT_WEEKLY_MIN_GAMES} 局可进「farkle 胜率」周榜"
-                    if dumb else ""))
+                 f"{style}，由它先出价。" + tip)
         self._bot_auction(ctx, gid, game)
 
     def _cmd_bot_rank(self, ctx: CommandContext) -> None:
@@ -1443,6 +1450,7 @@ class FarklePlugin:
 
         # 笨笨机器人周榜（周三 00:00 刷新）
         weekly = self._ensure_bot_week()
+        new_rule = _bot_week_new_rule(weekly.get("week"))
         all_rows = _bot_week_all_rows(weekly)
         week_rows = [r for r in all_rows if r["qualified"]]
         rest_rows = [r for r in all_rows if not r["qualified"]]
@@ -1450,20 +1458,28 @@ class FarklePlugin:
             lines.append("")
         lines.append(f"🏅 {BOT_DUMB_NAME}周榜（本周 {weekly.get('week', '')}，"
                      f"周三 00:00 刷新）")
-        lines.append(f"排行依据：本周胜率；满 {BOT_WEEKLY_MIN_GAMES} 局才算数领奖，"
-                     "同分并列领同一档（取高不取低）")
+        if new_rule:
+            lines.append(f"排行依据：本周胜率（每周前 {BOT_WEEKLY_REWARD_GAMES} 局算数）")
+            lines.append(f"奖励：每局 {BOT_WEEKLY_PLAY_REWARD} 鱼干，赢局再 "
+                         f"+{BOT_WEEKLY_WIN_REWARD}，打完即时到账（不用等下周）")
+        else:
+            lines.append(f"排行依据：本周胜率；满 {BOT_WEEKLY_MIN_GAMES} 局才算数领奖，"
+                         "同分并列领同一档（取高不取低）")
         if week_rows:
-            tiers = _rank_rewards(week_rows, BOT_WEEKLY_REWARDS)
-            for (rank, reward), r in zip(tiers, week_rows):
+            tiers = [] if new_rule else _rank_rewards(week_rows, BOT_WEEKLY_REWARDS)
+            for i, r in enumerate(week_rows):
+                tag = (f"· 已领 {r['earned']} 鱼干" if new_rule
+                       else f"· 奖励 {tiers[i][1]} 鱼干")
+                rank = i + 1 if new_rule else tiers[i][0]
                 lines.append(
                     f"{rank}. {r['name']}：{r['wins']} 胜 {r['losses']} 负"
-                    f"（胜率 {r['rate'] * 100:.1f}%，{r['games']} 局）"
-                    f"· 奖励 {reward} 鱼干")
+                    f"（胜率 {r['rate'] * 100:.1f}%，{r['games']} 局）{tag}")
         else:
             lines.append(f"本周还没有人打满 {BOT_WEEKLY_MIN_GAMES} 局，"
                          f"发送「farkle 笨蛋」去挑战吧")
         if rest_rows:
-            lines.append(f"本周不满 {BOT_WEEKLY_MIN_GAMES} 局（不参与领奖）：")
+            lines.append(f"本周不满 {BOT_WEEKLY_MIN_GAMES} 局"
+                         f"（{'不参与排名' if new_rule else '不参与领奖'}）：")
             for r in rest_rows[:10]:
                 lines.append(f"· {r['name']}：{r['wins']} 胜 {r['losses']} 负"
                              f"（胜率 {r['rate'] * 100:.1f}%，{r['games']} 局）")
@@ -1473,14 +1489,22 @@ class FarklePlugin:
             losses = int(rec.get("losses", 0))
             games = wins + losses
             rate = (wins / games * 100) if games else 0.0
-            left = max(0, BOT_WEEKLY_MIN_GAMES - games)
-            tail = (f"，还差 {left} 局上榜" if left else "")
+            if new_rule:
+                left = max(0, BOT_WEEKLY_REWARD_GAMES - int(rec.get("paid", 0)))
+                tail = (f"，还能领 {left} 局奖励" if left else "，本周奖励局数已打满")
+            else:
+                left = max(0, BOT_WEEKLY_MIN_GAMES - games)
+                tail = (f"，还差 {left} 局上榜" if left else "")
             lines.append(f"你对{BOT_DUMB_NAME}：{wins} 胜 {losses} 负"
                          f"（胜率 {rate:.1f}%，{games} 局{tail}）")
         else:
             lines.append(f"你本周还没和{BOT_DUMB_NAME}对战过")
-        lines.append(f"每周按胜率排名发鱼干：第1名{BOT_WEEKLY_REWARDS[0]}，"
-                     f"逐名-100，发到第10名{BOT_WEEKLY_REWARDS[-1]}")
+        if new_rule:
+            lines.append(f"打满 {BOT_WEEKLY_REWARD_GAMES} 局全胜最多 "
+                         f"{BOT_WEEKLY_REWARD_GAMES * (BOT_WEEKLY_PLAY_REWARD + BOT_WEEKLY_WIN_REWARD)} 鱼干")
+        else:
+            lines.append(f"每周按胜率排名发鱼干：第1名{BOT_WEEKLY_REWARDS[0]}，"
+                         f"逐名-100，发到第10名{BOT_WEEKLY_REWARDS[-1]}")
         self._sender.reply(ctx, "\n".join(lines))
 
     def _cmd_join(self, ctx: CommandContext) -> None:
@@ -2599,10 +2623,13 @@ class FarklePlugin:
             f"· 「farkle 笨蛋」：向 {BOT_DUMB_NAME} 挑战，固定 {DEFAULT_TARGET} 分、"
             "不能下猫眼石\n"
             f"· 它每做一个决定有 {BOT_DUMB_MISTAKE_P * 100:g}% 概率不走最优\n"
-            f"· 本周与它打满 {BOT_WEEKLY_MIN_GAMES} 局即可进周榜（周三 00:00 刷新），"
-            "按胜率排名发鱼干，同分并列领同一档\n"
-            f"· 周榜奖励：第1名{BOT_WEEKLY_REWARDS[0]}鱼干，逐名-100，"
-            f"发到第{BOT_WEEKLY_MIN_GAMES}名{BOT_WEEKLY_REWARDS[-1]}鱼干\n"
+            f"· 周榜奖励（{FARKLE_WEEKLY_NEW_FROM} 起）：每周前 {BOT_WEEKLY_REWARD_GAMES} 局，"
+            f"每局 {BOT_WEEKLY_PLAY_REWARD} 鱼干，赢局再 +{BOT_WEEKLY_WIN_REWARD}，"
+            f"打完即时到账，不用等下周（全胜最多 "
+            f"{BOT_WEEKLY_REWARD_GAMES * (BOT_WEEKLY_PLAY_REWARD + BOT_WEEKLY_WIN_REWARD)} 鱼干）\n"
+            "· 周榜排行榜照常展示（周三 00:00 刷新）；更早开始的周次仍按旧规则，"
+            f"按胜率排名发鱼干：第1名{BOT_WEEKLY_REWARDS[0]}，逐名-100，"
+            f"发到第{BOT_WEEKLY_MIN_GAMES}名{BOT_WEEKLY_REWARDS[-1]}\n"
             "【结算与作废】\n"
             "· 先达到目标分者获胜；有猫眼石时由输家支付给赢家相应数量\n"
             "· 输家猫眼石不足则余额记成负数（欠债），还清前不能参与猫眼石局\n"

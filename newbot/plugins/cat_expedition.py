@@ -202,8 +202,13 @@ class CatExpeditionPlugin:
         self._countries = {}
         self._pools = {}          # 全部卡池 key -> pool dict
         self._pool = []           # 默认全量卡池（用于图鉴/兑换查询）
+        self._stock = None        # 喵股市账本（全服邮件发放猫薄荷用）
         self._pool, self._pools = self._load_pool()
         self._migrate_players()
+
+    def set_stock_plugin(self, stock_plugin) -> None:
+        """挂上喵股市插件，供全服邮件发放猫薄荷"""
+        self._stock = stock_plugin
 
     # ==================== 数据加载 ====================
 
@@ -2386,12 +2391,12 @@ class CatExpeditionPlugin:
             f"你的余额：{me[field]} {name} | {who} 的余额：{target[field]} {name}")
 
     def cmd_mail(self, ctx: CommandContext) -> None:
-        """管理员全服邮件：给所有玩家发放鱼干或猫眼石"""
-        # 用法：邮件 鱼干 500 / 邮件 猫眼石 10 [附言]
+        """管理员全服邮件：给所有玩家发放鱼干、猫眼石或猫薄荷"""
+        # 用法：邮件 鱼干 500 / 邮件 猫眼石 10 / 邮件 猫薄荷 1000 [附言]
         args = ctx.get_args().strip()
         parts = args.split(None, 2)
         if len(parts) < 2:
-            self._sender.reply(ctx, "用法：邮件 <鱼干|猫眼石> <数量> [附言]")
+            self._sender.reply(ctx, "用法：邮件 <鱼干|猫眼石|猫薄荷> <数量> [附言]")
             return
 
         kind_text, amount_text = parts[0], parts[1]
@@ -2401,8 +2406,10 @@ class CatExpeditionPlugin:
             field, icon = "fish", "🐟"
         elif kind_text in ("猫眼石", "eye", "eyestone"):
             field, icon = "eye_stones", "💎"
+        elif kind_text in ("猫薄荷", "薄荷", "catnip"):
+            field, icon = "catnip", "🌿"
         else:
-            self._sender.reply(ctx, "发放类型只能是「鱼干」或「猫眼石」喵")
+            self._sender.reply(ctx, "发放类型只能是「鱼干」「猫眼石」或「猫薄荷」喵")
             return
 
         try:
@@ -2424,11 +2431,22 @@ class CatExpeditionPlugin:
             return
 
         count = 0
-        for qq, player in players.items():
-            self._change_currency(qq, player, field, amount,
-                                  f"全服邮件·{note}" if note else "全服邮件")
-            count += 1
-        self._save_players(players)
+        if field == "catnip":
+            if self._stock is None:
+                self._sender.reply(ctx, "喵股市账本还没接上，暂时发不了猫薄荷喵")
+                return
+            for qq in players:
+                try:
+                    self._stock.catnip_transfer_in(int(qq), amount)
+                    count += 1
+                except Exception as e:
+                    print(f"[cat_mail] catnip grant failed for {qq}: {e}")
+        else:
+            for qq, player in players.items():
+                self._change_currency(qq, player, field, amount,
+                                      f"全服邮件·{note}" if note else "全服邮件")
+                count += 1
+            self._save_players(players)
 
         lines = [f"【全服邮件】已向 {count} 位玩家发放 {icon} {amount} {kind_text}"]
         if note:

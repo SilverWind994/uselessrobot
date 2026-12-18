@@ -99,6 +99,8 @@ class Bot:
         # 喵股市插件（猫猫远征队 if 线，鱼干与猫薄荷兑换复用远征队存档）
         self._stock = CatStockPlugin(self._sender, cat_game, self._ai_plugin)
         self._stock.register(self._router)
+        # 全服邮件发放猫薄荷走喵股市账本
+        cat_game.set_stock_plugin(self._stock)
 
         # 喵红包（鱼干 / 猫眼石 / 猫薄荷，猫薄荷走股市账本且不影响盈亏排行）
         self._red_packet = RedPacketPlugin(self._sender, cat_game, self._stock)

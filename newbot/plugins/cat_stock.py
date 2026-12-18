@@ -141,7 +141,9 @@ CAT_STOCK_ERA_CAPITAL_POINT_MAX = 2  # 单个走向每整点最多因资金推�
 CAT_STOCK_ERA_COLLAPSE_RATE = 0.75   # 亡国时该国企业持仓的清算比例
 CAT_STOCK_ERA_LEGACY_RATE = 0.75     # 时代更迭时未延续企业按末价的比例折成猫薄荷（选错方向要有损失）
 CAT_STOCK_ERA_COUNTRY_MIN = 3        # 至少保留多少个尚存国家
-CAT_STOCK_ERA_WAR_CHANCE = 0.08      # 战事升级为亡国的概率
+CAT_STOCK_ERA_CRISIS_HOURS = 48      # 战事/灾疫从爆发到平息的最长小时数
+CAT_STOCK_ERA_CRISIS_FALL_CHANCE = 0.01  # 危机中的国家每个整点亡国的概率
+CAT_STOCK_ERA_FALL_DAILY_MAX = 1     # 每个自然日最多因战事/灾疫亡国的国家数
 CAT_STOCK_ERA_REVIVE_CHANCE = 0.35   # 时代更迭时，亡国重立国号的概率
 CAT_STOCK_ERA_REVIVE_TICK_CHANCE = 0.02   # 时代进行中，每个整点尝试道中复国的概率
 CAT_STOCK_ERA_REVIVE_LOW_CHANCE = 0.12    # 存国过少时提高道中复国概率
@@ -1271,6 +1273,7 @@ class CatStockPlugin:
         state.setdefault("world", {"arc": "", "story": "", "relations": []})
         state.setdefault("world_directives", [])
         state.setdefault("meetings", {})
+        state.setdefault("crises", {})
         state.setdefault("countries", self._default_countries())
         state.setdefault("era", self._new_era_state({}, 0))
         state.setdefault("era_version", 0)
@@ -2036,6 +2039,7 @@ class CatStockPlugin:
         info["alive"] = False
         info["fallen_at"] = datetime.now().strftime("%Y-%m-%d")
         info["fall_reason"] = reason
+        (market.get("crises") or {}).pop(code, None)
         companies = market.get("companies") or {}
         removed = []
         for comp in list(companies.values()):
@@ -2139,9 +2143,73 @@ class CatStockPlugin:
             return []
         return [self._revive_country_now(market, random.choice(dead))]
 
-    def _era_country_actions(self, market: dict, players: dict,
+    def _can_fall_today(self, market: dict) -> bool:
+        """战事/灾疫亡国每天有名额上限，避免整点新闻把大陆打空"""
+        today = datetime.now().strftime("%Y-%m-%d")
+        log = market.setdefault("fall_log", {})
+        if log.get("day") != today:
+            log["day"] = today
+            log["count"] = 0
+        return int(log.get("count", 0) or 0) < CAT_STOCK_ERA_FALL_DAILY_MAX
+
+    def _mark_fall_today(self, market: dict) -> None:
+        """记一次当天的战事/灾疫亡国"""
+        log = market.setdefault("fall_log", {})
+        log["day"] = datetime.now().strftime("%Y-%m-%d")
+        log["count"] = int(log.get("count", 0) or 0) + 1
+
+    def _start_crisis(self, market: dict, code: str, kind: str, partner: str = "") -> None:
+        """战事/灾疫爆发后先挂着危机，之后整点才可能亡国，也可能自己平息"""
+        countries = market.get("countries") or {}
+        if not (countries.get(code) or {}).get("alive", True):
+            return
+        crises = market.setdefault("crises", {})
+        if code in crises:
+            return   # 已经在危机中，不重复叠加
+        crises[code] = {"kind": kind, "with": partner,
+                        "until": time.time() + CAT_STOCK_ERA_CRISIS_HOURS * 3600}
+
+    def _era_crisis_step(self, market: dict, players: dict) -> List[dict]:
+        """延续中的危机：过段时间可能亡国，也可能撑到战事平息/疫情消退"""
+        crises = market.get("crises")
+        if not isinstance(crises, dict) or not crises:
+            return []
+        countries = market.get("countries") or {}
+        now_ts = time.time()
+        news: List[dict] = []
+        for code in list(crises):
+            crisis = crises.get(code)
+            if not isinstance(crisis, dict):
+                continue   # 危机已随对手亡国被一并清掉
+            if not (countries.get(code) or {}).get("alive", True):
+                crises.pop(code, None)
+                continue
+            war = crisis.get("kind") == "war"
+            if now_ts >= float(crisis.get("until") or 0):
+                crises.pop(code, None)
+                news.append({
+                    "title": (f"{self._country_name(code)}的战事平息" if war
+                              else f"{self._country_name(code)}的疫情消退"),
+                    "detail": "王庭总算撑过了这一关，商路与人手慢慢回到正轨",
+                })
+                continue
+            if (random.random() >= CAT_STOCK_ERA_CRISIS_FALL_CHANCE
+                    or not self._can_fall_today(market)):
+                continue
+            fallen = self._destroy_country(
+                market, players, code,
+                "战火焚城，王庭倾覆" if war else "灾疫失控，王庭无人主事")
+            if fallen:
+                self._mark_fall_today(market)
+                partner = str(crisis.get("with") or "")
+                if partner:
+                    crises.pop(partner, None)
+                news.append(fallen)
+        return news
+
+    def _era_country_actions(self, market: dict,
                              actions: Optional[dict]) -> List[dict]:
-        """列国君主的战和举动：结盟、宣战、变法、灾疫，偶尔直接灭国"""
+        """列国君主的战和举动：结盟、宣战、变法、灾疫；战事与灾疫会留下延续的危机"""
         news: List[dict] = []
         countries = market.get("countries") or {}
         era = market.get("era") or {}
@@ -2174,11 +2242,8 @@ class CatStockPlugin:
                     "title": f"{self._country_name(a)}与{self._country_name(b)}爆发战事",
                     "detail": (detail or f"{monarch}下令出兵，边境烽火连天") + "，两国企业随之震荡",
                 })
-                if random.random() < CAT_STOCK_ERA_WAR_CHANCE:
-                    loser = b if random.random() < 0.5 else a
-                    fallen = self._destroy_country(market, players, loser, "战火焚城，王庭倾覆")
-                    if fallen:
-                        news.append(fallen)
+                self._start_crisis(market, a, "war", b)
+                self._start_crisis(market, b, "war", a)
             elif act in ("alliance", "同盟", "结盟"):
                 if b not in countries or b == a or not countries[b].get("alive", True):
                     continue
@@ -2214,10 +2279,7 @@ class CatStockPlugin:
                     "title": f"{self._country_name(a)}境内灾情蔓延",
                     "detail": detail or f"{self._country_name(a)}仓廪告急，君主{monarch}下令封锁边境",
                 })
-                if random.random() < CAT_STOCK_ERA_WAR_CHANCE:
-                    fallen = self._destroy_country(market, players, a, "灾疫失控，王庭无人主事")
-                    if fallen:
-                        news.append(fallen)
+                self._start_crisis(market, a, "plague")
         era["points"] = points
         return news
 
@@ -2272,6 +2334,7 @@ class CatStockPlugin:
 
         countries = market.get("countries") or self._default_countries()
         market["countries"] = countries
+        market["crises"] = {}   # 新世代翻开，旧世代的战事与灾疫一并了结
         # 新世代会把更多国家拉进历史：先补齐该时代应当存在的国家
         self._ensure_era_countries(market, next_index)
         fate_news: List[dict] = []
@@ -2663,9 +2726,11 @@ class CatStockPlugin:
         index = int(era.get("index", 0) or 0) % len(_ERAS)
         data = self._era_base(index)
         paths = list(data.get("paths") or [])
+        # 上一轮留下的战事/灾疫危机：过段时间才可能亡国，也可能自行平息
+        news = self._era_crisis_step(market, players)
         # 道中复活：时代还没翻页时，亡国也可能重立国号，别让大陆越打越空
-        news = ([] if self._era_expired(era)
-                else self._mid_era_revive(market))
+        if not self._era_expired(era):
+            news.extend(self._mid_era_revive(market))
         if not paths:
             # 三阶时代只写了名字，没有继续分岔的走向：期限到了就回到最初的火塘
             if not self._era_expired(era):
@@ -2722,7 +2787,7 @@ class CatStockPlugin:
         else:
             points[random.choice(paths)["name"]] += 1
 
-        news.extend(self._era_country_actions(market, players, actions))
+        news.extend(self._era_country_actions(market, actions))
         era["points"] = points
 
         # 每满 30 天推进一个时代：按 AI 综合判断的可能性翻页

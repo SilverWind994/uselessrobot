@@ -7264,13 +7264,8 @@ class CatStockPlugin:
                 market["news_effects"] = ai_meta["news_effects"]
             dividend_events: List[dict] = []
             if market.get("day") != today:
-                # 新的一天：先按刚结束那一天的涨幅发分红，再把昨收记为当日基准
-                dividend_events = self._pay_dividends(market, players, now)
-                for comp in companies.values():
-                    comp["prev_close"] = comp["price"]
-                for bond in (market.get("bonds") or {}).values():
-                    bond["prev_close"] = bond["price"]
-                # 同时给每位玩家记下开盘总资产与资金流水，用于网页端今日盈亏
+                # 新的一天：先记下开盘总资产与资金流水（分红之前的基准），
+                # 再按刚结束那一天的涨幅发分红——分红到账计入当日收益，参与冷热判断
                 for st in players.values():
                     st["day_asset"] = {
                         "day": today,
@@ -7279,6 +7274,11 @@ class CatStockPlugin:
                         "deposit": int(st.get("deposit_catnip", 0) or 0),
                         "withdraw": int(st.get("withdraw_catnip", 0) or 0),
                     }
+                dividend_events = self._pay_dividends(market, players, now)
+                for comp in companies.values():
+                    comp["prev_close"] = comp["price"]
+                for bond in (market.get("bonds") or {}).values():
+                    bond["prev_close"] = bond["price"]
                 market["day"] = today
             # 旧存档可能没有 prev_close：当天也要补上一个基准，否则日线总涨跌失效
             for comp in companies.values():

@@ -2045,6 +2045,261 @@
             "weather": "星陨",
             "terrain": "天空"
           }
+        },
+        {
+          "id": "mal05",
+          "name": "影子喵",
+          "rarity": "legend",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "暗法师",
+            "暗蚀法师"
+          ],
+          "trait_desc": "月蚀·深渊裂隙",
+          "intro": "没人见过他的正脸，只见过他留在墙上的影子。传说那道影子比本人先到一步，替他把要出手的地方先照亮。",
+          "trait_affinity": {
+            "weather": "月蚀",
+            "terrain": "深渊裂隙"
+          }
+        },
+        {
+          "id": "mal06",
+          "name": "yif喵",
+          "rarity": "legend",
+          "country": "ma",
+          "job_path": [
+            "武者学徒",
+            "骑士",
+            "天空骑士"
+          ],
+          "trait_desc": "极光·龙巢",
+          "intro": "从不在同一座城市停留两晚的旅人。她背着一把没有刀刃的剑和一整袋种子，走到哪儿，哪儿的荒原就长出树林。",
+          "trait_affinity": {
+            "weather": "极光",
+            "terrain": "龙巢"
+          }
+        },
+        {
+          "id": "man01",
+          "name": "安东尼喵",
+          "rarity": "normal",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "铸匠",
+            "符文宗师"
+          ],
+          "trait_desc": "阴·妖精之森",
+          "intro": "尖塔的建造者，也是那个反复推倒重来的人。他把每一层都设计成会记住你的样子——你死在哪儿，下一层就在哪儿等你。",
+          "trait_affinity": {
+            "weather": "阴",
+            "terrain": "妖精之森"
+          }
+        },
+        {
+          "id": "mae09",
+          "name": "铁甲战喵",
+          "rarity": "epic",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "铸匠",
+            "鳞甲宗师"
+          ],
+          "trait_desc": "酷暑·火山",
+          "intro": "尖塔最底层的常客，把全身包进锈铁里。他不懂什么战术，只懂一件事：往前走，别停。",
+          "trait_affinity": {
+            "weather": "酷暑",
+            "terrain": "火山"
+          }
+        },
+        {
+          "id": "mae10",
+          "name": "猎人喵",
+          "rarity": "epic",
+          "country": "ma",
+          "job_path": [
+            "武者学徒",
+            "弓箭手",
+            "穿林猎手"
+          ],
+          "trait_desc": "雾·沼泽",
+          "intro": "从毒雾里走出来的猎手，袖口藏着七把刀。她说话很轻，因为尖塔里所有听得见的声音都会回应。",
+          "trait_affinity": {
+            "weather": "雾",
+            "terrain": "沼泽"
+          }
+        },
+        {
+          "id": "mae11",
+          "name": "鼓掌机器喵",
+          "rarity": "epic",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "技师",
+            "机枢卫"
+          ],
+          "trait_desc": "魔力风暴·水晶矿脉",
+          "intro": "能量核心坏了一半的机器守卫，只剩鼓掌这一个动作。可它鼓掌的时候，整座尖塔的灯都会亮起来。",
+          "trait_affinity": {
+            "weather": "魔力风暴",
+            "terrain": "水晶矿脉"
+          }
+        },
+        {
+          "id": "mae12",
+          "name": "观者喵",
+          "rarity": "epic",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "光法师",
+            "圣光裁决者"
+          ],
+          "trait_desc": "圣光降临·雪原",
+          "intro": "闭着眼睛走路的修行者，看得却比谁都清楚。她说尖塔不是向上，而是向内。",
+          "trait_affinity": {
+            "weather": "圣光降临",
+            "terrain": "雪原"
+          }
+        },
+        {
+          "id": "mar12",
+          "name": "咔咔喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "暗法师",
+            "疫源法师"
+          ],
+          "trait_desc": "冰雹·洞窟",
+          "intro": "戴着鸟骨面具的教徒，开口只有一句「咔咔」。它们相信尖塔是某个东西的喉咙。",
+          "trait_affinity": {
+            "weather": "冰雹",
+            "terrain": "洞窟"
+          }
+        },
+        {
+          "id": "mar13",
+          "name": "瓦库喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "暗法师",
+            "暗蚀法师"
+          ],
+          "trait_desc": "月蚀·深渊裂隙",
+          "intro": "悬在虚空里的一只巨眼，从不眨眼。它看的不是你，是你身上还剩多少命运。",
+          "trait_affinity": {
+            "weather": "月蚀",
+            "terrain": "深渊裂隙"
+          }
+        },
+        {
+          "id": "mar14",
+          "name": "盛碗喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "炼金师",
+            "灵药圣手"
+          ],
+          "trait_desc": "雪·水域",
+          "intro": "在尖塔转角摆摊的厨子，卖的汤能治伤，也能忘事。第一碗免费，第二碗要拿记忆换。",
+          "trait_affinity": {
+            "weather": "雪",
+            "terrain": "水域"
+          }
+        },
+        {
+          "id": "mar15",
+          "name": "商人喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "铸匠",
+            "神兵宗师"
+          ],
+          "trait_desc": "沙暴·沙漠",
+          "intro": "永远在上一层等你的商人，货架上什么都有，包括你刚卖掉的那一件。",
+          "trait_affinity": {
+            "weather": "沙暴",
+            "terrain": "沙漠"
+          }
+        },
+        {
+          "id": "mar16",
+          "name": "特兹喵塔拉",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "理法师",
+            "炽焰术士"
+          ],
+          "trait_desc": "元素乱流·龙巢",
+          "intro": "太阳烧剩的余烬凝成的猫，脾气和正午一样。她守着的祭坛只在日蚀那天开门。",
+          "trait_affinity": {
+            "weather": "元素乱流",
+            "terrain": "龙巢"
+          }
+        },
+        {
+          "id": "mar17",
+          "name": "愚者喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "工匠学徒",
+            "炼金师",
+            "爆破鬼手"
+          ],
+          "trait_desc": "大风·天空",
+          "intro": "背着炸药包往下跳的傻子，每次都被尖塔吐出来，然后又笑着往上爬。",
+          "trait_affinity": {
+            "weather": "大风",
+            "terrain": "天空"
+          }
+        },
+        {
+          "id": "mar18",
+          "name": "储君喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "武者学徒",
+            "骑士",
+            "铁蹄骑士"
+          ],
+          "trait_desc": "暴雨·古战场",
+          "intro": "王座空着的时候由她执政，王座有人时她守门。她的剑指向的从来不是人，是秩序本身。",
+          "trait_affinity": {
+            "weather": "暴雨",
+            "terrain": "古战场"
+          }
+        },
+        {
+          "id": "mar19",
+          "name": "亡灵契约喵",
+          "rarity": "rare",
+          "country": "ma",
+          "job_path": [
+            "法师学徒",
+            "暗法师",
+            "死灵法师"
+          ],
+          "trait_desc": "血月·诅咒之地",
+          "intro": "和亡者签过契约的抄写员，替死人把没说完的话写完。她身边总跟着几个不该存在的影子。",
+          "trait_affinity": {
+            "weather": "血月",
+            "terrain": "诅咒之地"
+          }
         }
       ]
     },
@@ -2176,6 +2431,27 @@
         "aur20",
         "aur21",
         "aur22"
+      ]
+    },
+    "spire": {
+      "name": "尖塔余烬",
+      "desc": "尖塔余烬：从杀戮尖塔里反复死去又爬起来的喵喵，在潮歌联邦·玛瑞纳的塔影下重聚。传说喵喵：影子喵、yif喵；史诗喵喵：铁甲战喵、猎人喵、鼓掌机器喵、观者喵。",
+      "cat_ids": [
+        "mal05",
+        "mal06",
+        "man01",
+        "mae09",
+        "mae10",
+        "mae11",
+        "mae12",
+        "mar12",
+        "mar13",
+        "mar14",
+        "mar15",
+        "mar16",
+        "mar17",
+        "mar18",
+        "mar19"
       ]
     }
   }

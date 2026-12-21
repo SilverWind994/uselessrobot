@@ -1571,22 +1571,19 @@ class CatExpeditionPlugin:
         lines.append(f"刀奖励（最暴力/最平和/最幸运/最后刀）："
                      f"🐟{stage_cfg['last_hit_fish']} 💎{stage_cfg['last_hit_eye']}")
 
-        # 倍率榜（血量>10%才显示）；每次出刀都参与排名并标注日期
+        # 倍率榜始终展示（只含随机倍率与日期，不暴露剩余血量）；尾刀只需隐藏血量
         rank_lines = []
-        if hp_percent > 10:
-            board = expedition_mult_rank(exp.get("damage_log", []))
-            rank_lines.append("【倍率榜】")
-            if board["count"]:
-                rank_lines.append("最暴力刀：")
-                for r in board["high"]:
-                    rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
-                rank_lines.append("最平和刀：")
-                for r in board["low"]:
-                    rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
-            else:
-                rank_lines.append("  还没有人出手喵")
+        board = expedition_mult_rank(exp.get("damage_log", []))
+        rank_lines.append("【倍率榜】")
+        if board["count"]:
+            rank_lines.append("最暴力刀：")
+            for r in board["high"]:
+                rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
+            rank_lines.append("最平和刀：")
+            for r in board["low"]:
+                rank_lines.append(f"  {r['name']} ×{r['mult']:.4f}（{r['date']}）")
         else:
-            rank_lines.append("【倍率榜】???")
+            rank_lines.append("  还没有人出手喵")
 
         # 拆成两段发：关卡信息一段，倍率榜一段，群聊整条太长容易被拒
         self._reply_lines(ctx, lines)

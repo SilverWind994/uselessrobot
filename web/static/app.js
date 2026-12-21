@@ -3506,9 +3506,7 @@ function renderExpedition(s) {
     <div class="exp-rw-row"><span class="exp-rw-tag">通关奖励（全员）</span>${rewardText(rw.clear)}</div>
     <div class="exp-rw-row"><span class="exp-rw-tag">最暴力 / 最平和 / 最幸运 / 最后刀</span>${rewardText(rw.knife)}</div>`;
 
-  if (s.hidden) {
-    expRank.innerHTML = '<p class="room-empty">Boss 血量已低于 10%，倍率榜暂不公开喵</p>';
-  } else if (!s.mult_count) {
+  if (!s.mult_count) {
     expRank.innerHTML = '<p class="room-empty">还没有人出手喵</p>';
   } else {
     const knifeRow = (r, tag) => `

@@ -215,7 +215,7 @@ def _mult_board(exp: dict) -> dict:
 
 
 def expedition_state(qq: int):
-    """当前远征 Boss 情况：血量（≤10% 隐藏）、奖励、倍率榜、剧情"""
+    """当前远征 Boss 情况：只隐藏血量（≤10%），倍率榜照常展示"""
     exp = _ensure_expedition()
     act = exp.get("act", 1)
     act_cfg = _plugin._get_act_config(act)
@@ -247,9 +247,9 @@ def expedition_state(qq: int):
         "boss_max": None if hidden else boss_max,
         "percent": None if hidden else round(percent, 1),
         "rewards": rewards,
-        "mult_high": [] if hidden else board["high"],
-        "mult_low": [] if hidden else board["low"],
-        "mult_count": 0 if hidden else board["count"],
+        "mult_high": board["high"],
+        "mult_low": board["low"],
+        "mult_count": board["count"],
         "story_text": act_cfg.get("story_text", "") if exp.get("stage") == 1 else "",
         "boss_text": act_cfg.get("boss_text", "") if exp.get("stage") == 10 and not hidden else "",
         "ran_today": player.get("last_expedition") == _today(),

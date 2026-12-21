@@ -183,6 +183,7 @@ def _parse_live_time(value) -> int:
 
 
 _DOUYU_ROOM_URL = "https://open.douyucdn.cn/api/RoomApi/room/{room_id}"
+_DOUYU_BETARD_URL = "https://www.douyu.com/betard/{room_id}"   # 网页接口，带 videoLoop（轮播标记）
 _DOUYU_HEADERS = {
     "User-Agent": _HEADERS["User-Agent"],
     "Referer": "https://www.douyu.com/",
@@ -296,8 +297,22 @@ class BilibiliLivePlugin:
             "platform": "bili",
         }
 
+    def _douyu_video_loop(self, room_id: str) -> Optional[int]:
+        """斗鱼网页接口的轮播标记：1=正在轮播录像；接口失败返回 None"""
+        try:
+            resp = requests.get(_DOUYU_BETARD_URL.format(room_id=room_id),
+                                headers=_DOUYU_HEADERS, timeout=FETCH_TIMEOUT)
+            room = (resp.json() or {}).get("room") or {}
+        except (requests.RequestException, ValueError) as e:
+            _log(f"fetch douyu betard {room_id} failed: {e}")
+            return None
+        try:
+            return int(room.get("videoLoop") or 0)
+        except (TypeError, ValueError):
+            return None
+
     def _fetch_douyu_room(self, room_id: str) -> Optional[dict]:
-        """拉取斗鱼直播间状态；room_status=1 视为直播中，录播/轮播都算未开播"""
+        """拉取斗鱼直播间状态；正在轮播录像时不算开播（接口查不到轮播标记则按开播处理）"""
         try:
             resp = requests.get(_DOUYU_ROOM_URL.format(room_id=room_id),
                                 headers=_DOUYU_HEADERS, timeout=FETCH_TIMEOUT)
@@ -309,8 +324,11 @@ class BilibiliLivePlugin:
             _log(f"fetch douyu {room_id} error={data.get('error')}")
             return None
         info = data.get("data") or {}
+        live = str(info.get("room_status") or "") == "1"
+        if live and self._douyu_video_loop(room_id) == 1:
+            live = False   # 房间开着但播的是录像，不算开播
         return {
-            "live": str(info.get("room_status") or "") == "1",
+            "live": live,
             "title": str(info.get("room_name") or ""),
             "uid": 0,
             "room_id": str(info.get("room_id") or room_id),

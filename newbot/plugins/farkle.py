@@ -24,6 +24,7 @@ from datetime import date, timedelta
 from PIL import Image, ImageDraw, ImageFont
 
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import MessageSender, Target
 from plugins.farkle_policy import build_policy, RaceModel, WinTurn, build_race
 
@@ -1005,7 +1006,8 @@ def _bot_stats_rows() -> list:
         bot_wins += losses
         bot_losses += wins
         bot_net -= net
-        rows.append({"qq": uid, "name": rec.get("name") or uid, "wins": wins, "losses": losses,
+        rows.append({"qq": uid, "name": player_name(uid, rec.get("name") or ""),
+                     "wins": wins, "losses": losses,
                      "games": games, "rate": wins / games, "net": net, "bot": False})
     if bot_wins + bot_losses > 0:
         games = bot_wins + bot_losses
@@ -1038,7 +1040,7 @@ def _bot_week_all_rows(weekly: dict) -> list:
         games = wins + losses
         if games <= 0:
             continue
-        rows.append({"qq": qq, "name": rec.get("name") or qq, "wins": wins,
+        rows.append({"qq": qq, "name": player_name(qq, rec.get("name") or ""), "wins": wins,
                      "losses": losses, "games": games, "rate": wins / games,
                      "paid": int(rec.get("paid", 0)), "earned": int(rec.get("earned", 0)),
                      "qualified": games >= BOT_WEEKLY_MIN_GAMES})
@@ -1343,7 +1345,7 @@ class FarklePlugin:
             return
 
         game = self._new_game(target, stones)
-        game["players"].append(self._new_player(ctx.user_id, ctx.user_name))
+        game["players"].append(self._new_player(ctx.user_id, player_name(ctx.user_id, ctx.user_name)))
         self._save_game(gid, game)
         match_text = (f"猫眼石局（{stones} 猫眼石）" if stones > 0 else "普通局")
         self._sender.reply(
@@ -1397,7 +1399,7 @@ class FarklePlugin:
             return
 
         game = self._new_game(target, stones)
-        game["players"].append(self._new_player(ctx.user_id, ctx.user_name))
+        game["players"].append(self._new_player(ctx.user_id, player_name(ctx.user_id, ctx.user_name)))
         game["players"].append(self._new_player(bot_id, bot_name))
         game["started"] = True
         self._assign_dice(game)
@@ -1529,7 +1531,7 @@ class FarklePlugin:
                      f"不能加入猫眼石局喵")
             return
 
-        game["players"].append(self._new_player(ctx.user_id, ctx.user_name))
+        game["players"].append(self._new_player(ctx.user_id, player_name(ctx.user_id, ctx.user_name)))
         game["started"] = True
         self._assign_dice(game)
         self._reset_turn(game)
@@ -1559,7 +1561,7 @@ class FarklePlugin:
             self._sender.reply(ctx, "只有开局的人才能取消这局喵")
             return
         self._remove_game(gid)
-        self._sender.reply(ctx, f"{ctx.user_name} 取消了还没开局的 Farkle")
+        self._sender.reply(ctx, f"{player_name(ctx.user_id, ctx.user_name)} 取消了还没开局的 Farkle")
 
     def _cmd_surrender(self, ctx: CommandContext) -> None:
         """投降：认输的一方判负，对方直接获胜并按猫眼石结算"""

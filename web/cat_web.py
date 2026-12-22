@@ -13,6 +13,7 @@ from datetime import date
 from plugins.cat_config import CatConfig
 from plugins.cat_expedition import (CatExpeditionPlugin, CAT_RARITY_ORDER,
                                     expedition_mult_rank)
+from core.player_names import player_name
 from core.message_sender import MessageSender
 from core.command_router import CommandContext
 import avatar_web
@@ -529,7 +530,7 @@ def relic_rank(code: str, tier: int) -> dict:
                 if stat["expected"] > 0 else None)
         rows.append({
             "qq": key,
-            "name": stat["name"] or f"玩家{key}",
+            "name": player_name(key, stat["name"] or ""),
             "avatar": avatar_web.avatar_url(key),
             "count": stat["count"],
             "actual": round(stat["actual"], 1),

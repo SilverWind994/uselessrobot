@@ -5,6 +5,7 @@ import time
 from typing import Optional
 
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import Target
 from plugins.cat_stock import _load_json, _save_json
 
@@ -63,8 +64,7 @@ class RedPacketPlugin:
         return f"g{target.group_id}" if target.is_group else f"p{target.user_id}"
 
     def _nick(self, qq: int) -> str:
-        player = self._cat._peek_player(qq) or {}
-        return player.get("nick") or str(qq)
+        return player_name(qq)
 
     @staticmethod
     def _remaining(pkt: dict) -> int:

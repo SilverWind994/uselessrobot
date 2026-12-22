@@ -7,6 +7,7 @@ import requests
 
 from config import Config
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import MessageSender, Target
 
 
@@ -193,7 +194,7 @@ class AvalonQuizPlugin:
             "image_path": image_path,
             "image_url": url_or_path,
             "setter_id": ctx.user_id,
-            "setter_name": ctx.sender_nickname,
+            "setter_name": player_name(ctx.user_id, ctx.sender_nickname),
             "set_time": _now(),
             "viewers": {},   # qq(str) -> {"name":..., "view_time":...} 首次看题时间
             "answers": [],   # 全部提交记录，同一人可多条：{"user_id","name","answer","answer_time","view_time","attempt"}
@@ -257,9 +258,9 @@ class AvalonQuizPlugin:
         viewers = q.setdefault("viewers", {})
         key = str(ctx.user_id)
         if key not in viewers:
-            viewers[key] = {"name": ctx.sender_nickname, "view_time": _now()}
+            viewers[key] = {"name": player_name(ctx.user_id, ctx.sender_nickname), "view_time": _now()}
             _save_data(self._data)
-            self._sender.reply(ctx, f"已记录 {ctx.sender_nickname} 的看题时间，祝你顺利！")
+            self._sender.reply(ctx, f"已记录 {player_name(ctx.user_id, ctx.sender_nickname)} 的看题时间，祝你顺利！")
         else:
             self._sender.reply(ctx, "这是当前题目，加油！")
 
@@ -278,12 +279,12 @@ class AvalonQuizPlugin:
 
         answers = q.setdefault("answers", [])
         attempt = sum(1 for item in answers if item["user_id"] == ctx.user_id) + 1
-        answers.append({"user_id": ctx.user_id, "name": ctx.sender_nickname,
+        answers.append({"user_id": ctx.user_id, "name": player_name(ctx.user_id, ctx.sender_nickname),
                         "answer": answer, "answer_time": _now(),
                         "view_time": view_time, "attempt": attempt})
         _save_data(self._data)
         self._sender.reply(
-            ctx, f"已收到 {ctx.sender_nickname} 的第 {attempt} 次答案：{answer}")
+            ctx, f"已收到 {player_name(ctx.user_id, ctx.sender_nickname)} 的第 {attempt} 次答案：{answer}")
 
     def cmd_status(self, ctx: CommandContext) -> None:
         if ctx.user_id not in Config.AVALON_SETTERS:

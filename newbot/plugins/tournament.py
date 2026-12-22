@@ -26,6 +26,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from config import Config
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import MessageSender, Target
 
 _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # newbot/
@@ -322,16 +323,16 @@ class TournamentPlugin:
                      f"不能参加带猫眼石奖励的锦标赛喵")
             return
 
-        t["players"].append({"id": ctx.user_id, "name": ctx.user_name})
+        t["players"].append({"id": ctx.user_id, "name": player_name(ctx.user_id, ctx.user_name)})
         t["updated_at"] = time.time()
         self._save(t)
         n = len(t["players"])
         if n >= t["size"]:
             self._sender.reply(
-                ctx, f"{ctx.user_name} 报名（{n}/{t['size']}）——报名已满！"
+                ctx, f"{player_name(ctx.user_id, ctx.user_name)} 报名（{n}/{t['size']}）——报名已满！"
                      f"请创建者发送「锦标赛 开始」开始赛程")
         else:
-            self._sender.reply(ctx, f"{ctx.user_name} 报名（{n}/{t['size']}）")
+            self._sender.reply(ctx, f"{player_name(ctx.user_id, ctx.user_name)} 报名（{n}/{t['size']}）")
 
     def _cmd_leave(self, ctx: CommandContext) -> None:
         gid = ctx.group_id
@@ -350,7 +351,7 @@ class TournamentPlugin:
         t["updated_at"] = time.time()
         self._save(t)
         self._sender.reply(
-            ctx, f"{ctx.user_name} 已退出锦标赛，目前报名 {len(t['players'])}/{t['size']} 人")
+            ctx, f"{player_name(ctx.user_id, ctx.user_name)} 已退出锦标赛，目前报名 {len(t['players'])}/{t['size']} 人")
 
     def _cmd_start(self, ctx: CommandContext) -> None:
         gid = ctx.group_id
@@ -383,7 +384,7 @@ class TournamentPlugin:
             self._sender.reply(ctx, "锦标赛一旦开始就必须打完喵（可让管理员协助处理）")
             return
         self._remove(gid)
-        self._sender.reply(ctx, f"{ctx.user_name} 取消了本场锦标赛")
+        self._sender.reply(ctx, f"{player_name(ctx.user_id, ctx.user_name)} 取消了本场锦标赛")
 
     def _cmd_force_end(self, ctx: CommandContext) -> None:
         """管理员强制结束进行中的锦标赛（避免有人缺席导致卡住）"""

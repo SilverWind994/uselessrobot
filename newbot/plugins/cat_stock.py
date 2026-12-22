@@ -25,6 +25,7 @@ except ImportError:   # 没装拼音库时退回旧编号，至少不会让行�
 from config import Config
 from core.message_sender import MessageSender, Target
 from core.command_router import CommandRouter, CommandContext
+from core.player_names import player_name
 
 # 喵股市：猫猫远征队世界观的 if 线娱乐功能。完全不改动主线存档字段，
 # 只在 assets/cat_stock/ 下维护自己的行情、新闻与猫薄荷账本。
@@ -3669,16 +3670,14 @@ class CatStockPlugin:
         companies = market["companies"]
         bonds = market.get("bonds") or {}
         players = self._load_stock_players()
-        cat_players = self._cat._load_players()
         rows: List[dict] = []
         for key, st in players.items():
             assets = self._assets_of(st, companies, bonds)
             net_in = self._net_in_of(st)
             profit = assets - net_in
-            player = cat_players.get(str(key)) or {}
             rows.append({
                 "qq": key,
-                "nick": player.get("nick") or "无名喵",
+                "nick": player_name(key),
                 "assets": int(round(assets)),
                 "profit": int(round(profit)),
                 "pct": round(profit / net_in * 100, 1) if net_in > 0 else 0.0,
@@ -4833,8 +4832,7 @@ class CatStockPlugin:
     # ==================== 股东大会 ====================
 
     def _player_nick(self, qq: int) -> str:
-        player = self._cat._peek_player(qq) or {}
-        return str(player.get("nick") or f"股东{qq}")
+        return player_name(qq)
 
     def _shares_in(self, players: dict, qq: int, code: str) -> int:
         st = players.get(str(qq)) or {}
@@ -6503,12 +6501,11 @@ class CatStockPlugin:
 
         # 各公司的前三大股东（同一玩家多笔持仓合并计算）
         players = self._load_stock_players()
-        cat_players = self._cat._load_players()
         ranks: Dict[str, List[Tuple[int, float, str, str]]] = {}
         my_shares: Dict[str, int] = {}
         max_human_shares: Dict[str, int] = {}
         for key, st in players.items():
-            nick = (cat_players.get(str(key)) or {}).get("nick") or f"玩家{key}"
+            nick = player_name(key)
             for code, lots in (st.get("holdings") or {}).items():
                 shares = self._shares_of(lots)
                 if shares <= 0:
@@ -6558,7 +6555,7 @@ class CatStockPlugin:
         bond_ranks: Dict[str, List[Tuple[int, float, str, str]]] = {}
         my_bonds: Dict[str, int] = {}
         for key, st in players.items():
-            nick = (cat_players.get(str(key)) or {}).get("nick") or f"玩家{key}"
+            nick = player_name(key)
             for country, lots in (st.get("bonds") or {}).items():
                 shares = self._shares_of(lots)
                 if shares > 0:

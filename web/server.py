@@ -34,6 +34,7 @@ from plugins.yahtzee import (YahtzeePlugin, _WEEKLY_PATH,            # noqa: E40
                              _save_json, _entry_scores, _entry_avg, _rank_rewards)
 from core.web_auth import (make_token, parse_token, verify_password,           # noqa: E402
                           check_password_text, hash_password, make_salt)
+from core.player_names import player_name                            # noqa: E402
 import cat_web                                                       # noqa: E402
 import farkle_web                                                    # noqa: E402
 import yahtzee_web                                                   # noqa: E402
@@ -101,6 +102,7 @@ def _player_card(qq: int, player: dict) -> dict:
     """返回给网页的玩家信息（不含任何密码字段）"""
     return {
         "nick": player.get("nick") or "",
+        "name": player_name(qq),
         "fish": player.get("fish", 0),
         "eye_stones": player.get("eye_stones", 0),
         "cats": len(player.get("collection", [])),
@@ -218,8 +220,7 @@ def _with_avatars(rows: list) -> list:
 
 
 def _nick_of(qq: int) -> str:
-    player = _load_players().get(str(qq)) or {}
-    return player.get("nick") or f"玩家{qq}"
+    return player_name(qq)
 
 
 @app.get("/api/farkle/rooms")
@@ -1175,7 +1176,7 @@ def yahtzee_weekly(cat_token: str = Cookie(default="")) -> JSONResponse:
         "rank": rank,
         "qq": qq,
         "avatar": avatar_web.avatar_url(qq),
-        "name": info["name"],
+        "name": player_name(qq, info.get("name") or ""),
         "score": round(_entry_avg(info), 1),
         "played": len(_entry_scores(info)),
         "reward": reward,
@@ -1183,7 +1184,7 @@ def yahtzee_weekly(cat_token: str = Cookie(default="")) -> JSONResponse:
     rest_ranks = [{
         "qq": qq,
         "avatar": avatar_web.avatar_url(qq),
-        "name": info["name"],
+        "name": player_name(qq, info.get("name") or ""),
         "score": round(_entry_avg(info), 1),
         "played": len(_entry_scores(info)),
     } for qq, info in rest[:10]]
@@ -1594,7 +1595,8 @@ def _feedback_view(item: dict, qq: int, is_admin: bool) -> dict:
     """留言对外结构：普通玩家看不到别人的 QQ"""
     view = {
         "id": int(item.get("id", 0) or 0),
-        "nick": item.get("nick") or "无名喵",
+        "nick": (player_name(item.get("qq"), item.get("nick") or "")
+                 if item.get("qq") else (item.get("nick") or "无名喵")),
         "text": item.get("text", ""),
         "ts": float(item.get("ts", 0) or 0),
         "status": item.get("status") or "pending",

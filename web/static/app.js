@@ -43,7 +43,7 @@ function showHome(player) {
   pwdPanel.classList.add('hidden');
   loginPanel.classList.add('hidden');
   homePanel.classList.remove('hidden');
-  document.getElementById('player-name').textContent = player.nick || `玩家${player.qq}`;
+  document.getElementById('player-name').textContent = player.name || player.nick || `玩家${player.qq}`;
   document.getElementById('player-qq').textContent = `QQ ${player.qq}`;
   document.getElementById('player-avatar-wrap').innerHTML = avatarHtml(player, 'avatar-lg');
   document.getElementById('stat-fish').textContent = player.fish;

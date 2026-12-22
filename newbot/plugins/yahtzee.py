@@ -16,6 +16,7 @@ from datetime import date
 from PIL import Image, ImageDraw, ImageFont
 
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import MessageSender, Target
 
 _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # newbot/
@@ -294,20 +295,20 @@ class YahtzeePlugin:
         lines = [f"快艇骰子本周排行榜（{week}）",
                  f"排行依据：本周前 {WEEKLY_MAX_SCORES} 局的平均分；"
                  f"满 {WEEKLY_MAX_SCORES} 局才算数领奖，同分并列领同一档（取高不取低）", ""]
-        for (rank, reward), (_, info) in zip(tiers, full):
+        for (rank, reward), (uid, info) in zip(tiers, full):
             avg = _entry_avg(info)
             played = len(_entry_scores(info))
-            lines.append(f"{rank}. {info['name']} — 平均 {avg:.1f}分"
+            lines.append(f"{rank}. {player_name(uid, info.get('name') or '')} — 平均 {avg:.1f}分"
                          f"（{played}/{WEEKLY_MAX_SCORES} 局，奖励{reward}鱼干）")
         if not full:
             lines.append(f"本周还没有人打满 {WEEKLY_MAX_SCORES} 局")
         if partial:
             lines.append("")
             lines.append(f"本周不满 {WEEKLY_MAX_SCORES} 局（不参与领奖）：")
-            for _, info in partial[:10]:
+            for uid, info in partial[:10]:
                 avg = _entry_avg(info)
                 played = len(_entry_scores(info))
-                lines.append(f"· {info['name']} — 平均 {avg:.1f}分"
+                lines.append(f"· {player_name(uid, info.get('name') or '')} — 平均 {avg:.1f}分"
                              f"（{played}/{WEEKLY_MAX_SCORES} 局）")
         self._sender.reply(ctx, "\n".join(lines))
 
@@ -342,17 +343,17 @@ class YahtzeePlugin:
         if len(game["players"]) >= MAX_PLAYERS:
             self._sender.reply(ctx, "人数已满喵")
             return
-        game["players"].append(self._new_player(uid, ctx.user_name))
+        game["players"].append(self._new_player(uid, player_name(ctx.user_id, ctx.user_name)))
         started = len(game["players"]) >= MAX_PLAYERS
         if started:
             self._start_game(game)
         self._save_game(self._room_key(ctx), game)
         if started:
-            self._sender.reply(ctx, f"{ctx.user_name} 加入游戏，人满自动开始！发送「快艇骰子」可查看计分板")
+            self._sender.reply(ctx, f"{player_name(ctx.user_id, ctx.user_name)} 加入游戏，人满自动开始！发送「快艇骰子」可查看计分板")
             self._send_dice(ctx, game)
         else:
             self._sender.reply(
-                ctx, f"{ctx.user_name} 加入游戏（{len(game['players'])}/{MAX_PLAYERS}）"
+                ctx, f"{player_name(ctx.user_id, ctx.user_name)} 加入游戏（{len(game['players'])}/{MAX_PLAYERS}）"
                      f"\n发送「快艇骰子 开始」立即开始")
 
     def _cmd_start(self, ctx: CommandContext) -> None:
@@ -461,12 +462,12 @@ class YahtzeePlugin:
         if game["players"][game["turn"]]["id"] == ctx.user_id and self._has_active(game):
             self._next_active(game)
         if not self._has_active(game):
-            self._finalize(ctx, game, f"{ctx.user_name} 放弃本局（{total}分），其余人也已结束")
+            self._finalize(ctx, game, f"{player_name(ctx.user_id, ctx.user_name)} 放弃本局（{total}分），其余人也已结束")
             return
         active = sum(1 for p in game["players"] if not p["given_up"])
         self._save_game(self._room_key(ctx), game)
         self._sender.reply(
-            ctx, f"{ctx.user_name} 放弃本局，{total}分已锁定；其余 {active} 位喵喵继续")
+            ctx, f"{player_name(ctx.user_id, ctx.user_name)} 放弃本局，{total}分已锁定；其余 {active} 位喵喵继续")
         self._send_board(ctx, game)
 
     # ==================== 内部逻辑 ====================

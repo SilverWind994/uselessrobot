@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from config import Config, ASSETS_DIR
 from core.message_sender import MessageSender, Target
 from core.command_router import CommandRouter, CommandContext
+from core.player_names import remember_qq_name
 from core.database import Database, JSONRepository
 from core.qq_file_manager import QQNumberFileManager
 from core.image_cleanup import cleanup_old_images
@@ -176,6 +177,8 @@ class Bot:
         self._maybe_cleanup_images()
 
         ctx = CommandContext(data)
+        if ctx.user_id > 0:
+            remember_qq_name(ctx.user_id, ctx.user_name)
 
         if self._handle_connection(instruction, ctx):
             return {}

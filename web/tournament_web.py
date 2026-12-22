@@ -25,6 +25,7 @@ import mahjong17_web
 import mahjong_gold_web
 
 from config import Config
+from core.player_names import player_name
 
 SIZES = (4, 8, 16)              # 参赛人数可选值
 
@@ -62,7 +63,7 @@ def _name_of(t: dict, qq: int) -> str:
     for p in t["players"]:
         if p["qq"] == qq:
             return p["name"]
-    return f"玩家{qq}"
+    return player_name(qq)
 
 
 def _new_code_locked() -> str:

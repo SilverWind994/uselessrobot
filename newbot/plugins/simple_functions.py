@@ -9,6 +9,7 @@ from typing import Optional
 
 from core.message_sender import MessageSender, Target
 from core.command_router import CommandRouter, CommandContext
+from core.player_names import player_name
 from core.database import Database, JSONRepository
 
 # 答案之书题库（来自旧 answer.py）
@@ -631,7 +632,7 @@ class SimpleFunctionsPlugin:
         f1 = hash(today + str(target.user_id) + "123") % 100 + 1
         f2 = hash(today + str(target.user_id) + "456") % 100 + 1
         fortune = max(f1, f2)
-        name = ctx.sender_nickname
+        name = player_name(ctx.user_id, ctx.sender_nickname)
 
         if target.user_id in [904994820]:
             self._sender.send_text(target, f"太坏的小熊猫老师 今日运势：{fortune}")
@@ -646,7 +647,7 @@ class SimpleFunctionsPlugin:
         f1 = hash(today + str(target.user_id) + "123") % 100 + 1
         f2 = hash(today + str(target.user_id) + "456") % 100 + 1
         fortune = min(f1, f2)
-        self._sender.send_text(target, f"{ctx.sender_nickname} 另一个骰子是{fortune}")
+        self._sender.send_text(target, f"{player_name(ctx.user_id, ctx.sender_nickname)} 另一个骰子是{fortune}")
 
     def cmd_mj_fortune(self, ctx: CommandContext) -> None:
         target = Target.from_data(ctx.raw_data)
@@ -655,7 +656,7 @@ class SimpleFunctionsPlugin:
         for i in range(100):
             f = hash(today + str(target.user_id) + str(i)) % 4
             stats[f] += 1
-        name = ctx.sender_nickname
+        name = player_name(ctx.user_id, ctx.sender_nickname)
         self._sender.send_text(
             target,
             f"{name} 今日顺位概率{stats[0]}-{stats[1]}-{stats[2]}-{stats[3]}"

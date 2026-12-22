@@ -12,6 +12,7 @@ from config import Config
 from plugins.cat_config import CatConfig
 from core.message_sender import MessageSender, Target
 from core.command_router import CommandRouter, CommandContext
+from core.player_names import player_name
 from core.web_auth import check_password_text, hash_password, make_salt
 
 # 稀有度：排序、编号字母、文字颜色（图鉴用）
@@ -183,9 +184,11 @@ def expedition_mult_rank(entries: list, limit: int = 5) -> dict:
         mult = entry.get("mult")
         if not isinstance(mult, (int, float)):
             continue
+        qq = str(entry.get("qq", ""))
+        name = entry.get("name", "")
         rows.append({
-            "qq": str(entry.get("qq", "")),
-            "name": entry.get("name", ""),
+            "qq": qq,
+            "name": player_name(qq, name) if qq else name,
             "mult": round(float(mult), 4),
             "date": entry.get("date", ""),
         })
@@ -1314,7 +1317,7 @@ class CatExpeditionPlugin:
         exp["boss_hp"] = max(0, exp["boss_hp"] - damage)
         exp["damage_log"].append({
             "qq": str(ctx.user_id),
-            "name": ctx.sender_nickname or f"玩家{ctx.user_id}",
+            "name": player_name(ctx.user_id, ctx.sender_nickname),
             "damage": damage,
             "mult": mult,
             "date": today,
@@ -1373,7 +1376,7 @@ class CatExpeditionPlugin:
     def cmd_sweep(self, ctx: CommandContext) -> None:
         """一键扫荡：签到 → 循环抽全卡池直到鱼干不足 → 远征 → 遗物研究，合并为一条消息"""
         player = self._get_player(ctx.user_id)
-        name = ctx.user_name or f"玩家{ctx.user_id}"
+        name = player_name(ctx.user_id, ctx.user_name)
         lines = [f"【喵扫荡】{name} 一键日常"]
 
         # —— 1. 签到 ——
@@ -2201,7 +2204,7 @@ class CatExpeditionPlugin:
             stat["count"] += 1
 
         def nick_of(key: str) -> str:
-            return agg[key]["nick"] or f"玩家{key}"
+            return agg[key]["nick"] or player_name(key)
 
         total_actual = sum(stat["actual"] for stat in agg.values())
         total_expected = sum(stat["expected"] for stat in agg.values())
@@ -2375,7 +2378,7 @@ class CatExpeditionPlugin:
 
         me[field] = balance - amount
         target[field] = target.get(field, 0) + amount
-        who = target.get("nick") or str(target_qq)
+        who = player_name(target_qq)
         self._log_currency(ctx.user_id, field, -amount, me[field],
                            f"赠送{name}给 {who}")
         self._log_currency(target_qq, field, amount, target[field],

@@ -26,6 +26,7 @@ from functools import lru_cache
 from PIL import Image, ImageDraw, ImageFont
 
 from core.command_router import CommandContext, CommandRouter
+from core.player_names import player_name
 from core.message_sender import MessageSender, Target
 
 _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # newbot/
@@ -671,7 +672,7 @@ class Mahjong17Plugin:
             "stones": stones,
             "started": False,
             "player_id": [ctx.user_id, 0],
-            "player_name": [ctx.user_name, ""],
+            "player_name": [player_name(ctx.user_id, ctx.user_name), ""],
             "turn": -1,
             "player_turn": 0,
             "furiten": [False, False],
@@ -684,7 +685,7 @@ class Mahjong17Plugin:
         self._save_game(gid, game)
         match_text = "猫眼石局（每4000分=1猫眼石）" if stones else "普通局"
         self._sender.reply(
-            ctx, f"准备十七步麻将，{ctx.user_name}加入游戏，当前1名玩家。本局{match_text}。\n"
+            ctx, f"准备十七步麻将，{player_name(ctx.user_id, ctx.user_name)}加入游戏，当前1名玩家。本局{match_text}。\n"
                  f"另一位玩家发送「17步麻将 加入」即可开局")
 
     def _cmd_join(self, ctx: CommandContext) -> None:
@@ -711,7 +712,7 @@ class Mahjong17Plugin:
             return
 
         game["player_id"][1] = ctx.user_id
-        game["player_name"][1] = ctx.user_name
+        game["player_name"][1] = player_name(ctx.user_id, ctx.user_name)
         self._deal(game)
         game["started"] = True
         self._save_game(gid, game)
@@ -736,7 +737,7 @@ class Mahjong17Plugin:
             self._sender.reply(ctx, "只有开局的人才能取消这局喵")
             return
         self._remove_game(gid)
-        self._sender.reply(ctx, f"{ctx.user_name} 取消了还没开局的17步麻将")
+        self._sender.reply(ctx, f"{player_name(ctx.user_id, ctx.user_name)} 取消了还没开局的17步麻将")
 
     def _show(self, ctx: CommandContext) -> None:
         game = self._load_game(ctx.group_id)

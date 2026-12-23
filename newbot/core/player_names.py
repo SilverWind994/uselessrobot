@@ -109,3 +109,14 @@ def player_name(qq, qq_name: str = "") -> str:
         return nick
     name = (qq_name or "").strip() or (_qq_names.get(key) or "")
     return name or f"玩家{key}"
+
+
+def needs_qq_name(qq) -> bool:
+    """没改名、也没记下 QQ 昵称，显示出来只会是「玩家+QQ号」"""
+    _load_nicks()
+    _load_qq_names()
+    key = str(qq)
+    nick = (_nicks.get(key) or "").strip()
+    if nick and not is_default_name(nick, key):
+        return False
+    return not _qq_names.get(key)

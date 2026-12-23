@@ -12,7 +12,7 @@ from config import Config
 from plugins.cat_config import CatConfig
 from core.message_sender import MessageSender, Target
 from core.command_router import CommandRouter, CommandContext
-from core.player_names import player_name
+from core.player_names import player_name, needs_qq_name, remember_qq_name
 from core.web_auth import check_password_text, hash_password, make_salt
 
 # 稀有度：排序、编号字母、文字颜色（图鉴用）
@@ -2165,6 +2165,33 @@ class CatExpeditionPlugin:
         if buf:
             self._sender.reply(ctx, "\n".join(buf))
 
+    def _fill_names_from_group(self, ctx: CommandContext, qqs) -> None:
+        """排行榜缺名字时，用群成员列表补一次 QQ 昵称（补到 player_names.json 里）"""
+        if not ctx.is_group:
+            return
+        now = time.time()
+        if now - getattr(self, "_name_fill_ts", 0.0) < 600:
+            return      # 十分钟内最多补一次，避免每次看榜都拉全群成员
+        missing = {str(qq) for qq in qqs if str(qq).isdigit() and needs_qq_name(qq)}
+        if not missing:
+            return
+        self._name_fill_ts = now
+        try:
+            resp = self._sender.get_group_member_list(ctx.group_id)
+        except Exception:
+            return
+        if resp is None or getattr(resp, "status_code", 0) != 200:
+            return
+        try:
+            members = resp.json().get("data") or []
+        except Exception:
+            return
+        for member in members:
+            qq = str(member.get("user_id") or "")
+            if qq in missing:
+                remember_qq_name(qq, (member.get("nickname") or "").strip()
+                                 or (member.get("card") or "").strip())
+
     def _reply_relic_rank(self, ctx: CommandContext, code: str, tier: int) -> None:
         """某个研究项目的完整双榜：实际进度、高于期望百分比（文字从简）"""
         relics = CatConfig.CAT_RELICS.get(code) or []
@@ -2205,6 +2232,8 @@ class CatExpeditionPlugin:
 
         def nick_of(key: str) -> str:
             return agg[key]["nick"] or player_name(key)
+
+        self._fill_names_from_group(ctx, agg.keys())
 
         total_actual = sum(stat["actual"] for stat in agg.values())
         total_expected = sum(stat["expected"] for stat in agg.values())

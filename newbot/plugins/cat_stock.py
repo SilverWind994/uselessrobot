@@ -7949,7 +7949,7 @@ class CatStockPlugin:
         return economy
 
     def _economy_report(self, now: datetime, market: dict, economy: dict) -> None:
-        """把本轮的冷热判断、全市场加权涨跌与定向调整整理成一条私聊，发给掌管者核对"""
+        """把本轮的冷热判断、全市场加权涨跌与定向调整整理成观测记录，供网站管理页面查看"""
         lines = [f"【喵股市 · 冷热观测 {now.strftime('%m-%d %H:%M')}】",
                  f"持仓账户 {int(economy.get('active', 0))}｜"
                  f"人均财富 {float(economy.get('per_capita', 0) or 0):,.1f}｜"
@@ -7998,7 +7998,6 @@ class CatStockPlugin:
                     f" {self._fmt_price(before)}→{self._fmt_price(now_price)}"
                     f" {self._fmt_pct(move * 100)}")
         text = "\n".join(lines)
-        self._sender.send_text(Target(user_id=CAT_STOCK_WORLD_ADMIN), text)
         self._log_economy_message(now, text)
 
     def _log_economy_message(self, now: datetime, text: str) -> None:

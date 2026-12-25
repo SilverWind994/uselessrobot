@@ -3340,9 +3340,9 @@ const bsToast = document.getElementById('bs-toast');
 
 const BS_RULES = [
   '棋盘 10×10：列 A~J、行 1~10；双方各有 5 艘舰船——航母 5 格、战列舰 4 格、巡洋舰 3 格、潜艇 3 格、驱逐舰 2 格。',
-  '布阵：先选一艘船、选横或竖，再点棋盘落子；船身不能重叠（可以贴着放），摆满 5 艘后点「布阵完成」。',
-  '双方都确认布阵后开局，先手随机；每次开一炮，命中或未中都会换手。',
-  '命中标红、未中标灰点；一艘船的所有格子都被命中即被击沉，并公开船名。',
+  '布阵：先选一艘船、选横或竖，再点棋盘落子；船身不能重叠，也不能相邻（横竖斜挨着都不行，中间至少空一格），摆满 5 艘后点「布阵完成」。',
+  '双方都确认布阵后开局，先手随机；每次开一炮，打中（含击沉）可以继续开炮，打空才换手。',
+  '命中标红、未中标灰点；一艘船的所有格子都被命中即被击沉，并公开船名；击沉后它周围 8 格会自动探明为未中（船不会相邻，周围一定是水）。',
   '先把对手 5 艘舰船全部击沉的一方获胜；对手离开或认输则直接判胜。',
   '支持人机对战：电脑喵会自己布阵，开炮时先围着已命中的船补刀，没线索就按格点均匀搜索。',
 ];
@@ -3725,7 +3725,7 @@ function renderBsPlace(state) {
   document.getElementById('bs-place-title').textContent = ready
     ? '已确认布阵，等待对手' : '布阵：选船 → 选方向 → 点棋盘';
   document.getElementById('bs-place-hint').textContent =
-    `已摆 ${placed}/${state.fleet.length} 艘；船身不能重叠，可以贴边、贴船`;
+    `已摆 ${placed}/${state.fleet.length} 艘；船不能重叠，也不能相邻（斜着挨着也不行）`;
 
   renderBsFleet(state);
   const host = document.getElementById('bs-my-board-place');
@@ -3809,7 +3809,7 @@ function renderBsBattle(state) {
     ? '双方舰船位置已公开'
     : (state.phase === 'placing' ? '双方正在布阵，看不到舰船位置'
       : (spectator ? '观战中：看不到双方的舰船位置，只能看到已打出的炮'
-        : '点击「敌方海域」的格子开炮；命中或未中都会换手'));
+        : '点击「敌方海域」的格子开炮；打中继续、打空换手'));
 
   const reveal = state.reveal || null;
   const myTitle = document.getElementById('bs-my-title');

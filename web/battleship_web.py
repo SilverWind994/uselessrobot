@@ -70,6 +70,28 @@ def _ship_cells(cell, size: int, orient: str):
     return _cells_from(pos[0], pos[1], size, orient)
 
 
+def _around8(cell: str) -> list:
+    """某格周围的 8 格（含斜角）"""
+    col, row = _parse_cell(cell)
+    out = []
+    for dc in (-1, 0, 1):
+        for dr in (-1, 0, 1):
+            if dc == 0 and dr == 0:
+                continue
+            c, r = col + dc, row + dr
+            if 0 <= c < BOARD_SIZE and 0 <= r < BOARD_SIZE:
+                out.append(_cell_key(c, r))
+    return out
+
+
+def _surrounding(cells) -> set:
+    """一组格子周围的全部格子（不含自身）"""
+    out = set()
+    for c in cells:
+        out.update(_around8(c))
+    return out - set(cells)
+
+
 class Room:
     """一局海战棋的完整状态。公开方法统一返回错误文案（None 表示成功）。"""
 
@@ -215,8 +237,13 @@ class Room:
         cells = _ship_cells(cell, FLEET[si]["size"], orient)
         if cells is None:
             return "这个位置放不下这艘船喵"
-        if any(c in self._occupancy(p, skip=si) for c in cells):
+        occ = self._occupancy(p, skip=si)
+        if any(c in occ for c in cells):
             return "和别的船重叠了喵"
+        # 经典规则：船与船不能相邻（横竖斜都不行），中间至少要空一格
+        blocked = _surrounding(occ)
+        if any(c in blocked for c in cells) or any(nb in occ for c in cells for nb in _around8(c)):
+            return "船和别的船挨着了，中间要空一格喵"
         p["ships"][si]["cells"] = cells
         self._touch()
         return None
@@ -247,8 +274,9 @@ class Room:
         return None
 
     def _random_layout(self):
-        """随机摆五艘船；摆不下返回 None（重试由调用方负责）"""
+        """随机摆五艘船（互不相邻）；摆不下返回 None（重试由调用方负责）"""
         occupied = set()
+        blocked = set()      # 已占格 + 它们周围一格，新船不能落在这里
         result = [None] * len(FLEET)
         order = list(range(len(FLEET)))
         random.shuffle(order)
@@ -261,12 +289,14 @@ class Room:
                 for col in range(max_col):
                     for row in range(max_row):
                         cells = _cells_from(col, row, size, orient)
-                        if cells and not any(c in occupied for c in cells):
+                        if cells and not any(c in blocked for c in cells):
                             candidates.append(cells)
             if not candidates:
                 return None
             chosen = random.choice(candidates)
             occupied.update(chosen)
+            blocked.update(chosen)
+            blocked.update(_surrounding(chosen))
             result[si] = chosen
         return result
 
@@ -357,17 +387,38 @@ class Room:
                          "sunk": FLEET[target]["name"] if sunk else None}
             if sunk:
                 self._log(f"{me['name']} 打 {key}，击沉 {opp['name']} 的{FLEET[target]['name']}！")
+                revealed = self._reveal_around(me, ship)
+                if revealed:
+                    self._log(f"船周围 {revealed} 格水域自动探明（船不相邻）")
             else:
                 self._log(f"{me['name']} 打 {key}，命中！")
         if len(self._sunk_names(opp, me["shots"])) >= len(FLEET):
             self._finalize(me, "击沉了对方全部舰船")
             return None
-        self.turn = 1 - idx
+        if target is not None:
+            # 打中（含击沉一艘）可以继续开炮，打空才换手
+            self.turn = idx
+            self._log(f"{me['name']} 继续开炮")
+        else:
+            self.turn = 1 - idx
         self.turn_started = time.time()
         self._touch()
         return None
 
     # ==================== 电脑对手 ====================
+
+    @staticmethod
+    def _reveal_around(shooter: dict, ship: dict) -> int:
+        """击沉后把船周围 8 格自动标成未中：船不相邻，周围必定没船"""
+        cells = set(ship["cells"])
+        count = 0
+        for c in cells:
+            for nb in _around8(c):
+                if nb in cells or nb in shooter["shots"]:
+                    continue
+                shooter["shots"][nb] = "miss"
+                count += 1
+        return count
 
     def _has_bot(self) -> bool:
         return any(p.get("bot") for p in self.players)

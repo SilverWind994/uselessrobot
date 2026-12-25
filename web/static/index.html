@@ -272,6 +272,11 @@
             <div class="game-desc">4 颗骰子两两配对，3 枚临时标记，先占满 3 列获胜 · 2~4 人在线对战</div>
             <button id="btn-cantstop" class="btn btn-primary btn-sm" type="button">进入大厅</button>
           </div>
+          <div class="card game-card">
+            <div class="game-name">海战棋</div>
+            <div class="game-desc">10×10 棋盘、5 艘舰船，轮流开炮先把对手全灭 · 玩家对战 / 人机对战</div>
+            <button id="btn-battleship" class="btn btn-primary btn-sm" type="button">进入大厅</button>
+          </div>
         </div>
       </section>
 
@@ -1110,6 +1115,45 @@
       <!-- 对局中 -->
       <div id="cs-room" class="hidden"></div>
     </section>
+
+    <!-- 海战棋网页版 -->
+    <section id="battleship-panel" class="hidden">
+      <div class="card panel-head">
+        <div>
+          <div class="panel-title">海战棋 对战</div>
+          <div class="panel-sub">玩家对战 / 人机对战 · 10×10 棋盘 · 5 艘舰船 · 先把对手全部击沉获胜</div>
+        </div>
+        <button id="btn-bs-back" class="btn btn-ghost" type="button">返回主页</button>
+      </div>
+
+      <p id="bs-toast" class="msg"></p>
+
+      <!-- 大厅 -->
+      <div id="bs-lobby">
+        <div class="card create-card">
+          <div class="panel-title">创建房间</div>
+          <div class="create-row">
+            <div class="hint">和玩家对战：建房后等对方入座；人机对战：直接和电脑喵开打</div>
+            <button id="btn-bs-create" class="btn btn-primary" type="button">创建房间</button>
+            <button id="btn-bs-bot" class="btn btn-ghost" type="button">人机对战</button>
+          </div>
+          <p id="bs-lobby-msg" class="msg"></p>
+        </div>
+
+        <h2 class="section-title">进行中的房间</h2>
+        <div id="bs-rooms" class="room-list">
+          <p class="room-empty">还没有房间，创建一个等对手来吧</p>
+        </div>
+
+        <div class="card mg-rules">
+          <div class="panel-title">规则速览</div>
+          <ol id="bs-lobby-rules" class="mg-rule-list"></ol>
+        </div>
+      </div>
+
+      <!-- 对局中 -->
+      <div id="bs-room" class="hidden"></div>
+    </section>
   </main>
 
   <!-- 喵喵详情弹层 -->
@@ -1173,6 +1217,6 @@
 
   <footer class="foot">串子小车 · 网页端</footer>
 
-  <script src="/static/app.js?v=70"></script>
+  <script src="/static/app.js?v=72"></script>
 </body>
 </html>

@@ -39,6 +39,7 @@ import cat_web                                                       # noqa: E40
 import farkle_web                                                    # noqa: E402
 import yahtzee_web                                                   # noqa: E402
 import cantstop_web                                                  # noqa: E402
+import battleship_web                                                # noqa: E402
 import mahjong17_web                                                 # noqa: E402
 import mahjong_gold_web                                              # noqa: E402
 import tournament_web                                                # noqa: E402
@@ -542,6 +543,103 @@ def cantstop_action(payload: dict, cat_token: str = Cookie(default="")) -> JSONR
     code = str(payload.get("code", "")).strip()
     action = str(payload.get("action", "")).strip()
     err, room = cantstop_web.act(code, qq, action, payload)
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True, "room": room})
+
+
+# ==================== 海战棋网页版 ====================
+
+@app.get("/api/battleship/rooms")
+def battleship_rooms(cat_token: str = Cookie(default="")) -> JSONResponse:
+    if _auth_qq(cat_token) is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    return JSONResponse({"ok": True, "rooms": battleship_web.list_rooms()})
+
+
+@app.get("/api/battleship/mine")
+def battleship_mine(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    return JSONResponse({"ok": True, "code": battleship_web.my_room(qq)})
+
+
+@app.post("/api/battleship/create")
+def battleship_create(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    code, err = battleship_web.create_room(qq, _nick_of(qq))
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True, "code": code})
+
+
+@app.post("/api/battleship/bot")
+def battleship_bot(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    code, err = battleship_web.create_room(qq, _nick_of(qq), bot=True)
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True, "code": code})
+
+
+@app.post("/api/battleship/join")
+def battleship_join(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    code = str(payload.get("code", "")).strip()
+    err = battleship_web.join_room(code, qq, _nick_of(qq))
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True, "code": code})
+
+
+@app.post("/api/battleship/cancel")
+def battleship_cancel(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    err = battleship_web.cancel_room(str(payload.get("code", "")).strip(), qq)
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True})
+
+
+@app.post("/api/battleship/rematch")
+def battleship_rematch(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    code, err = battleship_web.rematch(str(payload.get("code", "")).strip(), qq)
+    if err:
+        return JSONResponse({"ok": False, "msg": err}, status_code=400)
+    return JSONResponse({"ok": True, "code": code})
+
+
+@app.get("/api/battleship/state")
+def battleship_state(code: str, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    room = battleship_web.snapshot(code, qq)
+    if room is None:
+        return JSONResponse({"ok": False, "msg": "房间不存在或已结束喵"}, status_code=404)
+    return JSONResponse({"ok": True, "room": room})
+
+
+@app.post("/api/battleship/action")
+def battleship_action(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    code = str(payload.get("code", "")).strip()
+    action = str(payload.get("action", "")).strip()
+    err, room = battleship_web.act(code, qq, action, payload)
     if err:
         return JSONResponse({"ok": False, "msg": err}, status_code=400)
     return JSONResponse({"ok": True, "room": room})

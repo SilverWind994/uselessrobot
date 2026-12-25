@@ -1211,4 +1211,81 @@ code { background: #120f0d; border: 1px solid var(--line); border-radius: 6px; p
   .cs-col-num { font-size: 11px; }
 }
 
+/* ==================== 海战棋 网页版 ==================== */
+
+.bs-fleet { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.bs-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 2px 4px 2px 2px;
+}
+.bs-chip.sel { border-color: var(--gold); }
+.bs-chip.placed { background: #2b2419; }
+.bs-chip-main {
+  background: transparent;
+  border: 0;
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 13px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+.bs-chip.sel .bs-chip-main { color: var(--gold); font-weight: 700; }
+.bs-chip-off {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--text-dim);
+  font-family: inherit;
+  font-size: 12px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+.bs-chip-off:hover { color: var(--danger); border-color: var(--danger); }
+
+.bs-two-boards { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.bs-board-title { font-size: 14px; font-weight: 700; color: var(--text-dim); margin: 6px 0 8px; }
+.bs-board-wrap { overflow-x: auto; }
+
+.bs-grid { display: grid; grid-template-columns: 22px repeat(10, 1fr); gap: 3px; min-width: 300px; }
+.bs-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+.bs-cell {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #120f0d;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-dim);
+  user-select: none;
+}
+.bs-cell.bs-odd { background: #17130f; }
+.bs-cell.bs-ship { background: #3a3324; border-color: #6d5f3f; }
+.bs-cell.bs-open { cursor: crosshair; }
+.bs-cell.bs-open:hover { border-color: var(--gold); background: #2a2318; }
+.bs-cell.bs-hit { background: #7a2a25; border-color: var(--danger); color: #ffe2de; }
+.bs-cell.bs-miss { color: #6b6255; }
+.bs-cell.bs-destroyed { background: #3d1a17; border-color: var(--danger); }
+
+.bs-place-actions { gap: 8px; }
+
+@media (max-width: 760px) {
+  .bs-two-boards { grid-template-columns: 1fr; gap: 14px; }
+  .bs-grid { grid-template-columns: 18px repeat(10, 1fr); gap: 2px; min-width: 0; }
+  .bs-cell { font-size: 11px; }
+}
+
 

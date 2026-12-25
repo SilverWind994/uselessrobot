@@ -3329,6 +3329,583 @@ document.getElementById('btn-cs-back').addEventListener('click', () => {
 });
 document.getElementById('btn-cs-create').addEventListener('click', createCsRoom);
 
+// ==================== 海战棋网页版（在线房间） ====================
+
+const bsPanel = document.getElementById('battleship-panel');
+const bsLobby = document.getElementById('bs-lobby');
+const bsRoom = document.getElementById('bs-room');
+const bsRooms = document.getElementById('bs-rooms');
+const bsLobbyMsg = document.getElementById('bs-lobby-msg');
+const bsToast = document.getElementById('bs-toast');
+
+const BS_RULES = [
+  '棋盘 10×10：列 A~J、行 1~10；双方各有 5 艘舰船——航母 5 格、战列舰 4 格、巡洋舰 3 格、潜艇 3 格、驱逐舰 2 格。',
+  '布阵：先选一艘船、选横或竖，再点棋盘落子；船身不能重叠（可以贴着放），摆满 5 艘后点「布阵完成」。',
+  '双方都确认布阵后开局，先手随机；每次开一炮，命中或未中都会换手。',
+  '命中标红、未中标灰点；一艘船的所有格子都被命中即被击沉，并公开船名。',
+  '先把对手 5 艘舰船全部击沉的一方获胜；对手离开或认输则直接判胜。',
+  '支持人机对战：电脑喵会自己布阵，开炮时先围着已命中的船补刀，没线索就按格点均匀搜索。',
+];
+
+const BS_COLS = 'ABCDEFGHIJ';
+const BS_SIZE = 10;
+
+let bsCode = null;
+let bsState = null;
+let bsSig = null;
+let bsLobbyTimer = null;
+let bsRoomTimer = null;
+let bsToastTimer = null;
+let bsBarrier = 0;
+let bsBusy = false;
+let bsSelShip = 0;      // 布阵时选中的舰船下标
+let bsOrient = 'h';     // 布阵方向：h 横 / v 竖
+
+document.getElementById('bs-lobby-rules').innerHTML =
+  BS_RULES.map((text) => `<li>${text}</li>`).join('');
+
+function bsMsg(text, ok) {
+  bsToast.textContent = text || '';
+  bsToast.classList.toggle('ok', !!ok);
+  clearTimeout(bsToastTimer);
+  if (text) bsToastTimer = setTimeout(() => { bsToast.textContent = ''; }, 4000);
+}
+
+async function enterBattleship() {
+  loginPanel.classList.add('hidden');
+  homePanel.classList.add('hidden');
+  pwdPanel.classList.add('hidden');
+  bsPanel.classList.remove('hidden');
+  bsLobby.classList.remove('hidden');
+  bsRoom.classList.add('hidden');
+  bsCode = null;
+  bsLobbyMsg.textContent = '';
+  const { status, data } = await api('/api/battleship/mine');
+  if (status === 401) { bsPanel.classList.add('hidden'); showLogin(); return; }
+  if (status === 200 && data.ok && data.code) { enterBsRoom(data.code); return; }
+  await refreshBsRooms();
+  clearInterval(bsRoomTimer);
+  bsRoomTimer = null;
+  bsLobbyTimer = setInterval(refreshBsRooms, 2500);
+}
+
+function backToBsLobby() {
+  clearInterval(bsRoomTimer);
+  bsRoomTimer = null;
+  bsCode = null;
+  bsState = null;
+  bsSig = null;
+  bsRoom.classList.add('hidden');
+  bsLobby.classList.remove('hidden');
+  refreshBsRooms();
+  clearInterval(bsLobbyTimer);
+  bsLobbyTimer = setInterval(refreshBsRooms, 2500);
+}
+
+async function refreshBsRooms() {
+  const { status, data } = await api('/api/battleship/rooms');
+  if (status === 401) { clearInterval(bsLobbyTimer); bsPanel.classList.add('hidden'); showLogin(); return; }
+  if (status !== 200 || !data.ok) return;
+  bsRooms.innerHTML = '';
+  if (!data.rooms.length) {
+    const p = document.createElement('p');
+    p.className = 'room-empty';
+    p.textContent = '还没有房间，创建一个等对手来吧';
+    bsRooms.appendChild(p);
+    return;
+  }
+  data.rooms.forEach((r) => {
+    const row = document.createElement('div');
+    row.className = 'room-row';
+    const ongoing = r.phase !== 'waiting';
+    const meta = document.createElement('div');
+    meta.className = 'room-meta';
+    meta.textContent = (r.pve ? '人机 · ' : '') + (ongoing ? '对局中 · ' : '')
+      + `${r.count}/${r.max} 人` + ` · 房间号 ${r.code}`;
+    const host = document.createElement('div');
+    host.className = 'room-host';
+    host.textContent = ongoing ? (r.players || []).join(' vs ') : r.host;
+    const btn = document.createElement('button');
+    btn.className = 'btn btn-primary btn-sm';
+    // 已满的房间（含人机房）只能观战，点「入座」只会被人满挡回来
+    const watchOnly = ongoing || r.count >= r.max;
+    btn.textContent = watchOnly ? '观战' : '入座';
+    btn.addEventListener('click', () => (watchOnly ? enterBsRoom(r.code) : joinBsRoom(r.code)));
+    row.appendChild(host);
+    row.appendChild(meta);
+    row.appendChild(btn);
+    bsRooms.appendChild(row);
+  });
+}
+
+async function createBsRoom(pve) {
+  bsLobbyMsg.textContent = '';
+  const { status, data } = await api(pve ? '/api/battleship/bot' : '/api/battleship/create',
+    { method: 'POST' });
+  if (status === 200 && data.ok) enterBsRoom(data.code);
+  else bsLobbyMsg.textContent = data.msg || '创建失败喵';
+}
+
+async function joinBsRoom(code) {
+  bsLobbyMsg.textContent = '';
+  const { status, data } = await api('/api/battleship/join', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ code: code }),
+  });
+  if (status === 200 && data.ok) enterBsRoom(data.code);
+  else bsLobbyMsg.textContent = data.msg || '加入失败喵';
+}
+
+async function cancelBsRoom() {
+  if (!bsCode) return;
+  const { status, data } = await api('/api/battleship/cancel', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ code: bsCode }),
+  });
+  if (status === 200 && data.ok) backToBsLobby();
+  else bsMsg(data.msg || '取消失败喵');
+}
+
+async function bsAct(action, extra) {
+  if (!bsCode || bsBusy) return false;
+  bsBusy = true;
+  bsBarrier++;
+  const body = Object.assign({ code: bsCode, action: action }, extra || {});
+  try {
+    const { status, data } = await api('/api/battleship/action', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    if (status === 200 && data.ok) {
+      if (!data.room) { backToBsLobby(); bsMsg('房间已解散喵'); return true; }
+      bsSig = bsSignature(data.room);
+      renderBsRoom(data.room);
+      return true;
+    }
+    bsMsg(data.msg || '操作失败喵');
+    return false;
+  } finally {
+    bsBusy = false;
+  }
+}
+
+function bsSignature(r) {
+  return JSON.stringify([
+    r.phase, r.turn, r.players, r.my_board, r.enemy_board, r.spectate,
+    r.reveal, r.last, r.result_lines, r.log.length,
+    (r.rematch_votes || []).join(','), r.next_code,
+  ]);
+}
+
+async function enterBsRoom(code) {
+  clearInterval(bsLobbyTimer);
+  bsLobbyTimer = null;
+  bsCode = code;
+  bsState = null;
+  bsSig = null;
+  bsBarrier++;
+  bsBusy = false;
+  bsSelShip = 0;
+  bsOrient = 'h';
+  bsLobby.classList.add('hidden');
+  bsRoom.classList.remove('hidden');
+  buildBsRoomDom();
+  await pollBsRoom();
+  clearInterval(bsRoomTimer);
+  bsRoomTimer = setInterval(pollBsRoom, 1200);
+}
+
+async function pollBsRoom() {
+  const code = bsCode;
+  if (!code) return;
+  const barrier = bsBarrier;
+  const { status, data } = await api('/api/battleship/state?code=' + encodeURIComponent(code));
+  if (code !== bsCode) return;      // 已离开或换了房间，丢弃旧响应
+  if (barrier !== bsBarrier) return;   // 请求发出后有操作完成，这份状态已过期
+  if (status === 401) { clearInterval(bsRoomTimer); bsPanel.classList.add('hidden'); showLogin(); return; }
+  if (status === 404) { bsMsg('房间已结束喵'); backToBsLobby(); return; }
+  if (status !== 200 || !data.ok) return;
+  if (data.room.next_code) { enterBsRoom(data.room.next_code); return; }
+  const s = bsSignature(data.room);
+  if (s !== bsSig) {
+    bsSig = s;
+    renderBsRoom(data.room);
+  }
+}
+
+function buildBsRoomDom() {
+  bsRoom.innerHTML = `
+    <div class="card fk-head">
+      <div class="fk-head-top">
+        <div class="fk-title">海战棋 · <span id="bs-status"></span></div>
+        <div class="fk-head-right">
+          <div class="fk-code">房间号 <b id="bs-code-show"></b></div>
+          <div id="bs-spectate-badge" class="fk-spectate hidden">观战中</div>
+        </div>
+      </div>
+      <div id="bs-players" class="fk-players"></div>
+    </div>
+
+    <div id="bs-waiting" class="card fk-card hidden">
+      <div class="fk-info"><span id="bs-wait-info">等待另一位玩家入座</span>，现在是 <b id="bs-count"></b> 人（2 人开战），把房间号 <b id="bs-wait-code"></b> 发给朋友吧</div>
+      <div class="actions">
+        <button id="bs-start" class="btn btn-primary btn-sm" type="button">开始对局</button>
+        <button id="bs-cancel" class="btn btn-ghost btn-sm" type="button">解散房间</button>
+      </div>
+    </div>
+
+    <div id="bs-place" class="card fk-card hidden">
+      <div class="panel-head">
+        <div>
+          <div id="bs-place-title" class="panel-title"></div>
+          <div id="bs-place-hint" class="panel-sub"></div>
+        </div>
+        <div class="create-row bs-place-actions">
+          <button id="bs-orient" class="btn btn-ghost btn-sm" type="button">方向：横</button>
+          <button id="bs-random" class="btn btn-ghost btn-sm" type="button">随机布阵</button>
+          <button id="bs-clear" class="btn btn-ghost btn-sm" type="button">清空</button>
+        </div>
+      </div>
+      <div id="bs-fleet" class="bs-fleet"></div>
+      <div class="bs-board-title">我方海域（点格子摆放选中的船）</div>
+      <div id="bs-my-board-place" class="bs-board-wrap"></div>
+      <div class="actions">
+        <button id="bs-ready" class="btn btn-primary btn-sm" type="button">布阵完成</button>
+        <button id="bs-unready" class="btn btn-ghost btn-sm hidden" type="button">取消确认</button>
+      </div>
+    </div>
+
+    <div id="bs-battle" class="card fk-card hidden">
+      <div class="panel-head">
+        <div>
+          <div id="bs-turn" class="panel-title"></div>
+          <div id="bs-battle-hint" class="panel-sub"></div>
+        </div>
+      </div>
+      <div class="bs-two-boards">
+        <div class="bs-board-col">
+          <div id="bs-my-title" class="bs-board-title">我方海域（你的船）</div>
+          <div id="bs-my-board" class="bs-board-wrap"></div>
+        </div>
+        <div class="bs-board-col">
+          <div id="bs-enemy-title" class="bs-board-title">敌方海域（点格子开炮）</div>
+          <div id="bs-enemy-board" class="bs-board-wrap"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="bs-result" class="card fk-result hidden"></div>
+
+    <div class="card fk-card">
+      <div class="panel-title">对局记录</div>
+      <div id="bs-log" class="log"></div>
+    </div>
+
+    <div class="actions">
+      <button id="bs-giveup" class="btn btn-ghost btn-sm" type="button">认输</button>
+      <button id="bs-leave" class="btn btn-ghost btn-sm" type="button">离开房间</button>
+      <button id="bs-back-lobby" class="btn btn-ghost btn-sm" type="button">返回大厅</button>
+    </div>`;
+
+  document.getElementById('bs-start').addEventListener('click', () => bsAct('start'));
+  document.getElementById('bs-cancel').addEventListener('click', cancelBsRoom);
+  document.getElementById('bs-leave').addEventListener('click', leaveBsRoom);
+  document.getElementById('bs-giveup').addEventListener('click', () => {
+    if (window.confirm('确定认输吗？本局会直接判对手获胜喵')) bsAct('giveup');
+  });
+  document.getElementById('bs-back-lobby').addEventListener('click', backToBsLobby);
+  document.getElementById('bs-orient').addEventListener('click', () => {
+    bsOrient = bsOrient === 'h' ? 'v' : 'h';
+    renderBsPlace(bsState);
+  });
+  document.getElementById('bs-random').addEventListener('click', () => bsAct('random'));
+  document.getElementById('bs-clear').addEventListener('click', () => bsAct('clear'));
+  document.getElementById('bs-ready').addEventListener('click', () => bsAct('ready'));
+  document.getElementById('bs-unready').addEventListener('click', () => bsAct('unready'));
+}
+
+async function leaveBsRoom() {
+  if (!bsCode) { backToBsLobby(); return; }
+  if (!window.confirm('确定离开房间吗？对局中离开会直接判对手获胜喵')) return;
+  if (await bsAct('leave')) backToBsLobby();
+}
+
+function renderBsRoom(state) {
+  bsState = state;
+  document.getElementById('bs-status').textContent = state.phase === 'waiting'
+    ? '等待开始' : (state.phase === 'placing' ? '布阵中'
+      : (state.phase === 'finished' ? '对局结束' : '对战中'));
+  document.getElementById('bs-code-show').textContent = state.code;
+  document.getElementById('bs-wait-code').textContent = state.code;
+
+  const isWaiting = state.phase === 'waiting';
+  const isPlacing = state.phase === 'placing';
+  const isPlay = state.phase === 'playing';
+  const isOver = state.phase === 'finished';
+  fkToggle('bs-waiting', isWaiting);
+  fkToggle('bs-result', isOver);
+
+  const spectator = !state.is_player;
+  document.getElementById('bs-spectate-badge').classList.toggle('hidden', !spectator);
+  document.getElementById('bs-leave').classList.toggle('hidden', spectator);
+  document.getElementById('bs-giveup').classList.toggle('hidden',
+    !isPlay || spectator || (state.players[state.my_index] && state.players[state.my_index].given_up));
+  // 观战看不到自己的布阵板，改成看两块已挨炮的海域
+  fkToggle('bs-place', isPlacing && !spectator);
+  fkToggle('bs-battle', isPlay || isOver || (isPlacing && spectator));
+  if (isWaiting) {
+    document.getElementById('bs-count').textContent = state.players.length;
+    document.getElementById('bs-wait-info').textContent = state.players.some((p) => p.bot)
+      ? '人机对战，电脑喵已就座' : '等待另一位玩家入座';
+    document.getElementById('bs-start').classList.toggle('hidden', spectator || state.my_index !== 0);
+    document.getElementById('bs-cancel').classList.toggle('hidden', spectator || state.my_index !== 0);
+  }
+
+  renderBsPlayers(state);
+  if (isPlacing && !spectator) renderBsPlace(state);
+  if (isPlay || isOver || (isPlacing && spectator)) renderBsBattle(state);
+  if (isOver) renderBsResult(state);
+  renderBsLog(state);
+}
+
+function renderBsPlayers(state) {
+  const wrap = document.getElementById('bs-players');
+  wrap.innerHTML = '';
+  state.players.forEach((p, i) => {
+    const div = document.createElement('div');
+    div.className = 'fk-player'
+      + (i === state.turn && state.phase === 'playing' ? ' active' : '')
+      + (i === state.my_index ? ' you' : '');
+    const stateText = p.left ? '（已离开）' : (p.given_up ? '（已认输）' : (p.ready ? '（已布阵）' : ''));
+    div.innerHTML = `<div class="pname">${esc(p.name)}${p.bot ? '（电脑）' : ''}${i === state.my_index ? '（你）' : ''}`
+      + `${stateText}</div>`
+      + `<div class="ptotal">${p.ships_left}/${state.fleet.length} 艘</div>`;
+    wrap.appendChild(div);
+  });
+}
+
+function renderBsFleet(state) {
+  const wrap = document.getElementById('bs-fleet');
+  const ships = (state.my_board && state.my_board.ships) || [];
+  wrap.innerHTML = '';
+  ships.forEach((s, i) => {
+    const chip = document.createElement('div');
+    chip.className = 'bs-chip' + (i === bsSelShip ? ' sel' : '') + (s.cells.length ? ' placed' : '');
+    const main = document.createElement('button');
+    main.type = 'button';
+    main.className = 'bs-chip-main';
+    main.textContent = `${s.name} · ${s.size}格`;
+    main.addEventListener('click', () => {
+      // 已摆好的船再点一次 = 选中它并重新落子（换位置）
+      bsSelShip = i;
+      renderBsPlace(bsState);
+    });
+    chip.appendChild(main);
+    if (s.cells.length) {
+      const off = document.createElement('button');
+      off.type = 'button';
+      off.className = 'bs-chip-off';
+      off.textContent = '取下';
+      off.addEventListener('click', () => bsAct('unplace', { index: i }));
+      chip.appendChild(off);
+    }
+    wrap.appendChild(chip);
+  });
+}
+
+function renderBsPlace(state) {
+  if (!state || !state.my_board) return;
+  const ships = state.my_board.ships || [];
+  const placed = ships.filter((s) => s.cells.length).length;
+  const me = state.players[state.my_index] || {};
+  const ready = !!me.ready;
+  document.getElementById('bs-place-title').textContent = ready
+    ? '已确认布阵，等待对手' : '布阵：选船 → 选方向 → 点棋盘';
+  document.getElementById('bs-place-hint').textContent =
+    `已摆 ${placed}/${state.fleet.length} 艘；船身不能重叠，可以贴边、贴船`;
+
+  renderBsFleet(state);
+  const host = document.getElementById('bs-my-board-place');
+  host.innerHTML = bsBoardHtml({ ships: ships, shots: {}, clickable: !ready });
+  if (!ready) {
+    host.querySelectorAll('.bs-cell').forEach((el) => {
+      el.addEventListener('click', () => bsPlaceShip(el.dataset.cell));
+    });
+  }
+  document.getElementById('bs-ready').classList.toggle('hidden', ready);
+  document.getElementById('bs-unready').classList.toggle('hidden', !ready);
+  document.getElementById('bs-random').disabled = ready;
+  document.getElementById('bs-clear').disabled = ready;
+  document.getElementById('bs-orient').disabled = ready;
+  document.getElementById('bs-orient').textContent = '方向：' + (bsOrient === 'h' ? '横' : '竖');
+}
+
+async function bsPlaceShip(cell) {
+  if (await bsAct('place', { index: bsSelShip, cell: cell, orient: bsOrient })) {
+    const ships = (bsState && bsState.my_board && bsState.my_board.ships) || [];
+    const next = ships.findIndex((s) => !s.cells.length);
+    if (next >= 0) bsSelShip = next;
+    renderBsPlace(bsState);
+  }
+}
+
+function bsFire(cell) {
+  bsAct('fire', { cell: cell });
+}
+
+function bsBoardHtml(opt) {
+  const shipMap = {};
+  (opt.ships || []).forEach((s) => {
+    (s.cells || []).forEach((c) => { shipMap[c] = s; });
+  });
+  const shots = opt.shots || {};
+  const cells = [];
+  cells.push('<div class="bs-corner"></div>');
+  for (let c = 0; c < BS_SIZE; c++) cells.push(`<div class="bs-head">${BS_COLS[c]}</div>`);
+  for (let r = 1; r <= BS_SIZE; r++) {
+    cells.push(`<div class="bs-head">${r}</div>`);
+    for (let c = 0; c < BS_SIZE; c++) {
+      const key = BS_COLS[c] + r;
+      const ship = shipMap[key];
+      const shot = shots[key];
+      const cls = ['bs-cell', (c + r) % 2 ? 'bs-odd' : ''];
+      if (ship) cls.push('bs-ship');
+      if (ship && ship.sunk) cls.push('bs-destroyed');
+      if (shot === 'hit') cls.push('bs-hit');
+      if (shot === 'miss') cls.push('bs-miss');
+      if (opt.clickable && !shot) cls.push('bs-open');
+      const mark = shot === 'hit' ? '✕' : (shot === 'miss' ? '·' : '');
+      cells.push(`<div class="${cls.filter(Boolean).join(' ')}" data-cell="${key}">${mark}</div>`);
+    }
+  }
+  return `<div class="bs-grid">${cells.join('')}</div>`;
+}
+
+function renderBsBattle(state) {
+  const spectator = !state.is_player;
+  const over = state.phase === 'finished';
+  const turnName = state.players[state.turn] ? state.players[state.turn].name : '';
+  const turnEl = document.getElementById('bs-turn');
+  if (over) {
+    turnEl.textContent = '对局结束';
+    turnEl.classList.remove('waiting');
+  } else if (state.phase === 'placing') {
+    turnEl.textContent = '布阵中';
+    turnEl.classList.add('waiting');
+  } else if (spectator) {
+    turnEl.textContent = `${turnName} 正在开炮……`;
+    turnEl.classList.add('waiting');
+  } else if (state.is_turn) {
+    turnEl.textContent = '轮到你开炮';
+    turnEl.classList.remove('waiting');
+  } else {
+    turnEl.textContent = `${turnName} 正在开炮……`;
+    turnEl.classList.add('waiting');
+  }
+  document.getElementById('bs-battle-hint').textContent = over
+    ? '双方舰船位置已公开'
+    : (state.phase === 'placing' ? '双方正在布阵，看不到舰船位置'
+      : (spectator ? '观战中：看不到双方的舰船位置，只能看到已打出的炮'
+        : '点击「敌方海域」的格子开炮；命中或未中都会换手'));
+
+  const reveal = state.reveal || null;
+  const myTitle = document.getElementById('bs-my-title');
+  const enemyTitle = document.getElementById('bs-enemy-title');
+  const myHost = document.getElementById('bs-my-board');
+  const enemyHost = document.getElementById('bs-enemy-board');
+
+  if (spectator) {
+    const spec = state.spectate || [];
+    const boards = reveal && reveal.length >= 2 ? reveal : [];
+    myTitle.textContent = (spec[0] ? spec[0].name : '玩家一') + ' 的海域';
+    enemyTitle.textContent = (spec[1] ? spec[1].name : '玩家二') + ' 的海域';
+    myHost.innerHTML = bsBoardHtml({
+      ships: boards[0] ? boards[0].ships : [],
+      shots: spec[0] ? spec[0].shots : {},
+    });
+    enemyHost.innerHTML = bsBoardHtml({
+      ships: boards[1] ? boards[1].ships : [],
+      shots: spec[1] ? spec[1].shots : {},
+    });
+    return;
+  }
+
+  const mine = state.my_board || { ships: [], shots: {} };
+  const enemy = state.enemy_board || { shots: {} };
+  const oppIdx = 1 - state.my_index;
+  const myShips = reveal ? ((reveal[state.my_index] || {}).ships || []) : (mine.ships || []);
+  const enemyShips = reveal ? ((reveal[oppIdx] || {}).ships || []) : [];
+  myTitle.textContent = '我方海域（你的船）';
+  enemyTitle.textContent = over ? '敌方海域（已公开）' : '敌方海域（点格子开炮）';
+  myHost.innerHTML = bsBoardHtml({ ships: myShips, shots: mine.shots || {} });
+  enemyHost.innerHTML = bsBoardHtml({
+    ships: enemyShips,
+    shots: enemy.shots || {},
+    clickable: !over && state.is_turn,
+  });
+  if (!over && state.is_turn) {
+    enemyHost.querySelectorAll('.bs-cell').forEach((el) => {
+      el.addEventListener('click', () => bsFire(el.dataset.cell));
+    });
+  }
+}
+
+function renderBsResult(state) {
+  const lines = state.result_lines || [];
+  const box = document.getElementById('bs-result');
+  const need = state.rematch_need || 0;
+  const voted = (state.rematch_votes || []).length;
+  let btn = '';
+  if (state.is_player && state.i_voted) {
+    btn = `<button class="btn btn-primary btn-sm" type="button" disabled>已同意，等待对手（${voted}/${need}）</button>`;
+  } else if (state.is_player) {
+    btn = `<button class="btn btn-primary btn-sm bs-rematch" type="button">再来一局（${voted}/${need}）</button>`;
+  }
+  box.innerHTML =
+    '<div class="panel-title">对局结束</div>'
+    + lines.map((l) => `<div class="line">${esc(l)}</div>`).join('')
+    + btn;
+  const b = box.querySelector('.bs-rematch');
+  if (b) b.addEventListener('click', rematchBs);
+}
+
+async function rematchBs() {
+  if (!bsCode) return;
+  const { status, data } = await api('/api/battleship/rematch', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ code: bsCode }),
+  });
+  if (status === 200 && data.ok) {
+    if (data.code) enterBsRoom(data.code);
+    else pollBsRoom();       // 已记录同意，刷新进度后等待对手
+    return;
+  }
+  bsMsg(data.msg || '再来一局失败喵');
+}
+
+function renderBsLog(state) {
+  const box = document.getElementById('bs-log');
+  box.innerHTML = '';
+  state.log.forEach((l) => {
+    const d = document.createElement('div');
+    d.textContent = l;
+    box.appendChild(d);
+  });
+  box.scrollTop = box.scrollHeight;
+}
+
+document.getElementById('btn-battleship').addEventListener('click', enterBattleship);
+document.getElementById('btn-bs-back').addEventListener('click', () => {
+  closeGamePanels();
+  refresh();
+});
+document.getElementById('btn-bs-create').addEventListener('click', () => createBsRoom(false));
+document.getElementById('btn-bs-bot').addEventListener('click', () => createBsRoom(true));
+
 // ==================== 顶部导航（喵喵远征队 / 小游戏 / 个人 / 开发中 / 管理） ====================
 
 const mainNav = document.getElementById('main-nav');
@@ -3343,7 +3920,7 @@ function showTabNav() {
 function closeGamePanels() {
   [fkLobbyTimer, yzLobbyTimer, mjLobbyTimer, goldLobbyTimer,
     fkRoomTimer, yzRoomTimer, mjRoomTimer, goldRoomTimer,
-    csLobbyTimer, csRoomTimer]
+    csLobbyTimer, csRoomTimer, bsLobbyTimer, bsRoomTimer]
     .forEach((t) => clearInterval(t));
   fkLobbyTimer = null;
   yzLobbyTimer = null;
@@ -3355,11 +3932,14 @@ function closeGamePanels() {
   goldRoomTimer = null;
   csLobbyTimer = null;
   csRoomTimer = null;
+  bsLobbyTimer = null;
+  bsRoomTimer = null;
   fkPanel.classList.add('hidden');
   yzPanel.classList.add('hidden');
   mjPanel.classList.add('hidden');
   goldPanel.classList.add('hidden');
   csPanel.classList.add('hidden');
+  bsPanel.classList.add('hidden');
   hideChat('fk');
   hideChat('yz');
   hideChat('mj');

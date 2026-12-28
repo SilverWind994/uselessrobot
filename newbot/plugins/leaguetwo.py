@@ -2,10 +2,11 @@
 
 数据来源：https://arena.pesiu.org 的公开接口
 - GET /api/contests                          赛事列表（按名称区分超级/主级/次级）
-- GET /api/contests/{cid}                    赛事信息
-- GET /api/contests/{cid}/phases             阶段
+- GET /api/contests/{cid}                    赛事信息（activePhaseId = 当前阶段）
+- GET /api/contests/{cid}/phases             阶段（一届联赛的 I、II 阶段）
 - GET /api/contests/{cid}/participants       参赛队伍与队员
 - GET /api/contests/{cid}/score-adjustments  罚分/加分
+- GET /api/contests/{cid}/score-views        阶段成绩视图（config.extraScores = 继承附加分）
 - GET /api/phases/{pid}/stages               阶段下的小局配置（slots / startingPoints）
 - GET /api/stages/{sid}/matches              每桌对局（games 内含每个半庄的分数与顺位）
 
@@ -14,8 +15,10 @@
 - 最终接力分 ÷ 10000 + 名次分[7,4,2,0] + 区间 TOP×1
 - 负分：名次分照发，再额外 -2
 - 区间 TOP：单个位置接力分增量最高者 +1；两队并列各 +0.5；三队及以上不记
+- 默认只统计赛事当前阶段（网站默认展示的那一页），并把该阶段视图的
+  config.extraScores（如「继承自原次级第 1 名（15%）」）计入总分
 
-命令：立直联赛 / rmnl 超级|主级|次级|队员 <队伍>
+命令：立直联赛 / rmnl 超级|主级|次级 [1|2|I|II]|队员 <队伍>
 兼容旧命令：slt / l1t / l2t / l2p
 """
 
@@ -43,12 +46,14 @@ CONTEST_KEYWORD = "全国立直麻将网络联赛"
 
 HELP_TEXT = (
     "立直联赛成绩指令（rmnl）\n"
-    "立直联赛 超级 / 主级 / 次级 —— 查看对应级别的队伍排行\n"
+    "立直联赛 超级 / 主级 / 次级 [1|2|I|II] —— 查看对应级别的队伍排行\n"
+    "  不写阶段时看赛事当前阶段；写 1/2 或 I/II 可看指定阶段\n"
+    "  阶段视图里的继承附加分会计入总分，并单列在「附加」列\n"
     "立直联赛 队员 [超级|主级|次级] <队伍名> —— 查看该队队员排行\n"
     "队员排行按每局平均得失点排序（出场局数不同也能横向比较）\n"
     "队伍名支持模糊匹配，匹配到多个时会列出候选供复制\n"
     "数据来源：arena.pesiu.org\n"
-    "示例: 立直联赛 主级\n"
+    "示例: 立直联赛 主级 2\n"
     "示例: rmnl 队员 主级 东三国\n"
     "旧指令 slt / l1t / l2t / l2p 仍可使用"
 )
@@ -137,10 +142,14 @@ def load_bundle(level: str) -> dict:
             stages = []
             for pid, future in futures.items():
                 try:
-                    stages.extend((future.result() or {}).get("items") or [])
+                    items = (future.result() or {}).get("items") or []
                 except Exception:
                     # 小局配置拿不到时按默认每 2 个半庄一个区间计分
                     continue
+                for stage in items:
+                    if isinstance(stage, dict):
+                        stage["phaseId"] = stage.get("phaseId") or pid
+                        stages.append(stage)
 
         stage_ids = [s["id"] for s in stages if s.get("id")]
         if not stage_ids:
@@ -159,6 +168,8 @@ def load_bundle(level: str) -> dict:
 
         return {
             "contest": contest,
+            "phases": phases,
+            "views": views,
             "participants": participants,
             "adjustments": adjustments,
             "stages": stages,
@@ -197,23 +208,94 @@ def _position_groups(games, slots, games_per_position: int = 2):
     return positions
 
 
-def compute_standings(level: str):
-    """返回 (赛事名, 有数据的轮次列表, 队伍成绩行列表)。"""
+_PHASE_WORDS = {"1": 0, "一": 0, "i": 0, "2": 1, "二": 1, "ii": 1,
+                "3": 2, "三": 2, "iii": 2, "4": 3, "四": 3, "iv": 3}
+
+
+def _phase_index(text):
+    """把「1 / 一 / I / 阶段1 / 第一阶段」解析成 0 基下标，认不出返回 None。"""
+    raw = (text or "").strip().lower()
+    for prefix in ("第", "阶段", "phase", "stage"):
+        if raw.startswith(prefix):
+            raw = raw[len(prefix):].strip()
+    if raw.endswith("阶段"):
+        raw = raw[:-2].strip()
+    return _PHASE_WORDS.get(raw)
+
+
+def select_phase(bundle: dict, wanted: str = ""):
+    """挑选阶段与其成绩视图；不指定时取赛事当前阶段（网站默认那一页）。"""
+    phases = [p for p in (bundle.get("phases") or []) if isinstance(p, dict)]
+    phases.sort(key=lambda p: p.get("order") if p.get("order") is not None else 0)
+    if not phases:
+        return None, None
+    want = (wanted or "").strip()
+    phase = None
+    if want:
+        index = _phase_index(want)
+        if index is not None and 0 <= index < len(phases):
+            phase = phases[index]
+        else:
+            phase = next((p for p in phases
+                          if (p.get("name") or "").lower() == want.lower()), None)
+        if phase is None:
+            names = " / ".join(str(p.get("name") or "?") for p in phases)
+            raise ValueError(f"没有找到阶段「{want}」（可选：{names}）")
+    else:
+        active = (bundle.get("contest") or {}).get("activePhaseId")
+        phase = next((p for p in phases if p.get("id") == active), phases[-1])
+
+    views = [v for v in (bundle.get("views") or []) if isinstance(v, dict)]
+    view = next((v for v in views
+                 if phase.get("id") in ((v.get("scope") or {}).get("phaseIds") or [])), None)
+    return phase, view
+
+
+def compute_standings(level: str, phase=None):
+    """返回 (赛事名, 轮次列表, 队伍成绩行列表, 阶段信息)。
+
+    只统计选中的阶段（默认赛事当前阶段），并把该阶段视图中登记的
+    继承附加分（config.extraScores）计入总分，单独记在 rec["extra"]。
+    """
     bundle = load_bundle(level)
     contest = bundle["contest"]
     name = contest.get("name") or level
-    participants = bundle["participants"]
-    stages = bundle["stages"]
-    matches = bundle["matches"]
-    adjustments = bundle["adjustments"]
+    phase_info, view = select_phase(bundle, phase)
+    if phase_info is None:
+        return name, [], [], {"phase": "", "extra": False}
 
-    stage_by_id = {s["id"]: s for s in (stages or []) if isinstance(s, dict)}
+    phase_id = phase_info.get("id")
+    pid_scope = {str(pid) for pid in (phase_info.get("participantIds") or [])}
+    participants = [part for part in bundle["participants"]
+                    if not pid_scope or str(part.get("id")) in pid_scope]
+    stages = [s for s in (bundle.get("stages") or [])
+              if isinstance(s, dict) and s.get("phaseId") == phase_id]
+    stage_by_id = {s["id"]: s for s in stages if s.get("id")}
+    stage_ids = set(stage_by_id)
+
+    # 视图登记的轮次范围（网站按 roundRanges 截取，如第一阶段只取 1~7 轮）
+    round_range = None
+    for item in ((view or {}).get("scope") or {}).get("roundRanges") or []:
+        if item.get("phaseId") == phase_id and item.get("from") and item.get("to"):
+            round_range = (item["from"], item["to"])
+            break
+
+    matches = []
+    for match in bundle["matches"]:
+        if stage_ids and match.get("stageId") not in stage_ids:
+            continue
+        if round_range:
+            round_no = match.get("roundNumber") or 0
+            if not round_range[0] <= round_no <= round_range[1]:
+                continue
+        matches.append(match)
+
     scores = {}
     for part in participants:
         scores[part["id"]] = {
             "pid": part["id"], "name": part.get("name") or part["id"],
             "total": 0.0, "rounds": {}, "tops": 0.0, "games": 0,
-            "placement": 0, "raw": 0, "best": 0,
+            "placement": 0, "raw": 0, "best": 0, "extra": 0.0, "extras": [],
         }
 
     for match in matches:
@@ -290,45 +372,60 @@ def compute_standings(level: str):
             round_rec["tops"] = tops
             round_rec["point"] = point
 
-    # 罚分/加分：按 participantId 或队名匹配
+    # 阶段继承分：score-views 的 config.extraScores（来源与赛事罚分同一种处理）
+    extras = list(((view or {}).get("config") or {}).get("extraScores") or [])
+    extras.extend(bundle["adjustments"] or [])
     name_to_pid = {rec["name"]: pid for pid, rec in scores.items()}
-    for extra in adjustments or []:
+    for extra in extras:
         if not isinstance(extra, dict):
             continue
         pid = extra.get("participantId") or name_to_pid.get(extra.get("participantName") or "")
         score = extra.get("score")
         if pid in scores and isinstance(score, (int, float)):
             scores[pid]["total"] += score
+            scores[pid]["extra"] += score
+            desc = extra.get("description") or ""
+            if desc:
+                scores[pid]["extras"].append(desc)
 
-    rows = [rec for rec in scores.values() if rec["rounds"]]
+    # 只有附加分的队伍也列出来（网站同样保留 totalScore 不为 0 的参赛方）
+    rows = [rec for rec in scores.values() if rec["rounds"] or rec["extra"]]
     rows.sort(key=lambda rec: (
         -rec["total"], -rec["tops"],
         (rec["placement"] / rec["games"]) if rec["games"] else 0,
-        -rec["raw"], -rec["best"], rec["name"]))
+        -rec["raw"], -rec["best"], rec["pid"]))
 
-    rank = 0
-    last_total = None
+    # 名次与网站一致：同分按上述细项排序后依次编号，不再并列同名次
     for index, rec in enumerate(rows, 1):
-        if rec["total"] != last_total:
-            rank = index
-            last_total = rec["total"]
-        rec["rank"] = rank
+        rec["rank"] = index
         rec["total"] = round(rec["total"], 2)
+        rec["extra"] = round(rec["extra"], 2)
 
     rounds = sorted({rn for rec in rows for rn in rec["rounds"] if rn})
-    return name, rounds, rows
+    meta = {
+        "phase": phase_info.get("name") or "",
+        "phase_count": len(bundle.get("phases") or []),
+        "extra": any(rec["extra"] for rec in rows),
+    }
+    return name, rounds, rows, meta
 
 
 def compute_players(level: str, pid: str):
     """返回 (队名, 队员统计行列表)。
 
-    队员成绩按每个半庄的得失点统计；出场局数不同，因此按「每局平均得失点」排名。
+    统计范围与队伍排行一致，只算赛事当前阶段；队员成绩按每个半庄的得失点统计，
+    出场局数不同，因此按「每局平均得失点」排名。
     队伍名单里没出场的队员也会列出，局数为 0，排在最后。
     """
     bundle = load_bundle(level)
     participants = bundle["participants"]
-    stages = bundle["stages"]
-    matches = bundle["matches"]
+    phase_info, _view = select_phase(bundle)
+    phase_id = (phase_info or {}).get("id")
+    stages = [s for s in (bundle.get("stages") or [])
+              if isinstance(s, dict) and (not phase_id or s.get("phaseId") == phase_id)]
+    stage_ids = {s["id"] for s in stages if s.get("id")}
+    matches = [m for m in bundle["matches"]
+               if not stage_ids or m.get("stageId") in stage_ids]
 
     team = next((p for p in participants if p.get("id") == pid), None)
     if not team:
@@ -505,14 +602,25 @@ def render_table(title: str, headers, rows, path: str) -> str:
     return path
 
 
-def render_standings(name: str, rounds, rows, path: str) -> str:
+def render_standings(name: str, rounds, rows, path: str, meta=None) -> str:
+    meta = meta or {}
+    phase = meta.get("phase") or ""
+    title = f"{name} 队伍排行" + (f" · 阶段 {phase}" if phase else "")
+    if meta.get("extra"):
+        title += "（含附加分）"
+
     headers = ["排名", "队伍名称", "总分"]
+    if any(rec.get("extra") for rec in rows):
+        headers.append("附加")
     for round_no in rounds:
         headers.append(f"第{round_no}轮得点")
 
     table_rows = []
     for rec in rows:
         line = [rec["rank"], rec["name"], f"{rec['total']:.2f}"]
+        if "附加" in headers:
+            extra = rec.get("extra") or 0
+            line.append(f"{extra:+.2f}" if extra else "")
         for round_no in rounds:
             item = rec["rounds"].get(round_no)
             if not item:
@@ -524,7 +632,7 @@ def render_standings(name: str, rounds, rows, path: str) -> str:
             line.append(cell)
         table_rows.append(line)
 
-    return render_table(f"{name} 队伍排行", headers, table_rows, path)
+    return render_table(title, headers, table_rows, path)
 
 
 def render_players(team_name: str, rows, path: str) -> str:
@@ -575,8 +683,8 @@ class LeagueTwoPlugin:
             return
 
         level = _LEVEL_WORDS.get(sub_lower) or _LEVEL_WORDS.get(sub)
-        if level and not rest:
-            self._team_standings(ctx, level)
+        if level:
+            self._team_standings(ctx, level, rest)
         elif sub in ("队员", "队员排行") or sub_lower in ("player", "p"):
             if not rest:
                 self._sender.reply(
@@ -587,13 +695,13 @@ class LeagueTwoPlugin:
             self._sender.reply(ctx, HELP_TEXT)
 
     def cmd_super(self, ctx: CommandContext) -> None:
-        self._team_standings(ctx, "超级")
+        self._team_standings(ctx, "超级", ctx.get_args())
 
     def cmd_main(self, ctx: CommandContext) -> None:
-        self._team_standings(ctx, "主级")
+        self._team_standings(ctx, "主级", ctx.get_args())
 
     def cmd_sub(self, ctx: CommandContext) -> None:
-        self._team_standings(ctx, "次级")
+        self._team_standings(ctx, "次级", ctx.get_args())
 
     def cmd_player(self, ctx: CommandContext) -> None:
         keyword = ctx.get_args()
@@ -603,19 +711,19 @@ class LeagueTwoPlugin:
             return
         self._player_standings(ctx, keyword)
 
-    def _team_standings(self, ctx: CommandContext, level: str) -> None:
+    def _team_standings(self, ctx: CommandContext, level: str, phase=None) -> None:
         target = Target.from_data(ctx.raw_data)
         self._sender.reply(ctx, "正在获取联赛成绩…")
 
         def work():
             try:
-                name, rounds, rows = compute_standings(level)
-                if not rows or not rounds:
+                name, rounds, rows, meta = compute_standings(level, phase)
+                if not rows:
                     self._sender.send_text(target, "该赛事暂无成绩数据")
                     return
                 path = os.path.join(
                     LEAGUE_DIR, f"team_{level}_{int(time.time() * 1000)}.png")
-                render_standings(name, rounds, rows, path)
+                render_standings(name, rounds, rows, path, meta)
                 self._sender.send_image(target, path)
             except Exception as exc:
                 self._sender.send_text(target, f"获取联赛成绩失败：{exc}")

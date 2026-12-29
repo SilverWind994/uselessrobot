@@ -18,6 +18,7 @@ _RUNTIME_IMAGE_DIRS = [
     "cat_expedition/data/cache",  # 猫猫图鉴卡片缓存
     "leaguetwo",          # 立直联赛：team_/player_*.png
     "monster_hunter",     # 怪物猎人猜怪：guess_*.png
+    "sts_cards",          # 杀戮尖塔猜卡牌：guess_*.png
     "game_guess",         # 猜游戏作品：guess_*.png
 ]
 

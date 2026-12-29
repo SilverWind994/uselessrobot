@@ -59,7 +59,7 @@ HELP_TEXT = (
     "子指令：\n"
     "  猜游戏 教学 —— 查看玩法教学\n"
     "  猜游戏 提示 —— 逐步给提示\n"
-    "  猜游戏 结束 —— 放弃并公布答案\n"
+    "  猜游戏 结束 —— 放弃并公布答案（也可以直接用统一指令「结束猜测」）\n"
     "  猜游戏 换一题 —— 重新开一局\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
     "题库约 5400 款（跨平台合并版本），其中约 480 款知名作品会出题；\n"
@@ -685,7 +685,7 @@ class GameGuessPlugin:
                 ctx,
                 f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次）。\n"
                 "直接发游戏名继续猜；发送「猜游戏 提示」看提示，"
-                "「猜游戏 结束」放弃，「猜游戏 换一题」重开。",
+                "「猜游戏 结束」或「结束猜测」放弃，「猜游戏 换一题」重开。",
             )
             if records:
                 self._send_board(ctx, key, records)
@@ -715,7 +715,7 @@ class GameGuessPlugin:
             f"{announce_prefix}{who}。\n"
             "直接发送游戏名字即可（中文名/英文名/常见简称都行）；\n"
             "例：巫师3、我的世界、Minecraft、荒野大镖客2 …\n"
-            "发送「猜游戏 提示」获取提示，「猜游戏 教学」查看玩法。",
+            "发送「猜游戏 提示」获取提示，「猜游戏 教学」查看玩法；「结束猜测」可随时终止本局。",
         )
 
     def cmd_hint(self, ctx: CommandContext) -> None:
@@ -739,13 +739,13 @@ class GameGuessPlugin:
             return
         self._sender.reply(ctx, _hint_text(ans, level))
 
-    def cmd_giveup(self, ctx: CommandContext) -> None:
+    def end_session(self, ctx: CommandContext) -> bool:
+        """结束当前会话里进行中的对局并公布答案；返回是否有对局被结束（统一终止指令用）"""
         key = self._session_key(ctx)
         with self._lock:
             session = self._sessions.pop(key, None)
         if not session:
-            self._sender.reply(ctx, "本群现在没有进行中的对局。" if ctx.is_group else "你现在没有进行中的对局。")
-            return
+            return False
         ans = session["answer"]
         extra = f"共猜了 {len(session['guesses'])} 次。" if session["guesses"] else ""
         self._sender.reply(
@@ -754,6 +754,11 @@ class GameGuessPlugin:
             f"{ans['year']} 年，{'/'.join(ans['platforms'])}）。{extra}\n"
             "发送「猜游戏」再来一局。",
         )
+        return True
+
+    def cmd_giveup(self, ctx: CommandContext) -> None:
+        if not self.end_session(ctx):
+            self._sender.reply(ctx, "本群现在没有进行中的对局。" if ctx.is_group else "你现在没有进行中的对局。")
 
     # ==================== 猜测处理 ====================
 

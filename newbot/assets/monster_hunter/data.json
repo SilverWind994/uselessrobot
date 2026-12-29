@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "怪物猎人猜怪",
-  "count": 204,
+  "count": 165,
   "columns": [
    "种类",
    "自身属性",
@@ -10,7 +10,7 @@
    "首次登场",
    "标签"
   ],
-  "note": "大型怪物（原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙），跨作品合并；数值以代表作/首次登场设定为准"
+  "note": "龙种怪物（飞龙种/鸟龙种/兽龙种/海龙种/牙龙种/鱼龙种/古龙种/蛇龙种/造龙种，原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙），跨作品合并；数值以代表作/首次登场设定为准"
  },
  "monsters": [
   {
@@ -415,130 +415,6 @@
    ]
   },
   {
-   "id": "daimyo_hermitaur",
-   "key": "daimyo hermitaur",
-   "name": "大名盾蟹",
-   "name_en": "Daimyo Hermitaur",
-   "name_ja": "ダイミョウザザミ",
-   "aliases": [
-    "盾蟹"
-   ],
-   "species": "甲壳种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "雷",
-    "火"
-   ],
-   "ailments": [
-    "水属性异常"
-   ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "shogun_ceanataur",
-   "key": "shogun ceanataur",
-   "name": "将军镰蟹",
-   "name_en": "Shogun Ceanataur",
-   "name_ja": "ショウグンギザミ",
-   "aliases": [
-    "镰蟹"
-   ],
-   "species": "甲壳种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "雷",
-    "火"
-   ],
-   "ailments": [
-    "水属性异常",
-    "裂伤"
-   ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "congalala",
-   "key": "congalala",
-   "name": "桃毛兽王",
-   "name_en": "Congalala",
-   "name_ja": "ババコンガ",
-   "aliases": [
-    "桃毛兽"
-   ],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "毒"
-   ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "blangonga",
-   "key": "blangonga",
-   "name": "雪狮子王",
-   "name_en": "Blangonga",
-   "name_ja": "ドドブランゴ",
-   "aliases": [
-    "雪狮子"
-   ],
-   "species": "牙兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
-   ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "rajang",
-   "key": "rajang",
-   "name": "金狮子",
-   "name_en": "Rajang",
-   "name_ja": "ラージャン",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "雷"
-   ],
-   "weaknesses": [
-    "冰"
-   ],
-   "ailments": [
-    "雷属性异常"
-   ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "kushala_daora",
    "key": "kushala daora",
    "name": "钢龙",
@@ -604,27 +480,6 @@
     "火属性异常",
     "爆破"
    ],
-   "first_game": "MH2",
-   "debut_year": 2006,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "bulldrome",
-   "key": "bulldrome",
-   "name": "野猪王",
-   "name_en": "Bulldrome",
-   "name_ja": "ドスファンゴ",
-   "aliases": [
-    "大野猪"
-   ],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [],
    "first_game": "MH2",
    "debut_year": 2006,
    "tags": [
@@ -940,31 +795,6 @@
    "tags": [
     "稀少种",
     "禁忌"
-   ]
-  },
-  {
-   "id": "furious_rajang",
-   "key": "furious rajang",
-   "name": "激昂金狮子",
-   "name_en": "Furious Rajang",
-   "name_ja": "激昂したラージャン",
-   "aliases": [
-    "激昂"
-   ],
-   "species": "牙兽种",
-   "elements": [
-    "雷"
-   ],
-   "weaknesses": [
-    "冰"
-   ],
-   "ailments": [
-    "雷属性异常"
-   ],
-   "first_game": "MHP2G",
-   "debut_year": 2008,
-   "tags": [
-    "特殊个体"
    ]
   },
   {
@@ -1373,69 +1203,6 @@
    ]
   },
   {
-   "id": "arzuros",
-   "key": "arzuros",
-   "name": "青熊兽",
-   "name_en": "Arzuros",
-   "name_ja": "アオアシラ",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [],
-   "first_game": "MHP3",
-   "debut_year": 2010,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "lagombi",
-   "key": "lagombi",
-   "name": "白兔兽",
-   "name_en": "Lagombi",
-   "name_ja": "ウルクスス",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
-   ],
-   "first_game": "MHP3",
-   "debut_year": 2010,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "volvidon",
-   "key": "volvidon",
-   "name": "赤甲兽",
-   "name_en": "Volvidon",
-   "name_ja": "ラングロトラ",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [
-    "麻痹"
-   ],
-   "first_game": "MHP3",
-   "debut_year": 2010,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "great_wroggi",
    "key": "great wroggi",
    "name": "毒狗龙王",
@@ -1559,73 +1326,6 @@
    ]
   },
   {
-   "id": "kecha_wacha",
-   "key": "kecha wacha",
-   "name": "奇猿狐",
-   "name_en": "Kecha Wacha",
-   "name_ja": "ケチャワチャ",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "水属性异常"
-   ],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "tetsucabra",
-   "key": "tetsucabra",
-   "name": "鬼蛙",
-   "name_en": "Tetsucabra",
-   "name_ja": "テツカブラ",
-   "aliases": [],
-   "species": "两生种",
-   "elements": [],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "zamtrios",
-   "key": "zamtrios",
-   "name": "化鲛",
-   "name_en": "Zamtrios",
-   "name_ja": "ザボアザギル",
-   "aliases": [],
-   "species": "两生种",
-   "elements": [
-    "冰",
-    "水"
-   ],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "冰属性异常",
-    "水属性异常"
-   ],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "najarala",
    "key": "najarala",
    "name": "绞蛇龙",
@@ -1640,51 +1340,6 @@
    "ailments": [
     "麻痹",
     "眩晕"
-   ],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "seltas_queen",
-   "key": "seltas queen",
-   "name": "重甲虫",
-   "name_en": "Seltas Queen",
-   "name_ja": "ゲネル・セルタス",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "火",
-    "冰"
-   ],
-   "ailments": [
-    "水属性异常"
-   ],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "nerscylla",
-   "key": "nerscylla",
-   "name": "影蜘蛛",
-   "name_en": "Nerscylla",
-   "name_ja": "ネルスキュラ",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "睡眠"
    ],
    "first_game": "MH4",
    "debut_year": 2013,
@@ -1728,27 +1383,6 @@
    ],
    "ailments": [
     "狂龙病毒"
-   ],
-   "first_game": "MH4",
-   "debut_year": 2013,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "seltas",
-   "key": "seltas",
-   "name": "彻甲虫",
-   "name_en": "Seltas",
-   "name_ja": "アルセルタス",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "防御下降"
    ],
    "first_game": "MH4",
    "debut_year": 2013,
@@ -2012,30 +1646,6 @@
    ]
   },
   {
-   "id": "gammoth",
-   "key": "gammoth",
-   "name": "巨兽",
-   "name_en": "Gammoth",
-   "name_ja": "ガムート",
-   "aliases": [],
-   "species": "巨兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
-   ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "原种",
-    "封面怪"
-   ]
-  },
-  {
    "id": "nakarkos",
    "key": "nakarkos",
    "name": "骸龙",
@@ -2107,27 +1717,6 @@
    "tags": [
     "原种",
     "封面怪"
-   ]
-  },
-  {
-   "id": "ahtal_ka",
-   "key": "ahtal ka",
-   "name": "阁螳螂",
-   "name_en": "Ahtal-Ka",
-   "name_ja": "アトラル・カ",
-   "aliases": [
-    "螳螂"
-   ],
-   "species": "甲虫种",
-   "elements": [],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [],
-   "first_game": "MHXX",
-   "debut_year": 2017,
-   "tags": [
-    "原种"
    ]
   },
   {
@@ -2235,58 +1824,6 @@
    ]
   },
   {
-   "id": "stonefist_hermitaur",
-   "key": "stonefist hermitaur",
-   "name": "矛碎盾蟹",
-   "name_en": "Stonefist Hermitaur",
-   "name_ja": "矛砕ダイミョウザザミ",
-   "aliases": [
-    "矛碎"
-   ],
-   "species": "甲壳种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "水属性异常",
-    "眩晕"
-   ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
-   "id": "rustrazor_ceanataur",
-   "key": "rustrazor ceanataur",
-   "name": "铠裂镰蟹",
-   "name_en": "Rustrazor Ceanataur",
-   "name_ja": "鎧裂ショウグンギザミ",
-   "aliases": [
-    "铠裂"
-   ],
-   "species": "甲壳种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "水属性异常",
-    "裂伤"
-   ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
    "id": "grimclaw_tigrex",
    "key": "grimclaw tigrex",
    "name": "荒钩爪轰龙",
@@ -2377,74 +1914,6 @@
     "雷属性异常",
     "眩晕"
    ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
-   "id": "redhelm_arzuros",
-   "key": "redhelm arzuros",
-   "name": "红兜青熊兽",
-   "name_en": "Redhelm Arzuros",
-   "name_ja": "紅兜アオアシラ",
-   "aliases": [
-    "红兜"
-   ],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "火",
-    "冰"
-   ],
-   "ailments": [],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
-   "id": "snowbaron_lagombi",
-   "key": "snowbaron lagombi",
-   "name": "大雪主白兔兽",
-   "name_en": "Snowbaron Lagombi",
-   "name_ja": "大雪主ウルクスス",
-   "aliases": [
-    "大雪主"
-   ],
-   "species": "牙兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
-   ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
-   "id": "drilltusk_tetsucabra",
-   "key": "drilltusk tetsucabra",
-   "name": "岩穿鬼蛙",
-   "name_en": "Drilltusk Tetsucabra",
-   "name_ja": "岩穿テツカブラ",
-   "aliases": [
-    "岩穿"
-   ],
-   "species": "两生种",
-   "elements": [],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [],
    "first_game": "MHX",
    "debut_year": 2015,
    "tags": [
@@ -2546,31 +2015,6 @@
    ],
    "ailments": [
     "水属性异常"
-   ],
-   "first_game": "MHX",
-   "debut_year": 2015,
-   "tags": [
-    "二名"
-   ]
-  },
-  {
-   "id": "elderfrost_gammoth",
-   "key": "elderfrost gammoth",
-   "name": "银岭巨兽",
-   "name_en": "Elderfrost Gammoth",
-   "name_ja": "銀嶺ガムート",
-   "aliases": [
-    "银岭"
-   ],
-   "species": "巨兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
    ],
    "first_game": "MHX",
    "debut_year": 2015,
@@ -3475,28 +2919,6 @@
    ]
   },
   {
-   "id": "bishaten",
-   "key": "bishaten",
-   "name": "天狗兽",
-   "name_en": "Bishaten",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "冰"
-   ],
-   "ailments": [
-    "毒",
-    "眩晕"
-   ],
-   "first_game": "MHRise",
-   "debut_year": 2021,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "magnamalo",
    "key": "magnamalo",
    "name": "怨虎龙",
@@ -3548,29 +2970,6 @@
    ]
   },
   {
-   "id": "goss_harag",
-   "key": "goss harag",
-   "name": "雪鬼兽",
-   "name_en": "Goss Harag",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "冰"
-   ],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
-    "冰属性异常"
-   ],
-   "first_game": "MHRise",
-   "debut_year": 2021,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "great_izuchi",
    "key": "great izuchi",
    "name": "镰鼬龙王",
@@ -3590,29 +2989,6 @@
    ]
   },
   {
-   "id": "tetranadon",
-   "key": "tetranadon",
-   "name": "河童蛙",
-   "name_en": "Tetranadon",
-   "name_ja": "",
-   "aliases": [],
-   "species": "两生种",
-   "elements": [
-    "水"
-   ],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "水属性异常"
-   ],
-   "first_game": "MHRise",
-   "debut_year": 2021,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "aknosom",
    "key": "aknosom",
    "name": "伞鸟",
@@ -3625,29 +3001,6 @@
    ],
    "weaknesses": [
     "雷"
-   ],
-   "ailments": [
-    "火属性异常"
-   ],
-   "first_game": "MHRise",
-   "debut_year": 2021,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "rakna_kadaki",
-   "key": "rakna kadaki",
-   "name": "妃蜘蛛",
-   "name_en": "Rakna-Kadaki",
-   "name_ja": "",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "冰"
    ],
    "ailments": [
     "火属性异常"
@@ -3679,27 +3032,6 @@
    "debut_year": 2021,
    "tags": [
     "原种"
-   ]
-  },
-  {
-   "id": "apex_arzuros",
-   "key": "apex arzuros",
-   "name": "首领青熊兽",
-   "name_en": "Apex Arzuros",
-   "name_ja": "",
-   "aliases": [
-    "霸主青熊兽"
-   ],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "冰"
-   ],
-   "ailments": [],
-   "first_game": "MHRise",
-   "debut_year": 2021,
-   "tags": [
-    "首领"
    ]
   },
   {
@@ -3976,53 +3308,6 @@
    ]
   },
   {
-   "id": "garangolm",
-   "key": "garangolm",
-   "name": "刚缠兽",
-   "name_en": "Garangolm",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [
-    "火属性异常",
-    "爆破"
-   ],
-   "first_game": "MHRS",
-   "debut_year": 2022,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "blood_orange_bishaten",
-   "key": "blood orange bishaten",
-   "name": "绯天狗兽",
-   "name_en": "Blood Orange Bishaten",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [
-    "火属性异常"
-   ],
-   "first_game": "MHRS",
-   "debut_year": 2022,
-   "tags": [
-    "亚种"
-   ]
-  },
-  {
    "id": "aurora_somnacanth",
    "key": "aurora somnacanth",
    "name": "冰人鱼龙",
@@ -4094,29 +3379,6 @@
    "debut_year": 2007,
    "tags": [
     "原种"
-   ]
-  },
-  {
-   "id": "pyre_rakna_kadaki",
-   "key": "pyre rakna kadaki",
-   "name": "炽妃蜘蛛",
-   "name_en": "Pyre Rakna-kadaki",
-   "name_ja": "",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [
-    "火属性异常"
-   ],
-   "first_game": "MHRS",
-   "debut_year": 2022,
-   "tags": [
-    "亚种"
    ]
   },
   {
@@ -4410,25 +3672,6 @@
    ]
   },
   {
-   "id": "guardian_doshaguma",
-   "key": "guardian doshaguma",
-   "name": "护辟兽",
-   "name_en": "Guardian Doshaguma",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "护龙"
-   ]
-  },
-  {
    "id": "rey_dau",
    "key": "rey dau",
    "name": "煌雷龙",
@@ -4444,27 +3687,6 @@
    ],
    "ailments": [
     "雷属性异常",
-    "麻痹"
-   ],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "lala_barina",
-   "key": "lala barina",
-   "name": "刺花蜘蛛",
-   "name_en": "Lala Barina",
-   "name_ja": "",
-   "aliases": [],
-   "species": "甲虫种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [
     "麻痹"
    ],
    "first_game": "MHWilds",
@@ -4513,25 +3735,6 @@
    "ailments": [
     "火属性异常"
    ],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "doshaguma",
-   "key": "doshaguma",
-   "name": "辟兽",
-   "name_en": "Doshaguma",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [],
-   "weaknesses": [
-    "火"
-   ],
-   "ailments": [],
    "first_game": "MHWilds",
    "debut_year": 2025,
    "tags": [
@@ -4656,48 +3859,6 @@
    ]
   },
   {
-   "id": "ajarakan",
-   "key": "ajarakan",
-   "name": "赫猿兽",
-   "name_en": "Ajarakan",
-   "name_ja": "",
-   "aliases": [],
-   "species": "牙兽种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [
-    "火属性异常"
-   ],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
-   "id": "xu_wu",
-   "key": "xu wu",
-   "name": "暗器蛸",
-   "name_en": "Xu Wu",
-   "name_ja": "シュー・ウー",
-   "aliases": [],
-   "species": "头足种",
-   "elements": [],
-   "weaknesses": [
-    "冰"
-   ],
-   "ailments": [],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "guardian_rathalos",
    "key": "guardian rathalos",
    "name": "护火龙",
@@ -4768,29 +3929,6 @@
    ]
   },
   {
-   "id": "nu_udra",
-   "key": "nu udra",
-   "name": "狱焰蛸",
-   "name_en": "Nu Udra",
-   "name_ja": "ヌ・エドラ",
-   "aliases": [],
-   "species": "头足种",
-   "elements": [
-    "火"
-   ],
-   "weaknesses": [
-    "水"
-   ],
-   "ailments": [
-    "火属性异常"
-   ],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
-   ]
-  },
-  {
    "id": "guardian_ebony_odogaron",
    "key": "guardian ebony odogaron",
    "name": "护凶爪龙",
@@ -4812,25 +3950,6 @@
    "debut_year": 2025,
    "tags": [
     "护龙"
-   ]
-  },
-  {
-   "id": "chatacabra",
-   "key": "chatacabra",
-   "name": "缠蛙",
-   "name_en": "Chatacabra",
-   "name_ja": "",
-   "aliases": [],
-   "species": "两生种",
-   "elements": [],
-   "weaknesses": [
-    "雷"
-   ],
-   "ailments": [],
-   "first_game": "MHWilds",
-   "debut_year": 2025,
-   "tags": [
-    "原种"
    ]
   }
  ]

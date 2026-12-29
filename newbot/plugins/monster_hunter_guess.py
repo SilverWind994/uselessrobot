@@ -6,9 +6,10 @@
     猜测 | 种类 | 自身属性 | 主弱点 | 状态异常 | 首次登场 | 标签
 
 - 绿色：完全一致；黄色：有交集 / 数值接近；红色：不对
+- 色盲友好：每个彩色格子右上角有形状标记（○=绿 △=黄 ×=红）
 - 首次登场列附带 ↑（答案更晚）/ ↓（答案更早）
 
-数据：newbot/assets/monster_hunter/data.json（约 200 只大型怪物，跨作品合并）。
+数据：newbot/assets/monster_hunter/data.json（约 160 只龙种怪物，跨作品合并）。
 群里全群共用一局（大家轮流猜同一只怪），私聊则每人独立一局。
 """
 
@@ -41,6 +42,7 @@ HELP_TEXT = (
     "（也可以「猜怪猎 火龙」这样带名字猜）\n"
     "每次猜测会返回一张反馈表：\n"
     "  绿=完全一致　黄=有交集/接近　红=不对\n"
+    "  色盲友好：格子右上角 ○=绿 △=黄 ×=红\n"
     "  首次登场列带 ↑ 表示答案更晚、↓ 表示答案更早\n"
     "列：种类 / 自身属性 / 主弱点 / 状态异常 / 首次登场 / 标签\n"
     "例：猜「火龙」，反馈里「种类=飞龙种」绿，「首次登场=MH1 2004」会带 ↑ 说明答案更晚\n"
@@ -285,6 +287,25 @@ def _draw_lines(draw, box, lines, fonts, fills):
         cy += th + 4
 
 
+def _draw_marker(draw, box, bg, fg, color):
+    """色盲友好的右上角标记：绿=○ 黄=△ 红=×（灰/未知不画）"""
+    if color not in ("green", "yellow", "red"):
+        return
+    x0, y0, x1, y1 = box
+    cx, cy = x1 - 14, y0 + 14
+    r = 4.5
+    # 先铺一块和格子同色的小底，避免压到文字
+    draw.rounded_rectangle((cx - 8, cy - 8, cx + 8, cy + 8), radius=5, fill=bg)
+    if color == "green":
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), outline=fg, width=2)
+    elif color == "yellow":
+        pts = [(cx, cy - r - 1), (cx - r - 1, cy + r - 1), (cx + r + 1, cy + r - 1)]
+        draw.line(pts + [pts[0]], fill=fg, width=2, joint="curve")
+    else:
+        draw.line((cx - r, cy - r, cx + r, cy + r), fill=fg, width=2)
+        draw.line((cx - r, cy + r, cx + r, cy - r), fill=fg, width=2)
+
+
 def render_board(records, path: str) -> str:
     """把本局所有猜测记录画成图片。records: [{"guess": monster, "feedback": {...}}]"""
     width = PAD * 2 + sum(COL_WIDTHS) + GAP * (len(COL_WIDTHS) - 1)
@@ -336,6 +357,7 @@ def render_board(records, path: str) -> str:
                 else:
                     _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines,
                                 [body_font] * len(lines), fg)
+            _draw_marker(draw, (x, y, x + col_w, y + ROW_H), bg, fg, cell["color"])
             x += col_w + GAP
         y += ROW_H + GAP
 
@@ -473,7 +495,7 @@ class MonsterHunterGuessPlugin:
                 "starter_name": ctx.sender_nickname or "",
                 "started": time.time(),
             }
-        who = "本群成员都可以一起猜" if ctx.is_group else "请猜一只怪物猎人大型怪物"
+        who = "本群成员都可以一起猜" if ctx.is_group else "请猜一只怪物猎人龙种怪物"
         self._sender.reply(
             ctx,
             f"{announce_prefix}{who}。\n"

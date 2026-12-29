@@ -28,6 +28,7 @@ from plugins.red_packet import RedPacketPlugin
 from plugins.bilibili_live import BilibiliLivePlugin
 from plugins.leaguetwo import LeagueTwoPlugin
 from plugins.monster_hunter_guess import MonsterHunterGuessPlugin
+from plugins.game_guess import GameGuessPlugin
 
 # AI 自动回复读取的群聊上下文条数
 GROUP_CHAT_CONTEXT_LEN = 20
@@ -124,6 +125,10 @@ class Bot:
         self._mh_guess = MonsterHunterGuessPlugin(self._sender)
         self._mh_guess.register(self._router)
 
+        # 猜游戏作品插件
+        self._game_guess = GameGuessPlugin(self._sender)
+        self._game_guess.register(self._router)
+
         # 快艇骰子插件（奖励复用猫猫远征队的鱼干）
         self._yahtzee = YahtzeePlugin(self._sender, cat_game)
         self._yahtzee.register(self._router)
@@ -202,6 +207,10 @@ class Bot:
 
         # 怪物猎人猜怪：有进行中的对局时，直接把怪物名消息当作猜测
         if self._mh_guess.handle_message(ctx):
+            return {}
+
+        # 猜游戏作品：有进行中的对局时，直接把游戏名消息当作猜测
+        if self._game_guess.handle_message(ctx):
             return {}
 
         self._handle_group_chat(ctx)

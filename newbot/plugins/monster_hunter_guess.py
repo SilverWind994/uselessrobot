@@ -9,7 +9,7 @@
 - 首次登场列附带 ↑（答案更晚）/ ↓（答案更早）
 
 数据：newbot/assets/monster_hunter/data.json（约 200 只大型怪物，跨作品合并）。
-每个 QQ 用户在各自会话（群聊或私聊）里独立一局，互不影响。
+群里全群共用一局（大家轮流猜同一只怪），私聊则每人独立一局。
 """
 
 import json
@@ -49,7 +49,7 @@ HELP_TEXT = (
     "  猜怪猎 提示 —— 逐步给提示\n"
     "  猜怪猎 结束 —— 放弃并公布答案\n"
     "  猜怪猎 换一题 —— 重新开一局\n"
-    "每局最多猜 15 次；群聊/私聊各自独立进度，只在本会话生效\n"
+    "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
     "支持官方中文名、英文名、日文名和常见别名/简称"
 )
 
@@ -347,7 +347,7 @@ def render_board(records, path: str) -> str:
 # ==================== 插件主体 ====================
 
 class MonsterHunterGuessPlugin:
-    """怪物猎人猜怪：每个用户在各会话（群/私聊）独立进度"""
+    """怪物猎人猜怪：群聊里全群共用一局，私聊里每人独立一局"""
 
     _SUB_ALIASES = {
         "帮助": "help", "help": "help", "玩法": "help",
@@ -360,7 +360,7 @@ class MonsterHunterGuessPlugin:
 
     def __init__(self, sender: MessageSender):
         self._sender = sender
-        self._sessions = {}  # (group_id or 0, user_id) -> session
+        self._sessions = {}  # ("g", 群号) 或 ("p", QQ号) -> session
         self._lock = threading.Lock()
         _load_monsters()
 
@@ -370,12 +370,15 @@ class MonsterHunterGuessPlugin:
         router.register(
             PRIMARY_NAMES,
             self.cmd_entry,
-            description="怪物猎人猜怪（子指令：提示/结束/换一题/帮助）",
+            description="怪物猎人猜怪（子指令：教学/提示/结束/换一题）",
         )
 
     @staticmethod
     def _session_key(ctx: CommandContext):
-        return (ctx.group_id if ctx.is_group else 0, ctx.user_id)
+        # 群聊：全群共用一局；私聊：每人独立一局
+        if ctx.is_group:
+            return ("g", ctx.group_id)
+        return ("p", ctx.user_id)
 
     def _is_command_name(self, text: str) -> bool:
         head = text.strip().split(" ", 1)[0].lower()
@@ -440,13 +443,17 @@ class MonsterHunterGuessPlugin:
         key = self._session_key(ctx)
         with self._lock:
             existing = self._sessions.get(key)
+            records = list(existing["guesses"]) if existing else None
         if existing:
+            who = "本群" if ctx.is_group else "你"
             self._sender.reply(
                 ctx,
-                f"你在这个会话里还有一局进行中（已猜 {len(existing['guesses'])} 次）。\n"
+                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次）。\n"
                 "直接发怪物名继续猜；发送「猜怪猎 提示」看提示，"
                 "「猜怪猎 结束」放弃，「猜怪猎 换一题」重开。",
             )
+            if records:
+                self._send_board(ctx, key, records)
             return
         self._start_round(ctx)
 
@@ -462,14 +469,17 @@ class MonsterHunterGuessPlugin:
                 "answer": answer,
                 "guesses": [],
                 "hint_level": 0,
+                "starter_id": ctx.user_id,
+                "starter_name": ctx.sender_nickname or "",
                 "started": time.time(),
             }
+        who = "本群成员都可以一起猜" if ctx.is_group else "请猜一只怪物猎人大型怪物"
         self._sender.reply(
             ctx,
-            f"{announce_prefix}请猜一只怪物猎人大型怪物。\n"
+            f"{announce_prefix}{who}。\n"
             "直接发送怪物名字即可（中文/英文/日文/常见别名都行）；\n"
             "例：火龙、轰龙、迅龙、Rathalos …\n"
-            "发送「猜怪猎 提示」获取提示，「猜怪猎 帮助」查看玩法。",
+            "发送「猜怪猎 提示」获取提示，「猜怪猎 教学」查看玩法。",
         )
 
     def cmd_hint(self, ctx: CommandContext) -> None:
@@ -477,7 +487,8 @@ class MonsterHunterGuessPlugin:
         with self._lock:
             session = self._sessions.get(key)
             if not session:
-                msg = "你还没有开始对局，发送「猜怪猎」开始一局。"
+                msg = ("本群还没有开始对局" if ctx.is_group else "你还没有开始对局") + \
+                      "，发送「猜怪猎」开始一局。"
             else:
                 ans = session["answer"]
                 level = session["hint_level"]
@@ -516,7 +527,7 @@ class MonsterHunterGuessPlugin:
         with self._lock:
             session = self._sessions.pop(key, None)
         if not session:
-            self._sender.reply(ctx, "你现在没有进行中的对局。")
+            self._sender.reply(ctx, "本群现在没有进行中的对局。" if ctx.is_group else "你现在没有进行中的对局。")
             return
         ans = session["answer"]
         extra = f"共猜了 {len(session['guesses'])} 次。" if session["guesses"] else ""
@@ -538,7 +549,11 @@ class MonsterHunterGuessPlugin:
         with self._lock:
             session = self._sessions.get(key)
         if not session:
-            self._sender.reply(ctx, "你还没有开始对局，发送「猜怪猎」开始一局。")
+            self._sender.reply(
+                ctx,
+                "本群还没有开始对局，发送「猜怪猎」开始一局。" if ctx.is_group
+                else "你还没有开始对局，发送「猜怪猎」开始一局。",
+            )
             return
         monster, candidates = lookup_monster(query)
         if monster is None:
@@ -556,18 +571,23 @@ class MonsterHunterGuessPlugin:
 
     def _apply_guess(self, ctx: CommandContext, monster: dict) -> None:
         key = self._session_key(ctx)
-        target = Target.from_data(ctx.raw_data)
         with self._lock:
             session = self._sessions.get(key)
             if not session:
                 return
             answer = session["answer"]
             if any(r["guess"]["id"] == monster["id"] for r in session["guesses"]):
-                dup_msg = f"你这一局已经猜过【{monster['name']}】了，换一只试试。"
+                who = "本群" if ctx.is_group else "你这一局"
+                dup_msg = f"{who}已经猜过【{monster['name']}】了，换一只试试。"
                 session_snapshot = None
             else:
                 feedback = compute_feedback(monster, answer)
-                session["guesses"].append({"guess": monster, "feedback": feedback})
+                session["guesses"].append({
+                    "guess": monster,
+                    "feedback": feedback,
+                    "user_id": ctx.user_id,
+                    "user_name": ctx.sender_nickname or "",
+                })
                 won = monster["id"] == answer["id"]
                 out_of_tries = len(session["guesses"]) >= MAX_GUESSES
                 records = list(session["guesses"])
@@ -581,20 +601,15 @@ class MonsterHunterGuessPlugin:
             return
 
         records, won, out_of_tries, count = session_snapshot
-        path = os.path.join(MH_DIR, f"guess_{key[0]}_{key[1]}.png")
-        try:
-            render_board(records, path)
-            self._sender.send_image(target, path)
-        except Exception as exc:
-            print(f"[MonsterHunterGuess] render failed: {exc}")
-            self._sender.reply(ctx, "反馈图生成失败，请稍后再试。")
-            return
+        self._send_board(ctx, key, records)
 
         ans = answer
+        guesser = ctx.sender_nickname or "群友"
         if won:
+            prefix = f"🎉 {guesser} 猜中了！" if ctx.is_group else "🎉 猜中了！"
             self._sender.reply(
                 ctx,
-                f"🎉 猜中了！答案就是【{ans['name']}】（{ans['species']}，"
+                f"{prefix}答案就是【{ans['name']}】（{ans['species']}，"
                 f"首次登场 {ans['first_game']} {ans['debut_year']}）！\n"
                 f"共用了 {count} 次猜测。发送「猜怪猎」再来一局。",
             )
@@ -605,3 +620,15 @@ class MonsterHunterGuessPlugin:
                 f"（{ans['species']}，首次登场 {ans['first_game']} {ans['debut_year']}）。\n"
                 "发送「猜怪猎」再来一局。",
             )
+
+    def _send_board(self, ctx: CommandContext, key, records) -> bool:
+        target = Target.from_data(ctx.raw_data)
+        path = os.path.join(MH_DIR, f"guess_{key[0]}_{key[1]}.png")
+        try:
+            render_board(records, path)
+            self._sender.send_image(target, path)
+            return True
+        except Exception as exc:
+            print(f"[MonsterHunterGuess] render failed: {exc}")
+            self._sender.reply(ctx, "反馈图生成失败，请稍后再试。")
+            return False

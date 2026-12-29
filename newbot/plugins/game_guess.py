@@ -69,7 +69,7 @@ HELP_TEXT = (
 
 # ==================== 数据加载与查名 ====================
 
-_PUNCT_RE = re.compile(r"[\s'’\-·.。:：()（）\[\]【】,，!！?？]")
+_PUNCT_RE = re.compile(r"[\s'’\-–—−‐‑‒―·.。:：()（）\[\]【】,，!！?？]")
 _MEASURE_DRAW = ImageDraw.Draw(Image.new("RGB", (1, 1)))
 _CACHE = {}
 _CACHE_LOCK = threading.Lock()

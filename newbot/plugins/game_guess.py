@@ -14,6 +14,7 @@
 群里全群共用一局（大家轮流猜同一款游戏），私聊则每人独立一局。
 """
 
+import difflib
 import json
 import os
 import random
@@ -58,7 +59,7 @@ HELP_TEXT = (
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
     "题库约 5400 款（跨平台合并版本），其中约 480 款知名作品会出题；\n"
     "其余作品也可以猜，用来缩小范围\n"
-    "支持中文名、英文名、常见简称/别名"
+    "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配"
 )
 
 # ==================== 数据加载与查名 ====================
@@ -116,6 +117,68 @@ def _get_index():
         return _CACHE["index"]
 
 
+_ROMAN_NUM = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7",
+              "viii": "8", "ix": "9", "x": "10", "xi": "11", "xii": "12"}
+_ACRO_SKIP = {"the", "a", "an"}
+
+
+def _is_subsequence(short: str, long: str) -> bool:
+    """short 的每个字符按顺序出现在 long 中（允许漏字）"""
+    it = iter(long)
+    return all(ch in it for ch in short)
+
+
+def _acronym_match(raw_name: str, q: str) -> bool:
+    """英文名各单词首字母缩写，如 mhw -> Monster Hunter: World、ff7 -> Final Fantasy VII"""
+    tokens = [re.sub(r"[^0-9a-z]", "", t) for t in (raw_name or "").lower().split()]
+    tokens = [t for t in tokens if t and t not in _ACRO_SKIP] or \
+             [re.sub(r"[^0-9a-z]", "", t) for t in (raw_name or "").lower().split()]
+    tokens = [t for t in tokens if t]
+    if len(tokens) < 2:
+        return False
+    acro = []
+    for t in tokens:
+        acro.append(t if t.isdigit() else _ROMAN_NUM.get(t, t[0]))
+    acronym = "".join(acro)
+    return bool(acronym) and acronym == q
+
+
+def _fuzzy_score(q: str, raw_name: str) -> float:
+    """对单个名字做模糊匹配打分（0 表示不匹配，越高越像）"""
+    nn = norm(raw_name)
+    if not q or not nn:
+        return 0.0
+    # 1) 英文首字母缩写（mhw / ff7 / codmw2）
+    if _acronym_match(raw_name, q):
+        return 0.93
+    # 2) 漏字/漏词：输入是名字的有序子序列，如「塞尔达王国之泪」→「塞尔达传说王国之泪」
+    if 3 <= len(q) <= len(nn) and len(q) / len(nn) >= 0.5 and _is_subsequence(q, nn):
+        return 0.80 + 0.10 * (len(q) / len(nn))
+    # 3) 错别字/拼错：字符序列相似度（允许少量增删改、顺序颠倒）
+    if len(q) >= 3 and abs(len(q) - len(nn)) <= max(2, len(nn) // 2):
+        ratio = difflib.SequenceMatcher(None, q, nn).ratio()
+        if ratio >= 0.75:
+            return ratio
+    return 0.0
+
+
+def _fuzzy_candidates(games, q: str):
+    """返回 [(score, game), ...]"""
+    out = []
+    for g in games:
+        names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
+        best = 0.0
+        for n in names:
+            s = _fuzzy_score(q, n)
+            if s > best:
+                best = s
+                if best >= 0.93:
+                    break
+        if best > 0:
+            out.append((best, g))
+    return out
+
+
 def lookup_game(query: str):
     """解析玩家输入 → (game, candidates)。
 
@@ -134,7 +197,7 @@ def lookup_game(query: str):
     # 2) 别名精确
     if q in alias:
         return alias[q], []
-    # 3) 子串模糊：玩家输入是名字/别名的一部分，或名字包含玩家输入
+    # 3) 子串：玩家输入是名字/别名的一部分，或名字包含玩家输入
     matched = []
     for g in games:
         names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
@@ -148,7 +211,24 @@ def lookup_game(query: str):
                 break
     if len(matched) == 1:
         return matched[0], []
-    return None, matched[:8]
+    if len(matched) > 1:
+        return None, matched[:8]
+    # 4) 模糊匹配：漏字、错别字、英文首字母缩写（如 mhw）
+    scored = _fuzzy_candidates(games, q)
+    if not scored:
+        return None, []
+    scored.sort(key=lambda x: -x[0])
+    best_score, best_game = scored[0]
+    second = scored[1][0] if len(scored) > 1 else 0.0
+    if best_score >= 0.75 and best_score - second >= 0.05:
+        return best_game, []
+    cands = []
+    for sc, g in scored:
+        if sc < max(0.75, best_score - 0.12):
+            break
+        if g not in cands:
+            cands.append(g)
+    return None, cands[:8]
 
 
 # ==================== 反馈计算 ====================

@@ -3,12 +3,14 @@
 玩法：发送「猜游戏」开始一局，然后直接发游戏名字猜测（或「猜游戏 游戏名」）。
 每次猜测返回一张图片反馈表：
 
-    猜测 | 平台 | 类型 | 发行年份 | 销量 | Steam好评率
+    猜测 | 平台 | 类型 | 题材 | 年份 | 销量(百万) | Steam好评率 | MC评分 | 开发商 | 发行商
 
 - 绿色：完全一致；黄色：有交集 / 数值接近；红色：不对；灰色：该作无此数据
 - 色盲友好：每个彩色格子右上角有形状标记（○=绿 △=黄 ×=红）
-- 发行年份 / 销量 / Steam好评率 列附带 ↑（答案更大/更晚）/ ↓（答案更小/更早）
+- 年份 / 销量 / 好评率 / MC评分 列附带 ↑（答案更大/更晚）/ ↓（答案更小/更早）
 - 同一作品的各平台版本、重制版合并为一条；平台归并为 PC / PlayStation / Xbox / 任天堂 / 手机·掌机 / 其他主机
+- 题材/主题：科幻/奇幻/历史/战争/末日/恐怖/赛博朋克/蒸汽朋克/机甲/犯罪悬疑/超级英雄/恋爱/生存
+- MC评分 = Metacritic 媒体均分；开发商 / 发行商最多显示 2 家
 
 数据：newbot/assets/game_guess/data.json（约 5400 条，其中约 480 款资料完整的知名作品会出题）。
 群里全群共用一局（大家轮流猜同一款游戏），私聊则每人独立一局。
@@ -36,6 +38,7 @@ MAX_GUESSES = 15
 YEAR_CLOSE_DIFF = 3        # 发行年份相差 <= 3 年算「接近」
 SALES_CLOSE_RATIO = 0.25   # 销量相差 <= 25% 算「接近」
 STEAM_CLOSE_DIFF = 5       # Steam 好评率相差 <= 5 个百分点算「接近」
+MC_CLOSE_DIFF = 5          # Metacritic 评分相差 <= 5 分算「接近」
 
 # 指令名
 PRIMARY_NAMES = ["猜游戏", "猜作品", "猜游戏名", "游戏猜猜"]
@@ -47,8 +50,10 @@ HELP_TEXT = (
     "每次猜测会返回一张反馈表：\n"
     "  绿=完全一致　黄=有交集/接近　红=不对　灰=该作没有这项数据\n"
     "  色盲友好：格子右上角 ○=绿 △=黄 ×=红\n"
-    "  年份/销量/好评率列带 ↑ 表示答案更大更晚、↓ 表示答案更小更早\n"
-    "列：平台 / 类型 / 发行年份 / 销量（百万份）/ Steam好评率\n"
+    "  年份/销量/好评率/MC评分列带 ↑ 表示答案更大更晚、↓ 表示答案更小更早\n"
+    "列：平台 / 类型 / 题材 / 年份 / 销量（百万份）/ Steam好评率 / MC评分 / 开发商 / 发行商\n"
+    "  题材：科幻/奇幻/历史/战争/末日/恐怖/赛博朋克/蒸汽朋克/机甲/犯罪悬疑/超级英雄/恋爱/生存\n"
+    "  MC评分 = Metacritic 媒体均分（满分100）\n"
     "例：猜「赛博朋克2077」→ 类型「动作/角色扮演」绿，平台有 PC 但没有 Xbox 和任天堂，\n"
     "    发行年份 2020 带 ↓ 表示答案更早。\n"
     "子指令：\n"
@@ -272,6 +277,16 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
         "text": "/".join(guess["genres"]),
         "arrow": "",
     }
+    # 题材 / 主题
+    gt, at = guess.get("themes") or [], answer.get("themes") or []
+    if not gt or not at:
+        fb["themes"] = {"color": "gray", "text": "无数据", "arrow": ""}
+    else:
+        fb["themes"] = {
+            "color": _set_color(gt, at),
+            "text": "/".join(gt),
+            "arrow": "",
+        }
 
     # 发行年份（数值越大越晚）
     gy, ay = guess["year"], answer["year"]
@@ -320,14 +335,48 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
             "text": f"{gp}%",
             "arrow": "↑" if ap > gp else ("↓" if ap < gp else ""),
         }
+
+    # Metacritic 评分（满分 100）
+    gm, am = guess.get("metacritic"), answer.get("metacritic")
+    if gm is None or am is None:
+        fb["metacritic"] = {"color": "gray", "text": "无数据", "arrow": ""}
+    else:
+        if gm == am:
+            mc = "green"
+        elif abs(am - gm) <= MC_CLOSE_DIFF:
+            mc = "yellow"
+        else:
+            mc = "red"
+        fb["metacritic"] = {
+            "color": mc,
+            "text": str(gm),
+            "arrow": "↑" if am > gm else ("↓" if am < gm else ""),
+        }
+
+    # 开发商 / 发行商（集合比较；有 QID 时优先按 QID 比较，避免译名/大小写差异）
+    for key, id_key in (("developers", "developer_ids"), ("publishers", "publisher_ids")):
+        gv = guess.get(key) or []
+        av = answer.get(key) or []
+        if not gv or not av:
+            fb[key] = {"color": "gray", "text": "未知", "arrow": ""}
+        else:
+            gi = guess.get(id_key) or []
+            ai = answer.get(id_key) or []
+            if gi and ai and len(gi) == len(gv) and len(ai) == len(av):
+                color = _set_color(gi, ai)
+            else:
+                color = _set_color([v.strip().lower() for v in gv],
+                                   [v.strip().lower() for v in av])
+            fb[key] = {"color": color, "text": "/".join(gv), "arrow": ""}
     return fb
 
 
 # ==================== 图片渲染 ====================
 
-HEADERS = ["猜测", "平台", "类型", "发行年份", "销量(百万)", "Steam好评率"]
-COL_WIDTHS = [186, 156, 148, 104, 116, 128]
-COL_KEYS = [None, "platforms", "genres", "year", "sales", "steam_pct"]
+HEADERS = ["猜测", "平台", "类型", "题材", "年份", "销量(百万)", "Steam好评率", "Metacritic", "开发商", "发行商"]
+COL_WIDTHS = [160, 128, 104, 104, 80, 84, 94, 88, 142, 142]
+COL_KEYS = [None, "platforms", "genres", "themes", "year", "sales", "steam_pct", "metacritic",
+            "developers", "publishers"]
 
 COLORS = {
     "green": ((178, 224, 184), (38, 52, 40)),
@@ -343,7 +392,7 @@ BOARD_BG = (248, 249, 251)
 GAP = 6
 PAD = 16
 HEADER_H = 46
-ROW_H = 58
+ROW_H = 66
 
 
 def _font(size: int, bold: bool = False):
@@ -439,10 +488,10 @@ def render_board(records, path: str) -> str:
     height = PAD * 2 + HEADER_H + GAP + len(records) * (ROW_H + GAP) - GAP
     image = Image.new("RGB", (width, height), BOARD_BG)
     draw = ImageDraw.Draw(image)
-    header_font = _font(18, bold=True)
-    body_font = _font(16)
-    name_font = _font(16, bold=True)
-    small_font = _font(13)
+    header_font = _font(15, bold=True)
+    body_font = _font(14)
+    name_font = _font(15, bold=True)
+    small_font = _font(12)
 
     # 表头
     x = PAD

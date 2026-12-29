@@ -3,17 +3,22 @@
 玩法：发送「猜尖塔」开始一局，然后直接发卡牌名字猜测（或「猜尖塔 痛击」）。
 每次猜测返回一张图片反馈表：
 
-    猜测 | 角色 | 稀有度 | 类型 | 费用 | 目标 | 伤害 | 格挡 | 特性
+    猜测 | 版本 | 角色 | 稀有度 | 类型 | 费用 | 目标 | 伤害 | 格挡 | 特性
 
 - 绿色：完全一致；黄色：有交集 / 数值接近；红色：不对；灰色：无此项数据
 - 色盲友好：每个彩色格子右上角有形状标记（○=绿 △=黄 ×=红）
-- 稀有度按 基础<普通<罕见<稀有 排序，旁边一格算黄并带 ↑↓
-- 费用旁边一格算黄；伤害 / 格挡相差 25% 以内算黄；数值列带 ↑（答案更高）/ ↓（答案更低）
+- 版本：一代 / 二代 / 两代都有（同名同职业卡在两代都出现）；「两代都有」与一代或二代比对算黄
+- 稀有度按 基础<普通<罕见<稀有<先古 排序，旁边一格算黄并带 ↑↓
+- 费用旁边一格算黄（杀戮尖塔2 储君的星费显示为「能量+星★」，如 1+2★）；伤害 / 格挡相差 25% 以内算黄；
+  数值列带 ↑（答案更高）/ ↓（答案更低）
 - 特性：消耗 / 虚无 / 固有 / 保留 / 抽牌 / 能量 / 易伤 / 虚弱 / 脆弱 / 中毒 /
-  力量 / 敏捷 / 治疗 / 弃牌 / 充能球 / 姿态 / 小刀
+  力量 / 敏捷 / 治疗 / 弃牌 / 充能球 / 姿态 / 小刀 / 射击 / 瞄准 / 拉伸 / 悲伤 / 喜悦 /
+  旋律 / 扎穿 / 松脱 / 塔罗牌 / 荆棘 / 活力 / 奇巧 / 永恒 / 召唤 / 奥斯提 / 灾厄 /
+  灵魂 / 铸造 / 星费 / 覆甲 / 重放
 
-数据：newbot/assets/sts_cards/data.json（450 张卡：杀戮尖塔1 359 张 + 杀戮尖塔2 beta 愚者 91 张，
-其中 431 张可出题，诅咒/状态牌只可猜不出题）。
+数据：newbot/assets/sts_cards/data.json（1001 张卡：杀戮尖塔1 359 张 + 杀戮尖塔2 642 张
+（铁甲战士2/静默猎手2/故障机器人2/储君/亡灵契约师/愚者/无色2/诅咒2），全部 1001 张都会出题，
+包含诅咒/状态牌）。同名卡（打击/防御/痛击等）必须带上角色或世代再猜，如 铁甲战士打击、观者防御。
 群里全群共用一局（大家轮流猜同一张牌），私聊则每人独立一局。
 统一终止指令「结束猜测」（也可用「猜尖塔 结束」）。
 """
@@ -51,22 +56,25 @@ HELP_TEXT = (
     "每次猜测会返回一张反馈表：\n"
     "  绿=完全一致　黄=有交集/接近　红=不对　灰=该牌没有这项数据\n"
     "  色盲友好：格子右上角 ○=绿 △=黄 ×=红\n"
-    "列：角色 / 稀有度 / 类型 / 费用 / 目标 / 伤害 / 格挡 / 特性\n"
+    "列：版本 / 角色 / 稀有度 / 类型 / 费用 / 目标 / 伤害 / 格挡 / 特性\n"
+    "  版本：一代 / 二代 / 两代都有（同名同职业卡两代都出现）；「两代都有」和一代/二代比对算黄\n"
     "  稀有度：基础<普通<罕见<稀有<先古，相邻算黄；特殊/诅咒只能全对才绿\n"
-    "  费用：数字相邻（差1）算黄；X / 不可打出 要完全相同\n"
+    "  费用：数字相邻（差1）算黄；X / 不可打出 要完全相同；星费显示为「能量+星★」（如 1+2★）\n"
     "  目标：单体敌人和全体敌人互相算黄（友方单体/全体友方同理）\n"
     "  伤害/格挡：相差 25% 以内算黄；带 ↑ 答案数值更高，↓ 答案数值更低\n"
     "  特性：消耗/虚无/固有/保留/抽牌/能量/易伤/虚弱/脆弱/中毒/力量/敏捷/治疗/弃牌/充能球/姿态/小刀\n"
     "        射击/瞄准/拉伸/悲伤/喜悦/旋律/扎穿/松脱/塔罗牌/荆棘/活力\n"
-    "例：猜「痛击」→ 角色「铁甲战士」绿，类型「攻击」绿，费用 2 带 ↑ 表示答案费用更高。\n"
+    "        奇巧/永恒/召唤/奥斯提/灾厄/灵魂/铸造/星费/覆甲/重放\n"
+    "例：猜「铁甲战士痛击」→ 角色「铁甲战士」绿，类型「攻击」绿，费用 2。\n"
     "子指令：\n"
     "  猜尖塔 教学 —— 查看玩法教学\n"
     "  猜尖塔 提示 —— 逐步给提示\n"
     "  猜尖塔 结束 —— 放弃并公布答案（也可以直接用统一指令「结束猜测」）\n"
     "  猜尖塔 换一题 —— 重新开一局\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库 450 张（杀戮尖塔1 四职业 + 无色 + 诅咒/状态，以及杀戮尖塔2 愚者 91 张），\n"
-    "其中 431 张会出题，其余也可猜来缩小范围\n"
+    "题库 1001 张：杀戮尖塔1（四职业/观者/无色/诅咒）359 张 + 杀戮尖塔2 642 张\n"
+    "（铁甲战士2/静默猎手2/故障机器人2/储君/亡灵契约师/愚者/无色2/诅咒2），全部都会出题\n"
+    "同名卡（打击/防御/痛击等）要带上角色或世代再猜，如：铁甲战士打击、观者防御、铁甲战士2痛击\n"
     "支持中文名、英文名；记不全、错别字也能模糊匹配"
 )
 
@@ -99,7 +107,7 @@ def _load_cards():
 
 
 def _build_index(cards):
-    """返回 (canonical_index, alias_index, base_map)"""
+    """返回 (canonical_index, alias_index, base_map)；前两项的值为列表（同名卡可能多张）"""
     canonical = {}
     alias = {}
     base_map = {}
@@ -107,11 +115,15 @@ def _build_index(cards):
         keys = {norm(c["name"]), norm(c.get("name_en", "")), norm(c["id"])}
         for k in keys:
             if k:
-                canonical.setdefault(k, c)
+                lst = canonical.setdefault(k, [])
+                if c not in lst:
+                    lst.append(c)
         for a in c.get("aliases", []):
             k = norm(a)
             if k:
-                alias.setdefault(k, c)
+                lst = alias.setdefault(k, [])
+                if c not in lst:
+                    lst.append(c)
         base = c.get("base_name") or c["name"]
         if base != c["name"]:
             base_map.setdefault(norm(base), []).append(c)
@@ -179,18 +191,29 @@ def lookup_card(query: str, strict: bool = False):
     """
     cards = _load_cards()
     canonical, alias, base_map = _get_index()
-    q = norm(query)
+    raw = (query or "").strip()
+    variants = [raw]
+    parts = raw.split()
+    if len(parts) == 2:
+        variants.append(parts[1] + parts[0])  # 支持「打击 铁甲战士」这种角色写后面的格式
+    qs = []
+    for v in variants:
+        qv = norm(v)
+        if qv and qv not in qs:
+            qs.append(qv)
+    q = qs[0] if qs else ""
     if not q:
         return None, []
-    # 1) 官方名 / 英文名 / id 精确
-    if q in canonical:
-        return canonical[q], []
-    # 2) 别名精确（如 铁甲打击）
-    if q in alias:
-        return alias[q], []
-    # 3) 同名基础牌（打击/防御 各有 4 职业版本）：返回候选
-    if q in base_map:
-        return None, list(base_map[q])
+    # 1) 官方名 / 英文名 / id 精确；2) 别名精确（如 铁甲打击）；3) 同名卡（打击/防御等）→ 返回候选要求带上角色
+    for qv in qs:
+        for idx in (canonical, alias):
+            hit = idx.get(qv)
+            if hit:
+                if len(hit) == 1:
+                    return hit[0], []
+                return None, list(hit)
+        if qv in base_map:
+            return None, list(base_map[qv])
     if strict:
         return None, []
     # 4) 子串：玩家输入是名字/别名的一部分
@@ -250,6 +273,18 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
     返回每列：{"color": green/yellow/red/gray, "text": str, "arrow": "↑"/"↓"/""}
     """
     fb = {}
+
+    # 版本：一代 / 二代 / 两代都有（按集合语义：「两代都有」={一代,二代}，与任意一代有交集算黄）
+    def _ver_set(v):
+        return {"一代", "二代"} if v == "两代都有" else {v}
+    gv, av = _ver_set(guess.get("version", "一代")), _ver_set(answer.get("version", "一代"))
+    if gv == av:
+        vc = "green"
+    elif gv & av:
+        vc = "yellow"
+    else:
+        vc = "red"
+    fb["version"] = {"color": vc, "text": guess.get("version", "一代"), "arrow": ""}
 
     # 角色（职业 / 无色 / 诅咒）
     fb["color"] = {
@@ -338,9 +373,9 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
 
 # ==================== 图片渲染 ====================
 
-HEADERS = ["猜测", "角色", "稀有度", "类型", "费用", "目标", "伤害", "格挡", "特性"]
-COL_WIDTHS = [172, 100, 76, 64, 82, 88, 70, 70, 196]
-COL_KEYS = [None, "color", "rarity", "type", "cost", "target", "damage", "block", "traits"]
+HEADERS = ["猜测", "版本", "角色", "稀有度", "类型", "费用", "目标", "伤害", "格挡", "特性"]
+COL_WIDTHS = [160, 86, 112, 76, 64, 82, 88, 70, 70, 196]
+COL_KEYS = [None, "version", "color", "rarity", "type", "cost", "target", "damage", "block", "traits"]
 
 COLORS = {
     "green": ((178, 224, 184), (38, 52, 40)),
@@ -636,8 +671,24 @@ class StsCardGuessPlugin:
     # ==================== 子指令实现 ====================
 
     def _reply_candidates(self, ctx: CommandContext, query: str, candidates) -> None:
-        names = "\n".join(f"  · {c['name']}" for c in candidates[:6])
-        self._sender.reply(ctx, f"「{query}」有多张同名卡牌，请写得更具体：\n{names}")
+        cands = candidates[:12]
+        names = "\n".join(f"  · {c['name']}" for c in cands)
+        base_set = {c.get("base_name") or c["name"] for c in cands}
+        if len(base_set) == 1 and len(cands) > 1:
+            # 同名卡（打击/防御等）：要求玩家标注角色/版本
+            examples = []
+            for c in cands:
+                al = c.get("aliases") or []
+                examples.append(al[0] if al else c["name"])
+            ex = " / ".join(examples[:3])
+            self._sender.reply(
+                ctx,
+                f"「{query}」有多张同名卡牌，请带上角色（或加上一代/二代）再猜，例如：{ex}\n{names}",
+            )
+        else:
+            self._sender.reply(
+                ctx, f"没有完全匹配「{query}」，你是不是想猜：\n{names}\n请写得更具体"
+            )
 
     def cmd_start(self, ctx: CommandContext) -> None:
         key = self._session_key(ctx)

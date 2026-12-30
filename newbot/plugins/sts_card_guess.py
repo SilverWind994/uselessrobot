@@ -17,9 +17,9 @@
   旋律 / 扎穿 / 松脱 / 塔罗牌 / 荆棘 / 活力 / 奇巧 / 永恒 / 召唤 / 奥斯提 / 灾厄 /
   灵魂 / 铸造 / 星费 / 覆甲 / 重放
 
-数据：newbot/assets/sts_cards/data.json（914 张卡：杀戮尖塔1 + 杀戮尖塔2 合并后共 914 张，
-两代完全一样的同名同职业卡合并为「两代都有」87 张；角色：铁甲战士/静默猎手/故障机器人/无色/诅咒
-（两代共用）、观者（一代）、储君/亡灵契约师/愚者（二代）），全部 914 张都会出题（含诅咒/状态牌）。
+数据：newbot/assets/sts_cards/data.json（910 张卡：杀戮尖塔1 + 杀戮尖塔2 合并后共 910 张，
+两代完全一样的同名同职业卡合并为「两代都有」91 张；角色：铁甲战士/静默猎手/故障机器人/无色/诅咒
+（两代共用）、观者（一代）、储君/亡灵契约师/愚者（二代）），全部 910 张都会出题（含诅咒/状态牌）。
 同名卡（打击/防御、两代有差异的卡等）必须带上角色或世代再猜，如 铁甲战士打击、观者防御、
 亮剑（无色·二代）/ 亮剑二代。
 群里全群共用一局（大家轮流猜同一张牌），私聊则每人独立一局。
@@ -35,6 +35,11 @@ import threading
 import time
 import unicodedata
 
+try:
+    from pypinyin import lazy_pinyin as _lazy_pinyin
+except Exception:  # 没装 pypinyin 时退化为纯字形匹配
+    _lazy_pinyin = None
+
 from PIL import Image, ImageDraw, ImageFont
 
 from core.command_router import CommandContext, CommandRouter
@@ -48,6 +53,13 @@ MAX_GUESSES = 15
 NUM_CLOSE_RATIO = 0.25  # 伤害 / 格挡相差 <= 25% 算「接近」
 # 目标列里互相算「接近」的组合
 _TARGET_CLOSE_PAIRS = ({"单体敌人", "全体敌人"}, {"友方单体", "全体友方"})
+# 世代选择：一代/二代，两代都有的卡两边都会出
+_GEN_ALIASES = {
+    "一代": "s1", "1代": "s1", "一代版": "s1", "杀戮尖塔1": "s1", "尖塔1": "s1", "s1": "s1",
+    "二代": "s2", "2代": "s2", "二代版": "s2", "杀戮尖塔2": "s2", "尖塔2": "s2", "s2": "s2",
+}
+_GEN_LABELS = {"s1": "一代（含两代都有）", "s2": "二代（含两代都有）"}
+_GEN_VERSIONS = {"s1": ("一代", "两代都有"), "s2": ("二代", "两代都有")}
 
 # 指令名
 PRIMARY_NAMES = ["猜尖塔", "猜尖塔卡牌", "猜杀戮尖塔", "尖塔猜卡"]
@@ -70,16 +82,23 @@ HELP_TEXT = (
     "        射击/瞄准/拉伸/悲伤/喜悦/旋律/扎穿/松脱/塔罗牌/荆棘/活力\n"
     "        奇巧/永恒/召唤/奥斯提/灾厄/灵魂/铸造/星费/覆甲/重放\n"
     "例：猜「铁甲战士痛击」→ 角色「铁甲战士」绿，类型「攻击」绿，费用 2。\n"
+    "世代选择（可与换一题/开始组合）：\n"
+    "  猜尖塔 一代 —— 只出杀戮尖塔1代的卡（含两代都有，候选 359 张）\n"
+    "  猜尖塔 二代 —— 只出杀戮尖塔2代的卡（含两代都有，候选 642 张）\n"
+    "  猜尖塔 —— 不加世代则两代全出（910 张）\n"
+    "  ｜ 也可以：猜尖塔 换一题 一代 / 猜尖塔 换一题 二代 / 猜尖塔 开始 一代\n"
     "子指令：\n"
     "  猜尖塔 教学 —— 查看玩法教学\n"
     "  猜尖塔 提示 —— 逐步给提示\n"
     "  猜尖塔 结束 —— 放弃并公布答案（也可以直接用统一指令「结束猜测」）\n"
-    "  猜尖塔 换一题 —— 重新开一局\n"
+    "  猜尖塔 换一题 —— 按当前世代重新开一局（可接：猜尖塔 换一题 一代）\n"
+    "  猜尖塔 开始 二代 —— 重新开一局并指定世代\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库 914 张（两代合并后）：一代 272 / 二代 555 / 两代都有 87，全部都会出题（含诅咒/状态牌）\n"
+    "题库 910 张（两代合并后）：一代 268 / 二代 551 / 两代都有 91，全部都会出题（含诅咒/状态牌）\n"
     "角色：铁甲战士/静默猎手/故障机器人/无色/诅咒（两代共用）、观者（一代）、储君/亡灵契约师/愚者（二代）\n"
     "同名卡要带上角色或世代再猜，如：铁甲战士打击、观者防御、亮剑二代\n"
-    "支持中文名、英文名；记不全、错别字也能模糊匹配"
+    "支持中文名、英文名；记不全、错别字也能模糊匹配\n"
+    "不知道有哪些猜谜游戏？发送「猜xx提示」查看所有猜谜玩法与操作"
 )
 
 # ==================== 数据加载与查名 ====================
@@ -150,6 +169,34 @@ def _is_subsequence(short: str, long: str) -> bool:
     return all(ch in it for ch in short)
 
 
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+_PY_CACHE = {}
+
+
+def _to_pinyin(s: str) -> str:
+    """转无声调拼音（带缓存）；没装 pypinyin 时返回空串"""
+    if _lazy_pinyin is None:
+        return ""
+    with _CACHE_LOCK:
+        hit = _PY_CACHE.get(s)
+    if hit is not None:
+        return hit
+    py = "".join(_lazy_pinyin(s))
+    with _CACHE_LOCK:
+        _PY_CACHE[s] = py
+    return py
+
+
+def _pinyin_ratio(q: str, nn: str) -> float:
+    """输入与卡名的拼音相似度（错别字/同音字容错，如 腐花→腐化、剑饼打击→剑柄打击）"""
+    if not _CJK_RE.search(q) or not _CJK_RE.search(nn):
+        return 0.0
+    pq, pn = _to_pinyin(q), _to_pinyin(nn)
+    if not pq or not pn:
+        return 0.0
+    return difflib.SequenceMatcher(None, pq, pn).ratio()
+
+
 def _fuzzy_score(q: str, raw_name: str) -> float:
     """对单个名字做模糊匹配打分（0 表示不匹配，越高越像）"""
     nn = norm(raw_name)
@@ -157,24 +204,48 @@ def _fuzzy_score(q: str, raw_name: str) -> float:
         return 0.0
     # 1) 漏字：输入是名字的有序子序列，如「旋斩」→「旋风斩」
     if 2 <= len(q) < len(nn) and len(q) / len(nn) >= 0.6 and _is_subsequence(q, nn):
-        return 0.80 + 0.10 * (len(q) / len(nn))
-    # 2) 错别字：字符序列相似度（允许少量增删改、顺序颠倒）
+        return 0.82 + 0.10 * (len(q) / len(nn))
+    # 2) 错别字 / 同音字：取字形相似度和拼音相似度的较大值
     if len(q) >= 2 and abs(len(q) - len(nn)) <= max(1, len(nn) // 2):
         ratio = difflib.SequenceMatcher(None, q, nn).ratio()
+        pr = _pinyin_ratio(q, nn)
+        best = max(ratio, pr)
         if len(q) == len(nn) == 2:
-            # 两字卡名只差一个字（如「腐花」→「腐化」）：仅作为候选提示，不算直接命中
+            if pr >= 0.99 and ratio >= 0.5:
+                return 0.95  # 同音字两字名（腐花→腐化）直接算命中
             if ratio >= 0.5:
-                return ratio * 0.6
-        elif ratio >= 0.75:
-            return ratio
+                return ratio * 0.6  # 只差一个字：仅作为候选提示
+        elif len(q) == len(nn):
+            # 三字以上的卡名错一个字就基本能命中
+            if best >= 0.6 and (ratio >= 0.5 or pr >= 0.9):
+                return min(0.99, 0.72 + 0.27 * best)
+        elif ratio >= 0.75 or (pr >= 0.9 and ratio >= 0.45):
+            return min(0.99, 0.72 + 0.27 * best)
+    return 0.0
+
+
+def _strict_typo_score(q: str, nn: str) -> float:
+    """群聊直接发名字时用的保守容错：只认同长度错字/同音字、三字以上漏字，避免日常词误触发"""
+    if not q or not nn:
+        return 0.0
+    if len(q) == len(nn) >= 2:
+        ratio = difflib.SequenceMatcher(None, q, nn).ratio()
+        pr = _pinyin_ratio(q, nn)
+        if pr >= 0.99 and ratio >= 0.5:
+            return 0.95
+        if len(q) >= 3 and ratio >= 0.6:
+            return min(0.99, 0.72 + 0.27 * max(ratio, pr))
+        return 0.0
+    if 3 <= len(q) < len(nn) and len(q) / len(nn) >= 0.6 and _is_subsequence(q, nn):
+        return 0.82 + 0.10 * (len(q) / len(nn))
     return 0.0
 
 
 def _fuzzy_candidates(cards, q: str):
     out = []
     for c in cards:
-        # 只用卡名/英文名做模糊匹配，不用带角色前缀的别名（否则带角色的错误输入会被当成别名的错别字）
-        names = [c["name"], c.get("base_name", ""), c.get("name_en", "")]
+        # 只用卡名本身（不含「（角色）」后缀）/英文名做模糊匹配，避免角色后缀或前缀别名干扰
+        names = [c.get("base_name") or c["name"], c.get("name_en", "")]
         best = 0.0
         for n in names:
             s = _fuzzy_score(q, n)
@@ -191,8 +262,8 @@ def lookup_card(query: str, strict: bool = False):
     - 唯一命中：返回 (card, [])
     - 匹配多个：返回 (None, candidates)
     - 找不到：返回 (None, [])
-    strict=True 时只匹配官方名/英文名/id/别名/同名基础牌，不做子串和模糊匹配
-    （用于群聊里直接发名字，避免「你好」这类日常词被当成卡牌猜测）。
+    strict=True 时匹配官方名/英文名/id/别名/同名基础牌，外加高置信度的错别字/同音字/漏字；
+    不做子串匹配（用于群聊里直接发名字，避免「你好」这类日常词被当成卡牌猜测）。
     """
     cards = _load_cards()
     canonical, alias, base_map = _get_index()
@@ -218,6 +289,35 @@ def lookup_card(query: str, strict: bool = False):
                     return hit[0], []
                 return None, list(hit)
     if strict:
+        # 群聊直接发卡名：只接受高置信度的错别字/同音字/漏字，避免闲聊被误当成猜卡
+        scored = []
+        for c in cards:
+            best = 0.0
+            for n in (c.get("base_name") or c["name"], c.get("name_en", "")):
+                nn = norm(n)
+                if not nn:
+                    continue
+                s = _strict_typo_score(q, nn)
+                if s > best:
+                    best = s
+            if best > 0:
+                scored.append((best, c))
+        if not scored:
+            return None, []
+        scored.sort(key=lambda x: -x[0])
+        best_score, best_card = scored[0]
+        second = scored[1][0] if len(scored) > 1 else 0.0
+        if best_score >= 0.88 and best_score - second >= 0.08:
+            return best_card, []
+        if best_score >= 0.88:
+            cands = []
+            for sc, c in scored:
+                if sc < best_score - 0.08:
+                    break
+                if c not in cands:
+                    cands.append(c)
+            if len(cands) > 1:
+                return None, cands[:8]
         return None, []
     # 4) 子串：玩家输入是名字/别名的一部分
     matched = []
@@ -619,6 +719,7 @@ class StsCardGuessPlugin:
         args = ctx.get_args().strip()
         parts = args.split(None, 1)
         sub = parts[0].lower() if parts else ""
+        rest = parts[1].strip() if len(parts) > 1 else ""
         action = self._SUB_ALIASES.get(sub)
 
         if not args:
@@ -628,6 +729,13 @@ class StsCardGuessPlugin:
             self._sender.reply(ctx, HELP_TEXT)
             return
         if action == "start":
+            if rest:
+                gen = _GEN_ALIASES.get(rest.lower())
+                if gen is None:
+                    self._sender.reply(ctx, f"看不懂「{rest}」，可选世代：一代 / 二代，如：猜尖塔 开始 一代")
+                    return
+                self._start_round(ctx, generation=gen)
+                return
             self.cmd_start(ctx)
             return
         if action == "hint":
@@ -637,7 +745,25 @@ class StsCardGuessPlugin:
             self.cmd_giveup(ctx)
             return
         if action == "restart":
-            self._start_round(ctx, announce_prefix="🔄 已换一题！")
+            gen = None
+            if rest:
+                gen = _GEN_ALIASES.get(rest.lower())
+                if gen is None:
+                    self._sender.reply(ctx, f"看不懂「{rest}」，可选世代：一代 / 二代，如：猜尖塔 换一题 一代")
+                    return
+            if gen is None:
+                key = self._session_key(ctx)
+                with self._lock:
+                    existing = self._sessions.get(key)
+                if existing:
+                    gen = existing.get("generation")
+            self._start_round(ctx, announce_prefix="🔄 已换一题！", generation=gen)
+            return
+
+        # 世代限定开局：猜尖塔 一代 / 猜尖塔 二代
+        gen = _GEN_ALIASES.get(args.lower())
+        if gen is not None:
+            self._start_round(ctx, generation=gen)
             return
 
         # 其余都当作猜测：支持「猜尖塔 猜 痛击」写法
@@ -700,20 +826,26 @@ class StsCardGuessPlugin:
             records = list(existing["guesses"]) if existing else None
         if existing:
             who = "本群" if ctx.is_group else "你"
+            gen_note = f"，限定：{_GEN_LABELS.get(existing.get('generation'), '两代全出')}"
             self._sender.reply(
                 ctx,
-                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次）。\n"
+                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次{gen_note}）。\n"
                 "直接发卡牌名字继续猜；发送「猜尖塔 提示」看提示，"
-                "「猜尖塔 结束」或「结束猜测」放弃，「猜尖塔 换一题」重开。",
+                "「猜尖塔 结束」或「结束猜测」放弃，「猜尖塔 换一题」重开；"
+                "可发「猜尖塔 一代 / 二代」切换世代重开。",
             )
             if records:
                 self._send_board(ctx, key, records)
             return
         self._start_round(ctx)
 
-    def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！"):
+    def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！",
+                     generation=None):
         cards = _load_cards()
         pool = [c for c in cards if c.get("answer")]
+        if generation in _GEN_VERSIONS:
+            versions = _GEN_VERSIONS[generation]
+            pool = [c for c in pool if c.get("version") in versions] or pool
         key = self._session_key(ctx)
         with self._lock:
             last_id = (self._sessions.get(key) or {}).get("answer", {}).get("id")
@@ -724,14 +856,17 @@ class StsCardGuessPlugin:
                 "answer": answer,
                 "guesses": [],
                 "hint_level": 0,
+                "generation": generation if generation in _GEN_LABELS else None,
                 "starter_id": ctx.user_id,
                 "starter_name": ctx.sender_nickname or "",
                 "started": time.time(),
             }
         who = "本群成员都可以一起猜" if ctx.is_group else "请猜一张《杀戮尖塔》卡牌"
+        gen_label = _GEN_LABELS.get(generation, "两代全出")
         self._sender.reply(
             ctx,
             f"{announce_prefix}{who}。\n"
+            f"难度/世代：{gen_label}（候选 {len(pool)} 张）\n"
             "直接发送卡牌名字即可（中文名/英文名都行）；\n"
             "例：痛击、旋风斩、腐化、Bash、Corruption …\n"
             "发送「猜尖塔 提示」获取提示，「猜尖塔 教学」查看玩法；「结束猜测」可随时终止本局。",

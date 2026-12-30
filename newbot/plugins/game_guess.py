@@ -56,15 +56,26 @@ HELP_TEXT = (
     "  MC评分 = Metacritic 媒体均分（满分100）\n"
     "例：猜「赛博朋克2077」→ 类型「动作/角色扮演」绿，平台有 PC 但没有 Xbox 和任天堂，\n"
     "    发行年份 2020 带 ↓ 表示答案更早。\n"
-    "子指令：\n"
+    "难度四档：\n"
+    "  猜游戏 简单 —— 只出 TGA / VGA / 金摇杆奖提名过的游戏（含获奖，约 1100 款）\n"
+    "  猜游戏 普通 —— 简单 + 销量>300万 或 Steam评测数≥10000 的游戏（约 1500 款）\n"
+    "  猜游戏 困难 —— 当前默认出题池（约 1500 款知名度较高的作品，默认）\n"
+    "  猜游戏 超难 —— 全部游戏都出（约 5400 款，冷门作品很多）\n"
+    "年份限定（可与难度组合）：\n"
+    "  猜游戏 2012-2026 —— 只出该年份区间内的游戏（含两端；也支持 2012- / -2012 / 2015 单年）\n"
+    "  也可组合：猜游戏 简单 2012-2026 / 猜游戏 困难 2015 / 猜游戏 2012-2026 普通\n"
+    "其他子指令：\n"
     "  猜游戏 教学 —— 查看玩法教学\n"
     "  猜游戏 提示 —— 逐步给提示\n"
     "  猜游戏 结束 —— 放弃并公布答案（也可以直接用统一指令「结束猜测」）\n"
-    "  猜游戏 换一题 —— 重新开一局\n"
+    "  猜游戏 换一题 —— 按当前难度/年份重新开一局\n"
+    "  猜游戏 换一题 简单 2012-2026 —— 换一题并切换难度或年份\n"
+    "  猜游戏 开始 普通 —— 重新开一局并指定难度/年份\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库约 5400 款（跨平台合并版本），其中约 1500 款知名度较高的作品会出题（缺数据的列显示灰色/未知）；\n"
-    "其余作品也可以猜，用来缩小范围\n"
-    "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配"
+    "题库约 5400 款（跨平台合并版本），缺数据的列显示灰色/未知；未进答案池的作品也可以猜，用来缩小范围\n"
+    "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配\n"
+    "世代数字写法互通：巫师3/巫师三、文明5/文明V、最终幻想8/VIII、如龙7/人中之龙7\n"
+    "不知道有哪些猜谜游戏？发送「猜xx提示」查看所有猜谜玩法与操作"
 )
 
 # ==================== 数据加载与查名 ====================
@@ -80,6 +91,98 @@ def norm(text: str) -> str:
     s = unicodedata.normalize("NFKC", text or "").lower()
     s = _PUNCT_RE.sub("", s)
     return s
+
+
+_YEAR_RANGE_RE = re.compile(r"^(\d{4})\s*(?:[-–—−~～到至])\s*(\d{4})?$")
+_YEAR_BEFORE_RE = re.compile(r"^[-–—−~～到至]\s*(\d{4})$")
+_YEAR_ONLY_RE = re.compile(r"^(\d{4})\s*年?$")
+_YEAR_MIN, _YEAR_MAX = 1970, 2035
+
+
+def parse_year_range(text: str):
+    """解析年份限定：2012-2026 / 2012- / -2012 / 2015 → (lo, hi)，失败返回 None"""
+    s = (text or "").strip()
+    if not s:
+        return None
+    m = _YEAR_RANGE_RE.match(s)
+    if m:
+        lo = int(m.group(1))
+        hi = int(m.group(2)) if m.group(2) else _YEAR_MAX
+    else:
+        m = _YEAR_BEFORE_RE.match(s)
+        if m:
+            lo, hi = _YEAR_MIN, int(m.group(1))
+        else:
+            m = _YEAR_ONLY_RE.match(s)
+            if not m:
+                return None
+            lo = hi = int(m.group(1))
+    if lo > hi:
+        lo, hi = hi, lo
+    if hi < _YEAR_MIN or lo > _YEAR_MAX:
+        return None
+    return max(lo, _YEAR_MIN), min(hi, _YEAR_MAX)
+
+
+def _year_range_label(yr) -> str:
+    lo, hi = yr
+    if lo == hi:
+        return f"{lo} 年"
+    if lo <= _YEAR_MIN:
+        return f"{hi} 年及以前"
+    if hi >= _YEAR_MAX:
+        return f"{lo} 年及以后"
+    return f"{lo}-{hi} 年"
+
+
+_DIFFICULTY_ALIASES = {
+    "简单": "easy", "简单难度": "easy", "easy": "easy",
+    "普通": "normal", "普通难度": "normal", "normal": "normal",
+    "困难": "hard", "困难难度": "hard", "hard": "hard",
+    "超难": "insane", "超难难度": "insane", "insane": "insane", "地狱": "insane",
+}
+_DIFFICULTY_LABELS = {
+    "easy": "简单（TGA/VGA/金摇杆奖提名）",
+    "normal": "普通（简单+销量>300万或Steam评测≥10000）",
+    "hard": "困难（当前出题池）",
+    "insane": "超难（全部游戏）",
+}
+DEFAULT_DIFFICULTY = "hard"
+
+
+def _parse_options(text: str):
+    """解析难度与年份组合，返回 (difficulty, year_range, unknown_tokens)"""
+    toks = [t for t in re.split(r"[\s,，]+", (text or "").strip()) if t]
+    diff = None
+    yr = None
+    unknown = []
+    for t in toks:
+        low = t.lower()
+        if low in _DIFFICULTY_ALIASES:
+            diff = _DIFFICULTY_ALIASES[low]
+            continue
+        y = parse_year_range(t)
+        if y is not None:
+            yr = y
+            continue
+        unknown.append(t)
+    return diff, yr, unknown
+
+
+def _difficulty_pool(games, difficulty: str):
+    """按难度筛选候选池：简单=奖项提名；普通=简单+销量>300万或Steam评测≥10000；困难=当前池；超难=全部"""
+    if difficulty == "easy":
+        pool = [g for g in games if g.get("award_nominee")]
+    elif difficulty == "normal":
+        pool = [g for g in games
+                if g.get("award_nominee")
+                or (g.get("sales") or 0) > 3
+                or (g.get("steam_reviews") or 0) >= 10000]
+    elif difficulty == "insane":
+        pool = list(games)
+    else:
+        pool = [g for g in games if g.get("answer")]
+    return pool or list(games)
 
 
 def _load_games():
@@ -125,6 +228,96 @@ def _get_index():
 _ROMAN_NUM = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7",
               "viii": "8", "ix": "9", "x": "10", "xi": "11", "xii": "12"}
 _ACRO_SKIP = {"the", "a", "an"}
+_CN_DIGIT_VAL = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+_ROMAN_BY_INT = {int(v): k for k, v in _ROMAN_NUM.items()}
+_NUM_CN_RE = re.compile(r"^(.*?)([一二三四五六七八九十]{1,3})([^一二三四五六七八九十]*)$")
+
+
+def _cn_num_to_int(s: str):
+    if not s:
+        return None
+    if s == "十":
+        return 10
+    if "十" in s:
+        a, b = s.split("十", 1)
+        if len(a) > 1 or len(b) > 1:
+            return None
+        tens = _CN_DIGIT_VAL.get(a, 1) if a else 1
+        unit = _CN_DIGIT_VAL.get(b, 0) if b else 0
+        return tens * 10 + unit
+    if len(s) == 1:
+        return _CN_DIGIT_VAL.get(s)
+    return None
+
+
+def _int_to_roman_ascii(n: int) -> str:
+    vals = [(1000, "m"), (900, "cm"), (500, "d"), (400, "cd"), (100, "c"), (90, "xc"),
+            (50, "l"), (40, "xl"), (10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")]
+    out = []
+    for v, sym in vals:
+        while n >= v:
+            out.append(sym)
+            n -= v
+    return "".join(out)
+
+
+def spelling_variants(raw: str) -> set:
+    """生成同一名字的数字写法变体（归一化后）：罗马数字↔阿拉伯数字、中文数字→阿拉伯数字。
+    如 文明V → 文明5；最终幻想8 → 最终幻想viii；巫师三 → 巫师3；Final Fantasy VIII → final fantasy 8"""
+    s = unicodedata.normalize("NFKC", raw or "").strip()
+    if not s:
+        return set()
+    variants = {s}
+    # 中文数字后缀 → 阿拉伯数字
+    m = _NUM_CN_RE.match(s)
+    if m and re.search(r"[\u4e00-\u9fff]", m.group(1)):
+        v = _cn_num_to_int(m.group(2))
+        if v:
+            variants.add(m.group(1) + str(v) + m.group(3))
+    for v in list(variants):
+        # 汉字后紧跟的罗马数字（可带副标题），如 文明V / 最终幻想VII：重制版 / 战神III
+        r = re.match(r"^(.*?[\u4e00-\u9fff])([IVXivx]{1,4})([^A-Za-z]*.*)$", v)
+        if r and r.group(2).lower() in _ROMAN_NUM:
+            variants.add(r.group(1) + _ROMAN_NUM[r.group(2).lower()] + r.group(3))
+        # 英文词里的独立罗马数字词
+        def _rm(mo):
+            w = mo.group(0)
+            core = w.lower()
+            if core in _ROMAN_NUM and (len(core) > 1 or w.isupper()):
+                return _ROMAN_NUM[core]
+            return w
+        variants.add(re.sub(r"[A-Za-z]+", _rm, v))
+    # 阿拉伯数字 → 罗马数字（汉字后缀 / 英文独立数字词）
+    for v in list(variants):
+        r = re.match(r"^(.*?[\u4e00-\u9fff])(\d{1,2})([^\d]*)$", v)
+        if r and 1 <= int(r.group(2)) <= 20:
+            variants.add(r.group(1) + _int_to_roman_ascii(int(r.group(2))) + r.group(3))
+
+        def _dr(mo):
+            n = int(mo.group(0))
+            return _int_to_roman_ascii(n) if 1 <= n <= 20 else mo.group(0)
+        variants.add(re.sub(r"(?<!\d)\d{1,2}(?!\d)", _dr, v))
+    out = set()
+    for v in variants:
+        k = norm(v)
+        if k:
+            out.add(k)
+    return out
+
+
+def _trailing_num(k: str):
+    m = re.search(r"(\d{1,2})$", k or "")
+    return int(m.group(1)) if m else None
+
+
+def _name_gens(names) -> set:
+    gens = set()
+    for n in names:
+        for k in spelling_variants(n):
+            num = _trailing_num(k)
+            if num is not None:
+                gens.add(num)
+    return gens
 
 
 def _is_subsequence(short: str, long: str) -> bool:
@@ -167,10 +360,27 @@ def _fuzzy_score(q: str, raw_name: str) -> float:
     return 0.0
 
 
-def _fuzzy_candidates(games, q: str):
+def _game_gens(g) -> set:
+    """该游戏名字里带有的世代数字集合（如 文明V → {5}），带缓存"""
+    cache = _CACHE.get("gens")
+    if cache is None:
+        with _CACHE_LOCK:
+            cache = _CACHE.setdefault("gens", {})
+    gid = g.get("id") or g["name"]
+    hit = cache.get(gid)
+    if hit is None:
+        names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
+        hit = _name_gens(names)
+        cache[gid] = hit
+    return hit
+
+
+def _fuzzy_candidates(games, q: str, q_gens=None):
     """返回 [(score, game), ...]"""
     out = []
     for g in games:
+        if q_gens and not (_game_gens(g) & q_gens):
+            continue
         names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
         best = 0.0
         for n in names:
@@ -196,30 +406,46 @@ def lookup_game(query: str):
     q = norm(query)
     if not q:
         return None, []
-    # 1) 官方名 / 英文名 / id 精确
-    if q in canonical:
-        return canonical[q], []
-    # 2) 别名精确
-    if q in alias:
-        return alias[q], []
+    # 0) 数字写法变体：文明5 ↔ 文明V、最终幻想8 ↔ 最终幻想VIII、巫师三 ↔ 巫师3
+    qkeys = spelling_variants(query)
+    qkeys.add(q)
+    # 1) 官方名 / 英文名 / id 精确（含数字写法变体）
+    for k in qkeys:
+        if k in canonical:
+            return canonical[k], []
+    # 2) 别名精确（含数字写法变体）
+    for k in qkeys:
+        if k in alias:
+            return alias[k], []
+    q_gens = {_trailing_num(k) for k in qkeys if _trailing_num(k) is not None}
     # 3) 子串：玩家输入是名字/别名的一部分，或名字包含玩家输入
     matched = []
     for g in games:
+        if q_gens and not (_game_gens(g) & q_gens):
+            continue  # 输入带世代数字时，不能落到没有该世代的游戏（最终幻想8 不应匹配初代最终幻想）
         names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
+        best_diff = None
         for n in names:
             nn = norm(n)
             if not nn:
                 continue
-            if q in nn or (len(nn) >= 4 and nn in q):
-                if g not in matched:
-                    matched.append(g)
-                break
-    if len(matched) == 1:
-        return matched[0], []
-    if len(matched) > 1:
-        return None, matched[:8]
+            if any(qk in nn for qk in qkeys) or (len(nn) >= 4 and any(nn in qk for qk in qkeys)):
+                d = abs(len(nn) - len(q))
+                if best_diff is None or d < best_diff:
+                    best_diff = d
+        if best_diff is not None:
+            matched.append((best_diff, g))
+    if matched:
+        matched.sort(key=lambda x: x[0])
+        uniq = []
+        for _, g in matched:
+            if g not in uniq:
+                uniq.append(g)
+        if len(uniq) == 1:
+            return uniq[0], []
+        return None, uniq[:8]
     # 4) 模糊匹配：漏字、错别字、英文首字母缩写（如 mhw）
-    scored = _fuzzy_candidates(games, q)
+    scored = _fuzzy_candidates(games, q, q_gens)
     if not scored:
         return None, []
     scored.sort(key=lambda x: -x[0])
@@ -624,6 +850,7 @@ class GameGuessPlugin:
         args = ctx.get_args().strip()
         parts = args.split(None, 1)
         sub = parts[0].lower() if parts else ""
+        rest = parts[1].strip() if len(parts) > 1 else ""
         action = self._SUB_ALIASES.get(sub)
 
         if not args:
@@ -633,6 +860,17 @@ class GameGuessPlugin:
             self._sender.reply(ctx, HELP_TEXT)
             return
         if action == "start":
+            if rest:
+                diff, yr, unknown = _parse_options(rest)
+                if unknown or (diff is None and yr is None):
+                    self._sender.reply(
+                        ctx,
+                        f"看不懂「{rest}」，可选难度：简单/普通/困难/超难，"
+                        "年份示例：2012-2026。如：猜游戏 开始 简单 2012-2026",
+                    )
+                    return
+                self._start_round(ctx, year_range=yr, difficulty=diff)
+                return
             self.cmd_start(ctx)
             return
         if action == "hint":
@@ -642,7 +880,33 @@ class GameGuessPlugin:
             self.cmd_giveup(ctx)
             return
         if action == "restart":
-            self._start_round(ctx, announce_prefix="🔄 已换一题！")
+            diff = None
+            yr = None
+            if rest:
+                diff, yr, unknown = _parse_options(rest)
+                if unknown or (diff is None and yr is None):
+                    self._sender.reply(
+                        ctx,
+                        f"看不懂「{rest}」，可选难度：简单/普通/困难/超难，"
+                        "年份示例：2012-2026。如：猜游戏 换一题 简单 2012-2026",
+                    )
+                    return
+            if diff is None or yr is None:
+                key = self._session_key(ctx)
+                with self._lock:
+                    existing = self._sessions.get(key)
+                if existing:
+                    if diff is None:
+                        diff = existing.get("difficulty")
+                    if yr is None and existing.get("year_range"):
+                        yr = tuple(existing["year_range"])
+            self._start_round(ctx, announce_prefix="🔄 已换一题！", year_range=yr, difficulty=diff)
+            return
+
+        # 难度 / 年份限定开局：猜游戏 简单 / 猜游戏 2012-2026 / 猜游戏 简单 2012-2026
+        diff, yr, unknown = _parse_options(args)
+        if (diff or yr) and not unknown:
+            self._start_round(ctx, year_range=yr, difficulty=diff)
             return
 
         # 其余都当作猜测：支持「猜游戏 猜 巫师3」写法
@@ -681,23 +945,43 @@ class GameGuessPlugin:
             records = list(existing["guesses"]) if existing else None
         if existing:
             who = "本群" if ctx.is_group else "你"
+            diff_label = _DIFFICULTY_LABELS.get(existing.get("difficulty") or DEFAULT_DIFFICULTY)
+            range_note = f"，年份限定：{_year_range_label(existing['year_range'])}" if existing.get("year_range") else ""
             self._sender.reply(
                 ctx,
-                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次）。\n"
+                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次，难度：{diff_label}{range_note}）。\n"
                 "直接发游戏名继续猜；发送「猜游戏 提示」看提示，"
-                "「猜游戏 结束」或「结束猜测」放弃，「猜游戏 换一题」重开。",
+                "「猜游戏 结束」或「结束猜测」放弃，「猜游戏 换一题」重开；"
+                "可发「猜游戏 简单 / 普通 / 困难 / 超难」切换难度重开。",
             )
             if records:
                 self._send_board(ctx, key, records)
             return
         self._start_round(ctx)
 
-    def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！"):
+    def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！",
+                     year_range=None, difficulty=None):
         games = _load_games()
-        pool = [g for g in games if g.get("answer")]
         key = self._session_key(ctx)
         with self._lock:
             last_id = (self._sessions.get(key) or {}).get("answer", {}).get("id")
+        if difficulty is None:
+            difficulty = DEFAULT_DIFFICULTY
+        base_pool = _difficulty_pool(games, difficulty)
+        pool = base_pool
+        if year_range:
+            lo, hi = year_range
+            pool = [g for g in base_pool if isinstance(g.get("year"), int) and lo <= g["year"] <= hi]
+            if not pool:
+                years = [g["year"] for g in base_pool if isinstance(g.get("year"), int)]
+                span = f"{min(years)}-{max(years)}" if years else ""
+                self._sender.reply(
+                    ctx,
+                    f"❌ 难度「{_DIFFICULTY_LABELS.get(difficulty, difficulty)}」下"
+                    f"年份 {_year_range_label(year_range)} 内没有会出题的游戏"
+                    f"（该难度可出题年份范围：{span}），请换个难度或范围。",
+                )
+                return
         candidates = [g for g in pool if g["id"] != last_id] or pool
         answer = random.choice(candidates)
         with self._lock:
@@ -705,14 +989,19 @@ class GameGuessPlugin:
                 "answer": answer,
                 "guesses": [],
                 "hint_level": 0,
+                "difficulty": difficulty,
+                "year_range": tuple(year_range) if year_range else None,
                 "starter_id": ctx.user_id,
                 "starter_name": ctx.sender_nickname or "",
                 "started": time.time(),
             }
         who = "本群成员都可以一起猜" if ctx.is_group else "请猜一款电子游戏"
+        diff_label = _DIFFICULTY_LABELS.get(difficulty, difficulty)
+        range_part = f"，年份限定 {_year_range_label(year_range)}" if year_range else ""
         self._sender.reply(
             ctx,
             f"{announce_prefix}{who}。\n"
+            f"难度：{diff_label}{range_part}（候选 {len(pool)} 款）\n"
             "直接发送游戏名字即可（中文名/英文名/常见简称都行）；\n"
             "例：巫师3、我的世界、Minecraft、荒野大镖客2 …\n"
             "发送「猜游戏 提示」获取提示，「猜游戏 教学」查看玩法；「结束猜测」可随时终止本局。",

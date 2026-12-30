@@ -1,8 +1,8 @@
 {
  "meta": {
   "source": "Slay the Spire 1 官方数据（nkhoit/spire-archive + 官方简中）+ 杀戮尖塔2 beta（Spire Codex API v0.115.0：六职业/无色/诅咒/状态）；两代完全一样的同名同职业卡已合并",
-  "count": 914,
-  "answer_count": 914
+  "count": 910,
+  "answer_count": 910
  },
  "cards": [
   {
@@ -114,7 +114,6 @@
    "damage": 10,
    "block": null,
    "traits": [
-    "抽牌",
     "灵魂"
    ],
    "description": "造成10点伤害。 将一张灵魂加入你的抽牌堆。",
@@ -232,7 +231,6 @@
    "damage": null,
    "block": 8,
    "traits": [
-    "抽牌",
     "灵魂"
    ],
    "description": "获得8点格挡。 将一张灵魂放入你的抽牌堆中。",
@@ -395,9 +393,7 @@
    "target": "单体敌人",
    "damage": 10,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成10点伤害。 随机升级你弃牌堆中的2张牌。",
    "upgrade_description": "造成12点伤害。 随机升级你弃牌堆中的3张牌。",
    "answer": true
@@ -512,8 +508,7 @@
    "damage": 9,
    "block": null,
    "traits": [
-    "虚无",
-    "抽牌"
+    "虚无"
    ],
    "description": "造成9点伤害。 为1张手牌添加虚无。",
    "upgrade_description": "造成12点伤害。 为2张手牌添加虚无。",
@@ -985,7 +980,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "灵魂"
    ],
    "description": "敌人失去3点生命。 将3张灵魂加入你的抽牌堆。",
@@ -1125,9 +1119,7 @@
    "target": "单体敌人",
    "damage": 4,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成4点伤害。 你在回合进行中每抽到一张牌，都会使其额外造成4点伤害。",
    "upgrade_description": "造成4点伤害。 你在回合进行中每抽到一张牌，都会使其额外造成6点伤害。",
    "answer": true
@@ -1150,7 +1142,6 @@
    "block": null,
    "traits": [
     "消耗",
-    "抽牌",
     "召唤"
    ],
    "description": "召唤3。 从你的抽牌堆中选择一张牌将其消耗。",
@@ -1174,8 +1165,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "将3张牌从弃牌堆加入你的手牌。",
    "upgrade_description": "",
@@ -1729,7 +1719,6 @@
    "block": null,
    "traits": [
     "消耗",
-    "抽牌",
     "灵魂"
    ],
    "description": "在所有玩家的抽牌堆中加入3张灵魂。",
@@ -2008,8 +1997,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "虚无",
-    "抽牌"
+    "虚无"
    ],
    "description": "在你的回合开始时，将1张随机牌添加到你的手牌中。添加的牌会获得虚无。",
    "upgrade_description": "",
@@ -2058,7 +2046,6 @@
    "block": null,
    "traits": [
     "虚无",
-    "抽牌",
     "灵魂"
    ],
    "description": "将你抽牌堆中的一张牌变化为灵魂。",
@@ -2741,9 +2728,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "在你的回合开始时，将1张随机无色牌添加到你的手牌中。",
    "upgrade_description": "",
    "answer": true
@@ -2788,9 +2773,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "选择你抽牌堆中的2张牌，将其变化为 仆从俯冲。",
    "upgrade_description": "选择你抽牌堆中的2张牌，将其变化为 仆从俯冲+。",
    "answer": true
@@ -3190,9 +3173,7 @@
    "target": "单体敌人",
    "damage": 8,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成8点伤害。 每当你抽到这张牌时，在这场战斗中其伤害增加4。",
    "upgrade_description": "造成10点伤害。 每当你抽到这张牌时，在这场战斗中其伤害增加6。",
    "answer": true
@@ -3213,9 +3194,7 @@
    "target": "单体敌人",
    "damage": 27,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成27点伤害。 每当你抽到这张牌时，这张牌的耗能减少1。",
    "upgrade_description": "造成35点伤害。 每当你抽到这张牌时，这张牌的耗能减少1。",
    "answer": true
@@ -3714,9 +3693,7 @@
    "target": "单体敌人",
    "damage": 6,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成6点伤害。 你每在一回合内打出3张技能牌，就将这张牌放入你的手牌。",
    "upgrade_description": "造成9点伤害。 你每在一回合内打出3张技能牌，就将这张牌放入你的手牌。",
    "answer": true
@@ -3831,9 +3808,7 @@
    "target": "友方单体",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "另一名玩家选择其抽牌堆中的一张牌放入其手牌。",
    "upgrade_description": "",
    "answer": true
@@ -3855,8 +3830,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "将3张随机无色牌添加到你的手牌。",
    "upgrade_description": "将4张随机无色牌添加到你的手牌。",
@@ -3878,9 +3852,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "在下个回合，从你的抽牌堆中选择2张牌放入你的手牌。",
    "upgrade_description": "在下个回合，从你的抽牌堆中选择3张牌放入你的手牌。",
    "answer": true
@@ -4344,7 +4316,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "弃牌",
     "旋律"
    ],
@@ -4418,7 +4389,6 @@
    "damage": 13,
    "block": null,
    "traits": [
-    "抽牌",
     "悲伤"
    ],
    "description": "造成13点伤害。 在你的手牌中加入1张悲伤。",
@@ -4747,7 +4717,6 @@
    "damage": null,
    "block": 15,
    "traits": [
-    "抽牌",
     "悲伤"
    ],
    "description": "获得15点格挡。 在你的手牌中加入1张悲伤。",
@@ -4838,7 +4807,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "虚弱",
     "悲伤"
    ],
@@ -5072,7 +5040,6 @@
    "damage": 14,
    "block": null,
    "traits": [
-    "抽牌",
     "悲伤",
     "喜悦"
    ],
@@ -5845,8 +5812,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "接下来4张其他玩家打出的牌耗能为0。",
    "upgrade_description": "接下来5张其他玩家打出的牌耗能为0。",
@@ -6126,7 +6092,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "悲伤",
     "喜悦"
    ],
@@ -6774,7 +6739,6 @@
    "damage": 9,
    "block": null,
    "traits": [
-    "抽牌",
     "弃牌"
    ],
    "description": "造成 9 点伤害。 你在这个回合打出的下一张牌将会被放置到抽牌堆的顶部。 （只限会移入弃牌堆的牌）",
@@ -8086,7 +8050,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "能量"
    ],
    "description": "你的抽牌堆中每有 4 张牌，获得一点 [B] 。",
@@ -8590,49 +8553,15 @@
   },
   {
    "id": "FTL",
-   "name": "超越光速（故障机器人·一代）",
+   "name": "超越光速",
    "base_name": "超越光速",
    "name_en": "FTL",
    "aliases": [
     "故障机器人超越光速",
-    "机器人超越光速",
-    "超越光速一代",
-    "一代超越光速",
-    "故障机器人超越光速一代",
-    "机器人超越光速一代",
-    "超越光速（一代）"
+    "机器人超越光速"
    ],
    "color": "故障机器人",
-   "version": "一代",
-   "rarity": "罕见",
-   "rarity_num": 2,
-   "type": "攻击",
-   "cost_num": 0,
-   "cost_text": "0",
-   "target": "单体敌人",
-   "damage": 5,
-   "block": null,
-   "traits": [],
-   "description": "造成 5 点伤害。 如果你在这回合打出的牌数少于 3 张，抽一张牌。",
-   "upgrade_description": "",
-   "answer": true
-  },
-  {
-   "id": "S2_FTL",
-   "name": "超越光速（故障机器人·二代）",
-   "base_name": "超越光速",
-   "name_en": "FTL",
-   "aliases": [
-    "故障机器人超越光速",
-    "机器人超越光速",
-    "超越光速二代",
-    "二代超越光速",
-    "故障机器人超越光速二代",
-    "机器人超越光速二代",
-    "超越光速（二代）"
-   ],
-   "color": "故障机器人",
-   "version": "二代",
+   "version": "两代都有",
    "rarity": "罕见",
    "rarity_num": 2,
    "type": "攻击",
@@ -9345,8 +9274,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "从抽牌堆中选择 1 张牌放入你的手牌。 消耗 。",
    "upgrade_description": "从抽牌堆中选择 +1 张牌放入你的手牌。 消耗 。",
@@ -10257,8 +10185,7 @@
    "block": null,
    "traits": [
     "消耗",
-    "保留",
-    "抽牌"
+    "保留"
    ],
    "description": "从手牌中选择最多3张牌消耗。",
    "upgrade_description": "从手牌中选择最多5张牌消耗。",
@@ -10576,8 +10503,7 @@
    "damage": 0,
    "block": null,
    "traits": [
-    "固有",
-    "抽牌"
+    "固有"
    ],
    "description": "固有 。 造成你抽牌堆中剩余牌数的伤害。",
    "upgrade_description": "",
@@ -10798,9 +10724,7 @@
    "target": "单体敌人",
    "damage": 9,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成9点伤害。 从抽牌堆的随机3张牌中选择一张加入你的手牌。",
    "upgrade_description": "造成12点伤害。 从抽牌堆的随机3张牌中选择一张加入你的手牌。",
    "answer": true
@@ -10842,9 +10766,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "从你的抽牌堆中随机打出2张牌。",
    "upgrade_description": "从你的抽牌堆中随机打出3张牌。",
    "answer": true
@@ -11235,8 +11157,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "将1张随机无色牌加入你的手牌。",
    "upgrade_description": "将2张随机无色牌加入你的手牌。",
@@ -11432,9 +11353,7 @@
    "target": "无目标",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "将手牌中的一张牌放到抽牌堆的底部。 并且这张牌在被打出之前，耗能变为0。",
    "upgrade_description": "将手牌中的任意张牌放到抽牌堆的底部。 并且它们在被打出之前，耗能变为0。",
    "answer": true
@@ -11488,47 +11407,14 @@
   },
   {
    "id": "MAYHEM",
-   "name": "乱战（无色·一代）",
+   "name": "乱战",
    "base_name": "乱战",
    "name_en": "Mayhem",
    "aliases": [
-    "无色乱战",
-    "乱战一代",
-    "一代乱战",
-    "无色乱战一代",
-    "乱战（一代）"
+    "无色乱战"
    ],
    "color": "无色",
-   "version": "一代",
-   "rarity": "稀有",
-   "rarity_num": 3,
-   "type": "能力",
-   "cost_num": 2,
-   "cost_text": "2",
-   "target": "自身",
-   "damage": null,
-   "block": null,
-   "traits": [
-    "抽牌"
-   ],
-   "description": "在你的回合开始时，打出你抽牌堆顶部的牌。",
-   "upgrade_description": "",
-   "answer": true
-  },
-  {
-   "id": "S2_MAYHEM",
-   "name": "乱战（无色·二代）",
-   "base_name": "乱战",
-   "name_en": "Mayhem",
-   "aliases": [
-    "无色乱战",
-    "乱战二代",
-    "二代乱战",
-    "无色乱战二代",
-    "乱战（二代）"
-   ],
-   "color": "无色",
-   "version": "二代",
+   "version": "两代都有",
    "rarity": "稀有",
    "rarity_num": 3,
    "type": "能力",
@@ -11600,9 +11486,7 @@
    "target": "单体敌人",
    "damage": 25,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成25点伤害。 将3张随机0的牌加入你的手牌。",
    "upgrade_description": "造成30点伤害。 将3张随机升级过的0的牌加入你的手牌。",
    "answer": true
@@ -11835,8 +11719,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "随机将你抽牌堆中 3 张攻击牌加入你的手牌。 消耗 。",
    "upgrade_description": "",
@@ -12000,7 +11883,8 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗"
+    "消耗",
+    "抽牌"
    ],
    "description": "抽牌直到抽满手牌。",
    "upgrade_description": "",
@@ -12074,9 +11958,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "在你的回合开始时，变化你手牌中的1张牌。",
    "upgrade_description": "",
    "answer": true
@@ -12097,9 +11979,7 @@
    "target": "随机敌人",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "打出你弃牌堆中的3张随机攻击牌。",
    "upgrade_description": "打出你弃牌堆中的4张随机攻击牌。",
    "answer": true
@@ -12198,8 +12078,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "从抽牌堆中选择一张技能牌放入你的手牌。 消耗 。",
    "upgrade_description": "从抽牌堆中选择一张技能牌放入你的手牌。",
@@ -12257,8 +12136,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "从抽牌堆中选择一张攻击牌放入你的手牌。 消耗 。",
    "upgrade_description": "从抽牌堆中选择一张攻击牌放入你的手牌。",
@@ -12310,8 +12188,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "在你的抽牌堆中加入 3 张随机技能牌。 他们 在本场战斗中耗能为0。 消耗 。",
    "upgrade_description": "",
@@ -12334,8 +12211,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "在你的抽牌堆中加入 3 张随机攻击牌。 他们 在本场战斗中耗能为0。 消耗 。",
    "upgrade_description": "",
@@ -12824,7 +12700,6 @@
    "block": null,
    "traits": [
     "虚无",
-    "抽牌",
     "能量"
    ],
    "description": "每当你抽到这张牌时，失去。",
@@ -13353,9 +13228,7 @@
    "target": "自身",
    "damage": null,
    "block": 6,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "获得 6 点 格挡 。 在你的抽牌堆中加入一张 洞见 。",
    "upgrade_description": "获得 +4 点 格挡 。 在你的抽牌堆中加入一张 洞见+ 。",
    "answer": true
@@ -13586,7 +13459,6 @@
    "damage": 3,
    "block": null,
    "traits": [
-    "抽牌",
     "姿态"
    ],
    "description": "造成 3 点伤害 3 次。 进入 愤怒 。 将这张牌放入你的抽牌堆。",
@@ -14082,9 +13954,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "在你的回合结束时，在你的抽牌堆中加入一张 洞见 。",
    "upgrade_description": "",
    "answer": true
@@ -14105,9 +13975,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "获得 3 层 真言 。 在你的抽牌堆中加入1张 洞见 。",
    "upgrade_description": "获得 +1 层 真言 。 在你的抽牌堆中加入1张 洞见+ 。",
    "answer": true
@@ -14128,9 +13996,7 @@
    "target": "单体敌人",
    "damage": 10,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成 10 点伤害。 在你的抽牌堆中加入1张 以暴易暴 。",
    "upgrade_description": "造成 +5 点伤害。 在你的抽牌堆中加入1张 以暴易暴+ 。",
    "answer": true
@@ -14447,8 +14313,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "将一张 灭除之刃 放入你的抽牌堆中。 消耗 。",
    "upgrade_description": "将一张X数值+1的 灭除之刃 放入你的抽牌堆中。 消耗 。",
@@ -14560,8 +14425,7 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗",
-    "抽牌"
+    "消耗"
    ],
    "description": "选择你抽牌堆中的一张牌。 将这张牌打出两次然后将其 消耗 。 消耗 。",
    "upgrade_description": "",
@@ -14585,8 +14449,7 @@
    "block": null,
    "traits": [
     "消耗",
-    "固有",
-    "抽牌"
+    "固有"
    ],
    "description": "将一张 贝塔 放入你的抽牌堆中。 消耗 。",
    "upgrade_description": "固有 。 将一张 贝塔 放入你的抽牌堆中。 消耗 。",
@@ -14631,8 +14494,7 @@
    "block": null,
    "traits": [
     "消耗",
-    "固有",
-    "抽牌"
+    "固有"
    ],
    "description": "固有 。 消耗 。 你的回合结束时，在抽牌堆顶部加入一张这张牌的复制品。",
    "upgrade_description": "",
@@ -15511,7 +15373,6 @@
    "damage": 9,
    "block": null,
    "traits": [
-    "抽牌",
     "弃牌"
    ],
    "description": "造成 9 点伤害。 将弃牌堆中的一张牌放到抽牌堆的顶部。",
@@ -15789,9 +15650,7 @@
    "target": "单体敌人",
    "damage": 12,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成 12 点伤害。 将一张 伤口 放入你的抽牌堆中。",
    "upgrade_description": "",
    "answer": true
@@ -15820,9 +15679,7 @@
    "target": "无目标",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "打出抽牌堆顶部的牌，将其 消耗 。",
    "upgrade_description": "",
    "answer": true
@@ -16237,7 +16094,9 @@
    "target": "单体敌人",
    "damage": 6,
    "block": null,
-   "traits": [],
+   "traits": [
+    "抽牌"
+   ],
    "description": "造成6点伤害。 抽牌直到你抽到一张非攻击牌。",
    "upgrade_description": "造成9点伤害。 抽牌直到你抽到一张非攻击牌。",
    "answer": true
@@ -16876,9 +16735,7 @@
    "target": "单体敌人",
    "damage": 7,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成 7 点伤害。 将一张 晕眩 放入你的抽牌堆中。",
    "upgrade_description": "",
    "answer": true
@@ -17781,9 +17638,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "打出你抽牌堆顶部的X张牌。",
    "upgrade_description": "打出你抽牌堆顶部的X+1张牌。",
    "answer": true
@@ -18005,9 +17860,7 @@
    "target": "全体敌人",
    "damage": 18,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "如果你的消耗牌堆拥有大于等于3张牌， 则对所有敌人造成18点伤害。",
    "upgrade_description": "如果你的消耗牌堆拥有大于等于3张牌， 则对所有敌人造成24点伤害。",
    "answer": true
@@ -18890,7 +18743,6 @@
    "block": null,
    "traits": [
     "消耗",
-    "抽牌",
     "小刀"
    ],
    "description": "添加3张小刀到你的手牌。",
@@ -19049,51 +18901,15 @@
   },
   {
    "id": "DAGGER_THROW",
-   "name": "投掷匕首（静默猎手·一代）",
+   "name": "投掷匕首",
    "base_name": "投掷匕首",
    "name_en": "Dagger Throw",
    "aliases": [
     "静默猎手投掷匕首",
-    "静默投掷匕首",
-    "投掷匕首一代",
-    "一代投掷匕首",
-    "静默猎手投掷匕首一代",
-    "静默投掷匕首一代",
-    "投掷匕首（一代）"
+    "静默投掷匕首"
    ],
    "color": "静默猎手",
-   "version": "一代",
-   "rarity": "普通",
-   "rarity_num": 1,
-   "type": "攻击",
-   "cost_num": 1,
-   "cost_text": "1",
-   "target": "单体敌人",
-   "damage": 9,
-   "block": null,
-   "traits": [
-    "弃牌"
-   ],
-   "description": "造成 9 点伤害。 抽一张牌。 丢弃一张牌。",
-   "upgrade_description": "",
-   "answer": true
-  },
-  {
-   "id": "S2_DAGGER_THROW",
-   "name": "投掷匕首（静默猎手·二代）",
-   "base_name": "投掷匕首",
-   "name_en": "Dagger Throw",
-   "aliases": [
-    "静默猎手投掷匕首",
-    "静默投掷匕首",
-    "投掷匕首二代",
-    "二代投掷匕首",
-    "静默猎手投掷匕首二代",
-    "静默投掷匕首二代",
-    "投掷匕首（二代）"
-   ],
-   "color": "静默猎手",
-   "version": "二代",
+   "version": "两代都有",
    "rarity": "普通",
    "rarity_num": 1,
    "type": "攻击",
@@ -19135,20 +18951,15 @@
   },
   {
    "id": "CLOAK_AND_DAGGER",
-   "name": "斗篷与匕首（静默猎手·一代）",
+   "name": "斗篷与匕首",
    "base_name": "斗篷与匕首",
    "name_en": "Cloak and Dagger",
    "aliases": [
     "静默猎手斗篷与匕首",
-    "静默斗篷与匕首",
-    "斗篷与匕首一代",
-    "一代斗篷与匕首",
-    "静默猎手斗篷与匕首一代",
-    "静默斗篷与匕首一代",
-    "斗篷与匕首（一代）"
+    "静默斗篷与匕首"
    ],
    "color": "静默猎手",
-   "version": "一代",
+   "version": "两代都有",
    "rarity": "普通",
    "rarity_num": 1,
    "type": "技能",
@@ -19158,38 +18969,6 @@
    "damage": null,
    "block": 6,
    "traits": [
-    "小刀"
-   ],
-   "description": "获得 6 点 格挡 。 增加 1 张 小刀 到你的手牌。",
-   "upgrade_description": "获得 6 点 格挡 。 增加 +1 张 小刀 到你的手牌。",
-   "answer": true
-  },
-  {
-   "id": "S2_CLOAK_AND_DAGGER",
-   "name": "斗篷与匕首（静默猎手·二代）",
-   "base_name": "斗篷与匕首",
-   "name_en": "Cloak and Dagger",
-   "aliases": [
-    "静默猎手斗篷与匕首",
-    "静默斗篷与匕首",
-    "斗篷与匕首二代",
-    "二代斗篷与匕首",
-    "静默猎手斗篷与匕首二代",
-    "静默斗篷与匕首二代",
-    "斗篷与匕首（二代）"
-   ],
-   "color": "静默猎手",
-   "version": "二代",
-   "rarity": "普通",
-   "rarity_num": 1,
-   "type": "技能",
-   "cost_num": 1,
-   "cost_text": "1",
-   "target": "自身",
-   "damage": null,
-   "block": 6,
-   "traits": [
-    "抽牌",
     "小刀"
    ],
    "description": "获得6点格挡。 将1张小刀添加到你的手牌。",
@@ -19838,7 +19617,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "小刀"
    ],
    "description": "将2张小刀加入所有玩家的手牌。",
@@ -20809,7 +20587,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "小刀"
    ],
    "description": "将3张小刀加入你的手牌。 这张牌的耗能减少1。",
@@ -21046,9 +20823,7 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "每当你在回合进行中抽到一张牌时，对所有敌人造成3点伤害。",
    "upgrade_description": "",
    "answer": true
@@ -21069,9 +20844,7 @@
    "target": "无目标",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "将手牌中的一张牌放到抽牌堆的顶部。 并且在其被打出之前，其耗能变为0。",
    "upgrade_description": "",
    "answer": true
@@ -21137,7 +20910,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "弃牌",
     "小刀"
    ],
@@ -21402,9 +21174,7 @@
    "target": "全体敌人",
    "damage": 50,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "只有当抽牌堆中没有牌时才能打出。 对所有敌人造成 50 点伤害。",
    "upgrade_description": "我的抽牌堆必须是 空的。",
    "answer": true
@@ -21456,6 +21226,7 @@
    "block": null,
    "traits": [
     "消耗",
+    "抽牌",
     "能量"
    ],
    "description": "下一回合，抽X张牌，获得X [G] 。 消耗 。",
@@ -21479,7 +21250,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "小刀"
    ],
    "description": "添加2张[purple]墨影[/purple]小刀到你的手牌。",
@@ -21593,9 +21363,7 @@
    "target": "无目标",
    "damage": null,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "你在本回合内不能再抽牌。你手牌中的所有牌在本回合的耗能变为0点。",
    "upgrade_description": "",
    "answer": true
@@ -21748,7 +21516,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "弃牌"
    ],
    "description": "丢弃所有手牌。 在下个回合，你所有的攻击伤害翻倍。",
@@ -22012,7 +21779,6 @@
    "damage": null,
    "block": null,
    "traits": [
-    "抽牌",
     "中毒"
    ],
    "description": "打出此牌后，你在本回合每抽到一张牌，就给予所有敌人2层中毒。",
@@ -22138,9 +21904,7 @@
    "target": "单体敌人",
    "damage": 1,
    "block": null,
-   "traits": [
-    "抽牌"
-   ],
+   "traits": [],
    "description": "造成1点伤害。 你在本场战斗中每抽过一张牌，此牌就额外造成1点伤害。",
    "upgrade_description": "",
    "answer": true

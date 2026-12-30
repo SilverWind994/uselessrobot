@@ -163,7 +163,7 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
 
     返回：{"species": {color,text}, "elements": {...}, "weaknesses": {...},
            "ailments": {...}, "first_game": {color, text, year, arrow}, "tags": {...}}
-    缺失值：不隐藏猜测值，灰色格内显示猜测值并画 ✗、不带箭头。
+    缺失值：不隐藏猜测值，灰色格内显示猜测值并画 ×、不带箭头。
     """
     def cross(text):
         return {"color": "gray", "text": text if text else "不详", "arrow": "", "cross": True}
@@ -364,7 +364,7 @@ def render_board(records, path: str) -> str:
             if key == "first_game":
                 line1 = cell["text"]
                 if cell.get("cross"):
-                    line1 = f"{line1} ✗"
+                    line1 = f"{line1} ×"
                     lines = _wrap(line1, body_font, col_w - 12)
                     _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines,
                                 [body_font] * len(lines), fg)
@@ -375,7 +375,7 @@ def render_board(records, path: str) -> str:
             else:
                 text = cell["text"]
                 if cell.get("cross"):
-                    text = f"{text} ✗"
+                    text = f"{text} ×"
                 lines = _wrap(text, body_font, col_w - 12)
                 if len(lines) > 2:
                     # 超过两行时自动缩小字号
@@ -385,7 +385,10 @@ def render_board(records, path: str) -> str:
                 else:
                     _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines,
                                 [body_font] * len(lines), fg)
-            _draw_marker(draw, (x, y, x + col_w, y + ROW_H), bg, fg, cell["color"])
+            if cell.get("cross"):
+                _draw_marker(draw, (x, y, x + col_w, y + ROW_H), bg, (178, 54, 54), "red")
+            else:
+                _draw_marker(draw, (x, y, x + col_w, y + ROW_H), bg, fg, cell["color"])
             x += col_w + GAP
         y += ROW_H + GAP
 

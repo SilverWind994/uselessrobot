@@ -2391,7 +2391,7 @@
    "birth": 176,
    "death": 198,
    "active_period": "东汉末",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [
     "连环计",
     "董卓之乱"
@@ -4452,7 +4452,7 @@
    "name": "王异",
    "aliases": [],
    "gender": "女",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "女性",
    "hometown": "天水郡",
    "hometown_region": "西北",
@@ -4492,7 +4492,7 @@
    "birth": 193,
    "death": 222,
    "active_period": "三国",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [
     "刘备招亲"
    ],
@@ -4695,7 +4695,7 @@
    "birth": 178,
    "death": 210,
    "active_period": "东汉末",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [
     "江东二乔"
    ],
@@ -4725,7 +4725,7 @@
    "birth": 177,
    "death": 210,
    "active_period": "东汉末",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [
     "江东二乔"
    ],
@@ -4825,7 +4825,7 @@
    "birth": 191,
    "death": 246,
    "active_period": "三国",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [
     "七擒孟获"
    ],
@@ -5200,32 +5200,6 @@
    "rank": 164
   },
   {
-   "id": "SG0068",
-   "name": "王昶",
-   "aliases": [],
-   "gender": "男",
-   "faction": "群雄",
-   "identity": "君主",
-   "hometown": "不详",
-   "hometown_region": "",
-   "hometown_state": "",
-   "clan": "王氏",
-   "birth": 188,
-   "death": 259,
-   "active_period": "三国",
-   "ending": "病逝",
-   "events": [
-    "东兴之战"
-   ],
-   "leadership": 73,
-   "war": 61,
-   "intellect": 75,
-   "politics": 81,
-   "charm": 71,
-   "fame": 250.6,
-   "rank": 165
-  },
-  {
    "id": "SG0100",
    "name": "郝昭",
    "aliases": [
@@ -5252,7 +5226,7 @@
    "politics": 63,
    "charm": 69,
    "fame": 250.2,
-   "rank": 166
+   "rank": 165
   },
   {
    "id": "SG0439",
@@ -5282,7 +5256,7 @@
    "politics": 75,
    "charm": 81,
    "fame": 248.2,
-   "rank": 167
+   "rank": 166
   },
   {
    "id": "SG0545",
@@ -5308,7 +5282,7 @@
    "politics": 66,
    "charm": 79,
    "fame": 248.0,
-   "rank": 168
+   "rank": 167
   },
   {
    "id": "SG0963",
@@ -5334,14 +5308,14 @@
    "politics": 70,
    "charm": 71,
    "fame": 245.8,
-   "rank": 169
+   "rank": 168
   },
   {
    "id": "SG0089",
    "name": "贾逵",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "文臣",
    "hometown": "不详",
    "hometown_region": "",
@@ -5358,7 +5332,7 @@
    "politics": 87,
    "charm": 72,
    "fame": 243.4,
-   "rank": 170
+   "rank": 169
   },
   {
    "id": "SG0941",
@@ -5382,7 +5356,7 @@
    "politics": 73,
    "charm": 84,
    "fame": 242.4,
-   "rank": 171
+   "rank": 170
   },
   {
    "id": "SG0815",
@@ -5412,7 +5386,7 @@
    "politics": 62,
    "charm": 66,
    "fame": 241.2,
-   "rank": 172
+   "rank": 171
   },
   {
    "id": "SG0052",
@@ -5441,7 +5415,7 @@
    "politics": 71,
    "charm": 53,
    "fame": 240.2,
-   "rank": 173
+   "rank": 172
   },
   {
    "id": "SG0655",
@@ -5470,7 +5444,7 @@
    "politics": 72,
    "charm": 84,
    "fame": 238.6,
-   "rank": 174
+   "rank": 173
   },
   {
    "id": "SG0084",
@@ -5499,7 +5473,7 @@
    "politics": 91,
    "charm": 81,
    "fame": 238.4,
-   "rank": 175
+   "rank": 174
   },
   {
    "id": "SG0986",
@@ -5527,7 +5501,7 @@
    "politics": 74,
    "charm": 76,
    "fame": 237.8,
-   "rank": 176
+   "rank": 175
   },
   {
    "id": "SG0047",
@@ -5553,7 +5527,7 @@
    "politics": 70,
    "charm": 80,
    "fame": 237.4,
-   "rank": 177
+   "rank": 176
   },
   {
    "id": "SG0353",
@@ -5577,7 +5551,7 @@
    "politics": 82,
    "charm": 90,
    "fame": 236.8,
-   "rank": 178
+   "rank": 177
   },
   {
    "id": "SG0893",
@@ -5609,7 +5583,7 @@
    "politics": 6,
    "charm": 15,
    "fame": 236.8,
-   "rank": 179
+   "rank": 178
   },
   {
    "id": "SG0050",
@@ -5633,7 +5607,7 @@
    "politics": 77,
    "charm": 85,
    "fame": 236.0,
-   "rank": 180
+   "rank": 179
   },
   {
    "id": "SG0838",
@@ -5665,7 +5639,7 @@
    "politics": 85,
    "charm": 73,
    "fame": 234.6,
-   "rank": 181
+   "rank": 180
   },
   {
    "id": "SG0265",
@@ -5689,7 +5663,7 @@
    "politics": 60,
    "charm": 58,
    "fame": 234.2,
-   "rank": 182
+   "rank": 181
   },
   {
    "id": "SG0640",
@@ -5719,7 +5693,7 @@
    "politics": 41,
    "charm": 50,
    "fame": 234.2,
-   "rank": 183
+   "rank": 182
   },
   {
    "id": "SG0855",
@@ -5743,7 +5717,7 @@
    "politics": 58,
    "charm": 63,
    "fame": 234.0,
-   "rank": 184
+   "rank": 183
   },
   {
    "id": "SG0892",
@@ -5767,7 +5741,7 @@
    "politics": 78,
    "charm": 77,
    "fame": 233.4,
-   "rank": 185
+   "rank": 184
   },
   {
    "id": "SG0034",
@@ -5797,7 +5771,7 @@
    "politics": 40,
    "charm": 77,
    "fame": 233.4,
-   "rank": 186
+   "rank": 185
   },
   {
    "id": "SG0248",
@@ -5824,7 +5798,7 @@
    "politics": 56,
    "charm": 62,
    "fame": 233.0,
-   "rank": 187
+   "rank": 186
   },
   {
    "id": "SG0739",
@@ -5848,7 +5822,7 @@
    "politics": 57,
    "charm": 68,
    "fame": 231.6,
-   "rank": 188
+   "rank": 187
   },
   {
    "id": "SG0122",
@@ -5877,7 +5851,7 @@
    "politics": 65,
    "charm": 60,
    "fame": 231.0,
-   "rank": 189
+   "rank": 188
   },
   {
    "id": "SG0085",
@@ -5904,7 +5878,7 @@
    "politics": 83,
    "charm": 76,
    "fame": 231.0,
-   "rank": 190
+   "rank": 189
   },
   {
    "id": "SG0879",
@@ -5930,7 +5904,7 @@
    "politics": 79,
    "charm": 72,
    "fame": 230.8,
-   "rank": 191
+   "rank": 190
   },
   {
    "id": "SG0663",
@@ -5959,7 +5933,7 @@
    "politics": 56,
    "charm": 63,
    "fame": 230.6,
-   "rank": 192
+   "rank": 191
   },
   {
    "id": "SG0717",
@@ -5986,7 +5960,7 @@
    "politics": 76,
    "charm": 75,
    "fame": 230.6,
-   "rank": 193
+   "rank": 192
   },
   {
    "id": "SG0382",
@@ -6012,7 +5986,7 @@
    "politics": 55,
    "charm": 59,
    "fame": 230.2,
-   "rank": 194
+   "rank": 193
   },
   {
    "id": "SG0172",
@@ -6042,7 +6016,7 @@
    "politics": 85,
    "charm": 77,
    "fame": 229.2,
-   "rank": 195
+   "rank": 194
   },
   {
    "id": "SG0159",
@@ -6066,7 +6040,7 @@
    "politics": 82,
    "charm": 64,
    "fame": 228.6,
-   "rank": 196
+   "rank": 195
   },
   {
    "id": "SG0650",
@@ -6093,7 +6067,7 @@
    "politics": 79,
    "charm": 84,
    "fame": 228.0,
-   "rank": 197
+   "rank": 196
   },
   {
    "id": "SG0856",
@@ -6123,7 +6097,7 @@
    "politics": 79,
    "charm": 26,
    "fame": 227.6,
-   "rank": 198
+   "rank": 197
   },
   {
    "id": "SG0543",
@@ -6147,7 +6121,7 @@
    "politics": 73,
    "charm": 81,
    "fame": 227.0,
-   "rank": 199
+   "rank": 198
   },
   {
    "id": "SG0899",
@@ -6171,7 +6145,7 @@
    "politics": 85,
    "charm": 77,
    "fame": 227.0,
-   "rank": 200
+   "rank": 199
   },
   {
    "id": "SG0610",
@@ -6195,7 +6169,7 @@
    "politics": 89,
    "charm": 85,
    "fame": 226.2,
-   "rank": 201
+   "rank": 200
   },
   {
    "id": "SG0571",
@@ -6219,7 +6193,7 @@
    "politics": 83,
    "charm": 90,
    "fame": 224.6,
-   "rank": 202
+   "rank": 201
   },
   {
    "id": "SG0602",
@@ -6249,7 +6223,7 @@
    "politics": 39,
    "charm": 54,
    "fame": 224.0,
-   "rank": 203
+   "rank": 202
   },
   {
    "id": "SG0733",
@@ -6273,15 +6247,15 @@
    "politics": 55,
    "charm": 63,
    "fame": 223.8,
-   "rank": 204
+   "rank": 203
   },
   {
    "id": "SG0770",
    "name": "马忠（蜀）",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
-   "identity": "文臣",
+   "faction": "蜀",
+   "identity": "武将",
    "hometown": "不详",
    "hometown_region": "",
    "hometown_state": "",
@@ -6297,7 +6271,7 @@
    "politics": 78,
    "charm": 79,
    "fame": 223.8,
-   "rank": 205
+   "rank": 204
   },
   {
    "id": "SG0962",
@@ -6328,7 +6302,7 @@
    "politics": 74,
    "charm": 69,
    "fame": 223.6,
-   "rank": 206
+   "rank": 205
   },
   {
    "id": "SG0513",
@@ -6352,14 +6326,14 @@
    "politics": 78,
    "charm": 83,
    "fame": 222.6,
-   "rank": 207
+   "rank": 206
   },
   {
    "id": "SG0291",
    "name": "吾彦",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "吴",
    "identity": "武将",
    "hometown": "不详",
    "hometown_region": "",
@@ -6376,7 +6350,7 @@
    "politics": 72,
    "charm": 65,
    "fame": 222.4,
-   "rank": 208
+   "rank": 207
   },
   {
    "id": "SG0261",
@@ -6403,7 +6377,7 @@
    "politics": 45,
    "charm": 33,
    "fame": 222.2,
-   "rank": 209
+   "rank": 208
   },
   {
    "id": "SG0220",
@@ -6427,7 +6401,7 @@
    "politics": 46,
    "charm": 53,
    "fame": 222.0,
-   "rank": 210
+   "rank": 209
   },
   {
    "id": "SG0563",
@@ -6451,7 +6425,7 @@
    "politics": 59,
    "charm": 64,
    "fame": 221.8,
-   "rank": 211
+   "rank": 210
   },
   {
    "id": "SG0890",
@@ -6475,7 +6449,7 @@
    "politics": 73,
    "charm": 71,
    "fame": 221.4,
-   "rank": 212
+   "rank": 211
   },
   {
    "id": "SG0598",
@@ -6499,7 +6473,7 @@
    "politics": 51,
    "charm": 62,
    "fame": 221.2,
-   "rank": 213
+   "rank": 212
   },
   {
    "id": "SG0141",
@@ -6523,7 +6497,7 @@
    "politics": 45,
    "charm": 58,
    "fame": 221.2,
-   "rank": 214
+   "rank": 213
   },
   {
    "id": "SG0157",
@@ -6539,7 +6513,7 @@
    "birth": 204,
    "death": 271,
    "active_period": "三国",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [],
    "leadership": 73,
    "war": 78,
@@ -6547,7 +6521,7 @@
    "politics": 56,
    "charm": 76,
    "fame": 221.0,
-   "rank": 215
+   "rank": 214
   },
   {
    "id": "SG0980",
@@ -6574,6 +6548,32 @@
    "politics": 70,
    "charm": 63,
    "fame": 221.0,
+   "rank": 215
+  },
+  {
+   "id": "SG0068",
+   "name": "王昶",
+   "aliases": [],
+   "gender": "男",
+   "faction": "魏",
+   "identity": "文臣",
+   "hometown": "不详",
+   "hometown_region": "",
+   "hometown_state": "",
+   "clan": "王氏",
+   "birth": 188,
+   "death": 259,
+   "active_period": "三国",
+   "ending": "病逝",
+   "events": [
+    "东兴之战"
+   ],
+   "leadership": 73,
+   "war": 61,
+   "intellect": 75,
+   "politics": 81,
+   "charm": 71,
+   "fame": 220.6,
    "rank": 216
   },
   {
@@ -6581,8 +6581,8 @@
    "name": "诸葛尚",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
-   "identity": "文臣",
+   "faction": "蜀",
+   "identity": "武将",
    "hometown": "琅邪郡阳都县",
    "hometown_region": "华东",
    "hometown_state": "徐州",
@@ -6734,7 +6734,7 @@
    "name": "高览",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "武将",
    "hometown": "河北",
    "hometown_region": "华北",
@@ -6834,7 +6834,7 @@
    "name": "王凌",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "文臣",
    "hometown": "不详",
    "hometown_region": "",
@@ -7015,7 +7015,7 @@
    "name": "王经",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "文臣",
    "hometown": "不详",
    "hometown_region": "",
@@ -7133,7 +7133,7 @@
    "birth": 198,
    "death": 248,
    "active_period": "三国",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [],
    "leadership": 75,
    "war": 85,
@@ -7305,7 +7305,7 @@
    "name": "刘馥",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "文臣",
    "hometown": "沛国相县",
    "hometown_region": "华东",
@@ -7607,7 +7607,7 @@
    "name": "梁习",
    "aliases": [],
    "gender": "男",
-   "faction": "群雄",
+   "faction": "魏",
    "identity": "文臣",
    "hometown": "陈郡柘",
    "hometown_region": "",
@@ -9521,7 +9521,7 @@
    "birth": 176,
    "death": 215,
    "active_period": "东汉末",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [],
    "leadership": 45,
    "war": 51,
@@ -11452,7 +11452,7 @@
    "birth": 165,
    "death": 199,
    "active_period": "东汉末",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [],
    "leadership": 31,
    "war": 38,
@@ -12550,7 +12550,7 @@
    "birth": 209,
    "death": 239,
    "active_period": "三国",
-   "ending": "下落不明",
+   "ending": "不详",
    "events": [],
    "leadership": 67,
    "war": 76,

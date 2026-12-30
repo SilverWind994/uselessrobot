@@ -9,7 +9,7 @@
   简单（150 人）/ 普通（300 人，默认）/ 困难（500 人）/ 超难（全部 1000 人）
 
 反馈规则：
-  绿=一致　黄=有交集/接近　红=不对　灰=不详（格内直接写猜测值并画 ✗，不带箭头）
+  绿=一致　黄=有交集/接近　红=不对　灰=不详（格内直接写猜测值并画 ×，不带箭头）
   籍贯：完全相同绿色；同属一个州（徐州/豫州/冀州/幽州/并州/司隶/兖州/青州/
         荆州/扬州/益州/凉州/交州等）黄色
   事件：集合比较，完全相同绿色，有重复/交集黄色，无交集红色
@@ -60,7 +60,7 @@ HELP_TEXT = (
     "🀄 猜三国人物\n"
     "发送「猜三国」开始一局，然后直接发人物名猜测（也可以「猜三国 曹操」）\n"
     "每次猜测返回一张反馈表：绿=一致 黄=有交集/接近 红=不对 灰=不详\n"
-    "  · 不详：不隐藏猜测值，直接在格内写上并画 ✗，不带箭头\n"
+    "  · 不详：不隐藏猜测值，直接在格内写上并画 ×，不带箭头\n"
     "版本二选一：\n"
     "  游戏版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /\n"
     "                 参与著名事件 / 统率 / 武力 / 智力 / 政治 / 魅力\n"
@@ -240,7 +240,7 @@ HISTORY_COLS = [
     ("势力", "faction", 62), ("身份", "identity", 62), ("性别", "gender", 50),
     ("籍贯", "hometown", 148), ("氏族", "clan", 78), ("生年", "birth", 62),
     ("卒年", "death", 62), ("活跃时期", "active_period", 80), ("结局", "ending", 76),
-    ("参与著名事件", "events", 214),
+    ("参与著名事件", "events", 252),
 ]
 GAME_EXTRA_COLS = [
     ("统率", "leadership", 56), ("武力", "war", 56), ("智力", "intellect", 56),
@@ -300,6 +300,32 @@ def _wrap(text, font, max_width):
         lines.append(cur)
     return lines or [text]
 
+def _wrap_events(text, font, max_width):
+    """事件按「、」整项换行，保证所有事件都能完整显示。"""
+    text = str(text)
+    if not text:
+        return [""]
+    chunks = text.split("、")
+    lines, cur = [], ""
+    for i, part in enumerate(chunks):
+        piece = part + ("、" if i < len(chunks) - 1 else "")
+        if _MEASURE_DRAW.textbbox((0, 0), piece, font=font)[2] > max_width:
+            sub = _wrap(piece, font, max_width)
+            if cur:
+                lines.append(cur)
+                cur = ""
+            lines.extend(sub[:-1])
+            cur = sub[-1]
+        elif _MEASURE_DRAW.textbbox((0, 0), cur + piece, font=font)[2] <= max_width:
+            cur += piece
+        else:
+            if cur:
+                lines.append(cur)
+            cur = piece
+    if cur:
+        lines.append(cur)
+    return lines or [text]
+
 def _draw_lines(draw, box, lines, font, fill):
     x0, y0, x1, y1 = box
     metrics = []
@@ -334,50 +360,76 @@ def render_board(records, path, version="game"):
     widths = [NAME_W] + [c[2] for c in cols]
     keys = [None] + [c[1] for c in cols]
     width = PAD * 2 + sum(widths) + GAP * (len(widths) - 1)
-    height = PAD * 2 + HEADER_H + GAP + len(records) * (ROW_H + GAP) - GAP
-    image = Image.new("RGB", (width, height), BOARD_BG)
-    draw = ImageDraw.Draw(image)
     header_font = _font(13, True)
     body_font = _font(13)
     small_font = _font(11)
     name_font = _font(15, True)
+
+    # 预先计算每格换行和行高（事件列不截断，全部显示）
+    prepared = []
+    for rec in records:
+        fb = rec["feedback"]
+        cells = []
+        max_lines_h = ROW_H
+        for idx in range(1, len(headers)):
+            key = keys[idx]
+            col_w = widths[idx]
+            cell = fb[key]
+            text = cell["text"]
+            if cell.get("cross"):
+                text = f"{text} ×"
+            elif cell.get("arrow"):
+                text = f"{text} {cell['arrow']}"
+            is_cross = bool(cell.get("cross"))
+            max_w = col_w - (24 if is_cross else 12)
+            if key == "events":
+                lines = _wrap_events(text, body_font, max_w)
+                font, line_h = body_font, 17
+                if len(lines) > 4:
+                    lines = _wrap_events(text, small_font, max_w)
+                    font, line_h = small_font, 15
+            else:
+                lines = _wrap(text, body_font, max_w)
+                font, line_h = body_font, 17
+                if len(lines) > 3:
+                    lines = _wrap(text, small_font, max_w)
+                    font, line_h = small_font, 15
+            cells.append((lines, font, line_h, is_cross))
+            max_lines_h = max(max_lines_h, len(lines) * line_h + 20)
+        prepared.append((rec, cells, max_lines_h))
+
+    height = PAD * 2 + HEADER_H + GAP + sum(rh for _, _, rh in prepared) + GAP * len(prepared)
+    image = Image.new("RGB", (width, height), BOARD_BG)
+    draw = ImageDraw.Draw(image)
+
     x = PAD
     for header, col_w in zip(headers, widths):
         draw.rounded_rectangle((x, PAD, x + col_w, PAD + HEADER_H), radius=9, fill=HEADER_BG)
         _draw_lines(draw, (x, PAD, x + col_w, PAD + HEADER_H), [header], header_font, HEADER_FG)
         x += col_w + GAP
     y = PAD + HEADER_H + GAP
-    for rec in records:
+    for rec, cells, row_h in prepared:
         guess, fb = rec["guess"], rec["feedback"]
         x = PAD
-        draw.rounded_rectangle((x, y, x + widths[0], y + ROW_H), radius=9, fill=NAME_BG)
+        draw.rounded_rectangle((x, y, x + widths[0], y + row_h), radius=9, fill=NAME_BG)
         lines = _wrap(guess["name"], name_font, widths[0] - 12)[:2]
-        _draw_lines(draw, (x, y, x + widths[0], y + ROW_H), lines, name_font, NAME_FG)
+        _draw_lines(draw, (x, y, x + widths[0], y + row_h), lines, name_font, NAME_FG)
         x += widths[0] + GAP
         for idx in range(1, len(headers)):
-            key = keys[idx]
             col_w = widths[idx]
-            cell = fb[key]
+            cell = fb[keys[idx]]
             bg, fg = COLORS[cell["color"]]
-            box = (x, y, x + col_w, y + ROW_H)
+            box = (x, y, x + col_w, y + row_h)
             draw.rounded_rectangle(box, radius=9, fill=bg)
-            text = cell["text"]
-            if cell.get("cross"):
-                text = f"{text} ✗"
-            elif cell.get("arrow"):
-                text = f"{text} {cell['arrow']}"
-            lines = _wrap(text, body_font, col_w - 12)
-            if len(lines) > 3:
-                lines = _wrap(text, small_font, col_w - 10)
-                if len(lines) > 3:
-                    lines = lines[:3]
-                    lines[-1] = lines[-1][:-1] + "…"
-                _draw_lines(draw, box, lines, small_font, fg)
+            lines, font, _, is_cross = cells[idx - 1]
+            text_box = (x, y, x + col_w - (14 if is_cross else 0), y + row_h)
+            _draw_lines(draw, text_box, lines, font, fg)
+            if is_cross:
+                _draw_marker(draw, box, bg, (178, 54, 54), "red")
             else:
-                _draw_lines(draw, box, lines, body_font, fg)
-            _draw_marker(draw, box, bg, fg, cell["color"])
+                _draw_marker(draw, box, bg, fg, cell["color"])
             x += col_w + GAP
-        y += ROW_H + GAP
+        y += row_h + GAP
     os.makedirs(os.path.dirname(path), exist_ok=True)
     image.save(path)
     return path
@@ -697,7 +749,7 @@ class SanguoGuessPlugin:
                 g, fb = rec["guess"], rec["feedback"]
                 parts = []
                 for k, cell in fb.items():
-                    parts.append(f"{k}={cell['text']}{cell.get('arrow','') or ''}{'✗' if cell.get('cross') else ''}")
+                    parts.append(f"{k}={cell['text']}{cell.get('arrow','') or ''}{'×' if cell.get('cross') else ''}")
                 lines.append(f"{g['name']}: " + " | ".join(parts))
             self._sender.reply(ctx, "\n".join(lines))
             return False

@@ -625,11 +625,11 @@ def render_board(records, path: str) -> str:
             text = cell["text"]
             arrow = cell.get("arrow") or ""
             if cell.get("cross"):
-                text = f"{text} ✗"
+                text = f"{text} ×"
             elif arrow:
                 text = f"{text} {arrow}"
             # 彩色格右上角要画色盲标记，文字区域右侧留出一点空间，避免压字
-            has_marker = cell["color"] in ("green", "yellow", "red")
+            has_marker = cell["color"] in ("green", "yellow", "red") or bool(cell.get("cross"))
             text_right = x + col_w - 14 if has_marker else x + col_w
             text_box = (x, y, text_right, y + ROW_H)
             max_w = text_right - x - 12
@@ -640,7 +640,10 @@ def render_board(records, path: str) -> str:
                 _draw_lines(draw, text_box, lines, [small_font] * len(lines), fg)
             else:
                 _draw_lines(draw, text_box, lines, [body_font] * len(lines), fg)
-            _draw_marker(draw, cell_box, bg, fg, cell["color"])
+            if cell.get("cross"):
+                _draw_marker(draw, cell_box, bg, (178, 54, 54), "red")
+            else:
+                _draw_marker(draw, cell_box, bg, fg, cell["color"])
             x += col_w + GAP
         y += ROW_H + GAP
 

@@ -72,7 +72,7 @@ HELP_TEXT = (
     "  猜游戏 换一题 简单 2012-2026 —— 换一题并切换难度或年份\n"
     "  猜游戏 开始 普通 —— 重新开一局并指定难度/年份\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库约 6100 款（跨平台合并版本，含 Steam 热门独立游戏），缺数据时显示猜测值并画 ✗（不隐藏、不带箭头）；未进答案池的作品也可以猜，用来缩小范围\n"
+    "题库约 6100 款（跨平台合并版本，含 Steam 热门独立游戏），缺数据时显示猜测值并画 ×（不隐藏、不带箭头）；未进答案池的作品也可以猜，用来缩小范围\n"
     "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配\n"
     "输入系列名或相近名（如 塞尔达传说 / 战神）会列出候选，直接回复序号即可选择\n"
     "世代数字写法互通：巫师3/巫师三、文明5/文明V、最终幻想8/VIII、如龙7/人中之龙7\n"
@@ -926,11 +926,11 @@ def render_board(records, path: str) -> str:
             text = cell["text"]
             arrow = cell.get("arrow") or ""
             if cell.get("cross"):
-                text = f"{text} ✗"
+                text = f"{text} ×"
             elif arrow:
                 text = f"{text} {arrow}"
             # 彩色格右上角要画色盲标记，文字区域右侧留出一点空间，避免压字
-            has_marker = cell["color"] in ("green", "yellow", "red")
+            has_marker = cell["color"] in ("green", "yellow", "red") or bool(cell.get("cross"))
             text_right = x + col_w - 14 if has_marker else x + col_w
             text_box = (x, y, text_right, y + ROW_H)
             max_w = text_right - x - 12
@@ -941,7 +941,10 @@ def render_board(records, path: str) -> str:
                 _draw_lines(draw, text_box, lines, [small_font] * len(lines), fg)
             else:
                 _draw_lines(draw, text_box, lines, [body_font] * len(lines), fg)
-            _draw_marker(draw, cell_box, bg, fg, cell["color"])
+            if cell.get("cross"):
+                _draw_marker(draw, cell_box, bg, (178, 54, 54), "red")
+            else:
+                _draw_marker(draw, cell_box, bg, fg, cell["color"])
             x += col_w + GAP
         y += ROW_H + GAP
 

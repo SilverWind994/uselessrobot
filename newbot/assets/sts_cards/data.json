@@ -6871,7 +6871,8 @@
    "damage": null,
    "block": null,
    "traits": [
-    "消耗"
+    "消耗",
+    "集中"
    ],
    "description": "在本回合获得2点集中。",
    "upgrade_description": "",
@@ -7082,7 +7083,9 @@
    "target": "单体敌人",
    "damage": 9,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "造成9点伤害。 在本回合获得1点集中。",
    "upgrade_description": "造成11点伤害。 在本回合获得2点集中。",
    "answer": true
@@ -7570,7 +7573,8 @@
    "damage": null,
    "block": null,
    "traits": [
-    "充能球"
+    "充能球",
+    "集中"
    ],
    "description": "你每有一种不同的充能球，就在本回合获得1点集中。",
    "upgrade_description": "你每有一种不同的充能球，就在本回合获得2点集中。",
@@ -8368,7 +8372,9 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "获得 1 点 集中 。",
    "upgrade_description": "",
    "answer": true
@@ -8414,7 +8420,8 @@
    "damage": null,
    "block": null,
    "traits": [
-    "充能球"
+    "充能球",
+    "集中"
    ],
    "description": "获得 2 点 集中 。 失去 1 个充能球栏位。",
    "upgrade_description": "",
@@ -8712,7 +8719,8 @@
    "block": null,
    "traits": [
     "力量",
-    "敏捷"
+    "敏捷",
+    "集中"
    ],
    "description": "失去 1 点 集中 。 获得1点 力量 。 获得1点 敏捷 。",
    "upgrade_description": "",
@@ -8976,7 +8984,9 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "获得 4 点 集中。 在每回合开始时，失去 1 点 集中 。",
    "upgrade_description": "",
    "answer": true
@@ -9530,7 +9540,9 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "获得1点集中。",
    "upgrade_description": "获得2点集中。",
    "answer": true
@@ -9654,7 +9666,9 @@
    "target": "全体敌人",
    "damage": 26,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "对所有敌人造成 26 点伤害。 失去 3 点 集中 。",
    "upgrade_description": "",
    "answer": true
@@ -9683,7 +9697,9 @@
    "target": "全体敌人",
    "damage": 24,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "对所有敌人造成24点伤害。 在本回合失去3点集中。",
    "upgrade_description": "对所有敌人造成30点伤害。 在本回合失去3点集中。",
    "answer": true
@@ -9840,7 +9856,9 @@
    "target": "自身",
    "damage": null,
    "block": null,
-   "traits": [],
+   "traits": [
+    "集中"
+   ],
    "description": "获得5点集中。 在你的回合开始时，失去1点集中。",
    "upgrade_description": "获得6点集中。 在你的回合开始时，失去1点集中。",
    "answer": true

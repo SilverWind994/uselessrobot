@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "怪物猎人猜怪",
-  "count": 268,
+  "count": 279,
   "columns": [
    "种类",
    "自身属性",
@@ -10,7 +10,7 @@
    "首次登场",
    "标签"
   ],
-  "note": "大型怪物（原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙）+ 全部小怪（草食种/鸟龙种/牙兽种/甲虫种/甲壳种/翼龙种/两生种/海龙种/鱼龙种/蛇龙种/兽人种），跨作品合并；数值以代表作/首次登场设定为准"
+  "note": "大型怪物（原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙）+ 全部小怪（草食种/鸟龙种/牙兽种/甲虫种/甲壳种/翼龙种/两生种/海龙种/鱼龙种/蛇龙种/兽人种/飞龙种），跨作品合并；数值以代表作/首次登场设定为准"
  },
  "monsters": [
   {
@@ -5610,11 +5610,12 @@
   {
    "id": "maccao",
    "key": "maccao",
-   "name": "狡狗龙",
+   "name": "跳狗龙",
    "name_en": "Maccao",
    "name_ja": "マッカォ",
    "aliases": [
-    "小跳狗龙"
+    "小跳狗龙",
+    "Maccao"
    ],
    "species": "鸟龙种",
    "elements": [],
@@ -5652,12 +5653,14 @@
   {
    "id": "moofah",
    "key": "moofah",
-   "name": "丽羊兽",
+   "name": "云羊鹿",
    "name_en": "Moofah",
    "name_ja": "ムーファ",
    "aliases": [
+    "云羊",
     "毛羊",
-    "绵羊"
+    "绵羊",
+    "Moofah"
    ],
    "species": "草食种",
    "elements": [],
@@ -6232,6 +6235,267 @@
    "ailments": [],
    "first_game": "MHWilds",
    "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "wulg",
+   "key": "wulg",
+   "name": "冰豺狼",
+   "name_en": "Wulg",
+   "name_ja": "ヴルグ",
+   "aliases": [
+    "冰豺龙",
+    "Wulg"
+   ],
+   "species": "牙龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHW:I",
+   "debut_year": 2019,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gajalaka",
+   "key": "gajalaka",
+   "name": "奇面族",
+   "name_en": "Gajalaka",
+   "name_ja": "ガジャブー",
+   "aliases": [
+    "Gajalaka",
+    "加贾拉"
+   ],
+   "species": "兽人种",
+   "elements": [],
+   "weaknesses": [
+    "冰"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "boaboa",
+   "key": "boaboa",
+   "name": "兽缠族",
+   "name_en": "Boaboa",
+   "name_ja": "ボワボワ",
+   "aliases": [
+    "Boaboa",
+    "波瓦波瓦"
+   ],
+   "species": "兽人种",
+   "elements": [],
+   "weaknesses": [
+    "冰"
+   ],
+   "ailments": [
+    "毒",
+    "麻痹",
+    "睡眠"
+   ],
+   "first_game": "MHW:I",
+   "debut_year": 2019,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "epioth",
+   "key": "epioth",
+   "name": "水生食草龙",
+   "name_en": "Epioth",
+   "name_ja": "エピオス",
+   "aliases": [
+    "水生草食龙",
+    "水蜥龙",
+    "Epioth"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "delex",
+   "key": "delex",
+   "name": "砂鱼",
+   "name_en": "Delex",
+   "name_ja": "デルクス",
+   "aliases": [
+    "砂鱼龙",
+    "沙龙鱼",
+    "Delex"
+   ],
+   "species": "鱼龙种",
+   "elements": [],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "giggi",
+   "key": "giggi",
+   "name": "小毒怪龙",
+   "name_en": "Giggi",
+   "name_ja": "ギィギ",
+   "aliases": [
+    "吉吉",
+    "毒怪龙幼体",
+    "Giggi"
+   ],
+   "species": "飞龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "boggi",
+   "key": "boggi",
+   "name": "狡狗龙",
+   "name_en": "Boggi",
+   "name_ja": "オルギィ",
+   "aliases": [
+    "Boggi"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHRS",
+   "debut_year": 2022,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gowngoat",
+   "key": "gowngoat",
+   "name": "丽羊兽",
+   "name_en": "Gowngoat",
+   "name_ja": "メルクー",
+   "aliases": [
+    "Gowngoat",
+    "丽羊"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHRS",
+   "debut_year": 2022,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "bombadgy",
+   "key": "bombadgy",
+   "name": "狸兽",
+   "name_en": "Bombadgy",
+   "name_ja": "ブンブジナ",
+   "aliases": [
+    "Bombadgy"
+   ],
+   "species": "牙兽种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "爆破"
+   ],
+   "first_game": "MHRise",
+   "debut_year": 2021,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "pyrantula",
+   "key": "pyrantula",
+   "name": "卫蜘蛛",
+   "name_en": "Pyrantula",
+   "name_ja": "ハルタヒバキ",
+   "aliases": [
+    "Pyrantula",
+    "炽妃蜘蛛幼体"
+   ],
+   "species": "甲虫种",
+   "elements": [
+    "火"
+   ],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [
+    "火属性异常"
+   ],
+   "first_game": "MHRS",
+   "debut_year": 2022,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "rachnoid",
+   "key": "rachnoid",
+   "name": "臣蜘蛛",
+   "name_en": "Rachnoid",
+   "name_ja": "ツケヒバキ",
+   "aliases": [
+    "Rachnoid",
+    "妃蜘蛛幼体"
+   ],
+   "species": "甲虫种",
+   "elements": [
+    "火"
+   ],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [
+    "火属性异常"
+   ],
+   "first_game": "MHRise",
+   "debut_year": 2021,
    "tags": [
     "小怪"
    ]

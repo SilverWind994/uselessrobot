@@ -9,7 +9,7 @@
 - 色盲友好：每个彩色格子右上角有形状标记（○=绿 △=黄 ×=红）
 - 首次登场列附带 ↑（答案更晚）/ ↓（答案更早）
 
-数据：newbot/assets/monster_hunter/data.json（约 268 只怪物，含大型怪物与全部小怪，跨作品合并；简单只出龙种 165 只）。
+数据：newbot/assets/monster_hunter/data.json（279 只怪物，含大型怪物与全部小怪，跨作品合并；简单只出龙种 165 只，普通龙 + 其他大型 204 只，困难全部 279 只）。
 群里全群共用一局（大家轮流猜同一只怪），私聊则每人独立一局。
 """
 
@@ -48,7 +48,8 @@ HELP_TEXT = (
     "例：猜「火龙」，反馈里「种类=飞龙种」绿，「首次登场=MH1 2004」会带 ↑ 说明答案更晚\n"
     "难度选择：\n"
     "  猜怪猎 简单 —— 只出龙（大型龙种，165 只，默认）\n"
-    "  猜怪猎 困难 —— 所有怪物（龙种 165 + 其他大型 39 + 小怪 64：草食种/鸟龙种/牙兽种/甲虫种/翼龙种等，共 268 只）\n"
+    "  猜怪猎 普通 —— 龙 + 其他大型（不含小怪，165 + 39 = 204 只）\n"
+    "  猜怪猎 困难 —— 所有怪物（龙种 165 + 其他大型 39 + 小怪 75：草食种/鸟龙种/牙兽种/甲虫种/翼龙种等，共 279 只）\n"
     "子指令：\n"
     "  猜怪猎 教学 —— 查看玩法教学\n"
     "  猜怪猎 提示 —— 逐步给提示\n"
@@ -385,9 +386,14 @@ class MonsterHunterGuessPlugin:
     }
     _DIFFICULTY_ALIASES = {
         "简单": "easy", "简单难度": "easy", "simple": "easy", "只出龙": "easy",
+        "普通": "normal", "普通难度": "normal", "normal": "normal", "大型": "normal", "只出大型": "normal",
         "困难": "hard", "困难难度": "hard", "hard": "hard", "全部": "hard", "所有": "hard", "全怪物": "hard",
     }
-    _DIFFICULTY_LABELS = {"easy": "简单（只出龙）", "hard": "困难（所有怪物）"}
+    _DIFFICULTY_LABELS = {
+        "easy": "简单（只出龙）",
+        "normal": "普通（龙 + 其他大型）",
+        "hard": "困难（所有怪物，含小怪）",
+    }
 
     def __init__(self, sender: MessageSender):
         self._sender = sender
@@ -435,7 +441,7 @@ class MonsterHunterGuessPlugin:
         if action == "start":
             if rest:
                 if rest.lower() not in self._DIFFICULTY_ALIASES:
-                    self._sender.reply(ctx, f"看不懂难度「{rest}」，可选：简单（只出龙）/ 困难（所有怪物）")
+                    self._sender.reply(ctx, f"看不懂难度「{rest}」，可选：简单（只出龙）/ 普通（龙 + 其他大型）/ 困难（所有怪物）")
                     return
                 self._start_round(ctx, difficulty=self._DIFFICULTY_ALIASES[rest.lower()])
                 return
@@ -451,7 +457,7 @@ class MonsterHunterGuessPlugin:
             d = None
             if rest:
                 if rest.lower() not in self._DIFFICULTY_ALIASES:
-                    self._sender.reply(ctx, f"看不懂难度「{rest}」，可选：简单（只出龙）/ 困难（所有怪物）")
+                    self._sender.reply(ctx, f"看不懂难度「{rest}」，可选：简单（只出龙）/ 普通（龙 + 其他大型）/ 困难（所有怪物）")
                     return
                 d = self._DIFFICULTY_ALIASES[rest.lower()]
             self._start_round(ctx, announce_prefix="🔄 已换一题！", difficulty=d)
@@ -499,7 +505,7 @@ class MonsterHunterGuessPlugin:
                 f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次，难度：{diff_label}）。\n"
                 "直接发怪物名继续猜；发送「猜怪猎 提示」看提示，"
                 "「猜怪猎 结束」或「结束猜测」放弃，「猜怪猎 换一题」重开；"
-                "可发「猜怪猎 简单 / 困难」切换难度重开。",
+                "可发「猜怪猎 简单 / 普通 / 困难」切换难度重开。",
             )
             if records:
                 self._send_board(ctx, key, records)
@@ -510,8 +516,10 @@ class MonsterHunterGuessPlugin:
     def _difficulty_pool(monsters, difficulty: str):
         if difficulty == "hard":
             return list(monsters)
-        dragons = [m for m in monsters
-                   if str(m.get("species", "")).endswith("龙种") and "小怪" not in (m.get("tags") or [])]
+        non_small = [m for m in monsters if "小怪" not in (m.get("tags") or [])]
+        if difficulty == "normal":
+            return non_small or list(monsters)
+        dragons = [m for m in non_small if str(m.get("species", "")).endswith("龙种")]
         return dragons or list(monsters)
 
     def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！",

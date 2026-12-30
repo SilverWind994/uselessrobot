@@ -30,6 +30,7 @@ from plugins.leaguetwo import LeagueTwoPlugin
 from plugins.monster_hunter_guess import MonsterHunterGuessPlugin
 from plugins.game_guess import GameGuessPlugin
 from plugins.sts_card_guess import StsCardGuessPlugin
+from plugins.sanguo_guess import SanguoGuessPlugin
 
 # AI 自动回复读取的群聊上下文条数
 GROUP_CHAT_CONTEXT_LEN = 20
@@ -134,11 +135,15 @@ class Bot:
         self._sts_guess = StsCardGuessPlugin(self._sender)
         self._sts_guess.register(self._router)
 
-        # 猜谜游戏统一终止指令：结束当前会话里进行中的猜怪猎 / 猜游戏 / 猜尖塔
+        # 猜三国人物插件（游戏版 / 历史版）
+        self._sanguo_guess = SanguoGuessPlugin(self._sender)
+        self._sanguo_guess.register(self._router)
+
+        # 猜谜游戏统一终止指令：结束当前会话里进行中的猜怪猎 / 猜游戏 / 猜尖塔 / 猜三国
         self._router.register(
             ["结束猜测", "终止猜测", "结束猜谜", "终止猜谜"],
             self._cmd_stop_guess,
-            description="结束进行中的猜谜对局（猜怪猎 / 猜游戏 / 猜尖塔）",
+            description="结束进行中的猜谜对局（猜怪猎 / 猜游戏 / 猜尖塔 / 猜三国）",
         )
 
         # 快艇骰子插件（奖励复用猫猫远征队的鱼干）
@@ -169,11 +174,11 @@ class Bot:
     def _cmd_stop_guess(self, ctx: CommandContext) -> None:
         """统一终止指令：结束当前会话里进行中的猜谜对局"""
         handled = False
-        for plugin in (self._mh_guess, self._game_guess, self._sts_guess):
+        for plugin in (self._mh_guess, self._game_guess, self._sts_guess, self._sanguo_guess):
             if plugin.end_session(ctx):
                 handled = True
         if not handled:
-            self._sender.reply(ctx, "当前没有进行中的猜谜对局（猜怪猎 / 猜游戏 / 猜尖塔）。")
+            self._sender.reply(ctx, "当前没有进行中的猜谜对局（猜怪猎 / 猜游戏 / 猜尖塔 / 猜三国）。")
 
     def _register_routes(self) -> None:
         self.app.post("/")(self._handle_event)
@@ -236,6 +241,10 @@ class Bot:
 
         # 杀戮尖塔猜卡牌：有进行中的对局时，直接把卡牌名消息当作猜测
         if self._sts_guess.handle_message(ctx):
+            return {}
+
+        # 猜三国人物：有进行中的对局时，直接把人物名消息当作猜测
+        if self._sanguo_guess.handle_message(ctx):
             return {}
 
         self._handle_group_chat(ctx)

@@ -448,8 +448,9 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
         if gv is None or av is None:
             fb[key] = {
                 "color": "gray",
-                "text": "无" if gv is None else str(gv),
+                "text": "不详" if gv is None else str(gv),
                 "arrow": "",
+                "cross": True,
             }
         else:
             if gv == av:
@@ -623,7 +624,9 @@ def render_board(records, path: str) -> str:
             draw.rounded_rectangle(cell_box, radius=10, fill=bg)
             text = cell["text"]
             arrow = cell.get("arrow") or ""
-            if arrow:
+            if cell.get("cross"):
+                text = f"{text} ✗"
+            elif arrow:
                 text = f"{text} {arrow}"
             # 彩色格右上角要画色盲标记，文字区域右侧留出一点空间，避免压字
             has_marker = cell["color"] in ("green", "yellow", "red")

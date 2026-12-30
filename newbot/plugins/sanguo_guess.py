@@ -1,0 +1,703 @@
+"""猜三国人物（类 Pokédle 猜属性玩法，分游戏版 / 历史版）。
+
+玩法：发送「猜三国」开始一局，然后直接发人物名猜测（或「猜三国 曹操」）。
+支持两种版本：
+  游戏版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /
+                 参与著名事件 + 统率 / 武力 / 智力 / 政治 / 魅力（五维）
+  历史版：去掉五维，只看历史维度（猜三国 历史）
+难度四档（按知名度分池）：
+  简单（150 人）/ 普通（300 人，默认）/ 困难（500 人）/ 超难（全部 1000 人）
+
+反馈规则：
+  绿=一致　黄=有交集/接近　红=不对　灰=不详（格内直接写猜测值并画 ✗，不带箭头）
+  籍贯：完全相同绿色；同属一个州（徐州/豫州/冀州/幽州/并州/司隶/兖州/青州/
+        荆州/扬州/益州/凉州/交州等）黄色
+  事件：集合比较，完全相同绿色，有重复/交集黄色，无交集红色
+  生年/卒年：差 ≤3 年为黄；五维：差 ≤5 为黄；数值带 ↑（答案更大）/↓（答案更小）
+群里全群共用一局，私聊每人独立一局；每局最多猜 15 次。
+统一终止指令「结束猜测」（也可用「猜三国 结束」）。
+"""
+
+import difflib
+import json
+import os
+import random
+import re
+import threading
+import time
+import unicodedata
+
+from PIL import Image, ImageDraw, ImageFont
+
+from core.command_router import CommandContext, CommandRouter
+from core.message_sender import MessageSender, Target
+
+_BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SG_DIR = os.path.join(_BASE_DIR, "assets", "sanguo_guess")
+DATA_PATH = os.path.join(SG_DIR, "data.json")
+
+MAX_GUESSES = 15
+YEAR_CLOSE_DIFF = 3
+STAT_CLOSE_DIFF = 5
+
+PRIMARY_NAMES = ["猜三国", "猜三国人物", "猜三国武将", "三国猜猜"]
+
+VERSION_ALIASES = {
+    "游戏": "game", "游戏版": "game", "游戏版本": "game", "五维": "game", "game": "game",
+    "历史": "history", "历史版": "history", "历史版本": "history", "history": "history",
+}
+VERSION_LABELS = {"game": "游戏版（含五维）", "history": "历史版（不含五维）"}
+DIFF_ALIASES = {
+    "简单": "easy", "简单版": "easy", "easy": "easy",
+    "普通": "normal", "普通版": "normal", "normal": "normal",
+    "困难": "hard", "困难版": "hard", "hard": "hard",
+    "超难": "insane", "超难版": "insane", "地狱": "insane", "insane": "insane",
+}
+DIFF_LABELS = {"easy": "简单", "normal": "普通", "hard": "困难", "insane": "超难"}
+DIFF_LIMIT = {"easy": 150, "normal": 300, "hard": 500, "insane": 1000}
+
+HELP_TEXT = (
+    "🀄 猜三国人物\n"
+    "发送「猜三国」开始一局，然后直接发人物名猜测（也可以「猜三国 曹操」）\n"
+    "每次猜测返回一张反馈表：绿=一致 黄=有交集/接近 红=不对 灰=不详\n"
+    "  · 不详：不隐藏猜测值，直接在格内写上并画 ✗，不带箭头\n"
+    "版本二选一：\n"
+    "  游戏版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /\n"
+    "                 参与著名事件 / 统率 / 武力 / 智力 / 政治 / 魅力\n"
+    "  历史版：猜三国 历史 —— 去掉五维，只看历史维度\n"
+    "难度四档（按知名度分池，共 1000 人）：\n"
+    "  猜三国 简单 —— 最知名 150 人\n"
+    "  猜三国 普通 —— 前 300 人（默认）\n"
+    "  猜三国 困难 —— 前 500 人\n"
+    "  猜三国 超难 —— 全部 1000 人\n"
+    "  可组合：猜三国 历史 困难 / 猜三国 游戏 简单\n"
+    "规则：\n"
+    "  势力/身份/性别/氏族/活跃时期/结局：完全一致绿色，否则红色\n"
+    "  籍贯：完全相同绿色；同属一个州（徐州/豫州/冀州/幽州/并州/司隶/兖州/青州/荆州/扬州/益州/凉州/交州等）黄色\n"
+    "  生年/卒年：差 ≤3 年为黄，带 ↑答案更晚/↓答案更早\n"
+    "  五维（仅游戏版）：差 ≤5 为黄，带 ↑答案更高/↓答案更低\n"
+    "  参与著名事件（集合）：完全相同绿色，有交集黄色，无交集红色\n"
+    "操作：\n"
+    "  猜三国 —— 开局（默认游戏版、普通）\n"
+    "  猜三国 简单 / 普通 / 困难 / 超难 —— 指定难度开新局\n"
+    "  猜三国 游戏 / 历史 —— 切换版本开新局（可加难度，如 猜三国 历史 困难）\n"
+    "  直接发人物名 —— 猜测（字、号、常见别名也行，如 孔明 / 云长 / 孟德）\n"
+    "  猜三国 提示 —— 逐步给提示（共 4 条）\n"
+    "  猜三国 换一题 [游戏/历史] [难度] —— 重开（未写则沿用当前设置）\n"
+    "  猜三国 结束 / 结束猜测 —— 放弃并公布答案\n"
+    "每局最多猜 15 次；群里全群共用一局，私聊每人独立一局\n"
+)
+
+# ==================== 数据加载 ====================
+
+_CACHE = {"mtime": None, "data": None}
+
+def _load_data():
+    try:
+        mtime = os.stat(DATA_PATH).st_mtime_ns
+    except OSError:
+        return []
+    if _CACHE["data"] is None or _CACHE["mtime"] != mtime:
+        raw = json.load(open(DATA_PATH, encoding="utf-8"))
+        _CACHE["data"] = raw.get("characters", raw) if isinstance(raw, dict) else raw
+        _CACHE["mtime"] = mtime
+    return _CACHE["data"]
+
+def _norm(text: str) -> str:
+    s = unicodedata.normalize("NFKC", str(text or "")).lower()
+    return "".join(ch for ch in s if unicodedata.category(ch)[0] not in ("P", "S", "Z") and unicodedata.category(ch) != "Cf")
+
+def lookup_character(query: str):
+    """解析玩家输入 → (character, candidates)"""
+    chars = _load_data()
+    q = _norm(query)
+    if not q:
+        return None, []
+    # 1) 名称精确
+    for c in chars:
+        if _norm(c["name"]) == q:
+            return c, []
+    # 2) 别名精确
+    exact = []
+    for c in chars:
+        for a in c.get("aliases") or []:
+            if _norm(a) == q:
+                exact.append(c)
+                break
+    if len(exact) == 1:
+        return exact[0], []
+    if len(exact) > 1:
+        return None, exact[:8]
+    # 3) 包含匹配（唯一）
+    sub = []
+    for c in chars:
+        names = [c["name"]] + list(c.get("aliases") or [])
+        if any(q in _norm(n) or (_norm(n) and _norm(n) in q) for n in names):
+            sub.append(c)
+    if len(sub) == 1:
+        return sub[0], []
+    if len(sub) > 1:
+        # 优先名字长度接近的
+        sub.sort(key=lambda c: (abs(len(_norm(c["name"])) - len(q)), len(_norm(c["name"]))))
+        return None, sub[:8]
+    # 4) 模糊匹配
+    scored = []
+    for c in chars:
+        best = 0.0
+        for n in [c["name"]] + list(c.get("aliases") or []):
+            nn = _norm(n)
+            if not nn:
+                continue
+            r = difflib.SequenceMatcher(None, q, nn).ratio()
+            if r > best:
+                best = r
+        if best >= 0.72:
+            scored.append((best, c))
+    scored.sort(key=lambda x: (-x[0], len(_norm(x[1]["name"])), x[1]["name"]))
+    if scored:
+        top = scored[0][0]
+        if len(scored) == 1 or top - scored[1][0] >= 0.08:
+            return scored[0][1], []
+        return None, [x[1] for x in scored[:8]]
+    return None, []
+
+# ==================== 反馈计算 ====================
+
+def _cross_cell(guess_value):
+    text = guess_value if guess_value not in (None, "", [], "不详") else "不详"
+    if isinstance(text, list):
+        text = "、".join(text) if text else "不详"
+    return {"color": "gray", "text": str(text), "arrow": "", "cross": True}
+
+def _is_unknown(v):
+    return v is None or v == "" or v == "不详" or v == [] or v == ()
+
+def _num_feedback(gv, av, close_diff):
+    if _is_unknown(av) or _is_unknown(gv):
+        return _cross_cell(gv)
+    gv, av = int(gv), int(av)
+    if gv == av:
+        color = "green"
+    elif abs(gv - av) <= close_diff:
+        color = "yellow"
+    else:
+        color = "red"
+    arrow = "↑" if av > gv else ("↓" if av < gv else "")
+    return {"color": color, "text": str(gv), "arrow": arrow, "cross": False}
+
+def compute_feedback(guess: dict, answer: dict, version: str = "game") -> dict:
+    fb = {}
+    # 单值类别字段
+    for key in ("faction", "identity", "gender", "clan", "active_period", "ending"):
+        gv, av = guess.get(key), answer.get(key)
+        if _is_unknown(gv) or _is_unknown(av):
+            fb[key] = _cross_cell(gv)
+        else:
+            fb[key] = {"color": "green" if gv == av else "red", "text": str(gv), "arrow": "", "cross": False}
+    # 籍贯：完全相同绿；同州黄（如 沛国谯县属豫州、河东解县属司隶）
+    gv, av = guess.get("hometown"), answer.get("hometown")
+    gs, as_ = guess.get("hometown_state") or "", answer.get("hometown_state") or ""
+    def _home_text(h, st):
+        if _is_unknown(h):
+            return "不详"
+        return f"{h}（{st}）" if st and st not in str(h) else str(h)
+    if _is_unknown(gv) or _is_unknown(av) or not gs or not as_:
+        fb["hometown"] = _cross_cell(_home_text(gv, gs) if not _is_unknown(gv) else "不详")
+    else:
+        if _norm(gv) == _norm(av):
+            color = "green"
+        elif gs == as_:
+            color = "yellow"
+        else:
+            color = "red"
+        fb["hometown"] = {"color": color, "text": _home_text(gv, gs), "arrow": "", "cross": False}
+    # 生年 / 卒年
+    fb["birth"] = _num_feedback(guess.get("birth"), answer.get("birth"), YEAR_CLOSE_DIFF)
+    fb["death"] = _num_feedback(guess.get("death"), answer.get("death"), YEAR_CLOSE_DIFF)
+    # 参与著名事件（集合）
+    gt = guess.get("events") or []
+    at = answer.get("events") or []
+    if not gt or not at:
+        fb["events"] = _cross_cell("、".join(gt) if gt else "不详")
+    else:
+        gs, as_ = set(gt), set(at)
+        if gs == as_:
+            color = "green"
+        elif gs & as_:
+            color = "yellow"
+        else:
+            color = "red"
+        fb["events"] = {"color": color, "text": "、".join(gt), "arrow": "", "cross": False}
+    # 五维
+    if version == "game":
+        for key in ("leadership", "war", "intellect", "politics", "charm"):
+            fb[key] = _num_feedback(guess.get(key), answer.get(key), STAT_CLOSE_DIFF)
+    return fb
+
+# ==================== 图片渲染 ====================
+
+HISTORY_COLS = [
+    ("势力", "faction", 62), ("身份", "identity", 62), ("性别", "gender", 50),
+    ("籍贯", "hometown", 148), ("氏族", "clan", 78), ("生年", "birth", 62),
+    ("卒年", "death", 62), ("活跃时期", "active_period", 80), ("结局", "ending", 76),
+    ("参与著名事件", "events", 214),
+]
+GAME_EXTRA_COLS = [
+    ("统率", "leadership", 56), ("武力", "war", 56), ("智力", "intellect", 56),
+    ("政治", "politics", 56), ("魅力", "charm", 56),
+]
+NAME_W = 112
+
+COLORS = {
+    "green": ((178, 224, 184), (38, 52, 40)),
+    "yellow": ((251, 226, 178), (66, 50, 22)),
+    "red": ((247, 196, 192), (74, 34, 34)),
+    "gray": ((232, 234, 238), (100, 105, 115)),
+}
+NAME_BG = (242, 243, 246)
+NAME_FG = (34, 38, 46)
+HEADER_BG = (52, 58, 70)
+HEADER_FG = (255, 255, 255)
+BOARD_BG = (248, 249, 251)
+GAP = 5
+PAD = 14
+HEADER_H = 44
+ROW_H = 82
+
+_MEASURE_DRAW = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+
+def _font(size, bold=False):
+    candidates = []
+    if bold:
+        candidates += [r"C:\Windows\Fonts\msyhbd.ttc", r"C:\Windows\Fonts\msyh.ttc"]
+    candidates += [r"C:\Windows\Fonts\msyh.ttc", r"C:\Windows\Fonts\simhei.ttf", r"C:\Windows\Fonts\simsun.ttc"]
+    for path in candidates:
+        if os.path.exists(path):
+            try:
+                return ImageFont.truetype(path, size)
+            except OSError:
+                continue
+    return ImageFont.load_default()
+
+def _wrap(text, font, max_width):
+    text = str(text)
+    if not text:
+        return [""]
+    if _MEASURE_DRAW.textbbox((0, 0), text, font=font)[2] <= max_width:
+        return [text]
+    lines, cur = [], ""
+    for ch in text:
+        if ch == "\n":
+            lines.append(cur)
+            cur = ""
+            continue
+        if _MEASURE_DRAW.textbbox((0, 0), cur + ch, font=font)[2] > max_width and cur:
+            lines.append(cur)
+            cur = ch
+        else:
+            cur += ch
+    if cur:
+        lines.append(cur)
+    return lines or [text]
+
+def _draw_lines(draw, box, lines, font, fill):
+    x0, y0, x1, y1 = box
+    metrics = []
+    for line in lines:
+        b = draw.textbbox((0, 0), line, font=font)
+        metrics.append((line, b[2] - b[0], b[3] - b[1], b[0], b[1]))
+    total_h = sum(m[2] for m in metrics) + 3 * (len(metrics) - 1)
+    cy = y0 + (y1 - y0 - total_h) / 2
+    for line, tw, th, bx, by in metrics:
+        x = x0 + (x1 - x0 - tw) / 2 - bx
+        draw.text((x, cy - by), line, font=font, fill=fill)
+        cy += th + 3
+
+def _draw_marker(draw, box, bg, fg, color):
+    if color not in ("green", "yellow", "red"):
+        return
+    x0, y0, x1, y1 = box
+    cx, cy, r = x1 - 11, y0 + 11, 4.2
+    draw.rounded_rectangle((cx - 6, cy - 6, cx + 6, cy + 6), radius=4, fill=bg)
+    if color == "green":
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), outline=fg, width=2)
+    elif color == "yellow":
+        pts = [(cx, cy - r - 1), (cx - r - 1, cy + r - 1), (cx + r + 1, cy + r - 1)]
+        draw.line(pts + [pts[0]], fill=fg, width=2)
+    else:
+        draw.line((cx - r, cy - r, cx + r, cy + r), fill=fg, width=2)
+        draw.line((cx - r, cy + r, cx + r, cy - r), fill=fg, width=2)
+
+def render_board(records, path, version="game"):
+    cols = list(HISTORY_COLS) + (list(GAME_EXTRA_COLS) if version == "game" else [])
+    headers = ["猜测"] + [c[0] for c in cols]
+    widths = [NAME_W] + [c[2] for c in cols]
+    keys = [None] + [c[1] for c in cols]
+    width = PAD * 2 + sum(widths) + GAP * (len(widths) - 1)
+    height = PAD * 2 + HEADER_H + GAP + len(records) * (ROW_H + GAP) - GAP
+    image = Image.new("RGB", (width, height), BOARD_BG)
+    draw = ImageDraw.Draw(image)
+    header_font = _font(13, True)
+    body_font = _font(13)
+    small_font = _font(11)
+    name_font = _font(15, True)
+    x = PAD
+    for header, col_w in zip(headers, widths):
+        draw.rounded_rectangle((x, PAD, x + col_w, PAD + HEADER_H), radius=9, fill=HEADER_BG)
+        _draw_lines(draw, (x, PAD, x + col_w, PAD + HEADER_H), [header], header_font, HEADER_FG)
+        x += col_w + GAP
+    y = PAD + HEADER_H + GAP
+    for rec in records:
+        guess, fb = rec["guess"], rec["feedback"]
+        x = PAD
+        draw.rounded_rectangle((x, y, x + widths[0], y + ROW_H), radius=9, fill=NAME_BG)
+        lines = _wrap(guess["name"], name_font, widths[0] - 12)[:2]
+        _draw_lines(draw, (x, y, x + widths[0], y + ROW_H), lines, name_font, NAME_FG)
+        x += widths[0] + GAP
+        for idx in range(1, len(headers)):
+            key = keys[idx]
+            col_w = widths[idx]
+            cell = fb[key]
+            bg, fg = COLORS[cell["color"]]
+            box = (x, y, x + col_w, y + ROW_H)
+            draw.rounded_rectangle(box, radius=9, fill=bg)
+            text = cell["text"]
+            if cell.get("cross"):
+                text = f"{text} ✗"
+            elif cell.get("arrow"):
+                text = f"{text} {cell['arrow']}"
+            lines = _wrap(text, body_font, col_w - 12)
+            if len(lines) > 3:
+                lines = _wrap(text, small_font, col_w - 10)
+                if len(lines) > 3:
+                    lines = lines[:3]
+                    lines[-1] = lines[-1][:-1] + "…"
+                _draw_lines(draw, box, lines, small_font, fg)
+            else:
+                _draw_lines(draw, box, lines, body_font, fg)
+            _draw_marker(draw, box, bg, fg, cell["color"])
+            x += col_w + GAP
+        y += ROW_H + GAP
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    image.save(path)
+    return path
+
+# ==================== 提示 ====================
+
+def _hint_text(ans, level, version="game"):
+    if level == 0:
+        return f"💡 提示 1/4：势力【{ans['faction']}】，身份【{ans['identity']}】，性别【{ans['gender']}】。"
+    if level == 1:
+        b, d = ans.get("birth"), ans.get("death")
+        span = f"生年 {b if b else '不详'}，卒年 {d if d else '不详'}"
+        return f"💡 提示 2/4：活跃时期【{ans['active_period']}】；{span}。"
+    if level == 2:
+        ht = ans.get("hometown") or "不详"
+        st = ans.get("hometown_state") or "不详"
+        return f"💡 提示 3/4：籍贯【{ht}】（所属州：{st}），氏族【{ans['clan']}】。"
+    evs = ans.get("events") or []
+    ev_txt = f"参与过 {len(evs)} 个著名事件（如 {evs[0]}）" if evs else "没有记录著名事件"
+    return f"💡 提示 4/4：结局【{ans['ending']}】，{ev_txt}；名字共 {len(ans['name'])} 个字，首字为【{ans['name'][0]}】。"
+
+def _answer_brief(ans):
+    b, d = ans.get("birth"), ans.get("death")
+    span = f"{b if b else '?'}—{d if d else '?'}"
+    return (f"{ans['name']}（{ans['faction']} / {ans['identity']} / {ans['gender']}，{span}，"
+            f"{ans.get('hometown', '不详')}，结局：{ans.get('ending', '不详')}）")
+
+# ==================== 插件主体 ====================
+
+class SanguoGuessPlugin:
+    """猜三国人物：群聊全群共用一局，私聊每人独立一局"""
+
+    _SUB_ALIASES = {
+        "帮助": "help", "help": "help", "玩法": "help", "教学": "help", "教程": "help", "怎么玩": "help",
+        "提示": "hint", "hint": "hint",
+        "结束": "giveup", "放弃": "giveup", "公布答案": "giveup", "giveup": "giveup",
+        "换一题": "restart", "换题": "restart", "重开": "restart", "restart": "restart",
+        "开始": "start", "开局": "start", "start": "start", "再来": "start", "再来一局": "start",
+    }
+
+    def __init__(self, sender: MessageSender):
+        self._sender = sender
+        self._sessions = {}
+        self._lock = threading.Lock()
+        _load_data()
+
+    def register(self, router: CommandRouter) -> None:
+        router.register(
+            PRIMARY_NAMES,
+            self.cmd_entry,
+            description="猜三国人物（游戏版/历史版，子指令：教学/提示/结束/换一题）",
+        )
+
+    @staticmethod
+    def _session_key(ctx: CommandContext):
+        if ctx.is_group:
+            return ("g", ctx.group_id)
+        return ("p", ctx.user_id)
+
+    def _is_command_name(self, text: str) -> bool:
+        head = text.strip().split(" ", 1)[0].lower()
+        return head in {n.lower() for n in PRIMARY_NAMES}
+
+    @staticmethod
+    def _parse_config(tokens):
+        """解析版本/难度 token，返回 (version, difficulty, unrecognized)"""
+        version = None
+        difficulty = None
+        unknown = []
+        for tok in tokens:
+            t = tok.strip().lower()
+            if not t:
+                continue
+            if t in VERSION_ALIASES:
+                version = VERSION_ALIASES[t]
+            elif t in DIFF_ALIASES:
+                difficulty = DIFF_ALIASES[t]
+            else:
+                unknown.append(tok)
+        return version, difficulty, unknown
+
+    def cmd_entry(self, ctx: CommandContext) -> None:
+        args = ctx.get_args().strip()
+        if not args:
+            self.cmd_start(ctx)
+            return
+        parts = args.split()
+        first = parts[0].lower()
+        action = self._SUB_ALIASES.get(first)
+        if action == "help":
+            self._sender.reply(ctx, HELP_TEXT)
+            return
+        if action == "hint":
+            self.cmd_hint(ctx)
+            return
+        if action == "giveup":
+            self.cmd_giveup(ctx)
+            return
+        if action in ("start", "restart"):
+            version, diff, unknown = self._parse_config(parts[1:])
+            if unknown:
+                self._sender.reply(ctx, f"看不懂「{' '.join(unknown)}」，可用：游戏 / 历史，简单 / 普通 / 困难 / 超难。")
+                return
+            key = self._session_key(ctx)
+            with self._lock:
+                cur = self._sessions.get(key) or {}
+            version = version or cur.get("version") or "game"
+            diff = diff or cur.get("difficulty") or "normal"
+            prefix = "🔄 已换一题！" if action == "restart" else "🎯 新的一局开始！"
+            self._start_round(ctx, version=version, difficulty=diff, announce_prefix=prefix)
+            return
+        # 纯配置参数：如 猜三国 历史 / 猜三国 困难 / 猜三国 历史 困难
+        version, diff, unknown = self._parse_config(parts)
+        if not unknown and (version or diff):
+            key = self._session_key(ctx)
+            with self._lock:
+                cur = self._sessions.get(key) or {}
+            version = version or cur.get("version") or "game"
+            diff = diff or cur.get("difficulty") or "normal"
+            self._start_round(ctx, version=version, difficulty=diff)
+            return
+        # 其余当猜测；兼容「猜三国 猜 曹操」
+        name = args
+        if name.startswith("猜"):
+            name = name[1:].strip()
+        self._do_guess(ctx, name)
+
+    # ==================== 消息钩子 ====================
+
+    def handle_message(self, ctx: CommandContext) -> bool:
+        text = ctx.command_text.strip()
+        if not text or "[CQ:" in text:
+            return False
+        if self._is_command_name(text):
+            return False
+        key = self._session_key(ctx)
+        with self._lock:
+            session = self._sessions.get(key)
+        if not session:
+            return False
+        char, candidates = lookup_character(text)
+        if char is None:
+            if candidates:
+                self._reply_candidates(ctx, text, candidates)
+                return True
+            return False
+        self._apply_guess(ctx, char)
+        return True
+
+    def _reply_candidates(self, ctx, query, candidates):
+        names = "\n".join(f"  {i}. {c['name']}" + (f"（{c['faction']}）" if c.get("faction") else "")
+                          for i, c in enumerate(candidates[:8], 1))
+        self._sender.reply(ctx, f"「{query}」匹配到多个人物，请写得更具体：\n{names}")
+
+    # ==================== 子指令 ====================
+
+    def cmd_start(self, ctx: CommandContext) -> None:
+        key = self._session_key(ctx)
+        with self._lock:
+            existing = self._sessions.get(key)
+            records = list(existing["guesses"]) if existing else None
+        if existing:
+            who = "本群" if ctx.is_group else "你"
+            ver = VERSION_LABELS.get(existing.get("version"), "游戏版")
+            diff = DIFF_LABELS.get(existing.get("difficulty"), "普通")
+            self._sender.reply(
+                ctx,
+                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次，{ver} / {diff}）。\n"
+                "直接发人物名继续猜；「猜三国 提示」看提示，「猜三国 结束」放弃，「猜三国 换一题」重开；"
+                "可发「猜三国 历史 困难」切换版本/难度重开。",
+            )
+            if records:
+                self._send_board(ctx, key, records, existing.get("version", "game"))
+            return
+        self._start_round(ctx)
+
+    def _start_round(self, ctx: CommandContext, version="game", difficulty="normal",
+                     announce_prefix="🎯 新的一局开始！"):
+        chars = _load_data()
+        limit = DIFF_LIMIT.get(difficulty, 300)
+        pool = [c for c in chars if c.get("rank", 9999) <= limit]
+        if not pool:
+            pool = chars
+        key = self._session_key(ctx)
+        with self._lock:
+            last_id = (self._sessions.get(key) or {}).get("answer", {}).get("id")
+        candidates = [c for c in pool if c["id"] != last_id] or pool
+        answer = random.choice(candidates)
+        with self._lock:
+            self._sessions[key] = {
+                "answer": answer,
+                "guesses": [],
+                "hint_level": 0,
+                "version": version,
+                "difficulty": difficulty,
+                "starter_id": ctx.user_id,
+                "starter_name": ctx.sender_nickname or "",
+                "started": time.time(),
+            }
+        who = "本群成员都可以一起猜" if ctx.is_group else "请猜一位三国人物"
+        self._sender.reply(
+            ctx,
+            f"{announce_prefix}{who}。\n"
+            f"版本：{VERSION_LABELS.get(version, version)}　难度：{DIFF_LABELS.get(difficulty, difficulty)}（候选 {len(pool)} 人）\n"
+            "直接发送人物名即可（姓名/字/常见别名都行，如 曹操 / 孔明 / 云长 / 孟德）；\n"
+            "发「猜三国 提示」拿提示，「猜三国 教学」看玩法；「结束猜测」可随时终止；\n"
+            "切换版本/难度：猜三国 游戏 / 猜三国 历史 / 猜三国 简单 / 普通 / 困难 / 超难。",
+        )
+
+    def cmd_hint(self, ctx: CommandContext) -> None:
+        key = self._session_key(ctx)
+        with self._lock:
+            session = self._sessions.get(key)
+            if not session:
+                msg = ("本群还没有开始对局" if ctx.is_group else "你还没有开始对局") + "，发送「猜三国」开始一局。"
+                ans, level, version = None, 0, "game"
+            else:
+                ans = session["answer"]
+                level = session["hint_level"]
+                version = session.get("version", "game")
+                session["hint_level"] = level + 1
+                msg = None
+        if msg:
+            self._sender.reply(ctx, msg)
+            return
+        if level >= 4:
+            self._sender.reply(ctx, "没有更多提示了，发送「猜三国 结束」可以直接看答案。")
+            return
+        self._sender.reply(ctx, _hint_text(ans, level, version))
+
+    def end_session(self, ctx: CommandContext) -> bool:
+        key = self._session_key(ctx)
+        with self._lock:
+            session = self._sessions.pop(key, None)
+        if not session:
+            return False
+        ans = session["answer"]
+        extra = f"共猜了 {len(session['guesses'])} 次。" if session["guesses"] else ""
+        self._sender.reply(ctx, f"🏳️ 已结束本局，答案是【{_answer_brief(ans)}】。{extra}\n发送「猜三国」再来一局。")
+        return True
+
+    def cmd_giveup(self, ctx: CommandContext) -> None:
+        if not self.end_session(ctx):
+            self._sender.reply(ctx, "本群现在没有进行中的对局。" if ctx.is_group else "你现在没有进行中的对局。")
+
+    # ==================== 猜测处理 ====================
+
+    def _do_guess(self, ctx: CommandContext, query: str) -> None:
+        query = (query or "").strip()
+        if not query:
+            self._sender.reply(ctx, "请在指令后面加上人物名，例如「猜三国 曹操」。")
+            return
+        key = self._session_key(ctx)
+        with self._lock:
+            session = self._sessions.get(key)
+        if not session:
+            self._sender.reply(ctx, "本群还没有开始对局，发送「猜三国」开始一局。" if ctx.is_group
+                               else "你还没有开始对局，发送「猜三国」开始一局。")
+            return
+        char, candidates = lookup_character(query)
+        if char is None:
+            if candidates:
+                self._reply_candidates(ctx, query, candidates)
+            else:
+                self._sender.reply(ctx, f"没有找到叫「{query}」的三国人物……\n可以试试姓名、字或常见别名（如 诸葛亮 / 孔明 / 曹操 / 孟德）。")
+            return
+        self._apply_guess(ctx, char)
+
+    def _apply_guess(self, ctx: CommandContext, guess: dict) -> None:
+        key = self._session_key(ctx)
+        with self._lock:
+            session = self._sessions.get(key)
+            if not session:
+                return
+            answer = session["answer"]
+            version = session.get("version", "game")
+            if any(r["guess"]["id"] == guess["id"] for r in session["guesses"]):
+                who = "本群" if ctx.is_group else "你这一局"
+                dup_msg = f"{who}已经猜过【{guess['name']}】了，换一个试试。"
+                snapshot = None
+            else:
+                feedback = compute_feedback(guess, answer, version)
+                session["guesses"].append({
+                    "guess": guess, "feedback": feedback,
+                    "user_id": ctx.user_id, "user_name": ctx.sender_nickname or "",
+                })
+                won = guess["id"] == answer["id"]
+                out_of_tries = len(session["guesses"]) >= MAX_GUESSES
+                records = list(session["guesses"])
+                snapshot = (records, won, out_of_tries, len(records), answer)
+                dup_msg = None
+                if won or out_of_tries:
+                    self._sessions.pop(key, None)
+        if dup_msg:
+            self._sender.reply(ctx, dup_msg)
+            return
+        records, won, out_of_tries, count, ans = snapshot
+        self._send_board(ctx, key, records, version)
+        guesser = ctx.sender_nickname or "群友"
+        if won:
+            prefix = f"🎉 {guesser} 猜中了！" if ctx.is_group else "🎉 猜中了！"
+            self._sender.reply(ctx, f"{prefix}答案就是【{_answer_brief(ans)}】！\n共用了 {count} 次猜测。发送「猜三国」再来一局。")
+        elif out_of_tries:
+            self._sender.reply(ctx, f"❌ 已经猜了 {MAX_GUESSES} 次还没猜中，答案是【{_answer_brief(ans)}】。\n发送「猜三国」再来一局。")
+
+    def _send_board(self, ctx: CommandContext, key, records, version="game") -> bool:
+        target = Target.from_data(ctx.raw_data)
+        path = os.path.join(SG_DIR, f"guess_{key[0]}_{key[1]}.png")
+        try:
+            render_board(records, path, version)
+            self._sender.send_image(target, path)
+            return True
+        except Exception as exc:
+            print(f"[sanguo_guess] 渲染失败: {exc}")
+            lines = []
+            for rec in records:
+                g, fb = rec["guess"], rec["feedback"]
+                parts = []
+                for k, cell in fb.items():
+                    parts.append(f"{k}={cell['text']}{cell.get('arrow','') or ''}{'✗' if cell.get('cross') else ''}")
+                lines.append(f"{g['name']}: " + " | ".join(parts))
+            self._sender.reply(ctx, "\n".join(lines))
+            return False

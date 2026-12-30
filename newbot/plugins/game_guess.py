@@ -72,8 +72,9 @@ HELP_TEXT = (
     "  猜游戏 换一题 简单 2012-2026 —— 换一题并切换难度或年份\n"
     "  猜游戏 开始 普通 —— 重新开一局并指定难度/年份\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库约 6100 款（跨平台合并版本，含 Steam 热门独立游戏），缺数据的列显示灰色/未知；未进答案池的作品也可以猜，用来缩小范围\n"
+    "题库约 6100 款（跨平台合并版本，含 Steam 热门独立游戏），缺数据时显示猜测值并画 ✗（不隐藏、不带箭头）；未进答案池的作品也可以猜，用来缩小范围\n"
     "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配\n"
+    "输入系列名或相近名（如 塞尔达传说 / 战神）会列出候选，直接回复序号即可选择\n"
     "世代数字写法互通：巫师3/巫师三、文明5/文明V、最终幻想8/VIII、如龙7/人中之龙7\n"
     "不知道有哪些猜谜游戏？发送「猜xx提示」查看所有猜谜玩法与操作"
 )
@@ -445,11 +446,64 @@ def _fuzzy_candidates(games, q: str, q_gens=None):
     return out
 
 
+def _prefix_match(nn: str, p: str) -> bool:
+    """名字/系列前缀匹配；避免 最终幻想VII 误匹配到 最终幻想VIII。"""
+    if not nn.startswith(p):
+        return False
+    if len(nn) > len(p) and p[-1] in "ivxlcdm0123456789" and nn[len(p)].isascii() and nn[len(p)].isalnum():
+        return False
+    return True
+
+
+def _is_series_root(games, qkeys) -> bool:
+    """输入是否命中某个系列名/系列前缀（如 塞尔达 → 塞尔达传说、战神）。"""
+    prefixes = {k for k in qkeys if len(k) >= 2}
+    if not prefixes:
+        return False
+    for g in games:
+        s = norm(g.get("series") or "")
+        if s and any(_prefix_match(s, p) for p in prefixes):
+            return True
+    return False
+
+
+def _series_related_games(games, q: str, qkeys):
+    """找出与输入同系列 / 名称前缀相近的游戏（如 塞尔达传说、战神、最终幻想）。"""
+    prefixes = {k for k in qkeys if len(k) >= 2}
+    if not prefixes:
+        return []
+    related = []
+    for g in games:
+        s = norm(g.get("series") or "")
+        hit = bool(s and any(_prefix_match(s, p) for p in prefixes))
+        if not hit:
+            # 只匹配官方中文名/英文名，不匹配通用简称别名，避免把 cod 匹配成代号等
+            for n in (g.get("name", ""), g.get("name_en", "")):
+                nn = norm(n)
+                if nn and any(_prefix_match(nn, p) for p in prefixes):
+                    hit = True
+                    break
+        if hit:
+            related.append(g)
+    return related
+
+
+def _sort_related_games(related, exact_game=None):
+    """同系列候选排序：精确命中优先，其次较知名/较新作品，最后按名字长度。"""
+    def key(g):
+        is_exact = exact_game is not None and g.get("id") == exact_game.get("id")
+        hot = (bool(g.get("answer")) or bool(g.get("award_nominee"))
+               or (g.get("steam_reviews") or 0) >= 10000 or (g.get("sales") or 0) >= 3)
+        year = g.get("year") if isinstance(g.get("year"), int) else 0
+        return (0 if is_exact else 1, 0 if hot else 1, -year, len(norm(g.get("name", ""))), g.get("name", ""))
+    return sorted(related, key=key)
+
+
 def lookup_game(query: str):
     """解析玩家输入 → (game, candidates)。
 
     - 唯一命中：返回 (game, [])
-    - 匹配多个：返回 (None, candidates)
+    - 匹配多个 / 输入系列名或系列简称：返回 (None, candidates)
     - 找不到：返回 (None, [])
     """
     games = _load_games()
@@ -461,13 +515,25 @@ def lookup_game(query: str):
     qkeys = spelling_variants(query)
     qkeys.add(q)
     # 1) 官方名 / 英文名 / id 精确（含数字写法变体）
+    exact_game = None
     for k in qkeys:
         if k in canonical:
-            return canonical[k], []
+            exact_game = canonical[k]
+            break
     # 2) 别名精确（含数字写法变体）
-    for k in qkeys:
-        if k in alias:
-            return alias[k], []
+    if exact_game is None:
+        for k in qkeys:
+            if k in alias:
+                exact_game = alias[k]
+                break
+    # 2.5) 系列根词检查：输入是系列名/简称时，直接把同系列作品列给玩家
+    #      例：战神 → 战神/战神II/战神III/战神（2018）/诸神黄昏；塞尔达 → 塞尔达传说全系列候选
+    if exact_game is not None:
+        if _is_series_root(games, qkeys):
+            related = _series_related_games(games, q, qkeys)
+            if len(related) >= 2:
+                return None, _sort_related_games(related, exact_game)[:8]
+        return exact_game, []
     q_gens = {_trailing_num(k) for k in qkeys if _trailing_num(k) is not None}
     # 3) 子串：玩家输入是名字/别名的一部分，或名字包含玩家输入
     #    命中多款时只保留「与输入长度最接近」的那一款（如 persona5roya → persona5royal 优先于 persona5；
@@ -544,6 +610,32 @@ def lookup_game(query: str):
     return None, cands[:8]
 
 
+def find_similar_games(query: str, limit: int = 6, min_score: float = 0.62):
+    """查不到精确结果时，找出名称/别名相近的游戏供玩家选择。"""
+    games = _load_games()
+    q = norm(query)
+    if len(q) < 2:
+        return []
+    best = {}
+    for sc, g in _fuzzy_candidates(games, q):
+        if sc >= min_score:
+            best[g["id"]] = (sc, g)
+    # 补充包含关系（如 塞尔达传 → 塞尔达传说 系列）
+    for g in games:
+        if g["id"] in best:
+            continue
+        for n in [g["name"], g.get("name_en", "")] + g.get("aliases", []):
+            nn = norm(n)
+            if not nn:
+                continue
+            if q in nn or (len(nn) >= 2 and nn in q):
+                best[g["id"]] = (0.7, g)
+                break
+    scored = list(best.values())
+    scored.sort(key=lambda x: (-x[0], len(norm(x[1]["name"])), x[1]["name"]))
+    return [g for _, g in scored[:limit]]
+
+
 # ==================== 反馈计算 ====================
 
 def _set_color(guess_vals, answer_vals) -> str:
@@ -588,7 +680,7 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
     # 题材 / 主题
     gt, at = guess.get("themes") or [], answer.get("themes") or []
     if not gt or not at:
-        fb["themes"] = {"color": "gray", "text": "无数据", "arrow": ""}
+        fb["themes"] = {"color": "gray", "text": "/".join(gt) if gt else "不详", "arrow": "", "cross": True}
     else:
         fb["themes"] = {
             "color": _set_color(gt, at),
@@ -613,7 +705,8 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
     # 销量（百万份）
     gs, as_ = guess.get("sales"), answer.get("sales")
     if gs is None or as_ is None:
-        fb["sales"] = {"color": "gray", "text": "未知", "arrow": ""}
+        fb["sales"] = {"color": "gray", "text": _fmt_num(gs) if gs is not None else "不详",
+                       "arrow": "", "cross": True}
     else:
         if abs(as_ - gs) < 1e-9:
             sc = "green"
@@ -630,7 +723,8 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
     # Steam 好评率
     gp, ap = guess.get("steam_pct"), answer.get("steam_pct")
     if gp is None or ap is None:
-        fb["steam_pct"] = {"color": "gray", "text": "无数据", "arrow": ""}
+        fb["steam_pct"] = {"color": "gray", "text": f"{gp}%" if gp is not None else "不详",
+                           "arrow": "", "cross": True}
     else:
         if gp == ap:
             pc = "green"
@@ -647,7 +741,8 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
     # Metacritic 评分（满分 100）
     gm, am = guess.get("metacritic"), answer.get("metacritic")
     if gm is None or am is None:
-        fb["metacritic"] = {"color": "gray", "text": "无数据", "arrow": ""}
+        fb["metacritic"] = {"color": "gray", "text": str(gm) if gm is not None else "不详",
+                            "arrow": "", "cross": True}
     else:
         if gm == am:
             mc = "green"
@@ -666,7 +761,8 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
         gv = guess.get(key) or []
         av = answer.get(key) or []
         if not gv or not av:
-            fb[key] = {"color": "gray", "text": "未知", "arrow": ""}
+            fb[key] = {"color": "gray", "text": "/".join(gv) if gv else "不详",
+                       "arrow": "", "cross": True}
         else:
             gi = guess.get(id_key) or []
             ai = answer.get(id_key) or []
@@ -829,7 +925,9 @@ def render_board(records, path: str) -> str:
             draw.rounded_rectangle(cell_box, radius=10, fill=bg)
             text = cell["text"]
             arrow = cell.get("arrow") or ""
-            if arrow:
+            if cell.get("cross"):
+                text = f"{text} ✗"
+            elif arrow:
                 text = f"{text} {arrow}"
             # 彩色格右上角要画色盲标记，文字区域右侧留出一点空间，避免压字
             has_marker = cell["color"] in ("green", "yellow", "red")
@@ -999,6 +1097,45 @@ class GameGuessPlugin:
 
     # ==================== 消息钩子：直接输入游戏名 ====================
 
+    def _send_options(self, ctx: CommandContext, key, query: str, candidates) -> None:
+        """把模糊/同系列候选列给玩家，并记住序号供下一条消息选择。"""
+        shown = list(candidates)[:8]
+        lines = []
+        for i, g in enumerate(shown, 1):
+            year = g.get("year")
+            suffix = ""
+            if isinstance(year, int) and f"（{year}）" not in g["name"]:
+                suffix = f"（{year}）"
+            lines.append(f"{i}. {g['name']}{suffix}")
+        with self._lock:
+            sess = self._sessions.get(key)
+            if sess is not None:
+                sess["pending_candidates"] = [g["id"] for g in shown]
+        self._sender.reply(
+            ctx,
+            f"🔍「{query}」匹配到多款相似/同系列游戏：\n"
+            + "\n".join(lines)
+            + "\n请发送更完整的名字，或直接回复序号选择。",
+        )
+
+    def _select_pending(self, ctx: CommandContext, key, idx: int) -> bool:
+        """尝试把序号解释为上一次候选列表中的选择；有 pending 就消费消息。"""
+        with self._lock:
+            session = self._sessions.get(key)
+            pending = list((session or {}).get("pending_candidates") or [])
+        if not pending:
+            return False
+        if idx < 1 or idx > len(pending):
+            self._sender.reply(ctx, f"序号需在 1~{len(pending)} 之间，或直接发送更完整的游戏名。")
+            return True
+        target_id = pending[idx - 1]
+        game = next((g for g in _load_games() if g.get("id") == target_id), None)
+        if game is None:
+            self._sender.reply(ctx, "候选结果已失效，请重新输入游戏名。")
+            return True
+        self._apply_guess(ctx, game)
+        return True
+
     def handle_message(self, ctx: CommandContext) -> bool:
         """主循环在指令路由前调用：有进行中的对局时，直接把游戏名消息当作猜测。
         返回 True 表示消息已消费。"""
@@ -1012,11 +1149,20 @@ class GameGuessPlugin:
             session = self._sessions.get(key)
         if not session:
             return False
+        # 先处理「上一条候选」的数字选择
+        if re.fullmatch(r"\d{1,2}", text):
+            if self._select_pending(ctx, key, int(text)):
+                return True
         game, candidates = lookup_game(text)
-        if game is None:
-            return False  # 不是唯一游戏名，放行走正常聊天
-        self._apply_guess(ctx, game)
-        return True
+        if game is not None:
+            self._apply_guess(ctx, game)
+            return True
+        if not candidates and len(norm(text)) >= 3:
+            candidates = find_similar_games(text)
+        if candidates:
+            self._send_options(ctx, key, text, candidates)
+            return True
+        return False  # 不是游戏名/相近名，放行走正常聊天
 
     # ==================== 子指令实现 ====================
 
@@ -1148,11 +1294,15 @@ class GameGuessPlugin:
                 else "你还没有开始对局，发送「猜游戏」开始一局。",
             )
             return
+        if re.fullmatch(r"\d{1,2}", query):
+            if self._select_pending(ctx, key, int(query)):
+                return
         game, candidates = lookup_game(query)
         if game is None:
+            if not candidates:
+                candidates = find_similar_games(query)
             if candidates:
-                names = "\n".join(f"  · {g['name']}" for g in candidates[:6])
-                self._sender.reply(ctx, f"「{query}」匹配到多款游戏，请写得更具体：\n{names}")
+                self._send_options(ctx, key, query, candidates)
             else:
                 self._sender.reply(
                     ctx,
@@ -1169,6 +1319,7 @@ class GameGuessPlugin:
             if not session:
                 return
             answer = session["answer"]
+            session.pop("pending_candidates", None)
             if any(r["guess"]["id"] == guess["id"] for r in session["guesses"]):
                 who = "本群" if ctx.is_group else "你这一局"
                 dup_msg = f"{who}已经猜过【{guess['name']}】了，换一款试试。"

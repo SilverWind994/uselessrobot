@@ -163,43 +163,57 @@ def compute_feedback(guess: dict, answer: dict) -> dict:
 
     返回：{"species": {color,text}, "elements": {...}, "weaknesses": {...},
            "ailments": {...}, "first_game": {color, text, year, arrow}, "tags": {...}}
+    缺失值：不隐藏猜测值，灰色格内显示猜测值并画 ✗、不带箭头。
     """
-    year_diff = answer["debut_year"] - guess["debut_year"]
-    if year_diff == 0:
-        first_color = "green"
-    elif abs(year_diff) <= YEAR_CLOSE_DIFF:
-        first_color = "yellow"
+    def cross(text):
+        return {"color": "gray", "text": text if text else "不详", "arrow": "", "cross": True}
+
+    gs, as_ = guess.get("species"), answer.get("species")
+    if not gs or not as_:
+        species_fb = cross(gs)
     else:
-        first_color = "red"
-    arrow = "↑" if year_diff > 0 else ("↓" if year_diff < 0 else "")
-    return {
-        "species": {
-            "color": "green" if guess["species"] == answer["species"] else "red",
-            "text": guess["species"],
-        },
-        "elements": {
-            "color": _set_color(guess["elements"], answer["elements"]),
-            "text": _join(guess["elements"]),
-        },
-        "weaknesses": {
-            "color": _set_color(guess["weaknesses"], answer["weaknesses"]),
-            "text": _join(guess["weaknesses"]),
-        },
-        "ailments": {
-            "color": _set_color(guess["ailments"], answer["ailments"]),
-            "text": _join(guess["ailments"]),
-        },
-        "first_game": {
+        species_fb = {"color": "green" if gs == as_ else "red", "text": gs}
+
+    set_fbs = {}
+    for key, empty in (("elements", "无属性"), ("weaknesses", "无弱点"),
+                       ("ailments", "无异常"), ("tags", "无")):
+        gv, av = guess.get(key) or [], answer.get(key) or []
+        if not gv or not av:
+            set_fbs[key] = cross("" if not gv else (_join(gv) if empty != "无" else "/".join(gv)))
+        else:
+            set_fbs[key] = {
+                "color": _set_color(gv, av),
+                "text": _join(gv) if empty != "无" else "/".join(gv),
+            }
+
+    gfg, afg = guess.get("first_game"), answer.get("first_game")
+    gy, ay = guess.get("debut_year"), answer.get("debut_year")
+    if not gfg or not afg or gy is None or ay is None:
+        first_fb = cross(gfg)
+        first_fb["year"] = gy
+    else:
+        year_diff = ay - gy
+        if year_diff == 0:
+            first_color = "green"
+        elif abs(year_diff) <= YEAR_CLOSE_DIFF:
+            first_color = "yellow"
+        else:
+            first_color = "red"
+        first_fb = {
             "color": first_color,
-            "text": guess["first_game"],
-            "year": guess["debut_year"],
-            "arrow": arrow,
-        },
-        "tags": {
-            "color": _set_color(guess["tags"], answer["tags"]),
-            "text": "/".join(guess["tags"]),
-        },
+            "text": gfg,
+            "year": gy,
+            "arrow": "↑" if year_diff > 0 else ("↓" if year_diff < 0 else ""),
+        }
+
+    result = {
+        "species": species_fb,
+        "first_game": first_fb,
+        "tags": set_fbs["tags"],
     }
+    for key in ("elements", "weaknesses", "ailments"):
+        result[key] = set_fbs[key]
+    return result
 
 
 # ==================== 图片渲染 ====================
@@ -349,15 +363,24 @@ def render_board(records, path: str) -> str:
             draw.rounded_rectangle((x, y, x + col_w, y + ROW_H), radius=10, fill=bg)
             if key == "first_game":
                 line1 = cell["text"]
-                line2 = f"{cell['year']} {cell['arrow']}".strip()
-                _draw_lines(draw, (x, y, x + col_w, y + ROW_H), [line1, line2],
-                            [body_font, small_font], fg)
+                if cell.get("cross"):
+                    line1 = f"{line1} ✗"
+                    lines = _wrap(line1, body_font, col_w - 12)
+                    _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines,
+                                [body_font] * len(lines), fg)
+                else:
+                    line2 = f"{cell['year']} {cell['arrow']}".strip()
+                    _draw_lines(draw, (x, y, x + col_w, y + ROW_H), [line1, line2],
+                                [body_font, small_font], fg)
             else:
-                lines = _wrap(cell["text"], body_font, col_w - 12)
+                text = cell["text"]
+                if cell.get("cross"):
+                    text = f"{text} ✗"
+                lines = _wrap(text, body_font, col_w - 12)
                 if len(lines) > 2:
                     # 超过两行时自动缩小字号
                     tiny = _font(13)
-                    lines = _wrap(cell["text"], tiny, col_w - 10)[:3]
+                    lines = _wrap(text, tiny, col_w - 10)[:3]
                     _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines, [tiny] * len(lines), fg)
                 else:
                     _draw_lines(draw, (x, y, x + col_w, y + ROW_H), lines,

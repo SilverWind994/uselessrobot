@@ -12,7 +12,7 @@
 - 题材/主题：科幻/奇幻/历史/战争/末日/恐怖/赛博朋克/蒸汽朋克/机甲/犯罪悬疑/超级英雄/恋爱/生存
 - MC评分 = Metacritic 媒体均分；开发商 / 发行商最多显示 2 家
 
-数据：newbot/assets/game_guess/data.json（约 5400 条，其中约 1500 款知名度较高的作品会出题，缺数据的列显示灰色/未知）。
+数据：newbot/assets/game_guess/data.json（约 6100 条，其中约 2800 款知名度较高的作品会出题，含 Steam 热门独立游戏，缺数据的列显示灰色/未知）。
 群里全群共用一局（大家轮流猜同一款游戏），私聊则每人独立一局。
 """
 
@@ -59,8 +59,8 @@ HELP_TEXT = (
     "难度四档：\n"
     "  猜游戏 简单 —— 只出 TGA / VGA / 金摇杆奖提名过的游戏（含获奖，约 1100 款）\n"
     "  猜游戏 普通 —— 简单 + 销量>300万 或 Steam评测数≥10000 的游戏（约 1500 款）\n"
-    "  猜游戏 困难 —— 当前默认出题池（约 1500 款知名度较高的作品，默认）\n"
-    "  猜游戏 超难 —— 全部游戏都出（约 5400 款，冷门作品很多）\n"
+    "  猜游戏 困难 —— 当前默认出题池（约 2800 款知名度较高的作品，默认）\n"
+    "  猜游戏 超难 —— 全部游戏都出（约 6100 款，含 Steam 热门独立游戏）\n"
     "年份限定（可与难度组合）：\n"
     "  猜游戏 2012-2026 —— 只出该年份区间内的游戏（含两端；也支持 2012- / -2012 / 2015 单年）\n"
     "  也可组合：猜游戏 简单 2012-2026 / 猜游戏 困难 2015 / 猜游戏 2012-2026 普通\n"
@@ -72,7 +72,7 @@ HELP_TEXT = (
     "  猜游戏 换一题 简单 2012-2026 —— 换一题并切换难度或年份\n"
     "  猜游戏 开始 普通 —— 重新开一局并指定难度/年份\n"
     "每局最多猜 15 次；群里全群共用一局（大家轮流猜），私聊每人独立一局\n"
-    "题库约 5400 款（跨平台合并版本），缺数据的列显示灰色/未知；未进答案池的作品也可以猜，用来缩小范围\n"
+    "题库约 6100 款（跨平台合并版本，含 Steam 热门独立游戏），缺数据的列显示灰色/未知；未进答案池的作品也可以猜，用来缩小范围\n"
     "支持中文名、英文名、常见简称/别名；记不全、错别字、英文单词首字母缩写（如 mhw）也能模糊匹配\n"
     "世代数字写法互通：巫师3/巫师三、文明5/文明V、最终幻想8/VIII、如龙7/人中之龙7\n"
     "不知道有哪些猜谜游戏？发送「猜xx提示」查看所有猜谜玩法与操作"
@@ -87,10 +87,15 @@ _CACHE_LOCK = threading.Lock()
 
 
 def norm(text: str) -> str:
-    """归一化名字：全角转半角、小写、去掉空格与标点"""
+    """归一化名字：全角转半角、小写、去掉所有标点/符号/空白（少打、错打、多打标点都不影响）"""
     s = unicodedata.normalize("NFKC", text or "").lower()
-    s = _PUNCT_RE.sub("", s)
-    return s
+    out = []
+    for ch in s:
+        cat = unicodedata.category(ch)
+        if cat[0] in ("P", "S", "Z") or cat == "Cf":
+            continue
+        out.append(ch)
+    return "".join(out)
 
 
 _YEAR_RANGE_RE = re.compile(r"^(\d{4})\s*(?:[-–—−~～到至])\s*(\d{4})?$")
@@ -186,16 +191,23 @@ def _difficulty_pool(games, difficulty: str):
 
 
 def _load_games():
+    try:
+        mtime = os.stat(DATA_PATH).st_mtime_ns
+    except OSError:
+        mtime = None
     with _CACHE_LOCK:
         hit = _CACHE.get("games")
-        if hit:
+        if hit and _CACHE.get("data_mtime_ns") == mtime:
             return hit
     with open(DATA_PATH, encoding="utf-8") as f:
         games = json.load(f)["games"]
     with _CACHE_LOCK:
         _CACHE["games"] = games
+        _CACHE["data_mtime_ns"] = mtime
         indexed = _build_index(games)
         _CACHE["index"] = indexed
+        _CACHE.pop("pinyin", None)
+        _CACHE.pop("gens", None)
     return games
 
 
@@ -326,6 +338,41 @@ def _is_subsequence(short: str, long: str) -> bool:
     return all(ch in it for ch in short)
 
 
+try:
+    from pypinyin import lazy_pinyin as _lazy_pinyin
+except Exception:  # 没装 pypinyin 时退化为纯字形匹配
+    _lazy_pinyin = None
+
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def _to_pinyin(s: str) -> str:
+    """转无声调拼音（带缓存），用于同音错别字容错；没装 pypinyin 时返回空串"""
+    if _lazy_pinyin is None:
+        return ""
+    cache = _CACHE.get("pinyin")
+    if cache is None:
+        with _CACHE_LOCK:
+            cache = _CACHE.setdefault("pinyin", {})
+    hit = cache.get(s)
+    if hit is not None:
+        return hit
+    py = "".join(_lazy_pinyin(s))
+    with _CACHE_LOCK:
+        cache[s] = py
+    return py
+
+
+def _pinyin_ratio(q: str, nn: str) -> float:
+    """输入与名字的拼音相似度（如 巫思3→巫师3、赛博朋客→赛博朋克）"""
+    if not _CJK_RE.search(q) or not _CJK_RE.search(nn):
+        return 0.0
+    pq, pn = _to_pinyin(q), _to_pinyin(nn)
+    if not pq or not pn:
+        return 0.0
+    return difflib.SequenceMatcher(None, pq, pn).ratio()
+
+
 def _acronym_match(raw_name: str, q: str) -> bool:
     """英文名各单词首字母缩写，如 mhw -> Monster Hunter: World、ff7 -> Final Fantasy VII"""
     tokens = [re.sub(r"[^0-9a-z]", "", t) for t in (raw_name or "").lower().split()]
@@ -350,13 +397,17 @@ def _fuzzy_score(q: str, raw_name: str) -> float:
     if _acronym_match(raw_name, q):
         return 0.93
     # 2) 漏字/漏词：输入是名字的有序子序列，如「塞尔达王国之泪」→「塞尔达传说王国之泪」
-    if 3 <= len(q) <= len(nn) and len(q) / len(nn) >= 0.5 and _is_subsequence(q, nn):
-        return 0.80 + 0.10 * (len(q) / len(nn))
-    # 3) 错别字/拼错：字符序列相似度（允许少量增删改、顺序颠倒）
+    if 3 <= len(q) < len(nn) and len(q) / len(nn) >= 0.5 and _is_subsequence(q, nn):
+        return 0.76 + 0.06 * (len(q) / len(nn))
+    # 3) 错别字/拼错/同音字：取字形相似度与拼音相似度的较大值
     if len(q) >= 3 and abs(len(q) - len(nn)) <= max(2, len(nn) // 2):
         ratio = difflib.SequenceMatcher(None, q, nn).ratio()
+        pr = _pinyin_ratio(q, nn)
         if ratio >= 0.75:
-            return ratio
+            return max(ratio, min(0.96, pr)) if pr >= 0.9 else ratio
+        # 字形只差一点但拼音几乎一致（同音/近音错别字，如 巫思3→巫师3）
+        if pr >= 0.88 and ratio >= 0.4:
+            return min(0.92, 0.76 + 0.16 * pr)
     return 0.0
 
 
@@ -419,40 +470,71 @@ def lookup_game(query: str):
             return alias[k], []
     q_gens = {_trailing_num(k) for k in qkeys if _trailing_num(k) is not None}
     # 3) 子串：玩家输入是名字/别名的一部分，或名字包含玩家输入
+    #    命中多款时只保留「与输入长度最接近」的那一款（如 persona5roya → persona5royal 优先于 persona5；
+    #    eldenrin → eldenring 优先于 eldenringnightreign）
     matched = []
     for g in games:
         if q_gens and not (_game_gens(g) & q_gens):
             continue  # 输入带世代数字时，不能落到没有该世代的游戏（最终幻想8 不应匹配初代最终幻想）
         names = [g["name"], g.get("name_en", "")] + g.get("aliases", [])
         best_diff = None
+        best_ov = 0
         for n in names:
             nn = norm(n)
             if not nn:
                 continue
-            if any(qk in nn for qk in qkeys) or (len(nn) >= 4 and any(nn in qk for qk in qkeys)):
-                d = abs(len(nn) - len(q))
-                if best_diff is None or d < best_diff:
-                    best_diff = d
+            ov = 0
+            for qk in qkeys:
+                if qk and qk in nn:
+                    ov = max(ov, len(qk))
+                elif len(nn) >= 4 and nn in qk:
+                    ov = max(ov, len(nn))
+            if not ov:
+                continue
+            d = abs(len(nn) - len(q))
+            if best_diff is None or d < best_diff:
+                best_diff = d
+                best_ov = ov
+            elif d == best_diff:
+                best_ov = max(best_ov, ov)
         if best_diff is not None:
-            matched.append((best_diff, g))
+            matched.append((best_diff, -best_ov, g))
     if matched:
-        matched.sort(key=lambda x: x[0])
+        matched.sort(key=lambda x: (x[0], x[1]))
+        min_diff = matched[0][0]
         uniq = []
-        for _, g in matched:
+        for d, _, g in matched:
+            if d > min_diff:
+                break
             if g not in uniq:
                 uniq.append(g)
         if len(uniq) == 1:
             return uniq[0], []
+        # 同名多版本并列时，优先显示名更短的（如 战神 优先于 战神（2005））
+        lens = sorted({len(norm(u["name"])) for u in uniq})
+        if len(lens) > 1:
+            shorter = [u for u in uniq if len(norm(u["name"])) == lens[0]]
+            if len(shorter) == 1:
+                return shorter[0], []
         return None, uniq[:8]
-    # 4) 模糊匹配：漏字、错别字、英文首字母缩写（如 mhw）
+    # 4) 模糊匹配：漏字、错别字、同音字、英文首字母缩写（如 mhw）
     scored = _fuzzy_candidates(games, q, q_gens)
     if not scored:
         return None, []
-    scored.sort(key=lambda x: -x[0])
+    # 同分时优先名字更短的（通常是正作/初代，如 生化危机4 优先于 生化危机4 重制版）
+    scored.sort(key=lambda x: (-x[0], len(norm(x[1]["name"]))))
     best_score, best_game = scored[0]
     second = scored[1][0] if len(scored) > 1 else 0.0
-    if best_score >= 0.75 and best_score - second >= 0.05:
-        return best_game, []
+    if best_score >= 0.75:
+        tied = [g for sc, g in scored if sc >= best_score - 1e-9]
+        if len(tied) > 1:
+            lens = sorted({len(norm(g["name"])) for g in tied})
+            if lens and len(norm(tied[0]["name"])) == lens[0] and (len(lens) == 1 or lens[0] < lens[1]):
+                shorter = [g for g in tied if len(norm(g["name"])) == lens[0]]
+                if len(shorter) == 1:
+                    return shorter[0], []
+        if best_score - second >= 0.025:
+            return best_game, []
     cands = []
     for sc, g in scored:
         if sc < max(0.75, best_score - 0.12):

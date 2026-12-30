@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "怪物猎人猜怪",
-  "count": 204,
+  "count": 268,
   "columns": [
    "种类",
    "自身属性",
@@ -10,7 +10,7 @@
    "首次登场",
    "标签"
   ],
-  "note": "大型怪物（原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙），跨作品合并；数值以代表作/首次登场设定为准"
+  "note": "大型怪物（原种+亚种/稀少种+二名/首领/傀异克服/特殊个体/护龙）+ 全部小怪（草食种/鸟龙种/牙兽种/甲虫种/甲壳种/翼龙种/两生种/海龙种/鱼龙种/蛇龙种/兽人种），跨作品合并；数值以代表作/首次登场设定为准"
  },
  "monsters": [
   {
@@ -4831,6 +4831,1409 @@
    "debut_year": 2025,
    "tags": [
     "原种"
+   ]
+  },
+  {
+   "id": "aptonoth",
+   "key": "aptonoth",
+   "name": "草食龙",
+   "name_en": "Aptonoth",
+   "name_ja": "アプトノス",
+   "aliases": [
+    "食草龙"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "apceros",
+   "key": "apceros",
+   "name": "甲壳草食龙",
+   "name_en": "Apceros",
+   "name_ja": "アプケロス",
+   "aliases": [
+    "甲龙",
+    "装甲草食龙"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "kelbi",
+   "key": "kelbi",
+   "name": "精灵鹿",
+   "name_en": "Kelbi",
+   "name_ja": "ケルビ",
+   "aliases": [
+    "凯尔比",
+    "鹿"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "mosswine",
+   "key": "mosswine",
+   "name": "香菇猪",
+   "name_en": "Mosswine",
+   "name_ja": "モス",
+   "aliases": [
+    "蘑菇猪",
+    "苔猪"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "vespoid",
+   "key": "vespoid",
+   "name": "巨蜂",
+   "name_en": "Vespoid",
+   "name_ja": "ランゴスタ",
+   "aliases": [
+    "飞天甲虫",
+    "飞虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "麻痹"
+   ],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "hornetaur",
+   "key": "hornetaur",
+   "name": "巨甲虫",
+   "name_en": "Hornetaur",
+   "name_ja": "カンタロス",
+   "aliases": [
+    "角甲虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "felyne",
+   "key": "felyne",
+   "name": "艾露猫",
+   "name_en": "Felyne",
+   "name_ja": "アイルー",
+   "aliases": [
+    "艾路猫",
+    "艾露",
+    "艾路"
+   ],
+   "species": "兽人种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "melynx",
+   "key": "melynx",
+   "name": "梅拉露",
+   "name_en": "Melynx",
+   "name_ja": "メラルー",
+   "aliases": [
+    "黑猫",
+    "梅拉露猫"
+   ],
+   "species": "兽人种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "velociprey",
+   "key": "velociprey",
+   "name": "蓝速龙",
+   "name_en": "Velociprey",
+   "name_ja": "ランポス",
+   "aliases": [
+    "蓝跳跳",
+    "速龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "genprey",
+   "key": "genprey",
+   "name": "黄速龙",
+   "name_en": "Genprey",
+   "name_ja": "ゲネポス",
+   "aliases": [
+    "黄跳跳"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "麻痹"
+   ],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "ioprey",
+   "key": "ioprey",
+   "name": "红速龙",
+   "name_en": "Ioprey",
+   "name_ja": "イーオス",
+   "aliases": [
+    "红跳跳"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "冰"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "giaprey",
+   "key": "giaprey",
+   "name": "白速龙",
+   "name_en": "Giaprey",
+   "name_ja": "ギアノス",
+   "aliases": [
+    "白跳跳"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHP2",
+   "debut_year": 2007,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "cephalos",
+   "key": "cephalos",
+   "name": "砂龙",
+   "name_en": "Cephalos",
+   "name_ja": "ガレオス",
+   "aliases": [
+    "沙龙"
+   ],
+   "species": "鱼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "bullfango",
+   "key": "bullfango",
+   "name": "野猪",
+   "name_en": "Bullfango",
+   "name_ja": "ブルファンゴ",
+   "aliases": [
+    "大野猪"
+   ],
+   "species": "牙兽种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH1",
+   "debut_year": 2004,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "popo",
+   "key": "popo",
+   "name": "波波",
+   "name_en": "Popo",
+   "name_ja": "ポポ",
+   "aliases": [
+    "ポポ"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "anteka",
+   "key": "anteka",
+   "name": "雪鹿",
+   "name_en": "Anteka",
+   "name_ja": "ガウシカ",
+   "aliases": [
+    "高斯基卡"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHP2",
+   "debut_year": 2007,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "great_thunderbug",
+   "key": "great_thunderbug",
+   "name": "大雷光虫",
+   "name_en": "Great Thunderbug",
+   "name_ja": "大雷光虫",
+   "aliases": [
+    "雷光虫"
+   ],
+   "species": "甲虫种",
+   "elements": [
+    "雷"
+   ],
+   "weaknesses": [
+    "冰"
+   ],
+   "ailments": [
+    "雷属性异常"
+   ],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "remobra",
+   "key": "remobra",
+   "name": "翼蛇龙",
+   "name_en": "Remobra",
+   "name_ja": "ガブラス",
+   "aliases": [
+    "蛇龙",
+    "瓦斯龙"
+   ],
+   "species": "蛇龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "hermitaur",
+   "key": "hermitaur",
+   "name": "盾蟹",
+   "name_en": "Hermitaur",
+   "name_ja": "ヤオザミ",
+   "aliases": [
+    "小盾蟹",
+    "盾蟹幼体"
+   ],
+   "species": "甲壳种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "ceanataur",
+   "key": "ceanataur",
+   "name": "镰蟹",
+   "name_en": "Ceanataur",
+   "name_ja": "ガミザミ",
+   "aliases": [
+    "小镰蟹",
+    "镰蟹幼体"
+   ],
+   "species": "甲壳种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "conga",
+   "key": "conga",
+   "name": "桃毛兽",
+   "name_en": "Conga",
+   "name_ja": "コンガ",
+   "aliases": [
+    "小桃毛兽"
+   ],
+   "species": "牙兽种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH2",
+   "debut_year": 2006,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "blango",
+   "key": "blango",
+   "name": "雪狮子",
+   "name_en": "Blango",
+   "name_ja": "ブランゴ",
+   "aliases": [
+    "小雪狮",
+    "小雪狮子"
+   ],
+   "species": "牙兽种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHP2",
+   "debut_year": 2007,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "rhenoplos",
+   "key": "rhenoplos",
+   "name": "硬甲龙",
+   "name_en": "Rhenoplos",
+   "name_ja": "リノプロス",
+   "aliases": [
+    "角突龙",
+    "犀牛龙"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "bnahabra",
+   "key": "bnahabra",
+   "name": "飞甲虫",
+   "name_en": "Bnahabra",
+   "name_ja": "ブナハブラ",
+   "aliases": [
+    "飞虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "麻痹"
+   ],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "altaroth",
+   "key": "altaroth",
+   "name": "搬运甲虫",
+   "name_en": "Altaroth",
+   "name_ja": "オルタロス",
+   "aliases": [
+    "搬运蚁",
+    "搬运虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "jaggi",
+   "key": "jaggi",
+   "name": "狗龙",
+   "name_en": "Jaggi",
+   "name_ja": "ジャギィ",
+   "aliases": [
+    "小狗龙",
+    "小速龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "jaggia",
+   "key": "jaggia",
+   "name": "雌狗龙",
+   "name_en": "Jaggia",
+   "name_ja": "ジャギィノス",
+   "aliases": [
+    "雌速龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "baggi",
+   "key": "baggi",
+   "name": "眠狗龙",
+   "name_en": "Baggi",
+   "name_ja": "バギィ",
+   "aliases": [
+    "小眠狗龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "睡眠"
+   ],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "wroggi",
+   "key": "wroggi",
+   "name": "毒狗龙",
+   "name_en": "Wroggi",
+   "name_ja": "フロギィ",
+   "aliases": [
+    "小毒狗龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MHP3",
+   "debut_year": 2010,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "ludroth",
+   "key": "ludroth",
+   "name": "水生兽",
+   "name_en": "Ludroth",
+   "name_ja": "ルドロス",
+   "aliases": [
+    "小水兽"
+   ],
+   "species": "海龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "uroktor",
+   "key": "uroktor",
+   "name": "熔岩兽",
+   "name_en": "Uroktor",
+   "name_ja": "ウロコトル",
+   "aliases": [
+    "小熔岩兽"
+   ],
+   "species": "海龙种",
+   "elements": [
+    "火"
+   ],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [
+    "火属性异常"
+   ],
+   "first_game": "MHP3",
+   "debut_year": 2010,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "slagtoth",
+   "key": "slagtoth",
+   "name": "垂皮龙",
+   "name_en": "Slagtoth",
+   "name_ja": "ズワロポス",
+   "aliases": [
+    "沼泽兽"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH3",
+   "debut_year": 2009,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gargwa",
+   "key": "gargwa",
+   "name": "丸鸟",
+   "name_en": "Gargwa",
+   "name_ja": "ガーグァ",
+   "aliases": [
+    "嘎嘎鸟"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHP3",
+   "debut_year": 2010,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "zamite",
+   "key": "zamite",
+   "name": "变形幼冰鲨",
+   "name_en": "Zamite",
+   "name_ja": "スクアギル",
+   "aliases": [
+    "小冰鲨",
+    "冰鲨幼体"
+   ],
+   "species": "两生种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MH4",
+   "debut_year": 2013,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "konchu",
+   "key": "konchu",
+   "name": "甲虫",
+   "name_en": "Konchu",
+   "name_ja": "クンチュウ",
+   "aliases": [
+    "盾虫",
+    "球甲虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MH4",
+   "debut_year": 2013,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "maccao",
+   "key": "maccao",
+   "name": "狡狗龙",
+   "name_en": "Maccao",
+   "name_ja": "マッカォ",
+   "aliases": [
+    "小跳狗龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHX",
+   "debut_year": 2015,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "larinoth",
+   "key": "larinoth",
+   "name": "长颈龙",
+   "name_en": "Larinoth",
+   "name_ja": "リモセトス",
+   "aliases": [
+    "利莫塞托斯"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHX",
+   "debut_year": 2015,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "moofah",
+   "key": "moofah",
+   "name": "丽羊兽",
+   "name_en": "Moofah",
+   "name_ja": "ムーファ",
+   "aliases": [
+    "毛羊",
+    "绵羊"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHX",
+   "debut_year": 2015,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "izuchi",
+   "key": "izuchi",
+   "name": "镰鼬龙",
+   "name_en": "Izuchi",
+   "name_ja": "イズチ",
+   "aliases": [
+    "小镰鼬龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHRise",
+   "debut_year": 2021,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "jagras",
+   "key": "jagras",
+   "name": "贼龙",
+   "name_en": "Jagras",
+   "name_ja": "ジャグラス",
+   "aliases": [
+    "小贼龙",
+    "凶豺龙"
+   ],
+   "species": "牙龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "girros",
+   "key": "girros",
+   "name": "痹贼龙",
+   "name_en": "Girros",
+   "name_ja": "ギルオス",
+   "aliases": [
+    "小痹贼龙",
+    "凶颚龙"
+   ],
+   "species": "牙龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "麻痹"
+   ],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "shamos",
+   "key": "shamos",
+   "name": "猫蜥龙",
+   "name_en": "Shamos",
+   "name_ja": "シャムオス",
+   "aliases": [
+    "小蜥龙"
+   ],
+   "species": "牙龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "kestodon",
+   "key": "kestodon",
+   "name": "冠突龙",
+   "name_en": "Kestodon",
+   "name_ja": "ケストドン",
+   "aliases": [
+    "小冠突龙"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gastodon",
+   "key": "gastodon",
+   "name": "突击龙",
+   "name_en": "Gastodon",
+   "name_ja": "ガストドン",
+   "aliases": [
+    "加斯托顿"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gajau",
+   "key": "gajau",
+   "name": "咬鱼",
+   "name_en": "Gajau",
+   "name_ja": "ガジャウ",
+   "aliases": [
+    "咬人鱼"
+   ],
+   "species": "鱼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "mernos",
+   "key": "mernos",
+   "name": "行翼龙",
+   "name_en": "Mernos",
+   "name_ja": "メルノス",
+   "aliases": [
+    "梅尔诺斯",
+    "翼龙"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "noios",
+   "key": "noios",
+   "name": "响翼龙",
+   "name_en": "Noios",
+   "name_ja": "ノイオス",
+   "aliases": [
+    "诺伊奥斯"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "raphinos",
+   "key": "raphinos",
+   "name": "芳翼龙",
+   "name_en": "Raphinos",
+   "name_ja": "ラフィノス",
+   "aliases": [
+    "拉菲诺斯"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "barnos",
+   "key": "barnos",
+   "name": "酸翼龙",
+   "name_en": "Barnos",
+   "name_ja": "バルノス",
+   "aliases": [
+    "巴诺斯"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHW",
+   "debut_year": 2018,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "ceratonoth",
+   "key": "ceratonoth",
+   "name": "雷甲龙",
+   "name_en": "Ceratonoth",
+   "name_ja": "ケラトノス",
+   "aliases": [
+    "雷甲龙♂",
+    "雷甲龙♀"
+   ],
+   "species": "草食种",
+   "elements": [
+    "雷"
+   ],
+   "weaknesses": [
+    "冰"
+   ],
+   "ailments": [
+    "雷属性异常"
+   ],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "dalthydon",
+   "key": "dalthydon",
+   "name": "盾突龙",
+   "name_en": "Dalthydon",
+   "name_ja": "ダルトドン",
+   "aliases": [
+    "盾突龙（家畜种）"
+   ],
+   "species": "草食种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "bulaqchi",
+   "key": "bulaqchi",
+   "name": "血盗虫",
+   "name_en": "Bulaqchi",
+   "name_ja": "ブブラチカ",
+   "aliases": [
+    "吸血虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "talioth",
+   "key": "talioth",
+   "name": "钳速龙",
+   "name_en": "Talioth",
+   "name_ja": "タリオス",
+   "aliases": [
+    "小钳速龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "baunos",
+   "key": "baunos",
+   "name": "爆翼龙",
+   "name_en": "Baunos",
+   "name_ja": "バオノス",
+   "aliases": [
+    "巴奥诺斯"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gajios",
+   "key": "gajios",
+   "name": "棘吻龙",
+   "name_en": "Gajios",
+   "name_ja": "ガジオス",
+   "aliases": [
+    "棘吻鱼龙"
+   ],
+   "species": "鱼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "piragill",
+   "key": "piragill",
+   "name": "锯带龙",
+   "name_en": "Piragill",
+   "name_ja": "ピラギル",
+   "aliases": [
+    "锯条龙"
+   ],
+   "species": "鱼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "harpios",
+   "key": "harpios",
+   "name": "刺枪翼龙",
+   "name_en": "Harpios",
+   "name_ja": "ハルプス",
+   "aliases": [
+    "哈皮奥斯"
+   ],
+   "species": "翼龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "kronodath",
+   "key": "kronodath",
+   "name": "盔速龙",
+   "name_en": "Kronodath",
+   "name_ja": "クラノダス",
+   "aliases": [
+    "盔甲速龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "comaqchi",
+   "key": "comaqchi",
+   "name": "血眠虫",
+   "name_en": "Comaqchi",
+   "name_ja": "コマクチ",
+   "aliases": [
+    "催眠虫"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "睡眠"
+   ],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "rafma",
+   "key": "rafma",
+   "name": "胶鲵",
+   "name_en": "Rafma",
+   "name_ja": "ラフマ",
+   "aliases": [
+    "胶泥鲵"
+   ],
+   "species": "两生种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "gelidron",
+   "key": "gelidron",
+   "name": "电角兽",
+   "name_en": "Gelidron",
+   "name_ja": "ゼレドロン",
+   "aliases": [
+    "泽雷德隆"
+   ],
+   "species": "牙兽种",
+   "elements": [
+    "雷"
+   ],
+   "weaknesses": [
+    "水"
+   ],
+   "ailments": [
+    "雷属性异常"
+   ],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "porkeplume",
+   "key": "porkeplume",
+   "name": "箭羽龙",
+   "name_en": "Porkeplume",
+   "name_ja": "ポルケプラム",
+   "aliases": [
+    "箭羽鸟龙"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "nerscylla_hatchling",
+   "key": "nerscylla_hatchling",
+   "name": "稚影蜘蛛",
+   "name_en": "Nerscylla Hatchling",
+   "name_ja": "ネルスキュラ幼体",
+   "aliases": [
+    "小影蜘蛛"
+   ],
+   "species": "甲虫种",
+   "elements": [],
+   "weaknesses": [
+    "火"
+   ],
+   "ailments": [
+    "毒"
+   ],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
+   ]
+  },
+  {
+   "id": "guardian_seikret",
+   "key": "guardian_seikret",
+   "name": "护鹭鹰龙",
+   "name_en": "Guardian Seikret",
+   "name_ja": "护鹭鹰龙",
+   "aliases": [
+    "守护鹭鹰龙",
+    "护鹭鹰"
+   ],
+   "species": "鸟龙种",
+   "elements": [],
+   "weaknesses": [
+    "雷"
+   ],
+   "ailments": [],
+   "first_game": "MHWilds",
+   "debut_year": 2025,
+   "tags": [
+    "小怪"
    ]
   }
  ]

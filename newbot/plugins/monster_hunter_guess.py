@@ -9,7 +9,7 @@
 - 色盲友好：每个彩色格子右上角有形状标记（○=绿 △=黄 ×=红）
 - 首次登场列附带 ↑（答案更晚）/ ↓（答案更早）
 
-数据：newbot/assets/monster_hunter/data.json（约 160 只龙种怪物，跨作品合并）。
+数据：newbot/assets/monster_hunter/data.json（约 268 只怪物，含大型怪物与全部小怪，跨作品合并；简单只出龙种 165 只）。
 群里全群共用一局（大家轮流猜同一只怪），私聊则每人独立一局。
 """
 
@@ -47,8 +47,8 @@ HELP_TEXT = (
     "列：种类 / 自身属性 / 主弱点 / 状态异常 / 首次登场 / 标签\n"
     "例：猜「火龙」，反馈里「种类=飞龙种」绿，「首次登场=MH1 2004」会带 ↑ 说明答案更晚\n"
     "难度选择：\n"
-    "  猜怪猎 简单 —— 只出龙（龙种，默认）\n"
-    "  猜怪猎 困难 —— 所有怪物（含小怪/牙兽种/甲虫种等全部 204 只）\n"
+    "  猜怪猎 简单 —— 只出龙（大型龙种，165 只，默认）\n"
+    "  猜怪猎 困难 —— 所有怪物（龙种 165 + 其他大型 39 + 小怪 64：草食种/鸟龙种/牙兽种/甲虫种/翼龙种等，共 268 只）\n"
     "子指令：\n"
     "  猜怪猎 教学 —— 查看玩法教学\n"
     "  猜怪猎 提示 —— 逐步给提示\n"
@@ -510,7 +510,8 @@ class MonsterHunterGuessPlugin:
     def _difficulty_pool(monsters, difficulty: str):
         if difficulty == "hard":
             return list(monsters)
-        dragons = [m for m in monsters if str(m.get("species", "")).endswith("龙种")]
+        dragons = [m for m in monsters
+                   if str(m.get("species", "")).endswith("龙种") and "小怪" not in (m.get("tags") or [])]
         return dragons or list(monsters)
 
     def _start_round(self, ctx: CommandContext, announce_prefix: str = "🎯 新的一局开始！",

@@ -2,9 +2,10 @@
 
 玩法：发送「猜三国」开始一局，然后直接发人物名猜测（或「猜三国 曹操」）。
 支持两种版本：
-  游戏版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /
-                 参与著名事件 + 统率 / 武力 / 智力 / 政治 / 魅力（五维）
-  历史版：去掉五维，只看历史维度（猜三国 历史）
+  历史版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /
+                 参与著名事件
+  游戏版：历史维度 + 统率 / 武力 / 智力 / 政治 / 魅力（五维，猜三国 游戏）
+随机禁用列：指令后加数字可随机禁用 n 列（反馈表与提示中都不显示），如 猜三国 3
 难度四档（按知名度分池）：
   简单（150 人）/ 普通（300 人，默认）/ 困难（500 人）/ 超难（全部 1000 人）
 
@@ -62,15 +63,18 @@ HELP_TEXT = (
     "每次猜测返回一张反馈表：绿=一致 黄=有交集/接近 红=不对 灰=不详\n"
     "  · 不详：不隐藏猜测值，直接在格内写上并画 ×，不带箭头\n"
     "版本二选一：\n"
-    "  游戏版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /\n"
-    "                 参与著名事件 / 统率 / 武力 / 智力 / 政治 / 魅力\n"
-    "  历史版：猜三国 历史 —— 去掉五维，只看历史维度\n"
+    "  历史版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 生年 / 卒年 / 活跃时期 / 结局 /\n"
+    "                 参与著名事件\n"
+    "  游戏版：猜三国 游戏 —— 历史维度 + 统率 / 武力 / 智力 / 政治 / 魅力（五维）\n"
     "难度四档（按知名度分池，共 1000 人）：\n"
     "  猜三国 简单 —— 最知名 150 人\n"
     "  猜三国 普通 —— 前 300 人（默认）\n"
     "  猜三国 困难 —— 前 500 人\n"
     "  猜三国 超难 —— 全部 1000 人\n"
-    "  可组合：猜三国 历史 困难 / 猜三国 游戏 简单\n"
+    "  可组合：猜三国 困难 / 猜三国 游戏 简单\n"
+    "随机禁用列（提高难度）：\n"
+    "  指令后加数字 n 即随机禁用 n 列，如 猜三国 3 / 猜三国 困难 2 / 猜三国 游戏 5\n"
+    "  被禁用的列不会出现在反馈表里，提示也不会透露；历史版最多 10 列，游戏版最多 15 列，0=不禁用\n"
     "规则：\n"
     "  势力/身份/性别/氏族/活跃时期/结局：完全一致绿色，否则红色\n"
     "  籍贯：完全相同绿色；同属一个州（徐州/豫州/冀州/幽州/并州/司隶/兖州/青州/荆州/扬州/益州/凉州/交州等）黄色\n"
@@ -78,12 +82,13 @@ HELP_TEXT = (
     "  五维（仅游戏版）：差 ≤5 为黄，带 ↑答案更高/↓答案更低\n"
     "  参与著名事件（集合）：完全相同绿色，有交集黄色，无交集红色\n"
     "操作：\n"
-    "  猜三国 —— 开局（默认游戏版、普通）\n"
+    "  猜三国 —— 开局（默认历史版、普通、不禁用列）\n"
     "  猜三国 简单 / 普通 / 困难 / 超难 —— 指定难度开新局\n"
-    "  猜三国 游戏 / 历史 —— 切换版本开新局（可加难度，如 猜三国 历史 困难）\n"
+    "  猜三国 游戏 —— 切换为游戏版开新局（默认历史版，可加难度，如 猜三国 游戏 困难）\n"
+    "  猜三国 3 —— 随机禁用 3 列，可与版本/难度组合：猜三国 历史 困难 3\n"
     "  直接发人物名 —— 猜测（字、号、常见别名也行，如 孔明 / 云长 / 孟德）\n"
-    "  猜三国 提示 —— 逐步给提示（共 4 条）\n"
-    "  猜三国 换一题 [游戏/历史] [难度] —— 重开（未写则沿用当前设置）\n"
+    "  猜三国 提示 —— 逐步给提示（共 4 条，被禁用列不透露）\n"
+    "  猜三国 换一题 [历史/游戏] [难度] [数字] —— 重开（未写则沿用当前设置，数字 0 可取消禁用）\n"
     "  猜三国 结束 / 结束猜测 —— 放弃并公布答案\n"
     "每局最多猜 15 次；群里全群共用一局，私聊每人独立一局\n"
 )
@@ -185,7 +190,7 @@ def _num_feedback(gv, av, close_diff):
     arrow = "↑" if av > gv else ("↓" if av < gv else "")
     return {"color": color, "text": str(gv), "arrow": arrow, "cross": False}
 
-def compute_feedback(guess: dict, answer: dict, version: str = "game") -> dict:
+def compute_feedback(guess: dict, answer: dict, version: str = "history") -> dict:
     fb = {}
     # 单值类别字段
     for key in ("faction", "identity", "gender", "clan", "active_period", "ending"):
@@ -247,6 +252,21 @@ GAME_EXTRA_COLS = [
     ("政治", "politics", 56), ("魅力", "charm", 56),
 ]
 NAME_W = 112
+
+def _cols_for_version(version):
+    return list(HISTORY_COLS) + (list(GAME_EXTRA_COLS) if version == "game" else [])
+
+def _pick_hidden_cols(version, count):
+    cols = _cols_for_version(version)
+    if count <= 0:
+        return []
+    count = min(count, len(cols))
+    picked = set(random.sample([c[1] for c in cols], count))
+    return [c[1] for c in cols if c[1] in picked]
+
+def _hidden_labels(hidden_cols, version):
+    labels = {c[1]: c[0] for c in _cols_for_version(version)}
+    return "、".join(labels[k] for k in hidden_cols if k in labels)
 
 COLORS = {
     "green": ((178, 224, 184), (38, 52, 40)),
@@ -354,8 +374,9 @@ def _draw_marker(draw, box, bg, fg, color):
         draw.line((cx - r, cy - r, cx + r, cy + r), fill=fg, width=2)
         draw.line((cx - r, cy + r, cx + r, cy - r), fill=fg, width=2)
 
-def render_board(records, path, version="game"):
-    cols = list(HISTORY_COLS) + (list(GAME_EXTRA_COLS) if version == "game" else [])
+def render_board(records, path, version="history", hidden_cols=None):
+    hidden = set(hidden_cols or [])
+    cols = [c for c in _cols_for_version(version) if c[1] not in hidden]
     headers = ["猜测"] + [c[0] for c in cols]
     widths = [NAME_W] + [c[2] for c in cols]
     keys = [None] + [c[1] for c in cols]
@@ -436,20 +457,53 @@ def render_board(records, path, version="game"):
 
 # ==================== 提示 ====================
 
-def _hint_text(ans, level, version="game"):
+def _hint_text(ans, level, version="history", hidden_cols=None):
+    hidden = set(hidden_cols or [])
     if level == 0:
-        return f"💡 提示 1/4：势力【{ans['faction']}】，身份【{ans['identity']}】，性别【{ans['gender']}】。"
+        parts = []
+        if "faction" not in hidden:
+            parts.append(f"势力【{ans['faction']}】")
+        if "identity" not in hidden:
+            parts.append(f"身份【{ans['identity']}】")
+        if "gender" not in hidden:
+            parts.append(f"性别【{ans['gender']}】")
+        if not parts:
+            return "💡 提示 1/4：本局势力、身份、性别均被随机隐藏，没有可透露的信息。"
+        return "💡 提示 1/4：" + "，".join(parts) + "。"
     if level == 1:
-        b, d = ans.get("birth"), ans.get("death")
-        span = f"生年 {b if b else '不详'}，卒年 {d if d else '不详'}"
-        return f"💡 提示 2/4：活跃时期【{ans['active_period']}】；{span}。"
+        parts = []
+        if "active_period" not in hidden:
+            parts.append(f"活跃时期【{ans['active_period']}】")
+        if "birth" not in hidden or "death" not in hidden:
+            seg = []
+            if "birth" not in hidden:
+                seg.append(f"生年 {ans.get('birth') or '不详'}")
+            if "death" not in hidden:
+                seg.append(f"卒年 {ans.get('death') or '不详'}")
+            parts.append("，".join(seg))
+        if not parts:
+            return "💡 提示 2/4：本局活跃时期、生年、卒年均被随机隐藏，没有可透露的信息。"
+        return "💡 提示 2/4：" + "；".join(parts) + "。"
     if level == 2:
-        ht = ans.get("hometown") or "不详"
-        st = ans.get("hometown_state") or "不详"
-        return f"💡 提示 3/4：籍贯【{ht}】（所属州：{st}），氏族【{ans['clan']}】。"
-    evs = ans.get("events") or []
-    ev_txt = f"参与过 {len(evs)} 个著名事件（如 {evs[0]}）" if evs else "没有记录著名事件"
-    return f"💡 提示 4/4：结局【{ans['ending']}】，{ev_txt}；名字共 {len(ans['name'])} 个字，首字为【{ans['name'][0]}】。"
+        parts = []
+        if "hometown" not in hidden:
+            ht = ans.get("hometown") or "不详"
+            st = ans.get("hometown_state") or "不详"
+            parts.append(f"籍贯【{ht}】（所属州：{st}）")
+        if "clan" not in hidden:
+            parts.append(f"氏族【{ans['clan']}】")
+        if not parts:
+            return "💡 提示 3/4：本局籍贯、氏族均被随机隐藏，没有可透露的信息。"
+        return "💡 提示 3/4：" + "，".join(parts) + "。"
+    parts = []
+    if "ending" not in hidden:
+        parts.append(f"结局【{ans['ending']}】")
+    if "events" not in hidden:
+        evs = ans.get("events") or []
+        ev_txt = f"参与过 {len(evs)} 个著名事件（如 {evs[0]}）" if evs else "没有记录著名事件"
+        parts.append(ev_txt)
+    parts.append(f"名字共 {len(ans['name'])} 个字，首字为【{ans['name'][0]}】")
+    return "💡 提示 4/4：" + "，".join(parts) + "。"
 
 def _answer_brief(ans):
     b, d = ans.get("birth"), ans.get("death")
@@ -480,7 +534,7 @@ class SanguoGuessPlugin:
         router.register(
             PRIMARY_NAMES,
             self.cmd_entry,
-            description="猜三国人物（游戏版/历史版，子指令：教学/提示/结束/换一题）",
+            description="猜三国人物（历史版默认/游戏版，可加数字随机禁用列，子指令：教学/提示/结束/换一题）",
         )
 
     @staticmethod
@@ -495,21 +549,24 @@ class SanguoGuessPlugin:
 
     @staticmethod
     def _parse_config(tokens):
-        """解析版本/难度 token，返回 (version, difficulty, unrecognized)"""
+        """解析版本/难度/禁用列数 token，返回 (version, difficulty, ban_count, unrecognized)"""
         version = None
         difficulty = None
+        ban_count = None
         unknown = []
         for tok in tokens:
-            t = tok.strip().lower()
+            t = unicodedata.normalize("NFKC", tok).strip().lower()
             if not t:
                 continue
             if t in VERSION_ALIASES:
                 version = VERSION_ALIASES[t]
             elif t in DIFF_ALIASES:
                 difficulty = DIFF_ALIASES[t]
+            elif re.fullmatch(r"\d+(?:列|个)?", t):
+                ban_count = int(re.match(r"\d+", t).group(0))
             else:
                 unknown.append(tok)
-        return version, difficulty, unknown
+        return version, difficulty, ban_count, unknown
 
     def cmd_entry(self, ctx: CommandContext) -> None:
         args = ctx.get_args().strip()
@@ -529,27 +586,40 @@ class SanguoGuessPlugin:
             self.cmd_giveup(ctx)
             return
         if action in ("start", "restart"):
-            version, diff, unknown = self._parse_config(parts[1:])
+            version, diff, ban, unknown = self._parse_config(parts[1:])
             if unknown:
-                self._sender.reply(ctx, f"看不懂「{' '.join(unknown)}」，可用：游戏 / 历史，简单 / 普通 / 困难 / 超难。")
+                self._sender.reply(ctx, f"看不懂「{' '.join(unknown)}」，可用：历史 / 游戏，简单 / 普通 / 困难 / 超难，或加数字禁用列（如 3）。")
                 return
             key = self._session_key(ctx)
             with self._lock:
                 cur = self._sessions.get(key) or {}
-            version = version or cur.get("version") or "game"
+            version = version or cur.get("version") or "history"
             diff = diff or cur.get("difficulty") or "normal"
+            ban_count = ban if ban is not None else cur.get("ban_count", 0)
+            max_ban = len(_cols_for_version(version))
+            if ban_count > max_ban:
+                self._sender.reply(ctx, f"本局最多只能随机禁用 {max_ban} 列（数字范围 0~{max_ban}）。")
+                return
             prefix = "🔄 已换一题！" if action == "restart" else "🎯 新的一局开始！"
-            self._start_round(ctx, version=version, difficulty=diff, announce_prefix=prefix)
+            self._start_round(ctx, version=version, difficulty=diff, ban_count=ban_count, announce_prefix=prefix)
             return
-        # 纯配置参数：如 猜三国 历史 / 猜三国 困难 / 猜三国 历史 困难
-        version, diff, unknown = self._parse_config(parts)
-        if not unknown and (version or diff):
+        # 纯配置参数：如 猜三国 困难 / 猜三国 游戏 / 猜三国 困难 3
+        version, diff, ban, unknown = self._parse_config(parts)
+        if (version or diff or ban is not None):
+            if unknown:
+                self._sender.reply(ctx, f"看不懂「{' '.join(unknown)}」，可用：历史 / 游戏，简单 / 普通 / 困难 / 超难，或加数字禁用列（如 3）。")
+                return
             key = self._session_key(ctx)
             with self._lock:
                 cur = self._sessions.get(key) or {}
-            version = version or cur.get("version") or "game"
+            version = version or cur.get("version") or "history"
             diff = diff or cur.get("difficulty") or "normal"
-            self._start_round(ctx, version=version, difficulty=diff)
+            ban_count = ban if ban is not None else cur.get("ban_count", 0)
+            max_ban = len(_cols_for_version(version))
+            if ban_count > max_ban:
+                self._sender.reply(ctx, f"本局最多只能随机禁用 {max_ban} 列（数字范围 0~{max_ban}）。")
+                return
+            self._start_round(ctx, version=version, difficulty=diff, ban_count=ban_count)
             return
         # 其余当猜测；兼容「猜三国 猜 曹操」
         name = args
@@ -591,28 +661,44 @@ class SanguoGuessPlugin:
         with self._lock:
             existing = self._sessions.get(key)
             records = list(existing["guesses"]) if existing else None
+            existing_version = existing.get("version", "history") if existing else "history"
+            existing_diff = existing.get("difficulty", "normal") if existing else "normal"
+            existing_hidden = list(existing.get("hidden_cols", [])) if existing else []
+            existing_ban = existing.get("ban_count", 0) if existing else 0
+            guess_count = len(existing["guesses"]) if existing else 0
         if existing:
             who = "本群" if ctx.is_group else "你"
-            ver = VERSION_LABELS.get(existing.get("version"), "游戏版")
-            diff = DIFF_LABELS.get(existing.get("difficulty"), "普通")
+            ver = VERSION_LABELS.get(existing_version, "历史版")
+            diff = DIFF_LABELS.get(existing_diff, "普通")
+            ban_txt = ""
+            if existing_hidden:
+                ban_txt = f"，随机禁用 {existing_ban} 列：{_hidden_labels(existing_hidden, existing_version)}"
             self._sender.reply(
                 ctx,
-                f"{who}还有一局进行中（已猜 {len(existing['guesses'])} 次，{ver} / {diff}）。\n"
+                f"{who}还有一局进行中（已猜 {guess_count} 次，{ver} / {diff}{ban_txt}）。\n"
                 "直接发人物名继续猜；「猜三国 提示」看提示，「猜三国 结束」放弃，「猜三国 换一题」重开；"
-                "可发「猜三国 历史 困难」切换版本/难度重开。",
+                "可发「猜三国 游戏 困难」切换版本/难度，或「猜三国 换一题 3」随机禁用 3 列重开。",
             )
             if records:
-                self._send_board(ctx, key, records, existing.get("version", "game"))
+                self._send_board(ctx, key, records, existing_version, existing_hidden)
             return
         self._start_round(ctx)
 
-    def _start_round(self, ctx: CommandContext, version="game", difficulty="normal",
-                     announce_prefix="🎯 新的一局开始！"):
+    def _start_round(self, ctx: CommandContext, version="history", difficulty="normal",
+                     ban_count=0, announce_prefix="🎯 新的一局开始！"):
         chars = _load_data()
         limit = DIFF_LIMIT.get(difficulty, 300)
         pool = [c for c in chars if c.get("rank", 9999) <= limit]
         if not pool:
             pool = chars
+        version = version if version in VERSION_LABELS else "history"
+        max_ban = len(_cols_for_version(version))
+        try:
+            ban_count = int(ban_count)
+        except (TypeError, ValueError):
+            ban_count = 0
+        ban_count = max(0, min(ban_count, max_ban))
+        hidden_cols = _pick_hidden_cols(version, ban_count)
         key = self._session_key(ctx)
         with self._lock:
             last_id = (self._sessions.get(key) or {}).get("answer", {}).get("id")
@@ -625,18 +711,25 @@ class SanguoGuessPlugin:
                 "hint_level": 0,
                 "version": version,
                 "difficulty": difficulty,
+                "ban_count": len(hidden_cols),
+                "hidden_cols": hidden_cols,
                 "starter_id": ctx.user_id,
                 "starter_name": ctx.sender_nickname or "",
                 "started": time.time(),
             }
         who = "本群成员都可以一起猜" if ctx.is_group else "请猜一位三国人物"
+        if hidden_cols:
+            hidden_line = f"本局随机禁用 {len(hidden_cols)} 列（反馈表和提示中都不显示）：{_hidden_labels(hidden_cols, version)}\n"
+        else:
+            hidden_line = "本局未禁用列（加数字可随机禁用若干列，如「猜三国 3」）\n"
         self._sender.reply(
             ctx,
             f"{announce_prefix}{who}。\n"
             f"版本：{VERSION_LABELS.get(version, version)}　难度：{DIFF_LABELS.get(difficulty, difficulty)}（候选 {len(pool)} 人）\n"
+            f"{hidden_line}"
             "直接发送人物名即可（姓名/字/常见别名都行，如 曹操 / 孔明 / 云长 / 孟德）；\n"
             "发「猜三国 提示」拿提示，「猜三国 教学」看玩法；「结束猜测」可随时终止；\n"
-            "切换版本/难度：猜三国 游戏 / 猜三国 历史 / 猜三国 简单 / 普通 / 困难 / 超难。",
+            "切换版本/难度/禁用列：猜三国 游戏 / 历史 / 简单 / 普通 / 困难 / 超难 / 数字（如 猜三国 3）。",
         )
 
     def cmd_hint(self, ctx: CommandContext) -> None:
@@ -645,11 +738,12 @@ class SanguoGuessPlugin:
             session = self._sessions.get(key)
             if not session:
                 msg = ("本群还没有开始对局" if ctx.is_group else "你还没有开始对局") + "，发送「猜三国」开始一局。"
-                ans, level, version = None, 0, "game"
+                ans, level, version, hidden = None, 0, "history", []
             else:
                 ans = session["answer"]
                 level = session["hint_level"]
-                version = session.get("version", "game")
+                version = session.get("version", "history")
+                hidden = list(session.get("hidden_cols", []))
                 session["hint_level"] = level + 1
                 msg = None
         if msg:
@@ -658,7 +752,7 @@ class SanguoGuessPlugin:
         if level >= 4:
             self._sender.reply(ctx, "没有更多提示了，发送「猜三国 结束」可以直接看答案。")
             return
-        self._sender.reply(ctx, _hint_text(ans, level, version))
+        self._sender.reply(ctx, _hint_text(ans, level, version, hidden))
 
     def end_session(self, ctx: CommandContext) -> bool:
         key = self._session_key(ctx)
@@ -705,7 +799,8 @@ class SanguoGuessPlugin:
             if not session:
                 return
             answer = session["answer"]
-            version = session.get("version", "game")
+            version = session.get("version", "history")
+            hidden_cols = list(session.get("hidden_cols", []))
             if any(r["guess"]["id"] == guess["id"] for r in session["guesses"]):
                 who = "本群" if ctx.is_group else "你这一局"
                 dup_msg = f"{who}已经猜过【{guess['name']}】了，换一个试试。"
@@ -719,15 +814,15 @@ class SanguoGuessPlugin:
                 won = guess["id"] == answer["id"]
                 out_of_tries = len(session["guesses"]) >= MAX_GUESSES
                 records = list(session["guesses"])
-                snapshot = (records, won, out_of_tries, len(records), answer)
+                snapshot = (records, won, out_of_tries, len(records), answer, hidden_cols)
                 dup_msg = None
                 if won or out_of_tries:
                     self._sessions.pop(key, None)
         if dup_msg:
             self._sender.reply(ctx, dup_msg)
             return
-        records, won, out_of_tries, count, ans = snapshot
-        self._send_board(ctx, key, records, version)
+        records, won, out_of_tries, count, ans, hidden_cols = snapshot
+        self._send_board(ctx, key, records, version, hidden_cols)
         guesser = ctx.sender_nickname or "群友"
         if won:
             prefix = f"🎉 {guesser} 猜中了！" if ctx.is_group else "🎉 猜中了！"
@@ -735,21 +830,25 @@ class SanguoGuessPlugin:
         elif out_of_tries:
             self._sender.reply(ctx, f"❌ 已经猜了 {MAX_GUESSES} 次还没猜中，答案是【{_answer_brief(ans)}】。\n发送「猜三国」再来一局。")
 
-    def _send_board(self, ctx: CommandContext, key, records, version="game") -> bool:
+    def _send_board(self, ctx: CommandContext, key, records, version="history", hidden_cols=None) -> bool:
         target = Target.from_data(ctx.raw_data)
         path = os.path.join(SG_DIR, f"guess_{key[0]}_{key[1]}.png")
+        hidden = set(hidden_cols or [])
         try:
-            render_board(records, path, version)
+            render_board(records, path, version, hidden_cols=hidden_cols)
             self._sender.send_image(target, path)
             return True
         except Exception as exc:
             print(f"[sanguo_guess] 渲染失败: {exc}")
+            labels = {c[1]: c[0] for c in _cols_for_version(version)}
             lines = []
             for rec in records:
                 g, fb = rec["guess"], rec["feedback"]
                 parts = []
                 for k, cell in fb.items():
-                    parts.append(f"{k}={cell['text']}{cell.get('arrow','') or ''}{'×' if cell.get('cross') else ''}")
+                    if k in hidden:
+                        continue
+                    parts.append(f"{labels.get(k, k)}={cell['text']}{cell.get('arrow','') or ''}{'×' if cell.get('cross') else ''}")
                 lines.append(f"{g['name']}: " + " | ".join(parts))
             self._sender.reply(ctx, "\n".join(lines))
             return False

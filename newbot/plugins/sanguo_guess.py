@@ -7,7 +7,7 @@
   游戏版：历史维度 + 统率 / 武力 / 智力 / 政治 / 魅力（五维，猜三国 游戏）
 随机禁用列：指令后加数字可随机禁用 n 列（反馈表与提示中都不显示），如 猜三国 3
 难度四档（按知名度分池）：
-  简单（150 人）/ 普通（300 人，默认）/ 困难（500 人）/ 超难（全部 1000 人）
+  简单（150 人）/ 普通（300 人，默认）/ 困难（500 人）/ 超难（全部 999 人）
 
 反馈规则：
   绿=一致　黄=有交集/接近　红=不对　灰=不详（格内直接写猜测值并画 ×，不带箭头）
@@ -35,7 +35,7 @@ from core.message_sender import MessageSender, Target
 
 _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SG_DIR = os.path.join(_BASE_DIR, "assets", "sanguo_guess")
-DATA_PATH = os.path.join(SG_DIR, "data.json")
+DATA_PATH = os.path.join(SG_DIR, "data_cleaned.json")
 
 MAX_GUESSES = 15
 YEAR_CLOSE_DIFF = 3
@@ -55,7 +55,7 @@ DIFF_ALIASES = {
     "超难": "insane", "超难版": "insane", "地狱": "insane", "insane": "insane",
 }
 DIFF_LABELS = {"easy": "简单", "normal": "普通", "hard": "困难", "insane": "超难"}
-DIFF_LIMIT = {"easy": 150, "normal": 300, "hard": 500, "insane": 1000}
+DIFF_LIMIT = {"easy": 150, "normal": 300, "hard": 500, "insane": 999}
 
 HELP_TEXT = (
     "🀄 猜三国人物\n"
@@ -66,11 +66,11 @@ HELP_TEXT = (
     "  历史版（默认）：势力 / 身份 / 性别 / 籍贯 / 氏族 / 亲属关系 / 生年 / 卒年 /\n"
     "                 活跃时期 / 结局 / 参与著名事件\n"
     "  游戏版：猜三国 游戏 —— 历史维度 + 统率 / 武力 / 智力 / 政治 / 魅力（五维）\n"
-    "难度四档（按知名度分池，共 1000 人）：\n"
+    "难度四档（按知名度分池，共 999 人）：\n"
     "  猜三国 简单 —— 最知名 150 人\n"
     "  猜三国 普通 —— 前 300 人（默认）\n"
     "  猜三国 困难 —— 前 500 人\n"
-    "  猜三国 超难 —— 全部 1000 人\n"
+    "  猜三国 超难 —— 全部 999 人\n"
     "  可组合：猜三国 困难 / 猜三国 游戏 简单\n"
     "随机禁用列（提高难度）：\n"
     "  指令后加数字 n 即随机禁用 n 列，如 猜三国 3 / 猜三国 困难 2 / 猜三国 游戏 5\n"

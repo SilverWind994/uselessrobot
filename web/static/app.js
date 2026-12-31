@@ -3906,11 +3906,11 @@ document.getElementById('btn-bs-back').addEventListener('click', () => {
 document.getElementById('btn-bs-create').addEventListener('click', () => createBsRoom(false));
 document.getElementById('btn-bs-bot').addEventListener('click', () => createBsRoom(true));
 
-// ==================== 顶部导航（喵喵远征队 / 小游戏 / 个人 / 开发中 / 管理） ====================
+// ==================== 顶部导航（喵喵远征队 / 小游戏 / 个人 / 管理） ====================
 
 const mainNav = document.getElementById('main-nav');
 const TAB_NAMES = ['expedition', 'games', 'stock', 'feedback',
-  'tournament', 'ucml', 'profile', 'dev', 'admin'];
+  'tournament', 'ucml', 'profile', 'admin'];
 let currentTab = 'expedition';
 
 function showTabNav() {

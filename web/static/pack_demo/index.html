@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>角色卡包 · 开包动画演示</title>
+  <link rel="stylesheet" href="pack.css?v=5">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="stars" id="stars"></div>
+  <canvas id="fx"></canvas>
+  <div class="flash" id="flash"></div>
+
+  <header class="hud">
+    <div class="hud-title">角色卡包<span>开包动画演示</span></div>
+    <div class="hud-right">
+      <div class="counter">已开 <b id="counter">0</b> 包</div>
+      <button id="btn-sound" class="icon-btn" type="button" title="音效开关">♪</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <!-- 卡包 -->
+    <div class="pack-wrap" id="packWrap">
+      <div class="pack-glow"></div>
+      <div class="pack" id="pack">
+        <div class="pack-piece p-top"></div>
+        <div class="pack-piece p-bottom"></div>
+      </div>
+    </div>
+
+    <!-- 卡牌 -->
+    <div class="cards" id="cards"></div>
+
+    <div class="hint" id="hint">点击卡包撕开</div>
+
+    <div class="actions" id="actions">
+      <button class="btn btn-ghost" id="btn-all" type="button">全部翻开</button>
+      <button class="btn btn-primary" id="btn-again" type="button">再开一包</button>
+    </div>
+
+    <div class="summary" id="summary"></div>
+  </main>
+
+  <!-- 卡包正面模板：撕开时一分为二 -->
+  <template id="tpl-pack">
+    <div class="pack-art">
+      <div class="foil"></div>
+      <div class="crimp top"></div>
+      <div class="crimp bottom"></div>
+      <div class="pack-emblem">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="catg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff7d6"/>
+              <stop offset="1" stop-color="#ffd166"/>
+            </linearGradient>
+          </defs>
+          <path d="M20 40 L12 12 L36 25 Q50 19 64 25 L88 12 L80 40 Q88 54 82 68 Q72 86 50 88 Q28 86 18 68 Q12 54 20 40 Z" fill="url(#catg)"/>
+          <circle cx="36" cy="52" r="5" fill="#2a1466"/>
+          <circle cx="64" cy="52" r="5" fill="#2a1466"/>
+          <path d="M45 65 Q50 70 55 65" stroke="#2a1466" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="pack-name">角色卡包</div>
+      <div class="pack-sub">CHARACTER PACK · 5 CARDS</div>
+      <div class="shine"></div>
+    </div>
+  </template>
+
+  <!-- 卡牌模板 -->
+  <template id="tpl-card">
+    <div class="card-slot">
+      <div class="card-rays"></div>
+      <div class="card-inner">
+        <div class="card-face card-back">
+          <div class="back-emblem">✦</div>
+        </div>
+        <div class="card-face card-front">
+          <div class="front-rarity"></div>
+          <div class="front-art"></div>
+          <div class="front-head">
+            <div class="front-title">
+              <div class="front-name"></div>
+              <div class="front-source"></div>
+            </div>
+            <div class="front-total"><span>总评</span><b></b></div>
+          </div>
+          <div class="front-radar"></div>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="pack.js?v=6"></script>
+</body>
+</html>

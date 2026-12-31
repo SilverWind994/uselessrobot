@@ -20,17 +20,15 @@
   const tplPack = $('#tpl-pack');
 
   // ==================== 卡池数据 ====================
-  const ORDER = ['common', 'fine', 'rare', 'epic', 'legendary', 'mythic', 'eternal', 'genesis'];
-  // 八档稀有度：N / R / SR / SSR / UR / SP / EX / MAX
+  const ORDER = ['common', 'fine', 'rare', 'epic', 'legendary', 'mythic'];
+  // 六档稀有度：普通 / 稀有 / 史诗 / 辉煌 / 传说 / 璀璨（概率 70 / 28.889 / 1 / 0.1 / 0.01 / 0.001）
   const RARITY = {
-    common: { label: 'N', stars: 1, weight: 60, color: '#b0bccb', glow: '#94a3b8' },
-    fine: { label: 'R', stars: 2, weight: 24, color: '#6ee7a8', glow: '#34d399' },
-    rare: { label: 'SR', stars: 3, weight: 14, color: '#5cc8ff', glow: '#38bdf8' },
-    epic: { label: 'SSR', stars: 4, weight: 1, color: '#b197fc', glow: '#8b5cf6' },
-    legendary: { label: 'UR', stars: 5, weight: 0.65, color: '#ffb347', glow: '#fb923c' },
-    mythic: { label: 'SP', stars: 6, weight: 0.27, color: '#ff6b7a', glow: '#f43f5e' },
-    eternal: { label: 'EX', stars: 7, weight: 0.079, color: '#ffe066', glow: '#facc15' },
-    genesis: { label: 'MAX', stars: 8, weight: 0.001, color: '#f0abfc', glow: '#e879f9' },
+    common: { label: '普通', stars: 1, weight: 70, color: '#b0bccb', glow: '#94a3b8' },
+    fine: { label: '稀有', stars: 2, weight: 28.889, color: '#5cc8ff', glow: '#38bdf8' },
+    rare: { label: '史诗', stars: 3, weight: 1, color: '#b197fc', glow: '#8b5cf6' },
+    epic: { label: '辉煌', stars: 4, weight: 0.1, color: '#ffb347', glow: '#fb923c' },
+    legendary: { label: '传说', stars: 5, weight: 0.01, color: '#ffe066', glow: '#facc15' },
+    mythic: { label: '璀璨', stars: 6, weight: 0.001, color: '#f0abfc', glow: '#e879f9' },
   };
 
   const ICONS = {
@@ -46,13 +44,11 @@
   // 六维取值范围（按稀有度），仅用于演示
   const STAT_RANGE = {
     common: [40, 58],
-    fine: [48, 66],
-    rare: [56, 73],
-    epic: [63, 80],
-    legendary: [70, 86],
-    mythic: [77, 91],
-    eternal: [83, 95],
-    genesis: [88, 99],
+    fine: [48, 68],
+    rare: [56, 74],
+    epic: [64, 82],
+    legendary: [74, 90],
+    mythic: [86, 99],
   };
 
   const POOL = {
@@ -88,18 +84,8 @@
     mythic: [
       { name: '灭世喵', source: '终焉战记', icon: 'flame' },
       { name: '虚空喵', source: '虚空编年史', icon: 'moon' },
-      { name: '焚天喵', source: '焚天战记', icon: 'flame' },
-      { name: '龙皇喵', source: '龙皇传说', icon: 'crown' },
-    ],
-    eternal: [
       { name: '时空喵', source: '时空轮回', icon: 'star' },
-      { name: '宿命喵', source: '宿命之轮', icon: 'moon' },
-      { name: '光年喵', source: '光年之外', icon: 'bolt' },
-    ],
-    genesis: [
       { name: '起源喵', source: '万物起源', icon: 'crown' },
-      { name: '混沌喵', source: '混沌之初', icon: 'flame' },
-      { name: '终焉喵', source: '终焉之章', icon: 'star' },
     ],
   };
 
@@ -256,7 +242,7 @@
         } else if (idx === 2) {
           tone(520, 0.14, { type: 'triangle', vol: 0.1 });
           tone(780, 0.2, { type: 'triangle', vol: 0.09, delay: 0.07 });
-        } else if (idx <= 4) {
+        } else if (idx === 3) {
           [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.26, { type: 'triangle', vol: 0.1, delay: i * 0.07 }));
           noise(0.4, { vol: 0.07, freq: 3200, q: 1, delay: 0.05 });
         } else {
@@ -468,7 +454,7 @@
   function burstFlip(x, y, rarity) {
     const r = RARITY[rarity];
     const idx = ORDER.indexOf(rarity);
-    const count = [14, 20, 28, 42, 58, 76, 92, 110][idx] || 30;
+    const count = [14, 24, 40, 60, 84, 110][idx] || 30;
     spawn(count, {
       x, y, jitter: 36,
       colors: [r.color, r.glow, '#ffffff'],
@@ -476,7 +462,7 @@
       gravity: 0.1, size: [1.5, 4], life: [0.45, 1.0],
     });
     if (idx >= 3) {
-      spawn([0, 0, 0, 22, 34, 46, 58, 70][idx] || 30, {
+      spawn([0, 0, 0, 20, 36, 60][idx] || 30, {
         x, y, jitter: 20,
         colors: [r.color, '#ffffff', r.glow],
         speed: [4, 13], gravity: 0.25, size: [2.5, 5], life: [0.8, 1.5],
@@ -535,16 +521,20 @@
     const cy = rect.top + rect.height / 2;
     later(() => burstFlip(cx, cy, rarity), 230);
 
-    if (idx >= 5) {
-      flash(idx >= 6, 950);
-      shake(true, idx >= 6 ? 750 : 650);
-      later(() => legendaryRain(idx === 7 ? 90 : idx === 6 ? 68 : 46), 120);
-    } else if (idx >= 4) {
+    if (idx === 5) {
+      flash(true, 950);
+      shake(true, 750);
+      later(() => legendaryRain(90), 120);
+    } else if (idx === 4) {
+      flash(false, 900);
+      shake(true, 650);
+      later(() => legendaryRain(56), 120);
+    } else if (idx === 3) {
       shake(false, 480);
     }
 
     if (slots.every((x) => x.flipped)) {
-      later(finish, idx >= 5 ? 1500 : 950);
+      later(finish, idx >= 4 ? 1500 : 950);
     }
     updateActions();
   }

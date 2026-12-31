@@ -92,7 +92,8 @@ HELP_TEXT = (
     "  猜三国 3 —— 随机禁用 3 列，可与版本/难度组合：猜三国 历史 困难 3\n"
     "  直接发人物名 —— 猜测（字、号、常见别名也行，如 孔明 / 云长 / 孟德）\n"
     "  猜三国 提示 —— 逐步给提示（共 4 条，被禁用列不透露）\n"
-    "  猜三国 换一题 [历史/游戏] [难度] [数字] —— 重开（未写则沿用当前设置，数字 0 可取消禁用）\n"
+    "  猜三国 换一题 [历史/游戏] [难度] [数字] —— 重开并设置新一局（未写则沿用当前设置，数字 0 可取消禁用）\n"
+    "  注意：对局进行中直接发 猜三国 / 猜三国 困难 / 猜三国 游戏 等开局指令不会顶掉当前局；只有「换一题 / 重开」才会重开\n"
     "  猜三国 结束 / 结束猜测 —— 放弃并公布答案\n"
     "每局最多猜 15 次；群里全群共用一局，私聊每人独立一局\n"
 )
@@ -696,6 +697,11 @@ class SanguoGuessPlugin:
             key = self._session_key(ctx)
             with self._lock:
                 cur = self._sessions.get(key) or {}
+                has_session = key in self._sessions
+            if action == "start" and has_session:
+                # 对局进行中：普通开局指令不能顶掉当前局，必须用 换一题 / 重开
+                self.cmd_start(ctx)
+                return
             version = version or cur.get("version") or "history"
             diff = diff or cur.get("difficulty") or "normal"
             ban_count = ban if ban is not None else cur.get("ban_count", 0)
@@ -715,6 +721,11 @@ class SanguoGuessPlugin:
             key = self._session_key(ctx)
             with self._lock:
                 cur = self._sessions.get(key) or {}
+                has_session = key in self._sessions
+            if has_session:
+                # 对局进行中不允许用配置指令直接顶掉，只能 换一题 / 重开
+                self.cmd_start(ctx)
+                return
             version = version or cur.get("version") or "history"
             diff = diff or cur.get("difficulty") or "normal"
             ban_count = ban if ban is not None else cur.get("ban_count", 0)
@@ -779,8 +790,9 @@ class SanguoGuessPlugin:
             self._sender.reply(
                 ctx,
                 f"{who}还有一局进行中（已猜 {guess_count} 次，{ver} / {diff}{ban_txt}）。\n"
-                "直接发人物名继续猜；「猜三国 提示」看提示，「猜三国 结束」放弃，「猜三国 换一题」重开；"
-                "可发「猜三国 游戏 困难」切换版本/难度，或「猜三国 换一题 3」随机禁用 3 列重开。",
+                "对局进行中不能用开局指令重新开局；直接发人物名继续猜。\n"
+                "「猜三国 提示」看提示，「猜三国 结束」放弃；"
+                "要重开请用「猜三国 换一题」，或「猜三国 换一题 游戏 困难 3」切换版本/难度/禁用列并重开。",
             )
             if records:
                 self._send_board(ctx, key, records, existing_version, existing_hidden)

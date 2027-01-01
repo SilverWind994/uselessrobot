@@ -67,6 +67,7 @@ function showHome(player) {
   document.getElementById('stat-signin').textContent = player.signin_total;
   // 「管理」导航页只有管理员可见；普通玩家即使上次停在管理页也要退回远征页
   document.getElementById('nav-admin').classList.toggle('hidden', !player.is_admin);
+  document.getElementById('nav-guessfix').classList.toggle('hidden', !player.is_admin);
   if (!player.is_admin && currentTab === 'admin') currentTab = 'expedition';
   isGuest = false;
   localStorage.removeItem(GUEST_FLAG);

@@ -1917,3 +1917,182 @@ def cg_feedback_review(payload: dict, cat_token: str = Cookie(default="")) -> JS
             target["reply_ts"] = time.time() if reply else 0
         _save_cg_fb(items)
     return JSONResponse({"ok": True, "item": _cg_fb_view(target, qq, True)})
+
+
+# ==================== 猜谜题库修正（仅管理员） ====================
+
+_GUESS_FIX = {
+    "sanguo": {
+        "title": "猜三国",
+        "path": os.path.join(_NEWBOT_DIR, "assets", "sanguo_guess", "data_cleaned.json"),
+        "key": "characters",
+        "columns": ["name", "aliases", "faction", "identity", "hometown", "gender",
+                    "birth", "death", "leadership", "war", "intellect", "politics",
+                    "charm", "fame", "rank"],
+    },
+    "game": {
+        "title": "猜游戏",
+        "path": os.path.join(_NEWBOT_DIR, "assets", "game_guess", "data.json"),
+        "key": "games",
+        "columns": ["name", "name_en", "aliases", "platforms", "genres", "year",
+                    "developers", "publishers", "metacritic", "steam_pct", "sales"],
+    },
+    "mh": {
+        "title": "猜怪物猎人",
+        "path": os.path.join(_NEWBOT_DIR, "assets", "monster_hunter", "data.json"),
+        "key": "monsters",
+        "columns": ["name", "name_en", "name_ja", "aliases", "species", "elements",
+                    "weaknesses", "ailments", "first_game", "debut_year", "tags"],
+    },
+    "sts": {
+        "title": "猜杀戮尖塔卡牌",
+        "path": os.path.join(_NEWBOT_DIR, "assets", "sts_cards", "data.json"),
+        "key": "cards",
+        "columns": ["name", "name_en", "base_name", "aliases", "color", "type",
+                    "rarity", "cost_num", "cost_text", "damage", "block", "description"],
+    },
+}
+_GUESS_LOCK = threading.Lock()
+_GUESS_ALWAYS = ["name", "name_en", "id", "aliases"]
+
+
+def _guess_load(conf: dict) -> dict:
+    if not os.path.exists(conf["path"]):
+        return {conf["key"]: []}
+    with open(conf["path"], "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data if isinstance(data, dict) else {conf["key"]: data}
+
+
+def _guess_save(conf: dict, data: dict) -> None:
+    path = conf["path"]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    if os.path.exists(path):
+        with open(path, "rb") as src, open(path + ".bak", "wb") as dst:
+            dst.write(src.read())
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    os.replace(tmp, path)
+
+
+def _guess_cast(old, raw):
+    """按原值类型把前端传来的文本转回去（列表用逗号/换行分隔）。"""
+    if isinstance(old, bool):
+        return str(raw).strip().lower() in ("1", "true", "yes", "是")
+    if isinstance(old, list):
+        if isinstance(raw, list):
+            return [str(x).strip() for x in raw if str(x).strip()]
+        text = str(raw).replace("，", ",").replace("、", ",").replace(";", ",").replace("；", ",")
+        parts = []
+        for chunk in text.replace("\r", "\n").split("\n"):
+            parts.extend(chunk.split(","))
+        return [p.strip() for p in parts if p.strip()]
+    if isinstance(old, int) and not isinstance(old, bool):
+        text = str(raw).strip()
+        try:
+            return int(float(text))
+        except ValueError:
+            return 0
+    if isinstance(old, float):
+        text = str(raw).strip()
+        try:
+            return float(text)
+        except ValueError:
+            return 0.0
+    return str(raw)
+
+
+def _guess_row(row: dict, columns: list) -> dict:
+    out = {"id": row.get("id", "")}
+    for col in columns:
+        out[col] = row.get(col, "")
+    return out
+
+
+@app.get("/api/guessfix/meta")
+def guessfix_meta(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    if not Config.is_admin(qq):
+        return JSONResponse({"ok": False, "msg": "只有管理员能改题库喵"}, status_code=403)
+    games = []
+    for key, conf in _GUESS_FIX.items():
+        item = {"key": key, "title": conf["title"], "columns": conf["columns"], "count": 0}
+        try:
+            rows = _guess_load(conf).get(conf["key"]) or []
+            item["count"] = len(rows)
+        except (OSError, ValueError) as exc:
+            item["error"] = str(exc)
+        games.append(item)
+    return JSONResponse({"ok": True, "games": games, "is_admin": True})
+
+
+@app.get("/api/guessfix/list")
+def guessfix_list(game: str = "", q: str = "", limit: int = 50, offset: int = 0,
+                  cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    if not Config.is_admin(qq):
+        return JSONResponse({"ok": False, "msg": "只有管理员能改题库喵"}, status_code=403)
+    conf = _GUESS_FIX.get(game)
+    if not conf:
+        return JSONResponse({"ok": False, "msg": "未知题库喵"}, status_code=400)
+    try:
+        rows = _guess_load(conf).get(conf["key"]) or []
+    except (OSError, ValueError) as exc:
+        return JSONResponse({"ok": False, "msg": f"题库读取失败：{exc}"}, status_code=500)
+    kw = (q or "").strip().lower()
+    if kw:
+        def hit(row: dict) -> bool:
+            for field in ("id", "name", "name_en", "base_name", "key"):
+                if kw in str(row.get(field, "")).lower():
+                    return True
+            alias = row.get("aliases") or []
+            if isinstance(alias, list) and any(kw in str(a).lower() for a in alias):
+                return True
+            return False
+        rows = [r for r in rows if hit(r)]
+    limit = max(1, min(int(limit or 50), 200))
+    offset = max(0, int(offset or 0))
+    page = [_guess_row(r, conf["columns"]) for r in rows[offset:offset + limit]]
+    return JSONResponse({"ok": True, "total": len(rows), "offset": offset,
+                         "limit": limit, "columns": conf["columns"], "rows": page})
+
+
+@app.post("/api/guessfix/update")
+def guessfix_update(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    if not Config.is_admin(qq):
+        return JSONResponse({"ok": False, "msg": "只有管理员能改题库喵"}, status_code=403)
+    game = str(payload.get("game") or "")
+    conf = _GUESS_FIX.get(game)
+    if not conf:
+        return JSONResponse({"ok": False, "msg": "未知题库喵"}, status_code=400)
+    rid = str(payload.get("id") or "")
+    fields = payload.get("fields") or {}
+    if not rid or not isinstance(fields, dict) or not fields:
+        return JSONResponse({"ok": False, "msg": "缺少要修改的字段喵"}, status_code=400)
+    allowed = set(conf["columns"]) | set(_GUESS_ALWAYS)
+    bad = [f for f in fields if f not in allowed]
+    if bad:
+        return JSONResponse({"ok": False, "msg": f"不支持修改字段：{','.join(bad)}"}, status_code=400)
+    with _GUESS_LOCK:
+        data = _guess_load(conf)
+        rows = data.get(conf["key"]) or []
+        target = None
+        for row in rows:
+            if str(row.get("id", "")) == rid:
+                target = row
+                break
+        if target is None:
+            return JSONResponse({"ok": False, "msg": "找不到这条记录喵"}, status_code=404)
+        for field, raw in fields.items():
+            target[field] = _guess_cast(target.get(field), raw)
+        data[conf["key"]] = rows
+        _guess_save(conf, data)
+    return JSONResponse({"ok": True, "row": _guess_row(target, conf["columns"])})

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>猜谜题库修正 · 串子小车</title>
+<style>
+  :root {
+    --bg: #0b0a14; --panel: #151327; --line: #2a2745; --text: #e8e6f4;
+    --dim: #9a96b8; --gold: #ffcf6b; --ok: #7ee0a8; --err: #ff7a8a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.6 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 5; background: rgba(11, 10, 20, .94);
+    border-bottom: 1px solid var(--line); padding: 14px 22px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+    backdrop-filter: blur(6px);
+  }
+  h1 { margin: 0; font-size: 16px; letter-spacing: .5px; }
+  h1 span { color: var(--dim); font-weight: 400; font-size: 12px; margin-left: 8px; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+  .tab {
+    padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line);
+    background: transparent; color: var(--dim); cursor: pointer; font-size: 13px;
+  }
+  .tab.active { border-color: var(--gold); color: var(--gold); background: rgba(255, 207, 107, .08); }
+  .toolbar { display: flex; gap: 8px; align-items: center; margin-left: auto; flex-wrap: wrap; }
+  input[type="search"], input.cell {
+    background: #0f0d1e; border: 1px solid var(--line); color: var(--text);
+    border-radius: 8px; padding: 6px 10px; font: inherit; outline: none; width: 100%;
+  }
+  input[type="search"] { width: 220px; }
+  input.cell:focus { border-color: var(--gold); }
+  input.cell.dirty { border-color: var(--gold); background: rgba(255, 207, 107, .07); }
+  button.act {
+    padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line);
+    background: #1d1a33; color: var(--text); cursor: pointer; font-size: 13px;
+  }
+  button.act:disabled { opacity: .4; cursor: default; }
+  button.act.primary { border-color: var(--gold); color: var(--gold); }
+  main { padding: 16px 22px 60px; }
+  .status { color: var(--dim); font-size: 13px; margin-bottom: 10px; }
+  .status b { color: var(--text); }
+  .wrap { overflow: auto; border: 1px solid var(--line); border-radius: 12px; }
+  table { border-collapse: collapse; width: 100%; min-width: 1100px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th {
+    position: sticky; top: 0; background: #191631; font-weight: 600;
+    font-size: 12px; color: var(--dim); white-space: nowrap; z-index: 2;
+  }
+  td.id { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; color: var(--dim); white-space: nowrap; }
+  td.small input { min-width: 90px; }
+  td.wide { min-width: 220px; }
+  tr.saved td { background: rgba(126, 224, 168, .06); transition: background .4s; }
+  .pager { display: flex; gap: 10px; align-items: center; margin-top: 14px; color: var(--dim); font-size: 13px; }
+  .msg { min-height: 20px; font-size: 13px; color: var(--err); margin: 10px 0 0; }
+  .msg.ok { color: var(--ok); }
+  .gate { margin: 60px auto; max-width: 420px; text-align: center; color: var(--dim); }
+  .gate b { color: var(--text); display: block; font-size: 16px; margin-bottom: 8px; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <h1>猜谜题库修正<span>改完点行尾「保存」，自动写回 JSON 并留 .bak 备份</span></h1>
+  <div class="tabs" id="tabs"></div>
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="搜名字 / 别名 / ID">
+    <button class="act" id="searchBtn" type="button">检索</button>
+    <button class="act" id="reloadBtn" type="button">刷新</button>
+  </div>
+</header>
+<main>
+  <div class="gate hidden" id="gate"></div>
+  <div id="body" class="hidden">
+    <div class="status" id="status"></div>
+    <div class="wrap">
+      <table>
+        <thead id="thead"></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button class="act" id="prevBtn" type="button">上一页</button>
+      <span id="pageInfo"></span>
+      <button class="act" id="nextBtn" type="button">下一页</button>
+    </div>
+    <p class="msg" id="msg"></p>
+  </div>
+</main>
+<script>
+(() => {
+  'use strict';
+
+  const state = {
+    game: 'sanguo', columns: [], rows: [], total: 0,
+    offset: 0, limit: 50, q: '', games: [],
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+  function asText(v) {
+    if (Array.isArray(v)) return v.join('，');
+    if (v === null || v === undefined) return '';
+    if (typeof v === 'object') return JSON.stringify(v);
+    return String(v);
+  }
+
+  function msg(text, ok) {
+    const el = $('msg');
+    el.textContent = text || '';
+    el.classList.toggle('ok', !!ok);
+  }
+
+  function gate(text) {
+    $('gate').classList.remove('hidden');
+    $('gate').innerHTML = `<b>看不了这个页面</b>${esc(text)}`;
+    $('body').classList.add('hidden');
+  }
+
+  function currentMeta() {
+    return state.games.find((g) => g.key === state.game) || null;
+  }
+
+  async function loadMeta() {
+    const resp = await fetch('/api/guessfix/meta');
+    if (resp.status === 401) { gate('先登录网页再来喵。'); return false; }
+    if (resp.status === 403) { gate('这个页面只对管理员开放喵。'); return false; }
+    const data = await resp.json().catch(() => null);
+    if (!data || !data.ok) { gate('接口返回异常，稍后刷新试试。'); return false; }
+    state.games = data.games || [];
+    if (!state.games.some((g) => g.key === state.game)) state.game = state.games[0].key;
+    renderTabs();
+    $('body').classList.remove('hidden');
+    return true;
+  }
+
+  function renderTabs() {
+    $('tabs').innerHTML = state.games.map((g) => `
+      <button class="tab${g.key === state.game ? ' active' : ''}" data-game="${esc(g.key)}" type="button">
+        ${esc(g.title)} <span style="opacity:.6">${g.count}</span>
+      </button>`).join('');
+  }
+
+  async function loadList() {
+    const meta = currentMeta();
+    if (!meta) return;
+    msg('');
+    const url = `/api/guessfix/list?game=${encodeURIComponent(state.game)}`
+      + `&q=${encodeURIComponent(state.q)}&limit=${state.limit}&offset=${state.offset}`;
+    const resp = await fetch(url);
+    const data = await resp.json().catch(() => null);
+    if (!data || !data.ok) { msg((data && data.msg) || '读取失败喵'); return; }
+    state.columns = data.columns || [];
+    state.rows = data.rows || [];
+    state.total = data.total || 0;
+    renderTable();
+  }
+
+  function renderTable() {
+    const meta = currentMeta();
+    $('status').innerHTML = `题库 <b>${esc(meta.title)}</b> · 共 <b>${meta.count}</b> 条`
+      + (state.q ? ` · 检索「${esc(state.q)}」命中 <b>${state.total}</b> 条` : ` · 当前显示 ${state.rows.length} 条`);
+    $('thead').innerHTML = '<tr><th>ID</th>'
+      + state.columns.map((c) => `<th>${esc(c)}</th>`).join('')
+      + '<th style="position:sticky;right:0;background:#191631">操作</th></tr>';
+    $('tbody').innerHTML = state.rows.map((row) => {
+      const cells = state.columns.map((col) => {
+        const text = asText(row[col]);
+        const wide = text.length > 24 || /description/.test(col);
+        return `<td class="${wide ? 'wide' : 'small'}">
+          <input class="cell" data-id="${esc(row.id)}" data-field="${esc(col)}"
+                 value="${esc(text)}" placeholder="（空）">
+        </td>`;
+      }).join('');
+      return `<tr data-id="${esc(row.id)}">
+        <td class="id">${esc(row.id)}</td>${cells}
+        <td style="position:sticky;right:0;background:var(--panel)">
+          <button class="act primary" data-save="${esc(row.id)}" type="button" disabled>保存</button>
+        </td>
+      </tr>`;
+    }).join('');
+    const pages = Math.max(1, Math.ceil(state.total / state.limit));
+    const cur = Math.floor(state.offset / state.limit) + 1;
+    $('pageInfo').textContent = `第 ${cur} / ${pages} 页`;
+    $('prevBtn').disabled = cur <= 1;
+    $('nextBtn').disabled = cur >= pages;
+  }
+
+  function rowInputs(id) {
+    return Array.from(document.querySelectorAll(`input.cell[data-id="${CSS.escape(id)}"]`));
+  }
+
+  function collectChanges(id) {
+    const row = state.rows.find((r) => String(r.id) === String(id));
+    if (!row) return {};
+    const fields = {};
+    rowInputs(id).forEach((input) => {
+      const field = input.dataset.field;
+      if (input.value !== asText(row[field])) fields[field] = input.value;
+    });
+    return fields;
+  }
+
+  async function saveRow(id, btn) {
+    const fields = collectChanges(id);
+    if (!Object.keys(fields).length) { msg('这一行没有改动喵', true); return; }
+    btn.disabled = true;
+    try {
+      const resp = await fetch('/api/guessfix/update', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ game: state.game, id, fields }),
+      });
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok || !data.ok) { msg(data.msg || `保存失败（${resp.status}）`); btn.disabled = false; return; }
+      const idx = state.rows.findIndex((r) => String(r.id) === String(id));
+      if (idx >= 0) state.rows[idx] = Object.assign({}, state.rows[idx], data.row);
+      rowInputs(id).forEach((input) => input.classList.remove('dirty'));
+      const tr = document.querySelector(`tr[data-id="${CSS.escape(String(id))}"]`);
+      if (tr) { tr.classList.add('saved'); setTimeout(() => tr.classList.remove('saved'), 800); }
+      msg(`已保存 ${id}：${Object.keys(fields).join('、')}`, true);
+    } catch (e) {
+      msg('网络不通，没保存上喵');
+    }
+  }
+
+  // 事件
+  $('tabs').addEventListener('click', (event) => {
+    const btn = event.target.closest('[data-game]');
+    if (!btn) return;
+    state.game = btn.dataset.game;
+    state.offset = 0;
+    state.q = '';
+    $('q').value = '';
+    renderTabs();
+    loadList();
+  });
+
+  $('tbody').addEventListener('input', (event) => {
+    const input = event.target.closest('input.cell');
+    if (!input) return;
+    const id = input.dataset.id;
+    const changed = Object.keys(collectChanges(id)).length > 0;
+    input.classList.toggle('dirty', changed);
+    const tr = input.closest('tr');
+    const btn = tr && tr.querySelector('[data-save]');
+    if (btn) btn.disabled = !changed;
+  });
+
+  $('tbody').addEventListener('click', (event) => {
+    const btn = event.target.closest('[data-save]');
+    if (!btn) return;
+    saveRow(btn.dataset.save, btn);
+  });
+
+  const doSearch = () => {
+    state.q = $('q').value.trim();
+    state.offset = 0;
+    loadList();
+  };
+  $('searchBtn').addEventListener('click', doSearch);
+  $('q').addEventListener('keydown', (e) => { if (e.key === 'Enter') doSearch(); });
+  $('reloadBtn').addEventListener('click', () => { msg(''); loadMeta().then((ok) => ok && loadList()); });
+  $('prevBtn').addEventListener('click', () => {
+    state.offset = Math.max(0, state.offset - state.limit);
+    loadList();
+  });
+  $('nextBtn').addEventListener('click', () => {
+    if (state.offset + state.limit >= state.total) return;
+    state.offset += state.limit;
+    loadList();
+  });
+
+  loadMeta().then((ok) => { if (ok) loadList(); });
+})();
+</script>
+</body>
+</html>

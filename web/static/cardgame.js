@@ -87,10 +87,10 @@
 
   // ==================== 卡图本地缓存 ====================
   // 卡池一就绪就在后台把所有雪碧图存进 Cache Storage，抽卡时直接用本地 blob，断网也有图
-  const SPRITE_CACHE = 'cg-sprite-v1';
+  const SPRITE_CACHE = 'cg-sprite-v2';
   const memSprites = new Map();      // 原图 URL -> blob URL
   const spriteInflight = new Map();  // 原图 URL -> Promise
-  const warm = { done: 0, total: 0, bytes: 0 };
+  const warm = { done: 0, total: 0, bytes: 0, fail: 0 };
   const canCache = typeof caches !== 'undefined' && typeof fetch === 'function';
 
   // cards.json / manifest 也落一份到本地，服务抖动时还能从缓存读到卡池
@@ -131,6 +131,7 @@
           await cache.put(url, resp.clone());
         }
         const blob = await resp.blob();
+        if (!blob.size) return url;
         warm.bytes += blob.size;
         const objUrl = URL.createObjectURL(blob);
         memSprites.set(url, objUrl);
@@ -153,17 +154,28 @@
   async function warmupSprites() {
     const urls = Array.from(new Set(allCards.map((c) => c.sprite)));
     if (!urls.length) return;
+    // 换过图源就清掉旧版本的卡图缓存，避免继续用老的大图
+    if (canCache) {
+      try {
+        const keys = await caches.keys();
+        await Promise.all(keys.filter((k) => k.startsWith('cg-sprite-') && k !== SPRITE_CACHE)
+          .map((k) => caches.delete(k)));
+      } catch (e) { /* 忽略 */ }
+    }
     warm.total = urls.length;
     updatePoolStatus();
     const queue = urls.slice();
     const worker = async () => {
       while (queue.length) {
-        await cacheSprite(queue.shift());
-        warm.done += 1;
-        if (warm.done % 3 === 0 || warm.done === warm.total) updatePoolStatus();
+        const url = queue.shift();
+        await cacheSprite(url);
+        if (memSprites.has(url)) warm.done += 1;
+        else warm.fail += 1;
+        const n = warm.done + warm.fail;
+        if (n % 3 === 0 || n === warm.total) updatePoolStatus();
       }
     };
-    await Promise.all(Array.from({ length: canCache ? 4 : 2 }, worker));
+    await Promise.all(Array.from({ length: canCache ? 6 : 2 }, worker));
     updatePoolStatus();
     // 缓存完成后把当前界面切成本地图，断网也能显示
     if (warm.done === warm.total) renderAll();
@@ -229,7 +241,10 @@
     const el = $('cg-pool-status');
     if (!el) return;
     el.classList.toggle('err', poolState === 'error');
-    const mb = warm.total ? ` · 卡图已存 ${warm.done}/${warm.total}（${(warm.bytes / 1048576).toFixed(1)}MB）` : '';
+    const mb = warm.total
+      ? ` · 卡图已存 ${warm.done}/${warm.total}`
+        + (warm.fail ? ` · ${warm.fail} 张没下下来，刷新可重试` : '')
+      : '';
     if (poolState === 'ready') el.textContent = `卡池就绪 · 共 ${fmt(allCards.length)} 张卡牌${mb}`;
     else if (poolState === 'error') el.textContent = '卡池加载失败，刷新页面再试一次喵';
     else if (poolState === 'loading') el.textContent = `卡池加载中 ${poolDone} / ${poolTotal || '?'}`;
@@ -1001,7 +1016,7 @@
     const meta = RARITY[c.rarity];
     return `<div class="cg-cell" data-rarity="${meta.key}" data-id="${esc(c.id)}">
       <div class="cg-cell-art">
-        <img src="${imgSrc(c)}" alt="" style="${spriteStyle(c)}" loading="lazy">
+        <img src="${imgSrc(c)}" alt="" style="${spriteStyle(c)}" decoding="async">
         <span class="cg-cell-rarity">${meta.label}</span>
       </div>
       <div class="cg-cell-body">

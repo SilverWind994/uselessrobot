@@ -110,7 +110,8 @@
 }
 .cg-cell:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(0, 0, 0, .45), 0 0 0 1px var(--c1); }
 .cg-cell-art { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: #0a0a12; }
-.cg-cell-art img { display: block; }
+.cg-cell-art img { display: block; animation: cgFade .28s ease both; }
+@keyframes cgFade { from { opacity: 0; } to { opacity: 1; } }
 .cg-cell-rarity {
   position: absolute; left: 6px; top: 6px; z-index: 2;
   padding: 1px 7px; border-radius: 99px; font-size: 11px; line-height: 1.7;

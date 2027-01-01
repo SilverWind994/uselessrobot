@@ -795,7 +795,7 @@
     const narrow = window.innerWidth < 720;
     const perRow = narrow ? Math.min(n, 2) : Math.min(n, 3);
     const avail = Math.min(window.innerWidth - 40, 960);
-    const heightCap = (window.innerHeight * 0.66) / 1.8;
+    const heightCap = (window.innerHeight * 0.52) / 1.8;
     const cw = Math.max(112, Math.min(206, avail / Math.max(perRow, 1) - 24, heightCap));
     ov.slots.style.setProperty('--cw', `${cw.toFixed(0)}px`);
     ovSlots.forEach((s, i) => {

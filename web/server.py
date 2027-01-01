@@ -77,7 +77,10 @@ async def _no_cache_static(request, call_next):
     """首页与静态资源始终向浏览器要求校验，避免改版后旧 app.js 被缓存住"""
     resp = await call_next(request)
     path = request.url.path
-    if (path == "/" or path.startswith("/static")
+    if path.startswith("/static/pack/"):
+        # 卡池数据与立绘体积大且内容不会频繁变，放长缓存，避免每次进卡牌页重新下载
+        resp.headers["Cache-Control"] = "public, max-age=86400"
+    elif (path == "/" or path.startswith("/static")
             or path.startswith("/avatars")
             or path.startswith("/api/cat/book") or path.startswith("/api/cat/card")):
         resp.headers["Cache-Control"] = "no-cache"

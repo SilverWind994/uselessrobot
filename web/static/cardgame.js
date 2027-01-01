@@ -92,6 +92,8 @@
   const spriteInflight = new Map();  // 原图 URL -> Promise
   const warm = { done: 0, total: 0, bytes: 0, fail: 0 };
   const canCache = typeof caches !== 'undefined' && typeof fetch === 'function';
+  // HTTP 访问时浏览器不提供 Cache Storage（只有 https/localhost 才有），图片只能走普通 HTTP 缓存
+  const warmMode = canCache ? 'cache' : 'http';
 
   // cards.json / manifest 也落一份到本地，服务抖动时还能从缓存读到卡池
   const POOL_CACHE = 'cg-pool-v1';
@@ -154,14 +156,33 @@
   async function warmupSprites() {
     const urls = Array.from(new Set(allCards.map((c) => c.sprite)));
     if (!urls.length) return;
-    // 换过图源就清掉旧版本的卡图缓存，避免继续用老的大图
-    if (canCache) {
-      try {
-        const keys = await caches.keys();
-        await Promise.all(keys.filter((k) => k.startsWith('cg-sprite-') && k !== SPRITE_CACHE)
-          .map((k) => caches.delete(k)));
-      } catch (e) { /* 忽略 */ }
+    if (!canCache) {
+      // 没有 Cache Storage：用 Image 顺序预取，交给浏览器普通 HTTP 缓存
+      const queue = urls.slice();
+      const worker = async () => {
+        while (queue.length) {
+          const url = queue.shift();
+          await new Promise((resolve) => {
+            const img = new Image();
+            img.onload = img.onerror = () => resolve();
+            img.src = url;
+          });
+          warm.done += 1;
+          if (warm.done % 3 === 0 || warm.done === warm.total) updatePoolStatus();
+        }
+      };
+      warm.total = urls.length;
+      updatePoolStatus();
+      await Promise.all(Array.from({ length: 4 }, worker));
+      updatePoolStatus();
+      return;
     }
+    // 换过图源就清掉旧版本的卡图缓存，避免继续用老的大图
+    try {
+      const keys = await caches.keys();
+      await Promise.all(keys.filter((k) => k.startsWith('cg-sprite-') && k !== SPRITE_CACHE)
+        .map((k) => caches.delete(k)));
+    } catch (e) { /* 忽略 */ }
     warm.total = urls.length;
     updatePoolStatus();
     const queue = urls.slice();
@@ -243,6 +264,7 @@
     el.classList.toggle('err', poolState === 'error');
     const mb = warm.total
       ? ` · 卡图已存 ${warm.done}/${warm.total}`
+        + (warmMode === 'http' ? '（HTTP 访问只有浏览器普通缓存，换 HTTPS 才能离线看）' : '')
         + (warm.fail ? ` · ${warm.fail} 张没下下来，刷新可重试` : '')
       : '';
     if (poolState === 'ready') el.textContent = `卡池就绪 · 共 ${fmt(allCards.length)} 张卡牌${mb}`;

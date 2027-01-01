@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-072",
+ "cards": [
+  {
+   "id": "summer_pockets_59846",
+   "name": "鸣濑白羽",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 33
+    },
+    {
+     "label": "回忆",
+     "value": 87
+    },
+    {
+     "label": "暑假",
+     "value": 62
+    },
+    {
+     "label": "通感",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 68
+    },
+    {
+     "label": "预兆",
+     "value": 66
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_59847",
+   "name": "空门苍",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "回忆",
+     "value": 95
+    },
+    {
+     "label": "海岛",
+     "value": 27
+    },
+    {
+     "label": "眼泪",
+     "value": 67
+    },
+    {
+     "label": "约定",
+     "value": 97
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    },
+    {
+     "label": "专注",
+     "value": 28
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_59848",
+   "name": "久岛鴎",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "约定",
+     "value": 82
+    },
+    {
+     "label": "海岛",
+     "value": 55
+    },
+    {
+     "label": "少女",
+     "value": 76
+    },
+    {
+     "label": "爆发力",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 87
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_59849",
+   "name": "䌷温达斯",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "回忆",
+     "value": 91
+    },
+    {
+     "label": "少女",
+     "value": 61
+    },
+    {
+     "label": "暑假",
+     "value": 96
+    },
+    {
+     "label": "约定",
+     "value": 30
+    },
+    {
+     "label": "气势",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 75
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61419",
+   "name": "加藤海",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "约定",
+     "value": 35
+    },
+    {
+     "label": "海岛",
+     "value": 51
+    },
+    {
+     "label": "少女",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 66
+    },
+    {
+     "label": "预兆",
+     "value": 61
+    },
+    {
+     "label": "通感",
+     "value": 96
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_71521",
+   "name": "鹰原羽依里",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 89
+    },
+    {
+     "label": "暑假",
+     "value": 45
+    },
+    {
+     "label": "回忆",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 31
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    },
+    {
+     "label": "气场",
+     "value": 36
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61415",
+   "name": "三谷良一",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "回忆",
+     "value": 60
+    },
+    {
+     "label": "约定",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "手艺",
+     "value": 54
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61416",
+   "name": "加纳天善",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "海岛",
+     "value": 37
+    },
+    {
+     "label": "眼泪",
+     "value": 41
+    },
+    {
+     "label": "约定",
+     "value": 29
+    },
+    {
+     "label": "暑假",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 76
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61417",
+   "name": "野村美希",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 75
+    },
+    {
+     "label": "约定",
+     "value": 72
+    },
+    {
+     "label": "暑假",
+     "value": 92
+    },
+    {
+     "label": "少女",
+     "value": 40
+    },
+    {
+     "label": "耐力",
+     "value": 47
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61418",
+   "name": "水织静久",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 64
+    },
+    {
+     "label": "暑假",
+     "value": 63
+    },
+    {
+     "label": "回忆",
+     "value": 52
+    },
+    {
+     "label": "恢复",
+     "value": 57
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "summer_pockets_61457",
+   "name": "岬镜子",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "回忆",
+     "value": 35
+    },
+    {
+     "label": "约定",
+     "value": 74
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "计算",
+     "value": 69
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "专注",
+     "value": 49
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "summer_pockets_61458",
+   "name": "鸣瀬小鸠",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暑假",
+     "value": 97
+    },
+    {
+     "label": "约定",
+     "value": 58
+    },
+    {
+     "label": "眼泪",
+     "value": 88
+    },
+    {
+     "label": "海岛",
+     "value": 41
+    },
+    {
+     "label": "气场",
+     "value": 75
+    },
+    {
+     "label": "义气",
+     "value": 70
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "summer_pockets_61459",
+   "name": "稻荷",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暑假",
+     "value": 63
+    },
+    {
+     "label": "眼泪",
+     "value": 98
+    },
+    {
+     "label": "回忆",
+     "value": 53
+    },
+    {
+     "label": "义气",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 90
+    },
+    {
+     "label": "亲和",
+     "value": 67
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "summer_pockets_72528",
+   "name": "空门蓝",
+   "source": "夏日口袋",
+   "work_id": "summer_pockets",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暑假",
+     "value": 98
+    },
+    {
+     "label": "海岛",
+     "value": 91
+    },
+    {
+     "label": "耐力",
+     "value": 53
+    },
+    {
+     "label": "爆发力",
+     "value": 43
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "谈判",
+     "value": 54
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "okami_27430",
+   "name": "天照",
+   "source": "大神",
+   "work_id": "okami",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "樱花",
+     "value": 49
+    },
+    {
+     "label": "神技",
+     "value": 74
+    },
+    {
+     "label": "笔业",
+     "value": 65
+    },
+    {
+     "label": "妖怪",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 46
+    },
+    {
+     "label": "洞察",
+     "value": 82
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "okami_27431",
+   "name": "一寸",
+   "source": "大神",
+   "work_id": "okami",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 52
+    },
+    {
+     "label": "笔业",
+     "value": 60
+    },
+    {
+     "label": "神技",
+     "value": 87
+    },
+    {
+     "label": "樱花",
+     "value": 25
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    },
+    {
+     "label": "手法",
+     "value": 48
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "okami_76711",
+   "name": "伊邪那岐",
+   "source": "大神",
+   "work_id": "okami",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神技",
+     "value": 76
+    },
+    {
+     "label": "樱花",
+     "value": 87
+    },
+    {
+     "label": "天照",
+     "value": 79
+    },
+    {
+     "label": "妖怪",
+     "value": 35
+    },
+    {
+     "label": "谈判",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 57
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "crysis_105881",
+   "name": "先知",
+   "source": "孤岛危机",
+   "work_id": "crysis",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "载具",
+     "value": 39
+    },
+    {
+     "label": "枪械",
+     "value": 57
+    },
+    {
+     "label": "装甲",
+     "value": 95
+    },
+    {
+     "label": "压迫感",
+     "value": 40
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 32
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "crysis_105882",
+   "name": "赛可",
+   "source": "孤岛危机",
+   "work_id": "crysis",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "隐身",
+     "value": 83
+    },
+    {
+     "label": "纳米服",
+     "value": 35
+    },
+    {
+     "label": "潜行",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 45
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "judgment_101199",
+   "name": "八神隆之",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 47
+    },
+    {
+     "label": "无人机",
+     "value": 41
+    },
+    {
+     "label": "耐力",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    },
+    {
+     "label": "压迫感",
+     "value": 39
+    },
+    {
+     "label": "计算",
+     "value": 88
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "judgment_101200",
+   "name": "海藤正治",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 36
+    },
+    {
+     "label": "法庭",
+     "value": 91
+    },
+    {
+     "label": "侦探",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 40
+    },
+    {
+     "label": "忍耐",
+     "value": 47
+    },
+    {
+     "label": "通感",
+     "value": 48
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101201",
+   "name": "杉浦文也",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "尾行",
+     "value": 30
+    },
+    {
+     "label": "侦探",
+     "value": 31
+    },
+    {
+     "label": "韧性",
+     "value": 41
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    },
+    {
+     "label": "沉稳",
+     "value": 93
+    },
+    {
+     "label": "灵觉",
+     "value": 56
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101202",
+   "name": "九十九诚一",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法庭",
+     "value": 55
+    },
+    {
+     "label": "无人机",
+     "value": 57
+    },
+    {
+     "label": "侦探",
+     "value": 25
+    },
+    {
+     "label": "拳脚",
+     "value": 47
+    },
+    {
+     "label": "应变",
+     "value": 82
+    },
+    {
+     "label": "计算",
+     "value": 28
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101203",
+   "name": "城崎纱织",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法庭",
+     "value": 66
+    },
+    {
+     "label": "无人机",
+     "value": 87
+    },
+    {
+     "label": "侦探",
+     "value": 59
+    },
+    {
+     "label": "拳脚",
+     "value": 42
+    },
+    {
+     "label": "抗压",
+     "value": 97
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101204",
+   "name": "源田龙造",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无人机",
+     "value": 46
+    },
+    {
+     "label": "侦探",
+     "value": 45
+    },
+    {
+     "label": "拳脚",
+     "value": 69
+    },
+    {
+     "label": "追踪",
+     "value": 42
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "气势",
+     "value": 61
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101205",
+   "name": "星野一生",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "尾行",
+     "value": 36
+    },
+    {
+     "label": "无人机",
+     "value": 79
+    },
+    {
+     "label": "拳脚",
+     "value": 34
+    },
+    {
+     "label": "洞察",
+     "value": 59
+    },
+    {
+     "label": "记忆",
+     "value": 98
+    },
+    {
+     "label": "专注",
+     "value": 98
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101206",
+   "name": "藤井真冬",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "尾行",
+     "value": 83
+    },
+    {
+     "label": "拳脚",
+     "value": 57
+    },
+    {
+     "label": "无人机",
+     "value": 45
+    },
+    {
+     "label": "说服",
+     "value": 34
+    },
+    {
+     "label": "亲和",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 31
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "judgment_101210",
+   "name": "东彻",
+   "source": "审判之眼",
+   "work_id": "judgment",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无人机",
+     "value": 75
+    },
+    {
+     "label": "追踪",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 83
+    },
+    {
+     "label": "压迫感",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 93
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "parasite_eve_19894",
+   "name": "阿雅·布蕾亚",
+   "source": "寄生前夜",
+   "work_id": "parasite_eve",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 53
+    },
+    {
+     "label": "生化",
+     "value": 70
+    },
+    {
+     "label": "变异",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    },
+    {
+     "label": "布局",
+     "value": 88
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "girls_frontline_53926",
+   "name": "M16A1",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 93
+    },
+    {
+     "label": "编队",
+     "value": 62
+    },
+    {
+     "label": "人形",
+     "value": 54
+    },
+    {
+     "label": "后勤",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 34
+    },
+    {
+     "label": "专注",
+     "value": 68
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "girls_frontline_53927",
+   "name": "M4A1",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "编队",
+     "value": 83
+    },
+    {
+     "label": "后勤",
+     "value": 60
+    },
+    {
+     "label": "战术",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 72
+    },
+    {
+     "label": "谈判",
+     "value": 67
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53928",
+   "name": "M4 SOPMOD II",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "人形",
+     "value": 31
+    },
+    {
+     "label": "枪械",
+     "value": 94
+    },
+    {
+     "label": "梯队",
+     "value": 49
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    },
+    {
+     "label": "耐力",
+     "value": 39
+    },
+    {
+     "label": "压迫感",
+     "value": 91
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53929",
+   "name": "ST AR-15",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "编队",
+     "value": 70
+    },
+    {
+     "label": "后勤",
+     "value": 30
+    },
+    {
+     "label": "战术",
+     "value": 84
+    },
+    {
+     "label": "记忆",
+     "value": 29
+    },
+    {
+     "label": "洞察",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53930",
+   "name": "HK416",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 41
+    },
+    {
+     "label": "后勤",
+     "value": 72
+    },
+    {
+     "label": "编队",
+     "value": 25
+    },
+    {
+     "label": "分寸",
+     "value": 28
+    },
+    {
+     "label": "亲和",
+     "value": 86
+    },
+    {
+     "label": "说服",
+     "value": 32
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53931",
+   "name": "UMP9",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "后勤",
+     "value": 97
+    },
+    {
+     "label": "枪械",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 42
+    },
+    {
+     "label": "耐力",
+     "value": 35
+    },
+    {
+     "label": "压迫感",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 27
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53932",
+   "name": "UMP45",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梯队",
+     "value": 87
+    },
+    {
+     "label": "战术",
+     "value": 44
+    },
+    {
+     "label": "枪械",
+     "value": 93
+    },
+    {
+     "label": "编队",
+     "value": 39
+    },
+    {
+     "label": "布局",
+     "value": 55
+    },
+    {
+     "label": "计算",
+     "value": 75
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53933",
+   "name": "G11",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 77
+    },
+    {
+     "label": "编队",
+     "value": 95
+    },
+    {
+     "label": "后勤",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 36
+    },
+    {
+     "label": "压迫感",
+     "value": 69
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_55210",
+   "name": "RO635",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 97
+    },
+    {
+     "label": "人形",
+     "value": 54
+    },
+    {
+     "label": "梯队",
+     "value": 95
+    },
+    {
+     "label": "爆发力",
+     "value": 47
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    },
+    {
+     "label": "直觉",
+     "value": 70
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_56095",
+   "name": "UMP40",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 26
+    },
+    {
+     "label": "梯队",
+     "value": 33
+    },
+    {
+     "label": "人形",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 52
+    },
+    {
+     "label": "执念",
+     "value": 49
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53894",
+   "name": "Kar98k",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "编队",
+     "value": 44
+    },
+    {
+     "label": "枪械",
+     "value": 55
+    },
+    {
+     "label": "战术",
+     "value": 89
+    },
+    {
+     "label": "梯队",
+     "value": 31
+    },
+    {
+     "label": "精细",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 65
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "girls_frontline_53895",
+   "name": "春田",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梯队",
+     "value": 40
+    },
+    {
+     "label": "人形",
+     "value": 32
+    },
+    {
+     "label": "枪械",
+     "value": 51
+    },
+    {
+     "label": "直觉",
+     "value": 90
+    },
+    {
+     "label": "压迫感",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 87
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "girls_frontline_53896",
+   "name": "李·恩菲尔德",
+   "source": "少女前线",
+   "work_id": "girls_frontline",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 82
+    },
+    {
+     "label": "后勤",
+     "value": 64
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 58
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41471",
+   "name": "提尔·麦克道尔",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "收集",
+     "value": 82
+    },
+    {
+     "label": "纹章",
+     "value": 55
+    },
+    {
+     "label": "据点",
+     "value": 93
+    },
+    {
+     "label": "压迫感",
+     "value": 76
+    },
+    {
+     "label": "胆识",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41226",
+   "name": "弗利克",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宿星",
+     "value": 31
+    },
+    {
+     "label": "据点",
+     "value": 42
+    },
+    {
+     "label": "亲和",
+     "value": 71
+    },
+    {
+     "label": "义气",
+     "value": 92
+    },
+    {
+     "label": "气场",
+     "value": 33
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41227",
+   "name": "维克托尔",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战阵",
+     "value": 91
+    },
+    {
+     "label": "纹章",
+     "value": 80
+    },
+    {
+     "label": "沉稳",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 93
+    },
+    {
+     "label": "感知",
+     "value": 29
+    },
+    {
+     "label": "预兆",
+     "value": 41
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41348",
+   "name": "天盖尔",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "收集",
+     "value": 84
+    },
+    {
+     "label": "同伴",
+     "value": 53
+    },
+    {
+     "label": "执念",
+     "value": 60
+    },
+    {
+     "label": "忍耐",
+     "value": 26
+    },
+    {
+     "label": "恢复",
+     "value": 44
+    },
+    {
+     "label": "通感",
+     "value": 78
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41349",
+   "name": "希克斯",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纹章",
+     "value": 63
+    },
+    {
+     "label": "宿星",
+     "value": 51
+    },
+    {
+     "label": "收集",
+     "value": 35
+    },
+    {
+     "label": "战阵",
+     "value": 79
+    },
+    {
+     "label": "通感",
+     "value": 93
+    },
+    {
+     "label": "隐秘",
+     "value": 95
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41364",
+   "name": "泰豪",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纹章",
+     "value": 85
+    },
+    {
+     "label": "宿星",
+     "value": 41
+    },
+    {
+     "label": "收集",
+     "value": 75
+    },
+    {
+     "label": "战阵",
+     "value": 84
+    },
+    {
+     "label": "手艺",
+     "value": 36
+    },
+    {
+     "label": "平衡",
+     "value": 75
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41366",
+   "name": "亚姆·库",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "收集",
+     "value": 45
+    },
+    {
+     "label": "纹章",
+     "value": 88
+    },
+    {
+     "label": "据点",
+     "value": 27
+    },
+    {
+     "label": "布局",
+     "value": 94
+    },
+    {
+     "label": "计算",
+     "value": 43
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41469",
+   "name": "霞",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战阵",
+     "value": 63
+    },
+    {
+     "label": "宿星",
+     "value": 57
+    },
+    {
+     "label": "同伴",
+     "value": 28
+    },
+    {
+     "label": "应变",
+     "value": 45
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 91
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "suikoden_41470",
+   "name": "瓦莱莉娅",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战阵",
+     "value": 92
+    },
+    {
+     "label": "纹章",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 46
+    },
+    {
+     "label": "应变",
+     "value": 72
+    },
+    {
+     "label": "手法",
+     "value": 64
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "suikoden_41472",
+   "name": "格雷米奥",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纹章",
+     "value": 51
+    },
+    {
+     "label": "宿星",
+     "value": 69
+    },
+    {
+     "label": "收集",
+     "value": 90
+    },
+    {
+     "label": "战阵",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 66
+    },
+    {
+     "label": "灵觉",
+     "value": 87
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "suikoden_41491",
+   "name": "弗奇",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纹章",
+     "value": 62
+    },
+    {
+     "label": "战阵",
+     "value": 84
+    },
+    {
+     "label": "谈判",
+     "value": 71
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "suikoden_41492",
+   "name": "汉弗莱·明茨",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纹章",
+     "value": 53
+    },
+    {
+     "label": "据点",
+     "value": 46
+    },
+    {
+     "label": "收集",
+     "value": 61
+    },
+    {
+     "label": "布局",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "suikoden_41720",
+   "name": "斯塔利昂",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "同伴",
+     "value": 83
+    },
+    {
+     "label": "纹章",
+     "value": 88
+    },
+    {
+     "label": "宿星",
+     "value": 42
+    },
+    {
+     "label": "收集",
+     "value": 62
+    },
+    {
+     "label": "洞察",
+     "value": 75
+    },
+    {
+     "label": "应变",
+     "value": 50
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "suikoden_41721",
+   "name": "文森·德·布尔",
+   "source": "幻想水浒传",
+   "work_id": "suikoden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "据点",
+     "value": 79
+    },
+    {
+     "label": "战阵",
+     "value": 91
+    },
+    {
+     "label": "收集",
+     "value": 45
+    },
+    {
+     "label": "宿星",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 65
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "doki_doki_59389",
+   "name": "尤里",
+   "source": "心跳文学部",
+   "work_id": "doki_doki",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "病娇",
+     "value": 93
+    },
+    {
+     "label": "写诗",
+     "value": 40
+    },
+    {
+     "label": "心动",
+     "value": 97
+    },
+    {
+     "label": "抗压",
+     "value": 52
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 39
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "doki_doki_59586",
+   "name": "莫妮卡",
+   "source": "心跳文学部",
+   "work_id": "doki_doki",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "界面",
+     "value": 29
+    },
+    {
+     "label": "社团",
+     "value": 36
+    },
+    {
+     "label": "删除",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 84
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "doki_doki_59587",
+   "name": "夏树",
+   "source": "心跳文学部",
+   "work_id": "doki_doki",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "写诗",
+     "value": 68
+    },
+    {
+     "label": "心动",
+     "value": 89
+    },
+    {
+     "label": "病娇",
+     "value": 42
+    },
+    {
+     "label": "通感",
+     "value": 74
+    },
+    {
+     "label": "灵觉",
+     "value": 97
+    },
+    {
+     "label": "预兆",
+     "value": 34
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "doki_doki_59588",
+   "name": "纱由里",
+   "source": "心跳文学部",
+   "work_id": "doki_doki",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "删除",
+     "value": 75
+    },
+    {
+     "label": "心动",
+     "value": 44
+    },
+    {
+     "label": "社团",
+     "value": 69
+    },
+    {
+     "label": "写诗",
+     "value": 26
+    },
+    {
+     "label": "分寸",
+     "value": 95
+    },
+    {
+     "label": "察言",
+     "value": 51
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "ninja_gaiden_114362",
+   "name": "隼龙",
+   "source": "忍者龙剑传",
+   "work_id": "ninja_gaiden",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "飞燕",
+     "value": 72
+    },
+    {
+     "label": "忍者",
+     "value": 53
+    },
+    {
+     "label": "气势",
+     "value": 89
+    },
+    {
+     "label": "直觉",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 28
+    },
+    {
+     "label": "洞察",
+     "value": 32
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86263",
+   "name": "露西亚",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "构造体",
+     "value": 70
+    },
+    {
+     "label": "支援",
+     "value": 87
+    },
+    {
+     "label": "涂装",
+     "value": 84
+    },
+    {
+     "label": "闪避",
+     "value": 59
+    },
+    {
+     "label": "义气",
+     "value": 53
+    },
+    {
+     "label": "察言",
+     "value": 53
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86264",
+   "name": "里",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "涂装",
+     "value": 96
+    },
+    {
+     "label": "构造体",
+     "value": 97
+    },
+    {
+     "label": "连段",
+     "value": 31
+    },
+    {
+     "label": "直觉",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 47
+    },
+    {
+     "label": "爆发力",
+     "value": 41
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86265",
+   "name": "丽芙",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 32
+    },
+    {
+     "label": "构造体",
+     "value": 41
+    },
+    {
+     "label": "涂装",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 93
+    },
+    {
+     "label": "压迫感",
+     "value": 32
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_150454",
+   "name": "灰鸦指挥官",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "构造体",
+     "value": 46
+    },
+    {
+     "label": "信号球",
+     "value": 84
+    },
+    {
+     "label": "连段",
+     "value": 50
+    },
+    {
+     "label": "闪避",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 25
+    },
+    {
+     "label": "察言",
+     "value": 28
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86604",
+   "name": "常羽",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 69
+    },
+    {
+     "label": "构造体",
+     "value": 86
+    },
+    {
+     "label": "信号球",
+     "value": 88
+    },
+    {
+     "label": "连段",
+     "value": 53
+    },
+    {
+     "label": "精细",
+     "value": 56
+    },
+    {
+     "label": "平衡",
+     "value": 66
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86605",
+   "name": "苏菲亚",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 89
+    },
+    {
+     "label": "涂装",
+     "value": 63
+    },
+    {
+     "label": "构造体",
+     "value": 58
+    },
+    {
+     "label": "平衡",
+     "value": 78
+    },
+    {
+     "label": "手艺",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 61
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86703",
+   "name": "卡列尼娜",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "涂装",
+     "value": 85
+    },
+    {
+     "label": "连段",
+     "value": 93
+    },
+    {
+     "label": "构造体",
+     "value": 67
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "洞察",
+     "value": 65
+    },
+    {
+     "label": "布局",
+     "value": 54
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_86945",
+   "name": "比安卡",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 68
+    },
+    {
+     "label": "连段",
+     "value": 77
+    },
+    {
+     "label": "手艺",
+     "value": 29
+    },
+    {
+     "label": "专注",
+     "value": 95
+    },
+    {
+     "label": "节奏",
+     "value": 36
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87068",
+   "name": "七实",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 86
+    },
+    {
+     "label": "信号球",
+     "value": 44
+    },
+    {
+     "label": "构造体",
+     "value": 36
+    },
+    {
+     "label": "支援",
+     "value": 32
+    },
+    {
+     "label": "分寸",
+     "value": 37
+    },
+    {
+     "label": "气场",
+     "value": 95
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87069",
+   "name": "渡边",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "信号球",
+     "value": 56
+    },
+    {
+     "label": "连段",
+     "value": 42
+    },
+    {
+     "label": "闪避",
+     "value": 78
+    },
+    {
+     "label": "涂装",
+     "value": 88
+    },
+    {
+     "label": "灵觉",
+     "value": 33
+    },
+    {
+     "label": "静观",
+     "value": 44
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87070",
+   "name": "神威",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 53
+    },
+    {
+     "label": "支援",
+     "value": 79
+    },
+    {
+     "label": "信号球",
+     "value": 50
+    },
+    {
+     "label": "预兆",
+     "value": 95
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "灵觉",
+     "value": 28
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87071",
+   "name": "库洛姆",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 96
+    },
+    {
+     "label": "构造体",
+     "value": 74
+    },
+    {
+     "label": "信号球",
+     "value": 37
+    },
+    {
+     "label": "连段",
+     "value": 87
+    },
+    {
+     "label": "气场",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 55
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87072",
+   "name": "艾拉",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 28
+    },
+    {
+     "label": "信号球",
+     "value": 85
+    },
+    {
+     "label": "支援",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 42
+    },
+    {
+     "label": "耐力",
+     "value": 65
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "punishing_gray_raven_87073",
+   "name": "卡穆",
+   "source": "战双帕弥什",
+   "work_id": "punishing_gray_raven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 95
+    },
+    {
+     "label": "信号球",
+     "value": 71
+    },
+    {
+     "label": "闪避",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 32
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "a_hat_in_time_71116",
+   "name": "帽子女孩",
+   "source": "时光之帽",
+   "work_id": "a_hat_in_time",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 42
+    },
+    {
+     "label": "收集",
+     "value": 97
+    },
+    {
+     "label": "少女",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 42
+    },
+    {
+     "label": "忍耐",
+     "value": 43
+    },
+    {
+     "label": "韧性",
+     "value": 58
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "a_hat_in_time_71125",
+   "name": "蝴蝶结女孩",
+   "source": "时光之帽",
+   "work_id": "a_hat_in_time",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 47
+    },
+    {
+     "label": "少女",
+     "value": 29
+    },
+    {
+     "label": "收集",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 69
+    },
+    {
+     "label": "灵觉",
+     "value": 46
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "a_hat_in_time_71117",
+   "name": "胡子女孩",
+   "source": "时光之帽",
+   "work_id": "a_hat_in_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间",
+     "value": 93
+    },
+    {
+     "label": "跳跃",
+     "value": 90
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    },
+    {
+     "label": "布局",
+     "value": 52
+    },
+    {
+     "label": "谈判",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 35
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "a_hat_in_time_71120",
+   "name": "黑帮打手",
+   "source": "时光之帽",
+   "work_id": "a_hat_in_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "收集",
+     "value": 91
+    },
+    {
+     "label": "帽子",
+     "value": 57
+    },
+    {
+     "label": "爆发力",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 65
+    },
+    {
+     "label": "直觉",
+     "value": 64
+    },
+    {
+     "label": "洞察",
+     "value": 91
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "a_hat_in_time_71151",
+   "name": "徽章商人",
+   "source": "时光之帽",
+   "work_id": "a_hat_in_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 79
+    },
+    {
+     "label": "帽子",
+     "value": 95
+    },
+    {
+     "label": "少女",
+     "value": 95
+    },
+    {
+     "label": "时间",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 55
+    },
+    {
+     "label": "爆发力",
+     "value": 31
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "star_wars_battlefront_53328",
+   "name": "希夫·帕尔帕廷",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "光剑",
+     "value": 92
+    },
+    {
+     "label": "舰队",
+     "value": 47
+    },
+    {
+     "label": "载具",
+     "value": 41
+    },
+    {
+     "label": "气场",
+     "value": 67
+    },
+    {
+     "label": "说服",
+     "value": 97
+    },
+    {
+     "label": "亲和",
+     "value": 56
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_66528",
+   "name": "卢克·天行者",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 87
+    },
+    {
+     "label": "爆能枪",
+     "value": 32
+    },
+    {
+     "label": "突击",
+     "value": 84
+    },
+    {
+     "label": "执念",
+     "value": 38
+    },
+    {
+     "label": "恢复",
+     "value": 80
+    },
+    {
+     "label": "忍耐",
+     "value": 55
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_15115",
+   "name": "安纳金·天行者",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光剑",
+     "value": 73
+    },
+    {
+     "label": "阵营",
+     "value": 62
+    },
+    {
+     "label": "载具",
+     "value": 68
+    },
+    {
+     "label": "爆能枪",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 36
+    },
+    {
+     "label": "布局",
+     "value": 48
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_66588",
+   "name": "汉·索罗",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 91
+    },
+    {
+     "label": "突击",
+     "value": 46
+    },
+    {
+     "label": "爆能枪",
+     "value": 66
+    },
+    {
+     "label": "韧性",
+     "value": 60
+    },
+    {
+     "label": "恢复",
+     "value": 39
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_71229",
+   "name": "波巴·费特",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爆能枪",
+     "value": 92
+    },
+    {
+     "label": "突击",
+     "value": 43
+    },
+    {
+     "label": "阵营",
+     "value": 84
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    },
+    {
+     "label": "韧性",
+     "value": 47
+    },
+    {
+     "label": "沉稳",
+     "value": 53
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_95750",
+   "name": "K-2SO",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舰队",
+     "value": 88
+    },
+    {
+     "label": "光剑",
+     "value": 55
+    },
+    {
+     "label": "载具",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 79
+    },
+    {
+     "label": "应变",
+     "value": 96
+    },
+    {
+     "label": "洞察",
+     "value": 80
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_battlefront_180223",
+   "name": "银河帝国",
+   "source": "星球大战 前线",
+   "work_id": "star_wars_battlefront",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舰队",
+     "value": 98
+    },
+    {
+     "label": "突击",
+     "value": 98
+    },
+    {
+     "label": "光剑",
+     "value": 74
+    },
+    {
+     "label": "阵营",
+     "value": 60
+    },
+    {
+     "label": "专注",
+     "value": 69
+    },
+    {
+     "label": "精细",
+     "value": 27
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_jedi_66597",
+   "name": "凯尔·卡塔恩",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "推挡",
+     "value": 85
+    },
+    {
+     "label": "光剑",
+     "value": 35
+    },
+    {
+     "label": "跳跃",
+     "value": 52
+    },
+    {
+     "label": "韧性",
+     "value": 67
+    },
+    {
+     "label": "执念",
+     "value": 51
+    },
+    {
+     "label": "沉稳",
+     "value": 86
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_jedi_66528",
+   "name": "卢克·天行者",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 96
+    },
+    {
+     "label": "原力",
+     "value": 35
+    },
+    {
+     "label": "应变",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 79
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_jedi_72095",
+   "name": "塔维昂",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 74
+    },
+    {
+     "label": "推挡",
+     "value": 95
+    },
+    {
+     "label": "光剑",
+     "value": 76
+    },
+    {
+     "label": "布局",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 36
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "star_wars_jedi_95658",
+   "name": "迪桑",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 61
+    },
+    {
+     "label": "推挡",
+     "value": 43
+    },
+    {
+     "label": "光剑",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 38
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "star_wars_jedi_100915",
+   "name": "蒙·莫斯玛",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "原力",
+     "value": 48
+    },
+    {
+     "label": "推挡",
+     "value": 63
+    },
+    {
+     "label": "冥想",
+     "value": 45
+    },
+    {
+     "label": "跳跃",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 82
+    },
+    {
+     "label": "察言",
+     "value": 87
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "star_wars_jedi_180184",
+   "name": "新共和国",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冥想",
+     "value": 66
+    },
+    {
+     "label": "绝地",
+     "value": 87
+    },
+    {
+     "label": "原力",
+     "value": 45
+    },
+    {
+     "label": "察言",
+     "value": 94
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "说服",
+     "value": 32
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "star_wars_jedi_221886",
+   "name": "绝地武士团",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 89
+    },
+    {
+     "label": "推挡",
+     "value": 27
+    },
+    {
+     "label": "光剑",
+     "value": 48
+    },
+    {
+     "label": "感知",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 54
+    },
+    {
+     "label": "静观",
+     "value": 69
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "star_wars_jedi_221889",
+   "name": "西斯",
+   "source": "星球大战 绝地",
+   "work_id": "star_wars_jedi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "原力",
+     "value": 66
+    },
+    {
+     "label": "光剑",
+     "value": 93
+    },
+    {
+     "label": "绝地",
+     "value": 63
+    },
+    {
+     "label": "跳跃",
+     "value": 48
+    },
+    {
+     "label": "气势",
+     "value": 91
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "star_fox_73497",
+   "name": "火狐·麦克劳德",
+   "source": "星际火狐",
+   "work_id": "star_fox",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "激光",
+     "value": 93
+    },
+    {
+     "label": "滚桶",
+     "value": 69
+    },
+    {
+     "label": "战机",
+     "value": 96
+    },
+    {
+     "label": "加速",
+     "value": 54
+    },
+    {
+     "label": "灵觉",
+     "value": 72
+    },
+    {
+     "label": "隐秘",
+     "value": 66
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "transistor_2113",
+   "name": "红",
+   "source": "晶体管",
+   "work_id": "transistor",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "语音",
+     "value": 26
+    },
+    {
+     "label": "计划",
+     "value": 96
+    },
+    {
+     "label": "说服",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 40
+    },
+    {
+     "label": "察言",
+     "value": 40
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

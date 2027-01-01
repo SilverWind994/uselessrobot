@@ -1,0 +1,3905 @@
+{
+ "pack": "pack-084",
+ "cards": [
+  {
+   "id": "katana_gatari_10035",
+   "name": "鑢七花",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 52
+    },
+    {
+     "label": "奇策",
+     "value": 80
+    },
+    {
+     "label": "执念",
+     "value": 38
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 70
+    },
+    {
+     "label": "静观",
+     "value": 98
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_11564",
+   "name": "咎",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "武艺",
+     "value": 77
+    },
+    {
+     "label": "流派",
+     "value": 46
+    },
+    {
+     "label": "刀术",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_10078",
+   "name": "鑢七实",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 47
+    },
+    {
+     "label": "口舌",
+     "value": 96
+    },
+    {
+     "label": "武艺",
+     "value": 94
+    },
+    {
+     "label": "奇策",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 40
+    },
+    {
+     "label": "察言",
+     "value": 37
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_11081",
+   "name": "锖白兵",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 93
+    },
+    {
+     "label": "斩杀",
+     "value": 76
+    },
+    {
+     "label": "奇策",
+     "value": 72
+    },
+    {
+     "label": "执念",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 48
+    },
+    {
+     "label": "忍耐",
+     "value": 26
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_11082",
+   "name": "宇练银阁",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 79
+    },
+    {
+     "label": "斩杀",
+     "value": 74
+    },
+    {
+     "label": "奇策",
+     "value": 47
+    },
+    {
+     "label": "隐秘",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 67
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21030",
+   "name": "否定姫",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斩杀",
+     "value": 95
+    },
+    {
+     "label": "流派",
+     "value": 76
+    },
+    {
+     "label": "奇策",
+     "value": 96
+    },
+    {
+     "label": "武艺",
+     "value": 71
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21031",
+   "name": "左右田右卫门左卫门",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 44
+    },
+    {
+     "label": "奇策",
+     "value": 47
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "说服",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 96
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21032",
+   "name": "敦贺迷彩",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "武艺",
+     "value": 58
+    },
+    {
+     "label": "流派",
+     "value": 44
+    },
+    {
+     "label": "刀术",
+     "value": 85
+    },
+    {
+     "label": "灵觉",
+     "value": 26
+    },
+    {
+     "label": "感知",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 93
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21033",
+   "name": "汽口惭愧",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 40
+    },
+    {
+     "label": "刀术",
+     "value": 30
+    },
+    {
+     "label": "斩杀",
+     "value": 97
+    },
+    {
+     "label": "流派",
+     "value": 29
+    },
+    {
+     "label": "专注",
+     "value": 94
+    },
+    {
+     "label": "手艺",
+     "value": 33
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21034",
+   "name": "冻空粉雪",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 57
+    },
+    {
+     "label": "武艺",
+     "value": 91
+    },
+    {
+     "label": "奇策",
+     "value": 64
+    },
+    {
+     "label": "流派",
+     "value": 55
+    },
+    {
+     "label": "隐秘",
+     "value": 51
+    },
+    {
+     "label": "灵觉",
+     "value": 43
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "katana_gatari_21035",
+   "name": "彼我木轮回",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 80
+    },
+    {
+     "label": "斩杀",
+     "value": 91
+    },
+    {
+     "label": "奇策",
+     "value": 44
+    },
+    {
+     "label": "通感",
+     "value": 83
+    },
+    {
+     "label": "灵觉",
+     "value": 66
+    },
+    {
+     "label": "预兆",
+     "value": 56
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "katana_gatari_21036",
+   "name": "真庭凤凰",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 50
+    },
+    {
+     "label": "口舌",
+     "value": 43
+    },
+    {
+     "label": "武艺",
+     "value": 85
+    },
+    {
+     "label": "奇策",
+     "value": 67
+    },
+    {
+     "label": "感知",
+     "value": 75
+    },
+    {
+     "label": "静观",
+     "value": 63
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "katana_gatari_21037",
+   "name": "校仓必",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "流派",
+     "value": 73
+    },
+    {
+     "label": "武艺",
+     "value": 25
+    },
+    {
+     "label": "刀术",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 93
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 29
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "katana_gatari_21062",
+   "name": "真庭蝙蝠",
+   "source": "刀语",
+   "work_id": "katana_gatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口舌",
+     "value": 80
+    },
+    {
+     "label": "武艺",
+     "value": 72
+    },
+    {
+     "label": "奇策",
+     "value": 94
+    },
+    {
+     "label": "流派",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 86
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "biblia_koshodou_32427",
+   "name": "筿川刊子",
+   "source": "古书堂事件手帖",
+   "work_id": "biblia_koshodou",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "鉴定",
+     "value": 52
+    },
+    {
+     "label": "旧书",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 47
+    },
+    {
+     "label": "耐力",
+     "value": 63
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_115958",
+   "name": "米娅·露娜",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "回溯",
+     "value": 41
+    },
+    {
+     "label": "甜点",
+     "value": 64
+    },
+    {
+     "label": "谋略",
+     "value": 59
+    },
+    {
+     "label": "气场",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 82
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_127737",
+   "name": "安妮·莉托施泰因",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帝国",
+     "value": 79
+    },
+    {
+     "label": "料理",
+     "value": 75
+    },
+    {
+     "label": "自省",
+     "value": 25
+    },
+    {
+     "label": "隐秘",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 83
+    },
+    {
+     "label": "压迫感",
+     "value": 53
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_127738",
+   "name": "路德维希·休伊特",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自省",
+     "value": 64
+    },
+    {
+     "label": "谋略",
+     "value": 36
+    },
+    {
+     "label": "料理",
+     "value": 43
+    },
+    {
+     "label": "甜点",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 29
+    },
+    {
+     "label": "专注",
+     "value": 97
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139335",
+   "name": "阿贝尔·雷姆诺",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "甜点",
+     "value": 90
+    },
+    {
+     "label": "回溯",
+     "value": 98
+    },
+    {
+     "label": "谋略",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    },
+    {
+     "label": "压迫感",
+     "value": 33
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139336",
+   "name": "希昂·索尔",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自省",
+     "value": 84
+    },
+    {
+     "label": "甜点",
+     "value": 40
+    },
+    {
+     "label": "精细",
+     "value": 58
+    },
+    {
+     "label": "专注",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 43
+    },
+    {
+     "label": "亲和",
+     "value": 71
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139337",
+   "name": "蒂奥娜·鲁道夫",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "甜点",
+     "value": 30
+    },
+    {
+     "label": "回溯",
+     "value": 96
+    },
+    {
+     "label": "谋略",
+     "value": 44
+    },
+    {
+     "label": "计算",
+     "value": 59
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 33
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139338",
+   "name": "拉菲娜·奥尔卡",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 77
+    },
+    {
+     "label": "回溯",
+     "value": 75
+    },
+    {
+     "label": "甜点",
+     "value": 74
+    },
+    {
+     "label": "计算",
+     "value": 45
+    },
+    {
+     "label": "洞察",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 72
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139339",
+   "name": "基斯伍德",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自省",
+     "value": 95
+    },
+    {
+     "label": "甜点",
+     "value": 41
+    },
+    {
+     "label": "隐秘",
+     "value": 67
+    },
+    {
+     "label": "通感",
+     "value": 67
+    },
+    {
+     "label": "直觉",
+     "value": 44
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139340",
+   "name": "莉欧拉·露露",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "甜点",
+     "value": 60
+    },
+    {
+     "label": "自省",
+     "value": 88
+    },
+    {
+     "label": "气势",
+     "value": 65
+    },
+    {
+     "label": "爆发力",
+     "value": 58
+    },
+    {
+     "label": "直觉",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 73
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139341",
+   "name": "克洛伊·福克罗德",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "甜点",
+     "value": 57
+    },
+    {
+     "label": "帝国",
+     "value": 84
+    },
+    {
+     "label": "回溯",
+     "value": 62
+    },
+    {
+     "label": "自省",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 83
+    },
+    {
+     "label": "感知",
+     "value": 67
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "tiamoon_teikoku_monogatari_139342",
+   "name": "迪翁·阿拉亚",
+   "source": "堤亚穆帝国物语",
+   "work_id": "tiamoon_teikoku_monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帝国",
+     "value": 42
+    },
+    {
+     "label": "回溯",
+     "value": 87
+    },
+    {
+     "label": "自省",
+     "value": 72
+    },
+    {
+     "label": "谋略",
+     "value": 65
+    },
+    {
+     "label": "爆发力",
+     "value": 68
+    },
+    {
+     "label": "气势",
+     "value": 45
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "shokei_shoujo_73830",
+   "name": "灯里",
+   "source": "处刑少女的生存之道",
+   "work_id": "shokei_shoujo",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 50
+    },
+    {
+     "label": "术式",
+     "value": 82
+    },
+    {
+     "label": "教会",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 51
+    },
+    {
+     "label": "恢复",
+     "value": 90
+    },
+    {
+     "label": "执念",
+     "value": 62
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "shokei_shoujo_73831",
+   "name": "玛瑙",
+   "source": "处刑少女的生存之道",
+   "work_id": "shokei_shoujo",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "异世界",
+     "value": 26
+    },
+    {
+     "label": "处刑",
+     "value": 80
+    },
+    {
+     "label": "剑术",
+     "value": 83
+    },
+    {
+     "label": "韧性",
+     "value": 90
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "沉稳",
+     "value": 64
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "shokei_shoujo_73829",
+   "name": "桃桃",
+   "source": "处刑少女的生存之道",
+   "work_id": "shokei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 59
+    },
+    {
+     "label": "术式",
+     "value": 26
+    },
+    {
+     "label": "教会",
+     "value": 57
+    },
+    {
+     "label": "节奏",
+     "value": 31
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 71
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "shokei_shoujo_73832",
+   "name": "阿修娜",
+   "source": "处刑少女的生存之道",
+   "work_id": "shokei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "术式",
+     "value": 34
+    },
+    {
+     "label": "异世界",
+     "value": 53
+    },
+    {
+     "label": "教会",
+     "value": 54
+    },
+    {
+     "label": "剑术",
+     "value": 43
+    },
+    {
+     "label": "亲和",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 86
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "zaregoto_10500",
+   "name": "玖渚友",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 90
+    },
+    {
+     "label": "旁观",
+     "value": 53
+    },
+    {
+     "label": "推理",
+     "value": 28
+    },
+    {
+     "label": "计算",
+     "value": 93
+    },
+    {
+     "label": "洞察",
+     "value": 75
+    },
+    {
+     "label": "应变",
+     "value": 36
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_12585",
+   "name": "我",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "旁观",
+     "value": 50
+    },
+    {
+     "label": "智斗",
+     "value": 36
+    },
+    {
+     "label": "推理",
+     "value": 88
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "手艺",
+     "value": 72
+    },
+    {
+     "label": "察言",
+     "value": 55
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_10503",
+   "name": "哀川润",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旁观",
+     "value": 91
+    },
+    {
+     "label": "推理",
+     "value": 83
+    },
+    {
+     "label": "智斗",
+     "value": 56
+    },
+    {
+     "label": "气势",
+     "value": 56
+    },
+    {
+     "label": "胆识",
+     "value": 77
+    },
+    {
+     "label": "爆发力",
+     "value": 67
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_10506",
+   "name": "紫木一姬",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 95
+    },
+    {
+     "label": "少女",
+     "value": 53
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    },
+    {
+     "label": "压迫感",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 90
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_10516",
+   "name": "想影真心",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 58
+    },
+    {
+     "label": "智斗",
+     "value": 79
+    },
+    {
+     "label": "旁观",
+     "value": 95
+    },
+    {
+     "label": "感知",
+     "value": 45
+    },
+    {
+     "label": "静观",
+     "value": 66
+    },
+    {
+     "label": "隐秘",
+     "value": 75
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_10530",
+   "name": "零崎人识",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自称",
+     "value": 90
+    },
+    {
+     "label": "推理",
+     "value": 76
+    },
+    {
+     "label": "戏言",
+     "value": 82
+    },
+    {
+     "label": "旁观",
+     "value": 43
+    },
+    {
+     "label": "专注",
+     "value": 49
+    },
+    {
+     "label": "精细",
+     "value": 67
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_45088",
+   "name": "园山赤音",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自称",
+     "value": 59
+    },
+    {
+     "label": "少女",
+     "value": 53
+    },
+    {
+     "label": "戏言",
+     "value": 78
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    },
+    {
+     "label": "沉稳",
+     "value": 95
+    },
+    {
+     "label": "抗压",
+     "value": 34
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_45089",
+   "name": "伊吹加奈美",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 89
+    },
+    {
+     "label": "智斗",
+     "value": 39
+    },
+    {
+     "label": "自称",
+     "value": 77
+    },
+    {
+     "label": "推理",
+     "value": 92
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_45090",
+   "name": "逆木深夜",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旁观",
+     "value": 77
+    },
+    {
+     "label": "戏言",
+     "value": 69
+    },
+    {
+     "label": "推理",
+     "value": 60
+    },
+    {
+     "label": "自称",
+     "value": 63
+    },
+    {
+     "label": "专注",
+     "value": 88
+    },
+    {
+     "label": "平衡",
+     "value": 42
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_45091",
+   "name": "姫菜真姫",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 65
+    },
+    {
+     "label": "旁观",
+     "value": 85
+    },
+    {
+     "label": "智斗",
+     "value": 54
+    },
+    {
+     "label": "胆识",
+     "value": 80
+    },
+    {
+     "label": "爆发力",
+     "value": 79
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "zaregoto_45092",
+   "name": "佐代野弥生",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旁观",
+     "value": 90
+    },
+    {
+     "label": "戏言",
+     "value": 43
+    },
+    {
+     "label": "推理",
+     "value": 88
+    },
+    {
+     "label": "自称",
+     "value": 68
+    },
+    {
+     "label": "专注",
+     "value": 37
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "zaregoto_45093",
+   "name": "赤神伊莉亚",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 44
+    },
+    {
+     "label": "智斗",
+     "value": 36
+    },
+    {
+     "label": "旁观",
+     "value": 89
+    },
+    {
+     "label": "节奏",
+     "value": 74
+    },
+    {
+     "label": "手艺",
+     "value": 61
+    },
+    {
+     "label": "手法",
+     "value": 34
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "zaregoto_45094",
+   "name": "班田玲",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 36
+    },
+    {
+     "label": "旁观",
+     "value": 49
+    },
+    {
+     "label": "智斗",
+     "value": 88
+    },
+    {
+     "label": "手法",
+     "value": 38
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 80
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "zaregoto_45095",
+   "name": "千贺朱里",
+   "source": "戏言系列",
+   "work_id": "zaregoto",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自称",
+     "value": 39
+    },
+    {
+     "label": "智斗",
+     "value": 86
+    },
+    {
+     "label": "少女",
+     "value": 73
+    },
+    {
+     "label": "旁观",
+     "value": 35
+    },
+    {
+     "label": "布局",
+     "value": 69
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_123757",
+   "name": "奥斯卡",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "王权",
+     "value": 53
+    },
+    {
+     "label": "离别",
+     "value": 84
+    },
+    {
+     "label": "爆发力",
+     "value": 55
+    },
+    {
+     "label": "气势",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 69
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_123758",
+   "name": "缇娜夏",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 75
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    },
+    {
+     "label": "魔法",
+     "value": 92
+    },
+    {
+     "label": "离别",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 29
+    },
+    {
+     "label": "预兆",
+     "value": 84
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_148188",
+   "name": "拉扎尔",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 88
+    },
+    {
+     "label": "王权",
+     "value": 77
+    },
+    {
+     "label": "歌声",
+     "value": 86
+    },
+    {
+     "label": "离别",
+     "value": 53
+    },
+    {
+     "label": "计算",
+     "value": 63
+    },
+    {
+     "label": "谈判",
+     "value": 63
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_148189",
+   "name": "希尔维亚",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "离别",
+     "value": 78
+    },
+    {
+     "label": "歌声",
+     "value": 74
+    },
+    {
+     "label": "王权",
+     "value": 26
+    },
+    {
+     "label": "契约",
+     "value": 84
+    },
+    {
+     "label": "通感",
+     "value": 61
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_148190",
+   "name": "梅蕾迪娜",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王权",
+     "value": 92
+    },
+    {
+     "label": "歌声",
+     "value": 37
+    },
+    {
+     "label": "离别",
+     "value": 44
+    },
+    {
+     "label": "魔法",
+     "value": 60
+    },
+    {
+     "label": "专注",
+     "value": 98
+    },
+    {
+     "label": "手法",
+     "value": 77
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_148192",
+   "name": "阿尔斯",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 39
+    },
+    {
+     "label": "王权",
+     "value": 90
+    },
+    {
+     "label": "歌声",
+     "value": 45
+    },
+    {
+     "label": "离别",
+     "value": 83
+    },
+    {
+     "label": "灵觉",
+     "value": 42
+    },
+    {
+     "label": "预兆",
+     "value": 28
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "unnamed_memory_148193",
+   "name": "卡芙",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王权",
+     "value": 97
+    },
+    {
+     "label": "契约",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 27
+    },
+    {
+     "label": "魔法",
+     "value": 36
+    },
+    {
+     "label": "计算",
+     "value": 77
+    },
+    {
+     "label": "应变",
+     "value": 47
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_148194",
+   "name": "纳克",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 40
+    },
+    {
+     "label": "契约",
+     "value": 97
+    },
+    {
+     "label": "魔法",
+     "value": 28
+    },
+    {
+     "label": "精细",
+     "value": 47
+    },
+    {
+     "label": "节奏",
+     "value": 86
+    },
+    {
+     "label": "专注",
+     "value": 67
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_151983",
+   "name": "露克蕾琪亚",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 57
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "契约",
+     "value": 82
+    },
+    {
+     "label": "王权",
+     "value": 58
+    },
+    {
+     "label": "感知",
+     "value": 29
+    },
+    {
+     "label": "灵觉",
+     "value": 63
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_152240",
+   "name": "拉纳克",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 34
+    },
+    {
+     "label": "离别",
+     "value": 98
+    },
+    {
+     "label": "王权",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 58
+    },
+    {
+     "label": "专注",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 80
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_152429",
+   "name": "特拉维斯",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 29
+    },
+    {
+     "label": "王权",
+     "value": 54
+    },
+    {
+     "label": "歌声",
+     "value": 44
+    },
+    {
+     "label": "离别",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 89
+    },
+    {
+     "label": "隐秘",
+     "value": 95
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_152753",
+   "name": "蕾欧诺拉",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "离别",
+     "value": 62
+    },
+    {
+     "label": "王权",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 27
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    },
+    {
+     "label": "隐秘",
+     "value": 95
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_155141",
+   "name": "莉特拉",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 73
+    },
+    {
+     "label": "离别",
+     "value": 89
+    },
+    {
+     "label": "歌声",
+     "value": 48
+    },
+    {
+     "label": "王权",
+     "value": 44
+    },
+    {
+     "label": "说服",
+     "value": 58
+    },
+    {
+     "label": "义气",
+     "value": 89
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "unnamed_memory_155142",
+   "name": "沉默的魔女",
+   "source": "无名记忆",
+   "work_id": "unnamed_memory",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "离别",
+     "value": 68
+    },
+    {
+     "label": "王权",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 67
+    },
+    {
+     "label": "布局",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 47
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "baccano_3133",
+   "name": "米莉亚·哈文特",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "帮派",
+     "value": 37
+    },
+    {
+     "label": "列车",
+     "value": 94
+    },
+    {
+     "label": "不死",
+     "value": 33
+    },
+    {
+     "label": "阴谋",
+     "value": 34
+    },
+    {
+     "label": "韧性",
+     "value": 96
+    },
+    {
+     "label": "恢复",
+     "value": 31
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "baccano_3139",
+   "name": "拉德·卢索",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "年代",
+     "value": 50
+    },
+    {
+     "label": "枪械",
+     "value": 94
+    },
+    {
+     "label": "帮派",
+     "value": 63
+    },
+    {
+     "label": "列车",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 70
+    },
+    {
+     "label": "谈判",
+     "value": 94
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "baccano_10739",
+   "name": "艾萨克·迪安",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "年代",
+     "value": 85
+    },
+    {
+     "label": "不死",
+     "value": 84
+    },
+    {
+     "label": "帮派",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 78
+    },
+    {
+     "label": "耐力",
+     "value": 50
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_11765",
+   "name": "菲洛·普罗申佐",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "帮派",
+     "value": 33
+    },
+    {
+     "label": "年代",
+     "value": 65
+    },
+    {
+     "label": "不死",
+     "value": 33
+    },
+    {
+     "label": "洞察",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 84
+    },
+    {
+     "label": "计算",
+     "value": 62
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_11766",
+   "name": "切斯瓦夫·梅耶尔",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阴谋",
+     "value": 67
+    },
+    {
+     "label": "年代",
+     "value": 91
+    },
+    {
+     "label": "枪械",
+     "value": 50
+    },
+    {
+     "label": "帮派",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 52
+    },
+    {
+     "label": "洞察",
+     "value": 76
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_54436",
+   "name": "休伊·拉弗雷特",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帮派",
+     "value": 35
+    },
+    {
+     "label": "阴谋",
+     "value": 82
+    },
+    {
+     "label": "洞察",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "精细",
+     "value": 59
+    },
+    {
+     "label": "专注",
+     "value": 38
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_54469",
+   "name": "贾格西·斯普洛特",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "列车",
+     "value": 44
+    },
+    {
+     "label": "不死",
+     "value": 27
+    },
+    {
+     "label": "阴谋",
+     "value": 97
+    },
+    {
+     "label": "年代",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 59
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_54474",
+   "name": "克莱尔·斯坦菲尔德",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阴谋",
+     "value": 97
+    },
+    {
+     "label": "帮派",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 58
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_3132",
+   "name": "夏涅·拉弗雷特",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 88
+    },
+    {
+     "label": "年代",
+     "value": 26
+    },
+    {
+     "label": "阴谋",
+     "value": 59
+    },
+    {
+     "label": "不死",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 55
+    },
+    {
+     "label": "气势",
+     "value": 63
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_3134",
+   "name": "迈泽·阿瓦罗",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "年代",
+     "value": 58
+    },
+    {
+     "label": "列车",
+     "value": 76
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 25
+    },
+    {
+     "label": "手法",
+     "value": 50
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_3135",
+   "name": "贝尔加·甘多尔",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "年代",
+     "value": 51
+    },
+    {
+     "label": "列车",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 25
+    },
+    {
+     "label": "忍耐",
+     "value": 67
+    },
+    {
+     "label": "预兆",
+     "value": 31
+    },
+    {
+     "label": "通感",
+     "value": 98
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_3136",
+   "name": "塞拉德·奎茨",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 72
+    },
+    {
+     "label": "帮派",
+     "value": 30
+    },
+    {
+     "label": "列车",
+     "value": 62
+    },
+    {
+     "label": "不死",
+     "value": 92
+    },
+    {
+     "label": "韧性",
+     "value": 69
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "baccano_3137",
+   "name": "达拉斯·杰诺亚德",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "年代",
+     "value": 42
+    },
+    {
+     "label": "不死",
+     "value": 38
+    },
+    {
+     "label": "帮派",
+     "value": 62
+    },
+    {
+     "label": "预兆",
+     "value": 58
+    },
+    {
+     "label": "灵觉",
+     "value": 43
+    },
+    {
+     "label": "通感",
+     "value": 97
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "baccano_3140",
+   "name": "希尔维·露米艾尔",
+   "source": "永生之酒",
+   "work_id": "baccano",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "列车",
+     "value": 60
+    },
+    {
+     "label": "阴谋",
+     "value": 69
+    },
+    {
+     "label": "枪械",
+     "value": 31
+    },
+    {
+     "label": "应变",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 41
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_109775",
+   "name": "莫妮卡·埃弗雷特",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "王宫",
+     "value": 63
+    },
+    {
+     "label": "龙威",
+     "value": 94
+    },
+    {
+     "label": "沉默",
+     "value": 31
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    },
+    {
+     "label": "谈判",
+     "value": 77
+    },
+    {
+     "label": "布局",
+     "value": 47
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_115199",
+   "name": "菲利克斯·亚克·利迪尔",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 28
+    },
+    {
+     "label": "王宫",
+     "value": 92
+    },
+    {
+     "label": "谋略",
+     "value": 63
+    },
+    {
+     "label": "龙威",
+     "value": 60
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    },
+    {
+     "label": "韧性",
+     "value": 85
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_115209",
+   "name": "西里尔·阿什莉",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无咏唱",
+     "value": 68
+    },
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "谋略",
+     "value": 30
+    },
+    {
+     "label": "通感",
+     "value": 47
+    },
+    {
+     "label": "灵觉",
+     "value": 54
+    },
+    {
+     "label": "预兆",
+     "value": 89
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_109776",
+   "name": "路易斯·米勒",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王宫",
+     "value": 55
+    },
+    {
+     "label": "沉默",
+     "value": 80
+    },
+    {
+     "label": "龙威",
+     "value": 48
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "察言",
+     "value": 76
+    },
+    {
+     "label": "说服",
+     "value": 31
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_109777",
+   "name": "伊莎贝尔·诺顿",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 63
+    },
+    {
+     "label": "沉默",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    },
+    {
+     "label": "精细",
+     "value": 30
+    },
+    {
+     "label": "义气",
+     "value": 88
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_109778",
+   "name": "尼禄",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 51
+    },
+    {
+     "label": "无咏唱",
+     "value": 80
+    },
+    {
+     "label": "魔法",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 56
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_115200",
+   "name": "林兹贝尔菲德",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "沉默",
+     "value": 72
+    },
+    {
+     "label": "龙威",
+     "value": 28
+    },
+    {
+     "label": "王宫",
+     "value": 48
+    },
+    {
+     "label": "布局",
+     "value": 97
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    },
+    {
+     "label": "谈判",
+     "value": 66
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_115201",
+   "name": "拉娜·科莱特",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无咏唱",
+     "value": 40
+    },
+    {
+     "label": "魔法",
+     "value": 61
+    },
+    {
+     "label": "谋略",
+     "value": 48
+    },
+    {
+     "label": "平衡",
+     "value": 96
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    },
+    {
+     "label": "专注",
+     "value": 37
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "silent_witch_115207",
+   "name": "克劳迪娅·阿什莉",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "龙威",
+     "value": 98
+    },
+    {
+     "label": "无咏唱",
+     "value": 53
+    },
+    {
+     "label": "沉默",
+     "value": 71
+    },
+    {
+     "label": "魔法",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 37
+    },
+    {
+     "label": "通感",
+     "value": 98
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "silent_witch_115208",
+   "name": "格伦·达德利",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "沉默",
+     "value": 42
+    },
+    {
+     "label": "龙威",
+     "value": 46
+    },
+    {
+     "label": "王宫",
+     "value": 85
+    },
+    {
+     "label": "说服",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 73
+    },
+    {
+     "label": "抗压",
+     "value": 28
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "silent_witch_115210",
+   "name": "布丽吉特·格雷厄姆",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "沉默",
+     "value": 37
+    },
+    {
+     "label": "魔法",
+     "value": 48
+    },
+    {
+     "label": "王宫",
+     "value": 97
+    },
+    {
+     "label": "谋略",
+     "value": 50
+    },
+    {
+     "label": "灵觉",
+     "value": 60
+    },
+    {
+     "label": "感知",
+     "value": 85
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "silent_witch_115211",
+   "name": "艾略特·霍华德",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "龙威",
+     "value": 89
+    },
+    {
+     "label": "沉默",
+     "value": 77
+    },
+    {
+     "label": "王宫",
+     "value": 76
+    },
+    {
+     "label": "抗压",
+     "value": 72
+    },
+    {
+     "label": "沉稳",
+     "value": 65
+    },
+    {
+     "label": "韧性",
+     "value": 29
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "silent_witch_115212",
+   "name": "尼尔·克雷·梅伍德",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 39
+    },
+    {
+     "label": "沉默",
+     "value": 40
+    },
+    {
+     "label": "无咏唱",
+     "value": 45
+    },
+    {
+     "label": "龙威",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 77
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "silent_witch_170349",
+   "name": "罗莎莉·米勒",
+   "source": "沉默的魔女",
+   "work_id": "silent_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王宫",
+     "value": 38
+    },
+    {
+     "label": "沉默",
+     "value": 35
+    },
+    {
+     "label": "龙威",
+     "value": 37
+    },
+    {
+     "label": "预兆",
+     "value": 48
+    },
+    {
+     "label": "感知",
+     "value": 88
+    },
+    {
+     "label": "气势",
+     "value": 42
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "grimgar_36178",
+   "name": "哈尔希洛",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "生存",
+     "value": 65
+    },
+    {
+     "label": "弓术",
+     "value": 54
+    },
+    {
+     "label": "精细",
+     "value": 44
+    },
+    {
+     "label": "节奏",
+     "value": 41
+    },
+    {
+     "label": "专注",
+     "value": 30
+    },
+    {
+     "label": "义气",
+     "value": 93
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "grimgar_36179",
+   "name": "尤梅",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 68
+    },
+    {
+     "label": "队伍",
+     "value": 79
+    },
+    {
+     "label": "弓术",
+     "value": 87
+    },
+    {
+     "label": "忍耐",
+     "value": 27
+    },
+    {
+     "label": "抗压",
+     "value": 62
+    },
+    {
+     "label": "恢复",
+     "value": 51
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "grimgar_36180",
+   "name": "希霍尔",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队伍",
+     "value": 87
+    },
+    {
+     "label": "义勇兵",
+     "value": 58
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 50
+    },
+    {
+     "label": "节奏",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 76
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "grimgar_36181",
+   "name": "兰塔",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 88
+    },
+    {
+     "label": "义勇兵",
+     "value": 69
+    },
+    {
+     "label": "弓术",
+     "value": 68
+    },
+    {
+     "label": "刀术",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 64
+    },
+    {
+     "label": "节奏",
+     "value": 87
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "grimgar_36182",
+   "name": "梅莉",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 30
+    },
+    {
+     "label": "弓术",
+     "value": 89
+    },
+    {
+     "label": "队伍",
+     "value": 80
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    },
+    {
+     "label": "说服",
+     "value": 44
+    },
+    {
+     "label": "察言",
+     "value": 72
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36183",
+   "name": "莫古索",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队伍",
+     "value": 92
+    },
+    {
+     "label": "刀术",
+     "value": 53
+    },
+    {
+     "label": "弓术",
+     "value": 98
+    },
+    {
+     "label": "义勇兵",
+     "value": 45
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 67
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36184",
+   "name": "马纳多",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 92
+    },
+    {
+     "label": "弓术",
+     "value": 73
+    },
+    {
+     "label": "队伍",
+     "value": 64
+    },
+    {
+     "label": "预兆",
+     "value": 62
+    },
+    {
+     "label": "感知",
+     "value": 54
+    },
+    {
+     "label": "爆发力",
+     "value": 86
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36185",
+   "name": "奇比",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "生存",
+     "value": 87
+    },
+    {
+     "label": "义勇兵",
+     "value": 78
+    },
+    {
+     "label": "刀术",
+     "value": 43
+    },
+    {
+     "label": "谈判",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 57
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36186",
+   "name": "伦奇",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 97
+    },
+    {
+     "label": "生存",
+     "value": 39
+    },
+    {
+     "label": "队伍",
+     "value": 84
+    },
+    {
+     "label": "刀术",
+     "value": 49
+    },
+    {
+     "label": "手艺",
+     "value": 74
+    },
+    {
+     "label": "精细",
+     "value": 64
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36187",
+   "name": "相马",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 53
+    },
+    {
+     "label": "生存",
+     "value": 96
+    },
+    {
+     "label": "队伍",
+     "value": 65
+    },
+    {
+     "label": "刀术",
+     "value": 26
+    },
+    {
+     "label": "执念",
+     "value": 76
+    },
+    {
+     "label": "韧性",
+     "value": 93
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36188",
+   "name": "芭芭拉",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 58
+    },
+    {
+     "label": "义勇兵",
+     "value": 93
+    },
+    {
+     "label": "生存",
+     "value": 76
+    },
+    {
+     "label": "预兆",
+     "value": 69
+    },
+    {
+     "label": "静观",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 86
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36189",
+   "name": "布丽塔妮",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "生存",
+     "value": 65
+    },
+    {
+     "label": "义勇兵",
+     "value": 84
+    },
+    {
+     "label": "刀术",
+     "value": 31
+    },
+    {
+     "label": "感知",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 96
+    },
+    {
+     "label": "压迫感",
+     "value": 79
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36190",
+   "name": "希约姆",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 25
+    },
+    {
+     "label": "队伍",
+     "value": 72
+    },
+    {
+     "label": "生存",
+     "value": 95
+    },
+    {
+     "label": "成长",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 59
+    },
+    {
+     "label": "耐力",
+     "value": 74
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 9
+   }
+  },
+  {
+   "id": "grimgar_36191",
+   "name": "吉川",
+   "source": "灰与幻想的格林姆迦尔",
+   "work_id": "grimgar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 79
+    },
+    {
+     "label": "生存",
+     "value": 46
+    },
+    {
+     "label": "队伍",
+     "value": 84
+    },
+    {
+     "label": "刀术",
+     "value": 37
+    },
+    {
+     "label": "耐力",
+     "value": 86
+    },
+    {
+     "label": "直觉",
+     "value": 42
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 9
+   }
+  }
+ ]
+}

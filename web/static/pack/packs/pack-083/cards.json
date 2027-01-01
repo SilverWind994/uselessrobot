@@ -1,0 +1,3554 @@
+{
+ "pack": "pack-083",
+ "cards": [
+  {
+   "id": "ikebukuro_west_gate_park_76344",
+   "name": "真岛诚",
+   "source": "池袋西口公园",
+   "work_id": "ikebukuro_west_gate_park",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 34
+    },
+    {
+     "label": "调查",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 43
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "应变",
+     "value": 44
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "ikebukuro_west_gate_park_76345",
+   "name": "安藤崇",
+   "source": "池袋西口公园",
+   "work_id": "ikebukuro_west_gate_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "调查",
+     "value": 73
+    },
+    {
+     "label": "拳脚",
+     "value": 96
+    },
+    {
+     "label": "帮派",
+     "value": 33
+    },
+    {
+     "label": "情报",
+     "value": 82
+    },
+    {
+     "label": "说服",
+     "value": 59
+    },
+    {
+     "label": "分寸",
+     "value": 79
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "ikebukuro_west_gate_park_76346",
+   "name": "尾崎京一",
+   "source": "池袋西口公园",
+   "work_id": "ikebukuro_west_gate_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 50
+    },
+    {
+     "label": "调查",
+     "value": 97
+    },
+    {
+     "label": "帮派",
+     "value": 65
+    },
+    {
+     "label": "手艺",
+     "value": 29
+    },
+    {
+     "label": "平衡",
+     "value": 85
+    },
+    {
+     "label": "手法",
+     "value": 66
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "ikebukuro_west_gate_park_77722",
+   "name": "广人",
+   "source": "池袋西口公园",
+   "work_id": "ikebukuro_west_gate_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 94
+    },
+    {
+     "label": "拳脚",
+     "value": 61
+    },
+    {
+     "label": "街头",
+     "value": 70
+    },
+    {
+     "label": "直觉",
+     "value": 28
+    },
+    {
+     "label": "压迫感",
+     "value": 53
+    },
+    {
+     "label": "气势",
+     "value": 95
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "ikebukuro_west_gate_park_77723",
+   "name": "矶贝",
+   "source": "池袋西口公园",
+   "work_id": "ikebukuro_west_gate_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳脚",
+     "value": 59
+    },
+    {
+     "label": "街头",
+     "value": 47
+    },
+    {
+     "label": "情报",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 50
+    },
+    {
+     "label": "通感",
+     "value": 36
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "shakugan_no_shana_951",
+   "name": "夏娜",
+   "source": "灼眼的夏娜",
+   "work_id": "shakugan_no_shana",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "宝具",
+     "value": 34
+    },
+    {
+     "label": "存在之力",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 32
+    },
+    {
+     "label": "静观",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 83
+    },
+    {
+     "label": "气势",
+     "value": 71
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "shakugan_no_shana_952",
+   "name": "坂井悠二",
+   "source": "灼眼的夏娜",
+   "work_id": "shakugan_no_shana",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 83
+    },
+    {
+     "label": "宝具",
+     "value": 88
+    },
+    {
+     "label": "刀法",
+     "value": 26
+    },
+    {
+     "label": "沉稳",
+     "value": 77
+    },
+    {
+     "label": "忍耐",
+     "value": 67
+    },
+    {
+     "label": "隐秘",
+     "value": 73
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "shakugan_no_shana_162762",
+   "name": "仮装舞踏会",
+   "source": "灼眼的夏娜",
+   "work_id": "shakugan_no_shana",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 92
+    },
+    {
+     "label": "傲娇",
+     "value": 86
+    },
+    {
+     "label": "存在之力",
+     "value": 38
+    },
+    {
+     "label": "刀法",
+     "value": 77
+    },
+    {
+     "label": "预兆",
+     "value": 38
+    },
+    {
+     "label": "通感",
+     "value": 64
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "shakugan_no_shana_166282",
+   "name": "市立御崎高等学校",
+   "source": "灼眼的夏娜",
+   "work_id": "shakugan_no_shana",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 42
+    },
+    {
+     "label": "刀法",
+     "value": 75
+    },
+    {
+     "label": "爆发力",
+     "value": 25
+    },
+    {
+     "label": "胆识",
+     "value": 39
+    },
+    {
+     "label": "气势",
+     "value": 48
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_24789",
+   "name": "可儿江西也",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "接待",
+     "value": 68
+    },
+    {
+     "label": "游乐园",
+     "value": 53
+    },
+    {
+     "label": "魔法",
+     "value": 39
+    },
+    {
+     "label": "说服",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 90
+    },
+    {
+     "label": "察言",
+     "value": 51
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_24790",
+   "name": "千斗五十铃",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "游乐园",
+     "value": 49
+    },
+    {
+     "label": "整活",
+     "value": 89
+    },
+    {
+     "label": "精细",
+     "value": 62
+    },
+    {
+     "label": "专注",
+     "value": 25
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 83
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_24791",
+   "name": "拉媞珐·芙尔兰扎",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 31
+    },
+    {
+     "label": "宣传",
+     "value": 88
+    },
+    {
+     "label": "游乐园",
+     "value": 78
+    },
+    {
+     "label": "经营",
+     "value": 29
+    },
+    {
+     "label": "恢复",
+     "value": 36
+    },
+    {
+     "label": "沉稳",
+     "value": 88
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_24792",
+   "name": "缪丝",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经营",
+     "value": 33
+    },
+    {
+     "label": "宣传",
+     "value": 71
+    },
+    {
+     "label": "整活",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 45
+    },
+    {
+     "label": "手法",
+     "value": 73
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27179",
+   "name": "莫夫鲁",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 86
+    },
+    {
+     "label": "宣传",
+     "value": 51
+    },
+    {
+     "label": "游乐园",
+     "value": 54
+    },
+    {
+     "label": "经营",
+     "value": 25
+    },
+    {
+     "label": "洞察",
+     "value": 54
+    },
+    {
+     "label": "应变",
+     "value": 83
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27180",
+   "name": "马卡龙",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经营",
+     "value": 26
+    },
+    {
+     "label": "整活",
+     "value": 97
+    },
+    {
+     "label": "宣传",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "恢复",
+     "value": 43
+    },
+    {
+     "label": "隐秘",
+     "value": 61
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27181",
+   "name": "提拉米",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 44
+    },
+    {
+     "label": "游乐园",
+     "value": 88
+    },
+    {
+     "label": "接待",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 48
+    },
+    {
+     "label": "直觉",
+     "value": 53
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27182",
+   "name": "萨拉玛",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 45
+    },
+    {
+     "label": "游乐园",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 74
+    },
+    {
+     "label": "精细",
+     "value": 97
+    },
+    {
+     "label": "专注",
+     "value": 53
+    },
+    {
+     "label": "说服",
+     "value": 80
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27183",
+   "name": "科波莉",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经营",
+     "value": 33
+    },
+    {
+     "label": "接待",
+     "value": 46
+    },
+    {
+     "label": "整活",
+     "value": 34
+    },
+    {
+     "label": "魔法",
+     "value": 73
+    },
+    {
+     "label": "精细",
+     "value": 94
+    },
+    {
+     "label": "手法",
+     "value": 79
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27184",
+   "name": "希尔菲",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经营",
+     "value": 91
+    },
+    {
+     "label": "接待",
+     "value": 44
+    },
+    {
+     "label": "整活",
+     "value": 67
+    },
+    {
+     "label": "魔法",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 73
+    },
+    {
+     "label": "记忆",
+     "value": 67
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27325",
+   "name": "久武蓝珠",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "接待",
+     "value": 98
+    },
+    {
+     "label": "宣传",
+     "value": 33
+    },
+    {
+     "label": "计算",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 68
+    },
+    {
+     "label": "洞察",
+     "value": 47
+    },
+    {
+     "label": "平衡",
+     "value": 65
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27326",
+   "name": "栗栖隆也",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 30
+    },
+    {
+     "label": "魔法",
+     "value": 39
+    },
+    {
+     "label": "宣传",
+     "value": 57
+    },
+    {
+     "label": "游乐园",
+     "value": 96
+    },
+    {
+     "label": "手法",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "amagi_brilliant_park_27327",
+   "name": "瓦尼皮",
+   "source": "甘城光辉游乐园",
+   "work_id": "amagi_brilliant_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 53
+    },
+    {
+     "label": "经营",
+     "value": 59
+    },
+    {
+     "label": "胆识",
+     "value": 51
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 91
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_65349",
+   "name": "岩谷尚文",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "盾术",
+     "value": 91
+    },
+    {
+     "label": "成长",
+     "value": 53
+    },
+    {
+     "label": "仇怨",
+     "value": 87
+    },
+    {
+     "label": "防御",
+     "value": 26
+    },
+    {
+     "label": "执念",
+     "value": 76
+    },
+    {
+     "label": "沉稳",
+     "value": 39
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_65350",
+   "name": "拉芙塔莉雅",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仇怨",
+     "value": 97
+    },
+    {
+     "label": "盾术",
+     "value": 62
+    },
+    {
+     "label": "炼成",
+     "value": 33
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 29
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_65351",
+   "name": "天木錬",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼成",
+     "value": 93
+    },
+    {
+     "label": "成长",
+     "value": 82
+    },
+    {
+     "label": "计算",
+     "value": 76
+    },
+    {
+     "label": "洞察",
+     "value": 34
+    },
+    {
+     "label": "应变",
+     "value": 56
+    },
+    {
+     "label": "专注",
+     "value": 40
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_65352",
+   "name": "北村元康",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仇怨",
+     "value": 49
+    },
+    {
+     "label": "盾术",
+     "value": 39
+    },
+    {
+     "label": "炼成",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 68
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_65353",
+   "name": "川澄树",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奴隶团",
+     "value": 43
+    },
+    {
+     "label": "炼成",
+     "value": 75
+    },
+    {
+     "label": "防御",
+     "value": 94
+    },
+    {
+     "label": "仇怨",
+     "value": 56
+    },
+    {
+     "label": "压迫感",
+     "value": 62
+    },
+    {
+     "label": "胆识",
+     "value": 51
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_67106",
+   "name": "菲洛",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 57
+    },
+    {
+     "label": "炼成",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 69
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_67107",
+   "name": "梅尔蒂·Q·梅洛马格",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奴隶团",
+     "value": 97
+    },
+    {
+     "label": "炼成",
+     "value": 64
+    },
+    {
+     "label": "防御",
+     "value": 50
+    },
+    {
+     "label": "仇怨",
+     "value": 95
+    },
+    {
+     "label": "爆发力",
+     "value": 32
+    },
+    {
+     "label": "耐力",
+     "value": 46
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_68059",
+   "name": "玛尔蒂·S·梅洛马格",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼成",
+     "value": 97
+    },
+    {
+     "label": "奴隶团",
+     "value": 62
+    },
+    {
+     "label": "盾术",
+     "value": 87
+    },
+    {
+     "label": "成长",
+     "value": 28
+    },
+    {
+     "label": "忍耐",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 35
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "shield_hero_68060",
+   "name": "奥尔特克雷·梅洛马格32世",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 39
+    },
+    {
+     "label": "奴隶团",
+     "value": 56
+    },
+    {
+     "label": "防御",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 90
+    },
+    {
+     "label": "执念",
+     "value": 43
+    },
+    {
+     "label": "通感",
+     "value": 86
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "shield_hero_68061",
+   "name": "艾尔哈特",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盾术",
+     "value": 34
+    },
+    {
+     "label": "炼成",
+     "value": 37
+    },
+    {
+     "label": "仇怨",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 30
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "shield_hero_69827",
+   "name": "菲托莉亚",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奴隶团",
+     "value": 91
+    },
+    {
+     "label": "成长",
+     "value": 44
+    },
+    {
+     "label": "防御",
+     "value": 60
+    },
+    {
+     "label": "通感",
+     "value": 48
+    },
+    {
+     "label": "灵觉",
+     "value": 44
+    },
+    {
+     "label": "预兆",
+     "value": 32
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "shield_hero_102838",
+   "name": "莉希亚·艾维雷德",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奴隶团",
+     "value": 45
+    },
+    {
+     "label": "盾术",
+     "value": 39
+    },
+    {
+     "label": "成长",
+     "value": 92
+    },
+    {
+     "label": "仇怨",
+     "value": 46
+    },
+    {
+     "label": "察言",
+     "value": 54
+    },
+    {
+     "label": "分寸",
+     "value": 35
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "shield_hero_102839",
+   "name": "米蕾莉亚·Q·梅洛马格",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼成",
+     "value": 25
+    },
+    {
+     "label": "仇怨",
+     "value": 69
+    },
+    {
+     "label": "盾术",
+     "value": 39
+    },
+    {
+     "label": "说服",
+     "value": 56
+    },
+    {
+     "label": "义气",
+     "value": 93
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "shield_hero_112934",
+   "name": "格拉斯",
+   "source": "盾之勇者成名录",
+   "work_id": "shield_hero",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 89
+    },
+    {
+     "label": "盾术",
+     "value": 71
+    },
+    {
+     "label": "奴隶团",
+     "value": 40
+    },
+    {
+     "label": "炼成",
+     "value": 76
+    },
+    {
+     "label": "胆识",
+     "value": 68
+    },
+    {
+     "label": "压迫感",
+     "value": 72
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_10570",
+   "name": "両仪式",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "结界",
+     "value": 67
+    },
+    {
+     "label": "死线",
+     "value": 56
+    },
+    {
+     "label": "驱魔",
+     "value": 78
+    },
+    {
+     "label": "预兆",
+     "value": 43
+    },
+    {
+     "label": "静观",
+     "value": 91
+    },
+    {
+     "label": "通感",
+     "value": 90
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_10902",
+   "name": "黑桐干也",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "根源",
+     "value": 33
+    },
+    {
+     "label": "驱魔",
+     "value": 45
+    },
+    {
+     "label": "接触",
+     "value": 87
+    },
+    {
+     "label": "死线",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 43
+    },
+    {
+     "label": "爆发力",
+     "value": 67
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_3205",
+   "name": "苍崎橙子",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "根源",
+     "value": 41
+    },
+    {
+     "label": "接触",
+     "value": 98
+    },
+    {
+     "label": "刀术",
+     "value": 51
+    },
+    {
+     "label": "胆识",
+     "value": 58
+    },
+    {
+     "label": "气势",
+     "value": 87
+    },
+    {
+     "label": "压迫感",
+     "value": 49
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_4237",
+   "name": "荒耶宗莲",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "驱魔",
+     "value": 41
+    },
+    {
+     "label": "根源",
+     "value": 80
+    },
+    {
+     "label": "结界",
+     "value": 83
+    },
+    {
+     "label": "刀术",
+     "value": 73
+    },
+    {
+     "label": "精细",
+     "value": 37
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_10592",
+   "name": "黑桐鲜花",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 31
+    },
+    {
+     "label": "死线",
+     "value": 29
+    },
+    {
+     "label": "接触",
+     "value": 61
+    },
+    {
+     "label": "驱魔",
+     "value": 37
+    },
+    {
+     "label": "计算",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_10722",
+   "name": "浅上藤乃",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "接触",
+     "value": 48
+    },
+    {
+     "label": "驱魔",
+     "value": 29
+    },
+    {
+     "label": "根源",
+     "value": 65
+    },
+    {
+     "label": "结界",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 71
+    },
+    {
+     "label": "预兆",
+     "value": 87
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "kara_no_kyoukai_15860",
+   "name": "两仪式祖父",
+   "source": "空之境界",
+   "work_id": "kara_no_kyoukai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 97
+    },
+    {
+     "label": "根源",
+     "value": 34
+    },
+    {
+     "label": "接触",
+     "value": 80
+    },
+    {
+     "label": "忍耐",
+     "value": 88
+    },
+    {
+     "label": "执念",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 79
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "baka_to_test_168348",
+   "name": "文月学园高等部",
+   "source": "笨蛋、测验、召唤兽",
+   "work_id": "baka_to_test",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 26
+    },
+    {
+     "label": "整活",
+     "value": 66
+    },
+    {
+     "label": "测试",
+     "value": 76
+    },
+    {
+     "label": "学园",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 25
+    },
+    {
+     "label": "恢复",
+     "value": 33
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "di_yi_xu_lie_229641",
+   "name": "任小粟",
+   "source": "第一序列",
+   "work_id": "di_yi_xu_lie",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "修炼",
+     "value": 59
+    },
+    {
+     "label": "荒野",
+     "value": 95
+    },
+    {
+     "label": "群星",
+     "value": 39
+    },
+    {
+     "label": "异能",
+     "value": 62
+    },
+    {
+     "label": "节奏",
+     "value": 94
+    },
+    {
+     "label": "手艺",
+     "value": 41
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_87623",
+   "name": "里奥",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 64
+    },
+    {
+     "label": "精灵",
+     "value": 38
+    },
+    {
+     "label": "学院",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 71
+    },
+    {
+     "label": "布局",
+     "value": 90
+    },
+    {
+     "label": "记忆",
+     "value": 57
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_87624",
+   "name": "塞莉亚·克雷尔",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "精灵",
+     "value": 42
+    },
+    {
+     "label": "前世",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 51
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    },
+    {
+     "label": "布局",
+     "value": 39
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_87625",
+   "name": "艾希亚",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 39
+    },
+    {
+     "label": "精灵",
+     "value": 68
+    },
+    {
+     "label": "剑术",
+     "value": 64
+    },
+    {
+     "label": "魔眼",
+     "value": 44
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "压迫感",
+     "value": 87
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_87627",
+   "name": "绫瀬美春",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 76
+    },
+    {
+     "label": "精灵",
+     "value": 60
+    },
+    {
+     "label": "契约",
+     "value": 98
+    },
+    {
+     "label": "学院",
+     "value": 83
+    },
+    {
+     "label": "通感",
+     "value": 75
+    },
+    {
+     "label": "感知",
+     "value": 78
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_87626",
+   "name": "拉蒂法",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 60
+    },
+    {
+     "label": "前世",
+     "value": 87
+    },
+    {
+     "label": "剑术",
+     "value": 49
+    },
+    {
+     "label": "计算",
+     "value": 51
+    },
+    {
+     "label": "应变",
+     "value": 59
+    },
+    {
+     "label": "洞察",
+     "value": 89
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "seirei_gensouki_97883",
+   "name": "芙萝拉·贝尔特拉姆",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 96
+    },
+    {
+     "label": "剑术",
+     "value": 76
+    },
+    {
+     "label": "精灵",
+     "value": 63
+    },
+    {
+     "label": "契约",
+     "value": 63
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 65
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_97888",
+   "name": "莉泽洛特·克雷蒂亚",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "前世",
+     "value": 76
+    },
+    {
+     "label": "契约",
+     "value": 36
+    },
+    {
+     "label": "剑术",
+     "value": 83
+    },
+    {
+     "label": "气场",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 60
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_97892",
+   "name": "奥菲亚",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 61
+    },
+    {
+     "label": "剑术",
+     "value": 98
+    },
+    {
+     "label": "前世",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 80
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_102605",
+   "name": "皇沙月",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "前世",
+     "value": 39
+    },
+    {
+     "label": "契约",
+     "value": 87
+    },
+    {
+     "label": "剑术",
+     "value": 44
+    },
+    {
+     "label": "洞察",
+     "value": 38
+    },
+    {
+     "label": "布局",
+     "value": 47
+    },
+    {
+     "label": "应变",
+     "value": 65
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_102626",
+   "name": "夏洛特·加尔亚克",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 33
+    },
+    {
+     "label": "契约",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 34
+    },
+    {
+     "label": "洞察",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 64
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_132388",
+   "name": "索拉",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "精灵",
+     "value": 95
+    },
+    {
+     "label": "学院",
+     "value": 75
+    },
+    {
+     "label": "魔眼",
+     "value": 51
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    },
+    {
+     "label": "耐力",
+     "value": 64
+    },
+    {
+     "label": "压迫感",
+     "value": 55
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_159680",
+   "name": "千堂亚纪",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 25
+    },
+    {
+     "label": "学院",
+     "value": 93
+    },
+    {
+     "label": "精灵",
+     "value": 26
+    },
+    {
+     "label": "亲和",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 29
+    },
+    {
+     "label": "义气",
+     "value": 36
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_168363",
+   "name": "瓦妮莎·艾玛尔",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 50
+    },
+    {
+     "label": "魔眼",
+     "value": 60
+    },
+    {
+     "label": "精灵",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    },
+    {
+     "label": "胆识",
+     "value": 71
+    },
+    {
+     "label": "记忆",
+     "value": 95
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "seirei_gensouki_168364",
+   "name": "乌兹玛",
+   "source": "精灵幻想记",
+   "work_id": "seirei_gensouki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "精灵",
+     "value": 31
+    },
+    {
+     "label": "学院",
+     "value": 32
+    },
+    {
+     "label": "魔眼",
+     "value": 51
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 85
+    },
+    {
+     "label": "节奏",
+     "value": 37
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_223",
+   "name": "露易丝",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 40
+    },
+    {
+     "label": "契约",
+     "value": 30
+    },
+    {
+     "label": "贵族",
+     "value": 56
+    },
+    {
+     "label": "剑术",
+     "value": 57
+    },
+    {
+     "label": "谈判",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 87
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_224",
+   "name": "平贺才人",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 79
+    },
+    {
+     "label": "魔法",
+     "value": 57
+    },
+    {
+     "label": "使魔",
+     "value": 91
+    },
+    {
+     "label": "剑术",
+     "value": 29
+    },
+    {
+     "label": "气场",
+     "value": 52
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_225",
+   "name": "谢丝塔",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 42
+    },
+    {
+     "label": "契约",
+     "value": 95
+    },
+    {
+     "label": "剑术",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 84
+    },
+    {
+     "label": "沉稳",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_4589",
+   "name": "丘鲁克",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 80
+    },
+    {
+     "label": "魔法",
+     "value": 61
+    },
+    {
+     "label": "剑术",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 55
+    },
+    {
+     "label": "分寸",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 69
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_4591",
+   "name": "伊尔库库",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 87
+    },
+    {
+     "label": "使魔",
+     "value": 43
+    },
+    {
+     "label": "贵族",
+     "value": 80
+    },
+    {
+     "label": "感知",
+     "value": 52
+    },
+    {
+     "label": "预兆",
+     "value": 48
+    },
+    {
+     "label": "直觉",
+     "value": 91
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_4592",
+   "name": "安丽埃塔",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 63
+    },
+    {
+     "label": "贵族",
+     "value": 82
+    },
+    {
+     "label": "使魔",
+     "value": 69
+    },
+    {
+     "label": "气场",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 26
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_4593",
+   "name": "卡特莉亚",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 73
+    },
+    {
+     "label": "使魔",
+     "value": 49
+    },
+    {
+     "label": "贵族",
+     "value": 46
+    },
+    {
+     "label": "耐力",
+     "value": 26
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_4594",
+   "name": "塔芭莎",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 41
+    },
+    {
+     "label": "使魔",
+     "value": 73
+    },
+    {
+     "label": "剑术",
+     "value": 85
+    },
+    {
+     "label": "贵族",
+     "value": 60
+    },
+    {
+     "label": "压迫感",
+     "value": 39
+    },
+    {
+     "label": "直觉",
+     "value": 95
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_6436",
+   "name": "蒙莫朗西",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 32
+    },
+    {
+     "label": "魔法",
+     "value": 42
+    },
+    {
+     "label": "契约",
+     "value": 63
+    },
+    {
+     "label": "恢复",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    },
+    {
+     "label": "执念",
+     "value": 38
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_7726",
+   "name": "基修",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "使魔",
+     "value": 32
+    },
+    {
+     "label": "剑术",
+     "value": 56
+    },
+    {
+     "label": "贵族",
+     "value": 85
+    },
+    {
+     "label": "契约",
+     "value": 35
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    },
+    {
+     "label": "执念",
+     "value": 38
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_14692",
+   "name": "蒂法妮亚",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "贵族",
+     "value": 72
+    },
+    {
+     "label": "剑术",
+     "value": 30
+    },
+    {
+     "label": "使魔",
+     "value": 90
+    },
+    {
+     "label": "魔法",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_15140",
+   "name": "露克夏娜",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 86
+    },
+    {
+     "label": "贵族",
+     "value": 36
+    },
+    {
+     "label": "剑术",
+     "value": 92
+    },
+    {
+     "label": "使魔",
+     "value": 58
+    },
+    {
+     "label": "预兆",
+     "value": 44
+    },
+    {
+     "label": "灵觉",
+     "value": 76
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_124144",
+   "name": "朱利奥·切萨雷",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 85
+    },
+    {
+     "label": "傲娇",
+     "value": 28
+    },
+    {
+     "label": "魔法",
+     "value": 55
+    },
+    {
+     "label": "使魔",
+     "value": 66
+    },
+    {
+     "label": "忍耐",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 93
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "zero_no_tsukaima_124145",
+   "name": "维托里奥·塞雷瓦雷",
+   "source": "零之使魔",
+   "work_id": "zero_no_tsukaima",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 90
+    },
+    {
+     "label": "使魔",
+     "value": 72
+    },
+    {
+     "label": "贵族",
+     "value": 32
+    },
+    {
+     "label": "韧性",
+     "value": 83
+    },
+    {
+     "label": "忍耐",
+     "value": 41
+    },
+    {
+     "label": "抗压",
+     "value": 51
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "maoyuu_maou_yuusha_17203",
+   "name": "魔王",
+   "source": "魔王勇者",
+   "work_id": "maoyuu_maou_yuusha",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "经济学",
+     "value": 80
+    },
+    {
+     "label": "魔法",
+     "value": 74
+    },
+    {
+     "label": "理想",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 25
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 94
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "maoyuu_maou_yuusha_17204",
+   "name": "勇者",
+   "source": "魔王勇者",
+   "work_id": "maoyuu_maou_yuusha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "经济学",
+     "value": 97
+    },
+    {
+     "label": "谋略",
+     "value": 73
+    },
+    {
+     "label": "魔法",
+     "value": 70
+    },
+    {
+     "label": "农业",
+     "value": 50
+    },
+    {
+     "label": "专注",
+     "value": 96
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_57738",
+   "name": "威廉·G·玛丽布拉德",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "教导",
+     "value": 42
+    },
+    {
+     "label": "祈祷",
+     "value": 98
+    },
+    {
+     "label": "圣骑士",
+     "value": 37
+    },
+    {
+     "label": "察言",
+     "value": 56
+    },
+    {
+     "label": "气场",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 25
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_57739",
+   "name": "奥古斯塔斯",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣骑士",
+     "value": 58
+    },
+    {
+     "label": "神术",
+     "value": 80
+    },
+    {
+     "label": "祈祷",
+     "value": 88
+    },
+    {
+     "label": "不死者",
+     "value": 55
+    },
+    {
+     "label": "静观",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 79
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_57740",
+   "name": "玛丽",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣骑士",
+     "value": 67
+    },
+    {
+     "label": "神术",
+     "value": 70
+    },
+    {
+     "label": "祈祷",
+     "value": 40
+    },
+    {
+     "label": "不死者",
+     "value": 84
+    },
+    {
+     "label": "察言",
+     "value": 52
+    },
+    {
+     "label": "说服",
+     "value": 25
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_57741",
+   "name": "布拉德",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣骑士",
+     "value": 85
+    },
+    {
+     "label": "神术",
+     "value": 62
+    },
+    {
+     "label": "祈祷",
+     "value": 37
+    },
+    {
+     "label": "不死者",
+     "value": 55
+    },
+    {
+     "label": "通感",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 26
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_100070",
+   "name": "梅内尔",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神术",
+     "value": 59
+    },
+    {
+     "label": "不死者",
+     "value": 82
+    },
+    {
+     "label": "温厚",
+     "value": 63
+    },
+    {
+     "label": "忍耐",
+     "value": 64
+    },
+    {
+     "label": "恢复",
+     "value": 58
+    },
+    {
+     "label": "执念",
+     "value": 92
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "saihate_no_paladin_100071",
+   "name": "格雷斯菲尔",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "祈祷",
+     "value": 37
+    },
+    {
+     "label": "教导",
+     "value": 89
+    },
+    {
+     "label": "圣骑士",
+     "value": 43
+    },
+    {
+     "label": "灵觉",
+     "value": 46
+    },
+    {
+     "label": "感知",
+     "value": 51
+    },
+    {
+     "label": "通感",
+     "value": 58
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_100072",
+   "name": "斯塔格内特",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "不死者",
+     "value": 74
+    },
+    {
+     "label": "祈祷",
+     "value": 38
+    },
+    {
+     "label": "神术",
+     "value": 45
+    },
+    {
+     "label": "圣骑士",
+     "value": 33
+    },
+    {
+     "label": "手法",
+     "value": 91
+    },
+    {
+     "label": "平衡",
+     "value": 70
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_101616",
+   "name": "碧伊",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教导",
+     "value": 80
+    },
+    {
+     "label": "神术",
+     "value": 46
+    },
+    {
+     "label": "感知",
+     "value": 93
+    },
+    {
+     "label": "通感",
+     "value": 87
+    },
+    {
+     "label": "静观",
+     "value": 64
+    },
+    {
+     "label": "直觉",
+     "value": 75
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_101617",
+   "name": "托尼奥",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温厚",
+     "value": 27
+    },
+    {
+     "label": "圣骑士",
+     "value": 73
+    },
+    {
+     "label": "神术",
+     "value": 97
+    },
+    {
+     "label": "祈祷",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 78
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_102577",
+   "name": "雷斯特夫",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温厚",
+     "value": 58
+    },
+    {
+     "label": "不死者",
+     "value": 34
+    },
+    {
+     "label": "神术",
+     "value": 45
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    },
+    {
+     "label": "精细",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 27
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_102578",
+   "name": "巴格利",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神术",
+     "value": 28
+    },
+    {
+     "label": "不死者",
+     "value": 50
+    },
+    {
+     "label": "温厚",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 88
+    },
+    {
+     "label": "义气",
+     "value": 95
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_102579",
+   "name": "埃塞尔巴德",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "不死者",
+     "value": 47
+    },
+    {
+     "label": "圣骑士",
+     "value": 78
+    },
+    {
+     "label": "通感",
+     "value": 34
+    },
+    {
+     "label": "感知",
+     "value": 98
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_130444",
+   "name": "安娜",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣骑士",
+     "value": 65
+    },
+    {
+     "label": "祈祷",
+     "value": 94
+    },
+    {
+     "label": "教导",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 36
+    },
+    {
+     "label": "布局",
+     "value": 50
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "saihate_no_paladin_149912",
+   "name": "迪内",
+   "source": "世界尽头的圣骑士",
+   "work_id": "saihate_no_paladin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温厚",
+     "value": 98
+    },
+    {
+     "label": "不死者",
+     "value": 95
+    },
+    {
+     "label": "神术",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 46
+    },
+    {
+     "label": "灵觉",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 31
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "dantalian_13018",
+   "name": "修伊",
+   "source": "丹特丽安的书架",
+   "work_id": "dantalian",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 87
+    },
+    {
+     "label": "图书馆",
+     "value": 25
+    },
+    {
+     "label": "魔书",
+     "value": 59
+    },
+    {
+     "label": "钥匙",
+     "value": 33
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "dantalian_13019",
+   "name": "达利安",
+   "source": "丹特丽安的书架",
+   "work_id": "dantalian",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "钥匙",
+     "value": 69
+    },
+    {
+     "label": "图书馆",
+     "value": 54
+    },
+    {
+     "label": "藏书",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 91
+    },
+    {
+     "label": "恢复",
+     "value": 40
+    },
+    {
+     "label": "忍耐",
+     "value": 69
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  }
+ ]
+}

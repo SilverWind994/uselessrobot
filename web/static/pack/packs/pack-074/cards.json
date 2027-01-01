@@ -1,0 +1,3671 @@
+{
+ "pack": "pack-074",
+ "cards": [
+  {
+   "id": "naraka_bladepoint_104089",
+   "name": "宁红夜",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魂玉",
+     "value": 44
+    },
+    {
+     "label": "振刀",
+     "value": 85
+    },
+    {
+     "label": "太刀",
+     "value": 31
+    },
+    {
+     "label": "直觉",
+     "value": 37
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    },
+    {
+     "label": "布局",
+     "value": 40
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104724",
+   "name": "土御门胡桃",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "振刀",
+     "value": 86
+    },
+    {
+     "label": "混战",
+     "value": 59
+    },
+    {
+     "label": "计算",
+     "value": 36
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    },
+    {
+     "label": "应变",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 26
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104725",
+   "name": "迦南",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "飞索",
+     "value": 32
+    },
+    {
+     "label": "太刀",
+     "value": 34
+    },
+    {
+     "label": "混战",
+     "value": 83
+    },
+    {
+     "label": "魂玉",
+     "value": 39
+    },
+    {
+     "label": "执念",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 77
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104726",
+   "name": "季沧海",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "身法",
+     "value": 98
+    },
+    {
+     "label": "太刀",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    },
+    {
+     "label": "气势",
+     "value": 49
+    },
+    {
+     "label": "计算",
+     "value": 49
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104727",
+   "name": "特木尔",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混战",
+     "value": 26
+    },
+    {
+     "label": "飞索",
+     "value": 50
+    },
+    {
+     "label": "身法",
+     "value": 97
+    },
+    {
+     "label": "灵觉",
+     "value": 51
+    },
+    {
+     "label": "通感",
+     "value": 66
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104728",
+   "name": "天海",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混战",
+     "value": 98
+    },
+    {
+     "label": "魂玉",
+     "value": 77
+    },
+    {
+     "label": "身法",
+     "value": 62
+    },
+    {
+     "label": "振刀",
+     "value": 93
+    },
+    {
+     "label": "应变",
+     "value": 66
+    },
+    {
+     "label": "记忆",
+     "value": 79
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_104729",
+   "name": "妖刀姬",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "身法",
+     "value": 60
+    },
+    {
+     "label": "魂玉",
+     "value": 64
+    },
+    {
+     "label": "混战",
+     "value": 34
+    },
+    {
+     "label": "太刀",
+     "value": 96
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_127303",
+   "name": "顾清寒",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞索",
+     "value": 77
+    },
+    {
+     "label": "魂玉",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "应变",
+     "value": 67
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_224883",
+   "name": "无尘",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "振刀",
+     "value": 87
+    },
+    {
+     "label": "魂玉",
+     "value": 76
+    },
+    {
+     "label": "太刀",
+     "value": 98
+    },
+    {
+     "label": "手法",
+     "value": 31
+    },
+    {
+     "label": "精细",
+     "value": 67
+    },
+    {
+     "label": "节奏",
+     "value": 63
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_22527",
+   "name": "尼尔",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混战",
+     "value": 27
+    },
+    {
+     "label": "振刀",
+     "value": 53
+    },
+    {
+     "label": "耐力",
+     "value": 93
+    },
+    {
+     "label": "直觉",
+     "value": 94
+    },
+    {
+     "label": "压迫感",
+     "value": 53
+    },
+    {
+     "label": "洞察",
+     "value": 54
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "naraka_bladepoint_24055",
+   "name": "凯妮",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魂玉",
+     "value": 87
+    },
+    {
+     "label": "混战",
+     "value": 26
+    },
+    {
+     "label": "太刀",
+     "value": 51
+    },
+    {
+     "label": "飞索",
+     "value": 41
+    },
+    {
+     "label": "手艺",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 44
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "naraka_bladepoint_36566",
+   "name": "寄叶二号B型",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "振刀",
+     "value": 65
+    },
+    {
+     "label": "飞索",
+     "value": 93
+    },
+    {
+     "label": "太刀",
+     "value": 78
+    },
+    {
+     "label": "混战",
+     "value": 65
+    },
+    {
+     "label": "气场",
+     "value": 82
+    },
+    {
+     "label": "亲和",
+     "value": 51
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "naraka_bladepoint_43264",
+   "name": "寄叶九号S型",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太刀",
+     "value": 93
+    },
+    {
+     "label": "混战",
+     "value": 96
+    },
+    {
+     "label": "魂玉",
+     "value": 50
+    },
+    {
+     "label": "身法",
+     "value": 34
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 57
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "naraka_bladepoint_43265",
+   "name": "寄叶A型二号",
+   "source": "永劫无间",
+   "work_id": "naraka_bladepoint",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞索",
+     "value": 38
+    },
+    {
+     "label": "混战",
+     "value": 70
+    },
+    {
+     "label": "身法",
+     "value": 60
+    },
+    {
+     "label": "静观",
+     "value": 89
+    },
+    {
+     "label": "隐秘",
+     "value": 66
+    },
+    {
+     "label": "感知",
+     "value": 29
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91897",
+   "name": "比尔",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "尸潮",
+     "value": 50
+    },
+    {
+     "label": "撤离",
+     "value": 50
+    },
+    {
+     "label": "医疗包",
+     "value": 84
+    },
+    {
+     "label": "布局",
+     "value": 73
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91898",
+   "name": "弗朗西斯",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "医疗包",
+     "value": 45
+    },
+    {
+     "label": "撤离",
+     "value": 95
+    },
+    {
+     "label": "尸潮",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 75
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 70
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91899",
+   "name": "佐伊",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 49
+    },
+    {
+     "label": "胆量",
+     "value": 72
+    },
+    {
+     "label": "队友",
+     "value": 71
+    },
+    {
+     "label": "布局",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 88
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91900",
+   "name": "路易斯",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 76
+    },
+    {
+     "label": "尸潮",
+     "value": 64
+    },
+    {
+     "label": "枪械",
+     "value": 43
+    },
+    {
+     "label": "撤离",
+     "value": 90
+    },
+    {
+     "label": "节奏",
+     "value": 55
+    },
+    {
+     "label": "精细",
+     "value": 84
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91901",
+   "name": "烟鬼",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "医疗包",
+     "value": 38
+    },
+    {
+     "label": "胆量",
+     "value": 89
+    },
+    {
+     "label": "撤离",
+     "value": 45
+    },
+    {
+     "label": "枪械",
+     "value": 58
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    },
+    {
+     "label": "手法",
+     "value": 58
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91902",
+   "name": "呕吐者",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 91
+    },
+    {
+     "label": "枪械",
+     "value": 28
+    },
+    {
+     "label": "胆量",
+     "value": 46
+    },
+    {
+     "label": "专注",
+     "value": 38
+    },
+    {
+     "label": "平衡",
+     "value": 46
+    },
+    {
+     "label": "精细",
+     "value": 91
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "left_4_dead_91903",
+   "name": "猎人",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "医疗包",
+     "value": 90
+    },
+    {
+     "label": "撤离",
+     "value": 61
+    },
+    {
+     "label": "尸潮",
+     "value": 44
+    },
+    {
+     "label": "义气",
+     "value": 65
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    },
+    {
+     "label": "气场",
+     "value": 82
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "left_4_dead_91907",
+   "name": "坦克",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 55
+    },
+    {
+     "label": "队友",
+     "value": 67
+    },
+    {
+     "label": "胆量",
+     "value": 51
+    },
+    {
+     "label": "手法",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 40
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "left_4_dead_91908",
+   "name": "女巫",
+   "source": "求生之路",
+   "work_id": "left_4_dead",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "胆量",
+     "value": 94
+    },
+    {
+     "label": "医疗包",
+     "value": 50
+    },
+    {
+     "label": "队友",
+     "value": 91
+    },
+    {
+     "label": "尸潮",
+     "value": 56
+    },
+    {
+     "label": "节奏",
+     "value": 73
+    },
+    {
+     "label": "平衡",
+     "value": 73
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "mega_man_63836",
+   "name": "洛克人",
+   "source": "洛克人",
+   "work_id": "mega_man",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "装甲",
+     "value": 56
+    },
+    {
+     "label": "炮击",
+     "value": 27
+    },
+    {
+     "label": "变身",
+     "value": 73
+    },
+    {
+     "label": "预兆",
+     "value": 83
+    },
+    {
+     "label": "静观",
+     "value": 35
+    },
+    {
+     "label": "通感",
+     "value": 82
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "mega_man_63426",
+   "name": "萝露",
+   "source": "洛克人",
+   "work_id": "mega_man",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "能量弹",
+     "value": 29
+    },
+    {
+     "label": "滑铲",
+     "value": 69
+    },
+    {
+     "label": "跳跃",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 46
+    },
+    {
+     "label": "应变",
+     "value": 89
+    },
+    {
+     "label": "洞察",
+     "value": 74
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_21341",
+   "name": "이비",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "双剑",
+     "value": 54
+    },
+    {
+     "label": "重击",
+     "value": 87
+    },
+    {
+     "label": "闪避",
+     "value": 35
+    },
+    {
+     "label": "副本",
+     "value": 98
+    },
+    {
+     "label": "手艺",
+     "value": 28
+    },
+    {
+     "label": "专注",
+     "value": 61
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39040",
+   "name": "리시타",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 49
+    },
+    {
+     "label": "连招",
+     "value": 75
+    },
+    {
+     "label": "耐力",
+     "value": 92
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 61
+    },
+    {
+     "label": "计算",
+     "value": 52
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39041",
+   "name": "피오나",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "重击",
+     "value": 75
+    },
+    {
+     "label": "闪避",
+     "value": 32
+    },
+    {
+     "label": "副本",
+     "value": 94
+    },
+    {
+     "label": "时装",
+     "value": 49
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    },
+    {
+     "label": "布局",
+     "value": 64
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39042",
+   "name": "카록",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "连招",
+     "value": 54
+    },
+    {
+     "label": "时装",
+     "value": 54
+    },
+    {
+     "label": "副本",
+     "value": 54
+    },
+    {
+     "label": "闪避",
+     "value": 86
+    },
+    {
+     "label": "精细",
+     "value": 45
+    },
+    {
+     "label": "平衡",
+     "value": 97
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39043",
+   "name": "카이",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 70
+    },
+    {
+     "label": "连招",
+     "value": 50
+    },
+    {
+     "label": "节奏",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 35
+    },
+    {
+     "label": "手法",
+     "value": 66
+    },
+    {
+     "label": "亲和",
+     "value": 90
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39044",
+   "name": "벨라",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 52
+    },
+    {
+     "label": "双剑",
+     "value": 88
+    },
+    {
+     "label": "时装",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "平衡",
+     "value": 61
+    },
+    {
+     "label": "手法",
+     "value": 44
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39045",
+   "name": "허크",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连招",
+     "value": 55
+    },
+    {
+     "label": "闪避",
+     "value": 91
+    },
+    {
+     "label": "义气",
+     "value": 53
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    },
+    {
+     "label": "气场",
+     "value": 47
+    },
+    {
+     "label": "抗压",
+     "value": 41
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39046",
+   "name": "린",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 82
+    },
+    {
+     "label": "连招",
+     "value": 65
+    },
+    {
+     "label": "重击",
+     "value": 29
+    },
+    {
+     "label": "洞察",
+     "value": 60
+    },
+    {
+     "label": "应变",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 87
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39047",
+   "name": "아리샤",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "重击",
+     "value": 25
+    },
+    {
+     "label": "双剑",
+     "value": 54
+    },
+    {
+     "label": "连招",
+     "value": 27
+    },
+    {
+     "label": "时装",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 72
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39048",
+   "name": "헤기",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "双剑",
+     "value": 48
+    },
+    {
+     "label": "时装",
+     "value": 45
+    },
+    {
+     "label": "闪避",
+     "value": 28
+    },
+    {
+     "label": "感知",
+     "value": 88
+    },
+    {
+     "label": "预兆",
+     "value": 86
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39049",
+   "name": "델리아",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "重击",
+     "value": 60
+    },
+    {
+     "label": "副本",
+     "value": 44
+    },
+    {
+     "label": "连招",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 75
+    },
+    {
+     "label": "洞察",
+     "value": 30
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39052",
+   "name": "티이",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时装",
+     "value": 71
+    },
+    {
+     "label": "闪避",
+     "value": 33
+    },
+    {
+     "label": "双剑",
+     "value": 40
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "节奏",
+     "value": 92
+    },
+    {
+     "label": "精细",
+     "value": 58
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_39053",
+   "name": "카단",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时装",
+     "value": 98
+    },
+    {
+     "label": "闪避",
+     "value": 67
+    },
+    {
+     "label": "双剑",
+     "value": 97
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    },
+    {
+     "label": "平衡",
+     "value": 33
+    },
+    {
+     "label": "气场",
+     "value": 78
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "mabinogi_heroes_10911",
+   "name": "퍼거스",
+   "source": "洛奇英雄传",
+   "work_id": "mabinogi_heroes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闪避",
+     "value": 59
+    },
+    {
+     "label": "时装",
+     "value": 86
+    },
+    {
+     "label": "双剑",
+     "value": 97
+    },
+    {
+     "label": "韧性",
+     "value": 30
+    },
+    {
+     "label": "沉稳",
+     "value": 45
+    },
+    {
+     "label": "抗压",
+     "value": 29
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "umineko_933",
+   "name": "右代宫战人",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "幻想",
+     "value": 44
+    },
+    {
+     "label": "密室",
+     "value": 98
+    },
+    {
+     "label": "魔女",
+     "value": 25
+    },
+    {
+     "label": "推理",
+     "value": 29
+    },
+    {
+     "label": "气场",
+     "value": 83
+    },
+    {
+     "label": "亲和",
+     "value": 74
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "umineko_944",
+   "name": "贝阿朵莉切",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "棋局",
+     "value": 62
+    },
+    {
+     "label": "推理",
+     "value": 72
+    },
+    {
+     "label": "魔女",
+     "value": 95
+    },
+    {
+     "label": "密室",
+     "value": 62
+    },
+    {
+     "label": "直觉",
+     "value": 73
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_924",
+   "name": "右代宫金蔵",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 32
+    },
+    {
+     "label": "幻想",
+     "value": 33
+    },
+    {
+     "label": "棋局",
+     "value": 29
+    },
+    {
+     "label": "气势",
+     "value": 71
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    },
+    {
+     "label": "直觉",
+     "value": 84
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_925",
+   "name": "右代宫蔵臼",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棋局",
+     "value": 98
+    },
+    {
+     "label": "推理",
+     "value": 37
+    },
+    {
+     "label": "魔女",
+     "value": 61
+    },
+    {
+     "label": "密室",
+     "value": 91
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_926",
+   "name": "右代宫夏妃",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "密室",
+     "value": 49
+    },
+    {
+     "label": "推理",
+     "value": 28
+    },
+    {
+     "label": "黄金",
+     "value": 30
+    },
+    {
+     "label": "布局",
+     "value": 45
+    },
+    {
+     "label": "计算",
+     "value": 87
+    },
+    {
+     "label": "精细",
+     "value": 72
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_927",
+   "name": "右代宫朱志香",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "密室",
+     "value": 98
+    },
+    {
+     "label": "幻想",
+     "value": 39
+    },
+    {
+     "label": "黄金",
+     "value": 63
+    },
+    {
+     "label": "棋局",
+     "value": 52
+    },
+    {
+     "label": "分寸",
+     "value": 61
+    },
+    {
+     "label": "察言",
+     "value": 80
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_928",
+   "name": "右代宫绘羽",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棋局",
+     "value": 84
+    },
+    {
+     "label": "黄金",
+     "value": 31
+    },
+    {
+     "label": "幻想",
+     "value": 90
+    },
+    {
+     "label": "密室",
+     "value": 35
+    },
+    {
+     "label": "沉稳",
+     "value": 25
+    },
+    {
+     "label": "忍耐",
+     "value": 30
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_929",
+   "name": "右代宫秀吉",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "黄金",
+     "value": 70
+    },
+    {
+     "label": "魔女",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    },
+    {
+     "label": "分寸",
+     "value": 37
+    },
+    {
+     "label": "义气",
+     "value": 86
+    },
+    {
+     "label": "抗压",
+     "value": 70
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_930",
+   "name": "右代宫譲治",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 75
+    },
+    {
+     "label": "魔女",
+     "value": 93
+    },
+    {
+     "label": "密室",
+     "value": 90
+    },
+    {
+     "label": "幻想",
+     "value": 46
+    },
+    {
+     "label": "洞察",
+     "value": 39
+    },
+    {
+     "label": "布局",
+     "value": 54
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_931",
+   "name": "右代宫留弗夫",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棋局",
+     "value": 93
+    },
+    {
+     "label": "魔女",
+     "value": 78
+    },
+    {
+     "label": "幻想",
+     "value": 52
+    },
+    {
+     "label": "预兆",
+     "value": 54
+    },
+    {
+     "label": "通感",
+     "value": 82
+    },
+    {
+     "label": "灵觉",
+     "value": 50
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_932",
+   "name": "右代宫雾江",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棋局",
+     "value": 77
+    },
+    {
+     "label": "密室",
+     "value": 68
+    },
+    {
+     "label": "耐力",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "胆识",
+     "value": 45
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "umineko_935",
+   "name": "右代宫缘寿",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "黄金",
+     "value": 77
+    },
+    {
+     "label": "幻想",
+     "value": 59
+    },
+    {
+     "label": "密室",
+     "value": 43
+    },
+    {
+     "label": "魔女",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 91
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "umineko_936",
+   "name": "右代宫楼座",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幻想",
+     "value": 83
+    },
+    {
+     "label": "魔女",
+     "value": 37
+    },
+    {
+     "label": "棋局",
+     "value": 32
+    },
+    {
+     "label": "灵觉",
+     "value": 40
+    },
+    {
+     "label": "通感",
+     "value": 85
+    },
+    {
+     "label": "预兆",
+     "value": 76
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "umineko_937",
+   "name": "右代宫真里亚",
+   "source": "海猫鸣泣之时",
+   "work_id": "umineko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "密室",
+     "value": 73
+    },
+    {
+     "label": "棋局",
+     "value": 82
+    },
+    {
+     "label": "通感",
+     "value": 46
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "预兆",
+     "value": 41
+    },
+    {
+     "label": "压迫感",
+     "value": 83
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_21896",
+   "name": "伍柏·弗莱贝格",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "打工",
+     "value": 93
+    },
+    {
+     "label": "女儿",
+     "value": 64
+    },
+    {
+     "label": "剑术",
+     "value": 79
+    },
+    {
+     "label": "爆发力",
+     "value": 57
+    },
+    {
+     "label": "胆识",
+     "value": 92
+    },
+    {
+     "label": "气势",
+     "value": 64
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128822",
+   "name": "露丝·弗莱贝格",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "结局",
+     "value": 52
+    },
+    {
+     "label": "魔法",
+     "value": 55
+    },
+    {
+     "label": "养育",
+     "value": 26
+    },
+    {
+     "label": "忍耐",
+     "value": 42
+    },
+    {
+     "label": "沉稳",
+     "value": 91
+    },
+    {
+     "label": "隐秘",
+     "value": 82
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128827",
+   "name": "格温妮丝·克莱蒙德",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女儿",
+     "value": 51
+    },
+    {
+     "label": "打工",
+     "value": 72
+    },
+    {
+     "label": "剑术",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 61
+    },
+    {
+     "label": "执念",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 64
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128828",
+   "name": "肯尼斯·克莱蒙德",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打工",
+     "value": 92
+    },
+    {
+     "label": "女儿",
+     "value": 91
+    },
+    {
+     "label": "剑术",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 30
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 53
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128830",
+   "name": "妮娜·汉德",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打工",
+     "value": 80
+    },
+    {
+     "label": "女儿",
+     "value": 69
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    },
+    {
+     "label": "气势",
+     "value": 89
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128832",
+   "name": "莫娜·阿尔布莱希特",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 73
+    },
+    {
+     "label": "女儿",
+     "value": 77
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 91
+    },
+    {
+     "label": "专注",
+     "value": 37
+    },
+    {
+     "label": "节奏",
+     "value": 36
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128834",
+   "name": "哈克特·芒斯得",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打工",
+     "value": 70
+    },
+    {
+     "label": "魔法",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 31
+    },
+    {
+     "label": "养育",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 74
+    },
+    {
+     "label": "手法",
+     "value": 85
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "volcano_princess_128836",
+   "name": "本森·穆勒",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 82
+    },
+    {
+     "label": "打工",
+     "value": 40
+    },
+    {
+     "label": "结局",
+     "value": 50
+    },
+    {
+     "label": "女儿",
+     "value": 96
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    },
+    {
+     "label": "抗压",
+     "value": 64
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_128837",
+   "name": "泽·雷克",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "结局",
+     "value": 88
+    },
+    {
+     "label": "打工",
+     "value": 79
+    },
+    {
+     "label": "魔法",
+     "value": 71
+    },
+    {
+     "label": "剑术",
+     "value": 32
+    },
+    {
+     "label": "忍耐",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 36
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_128840",
+   "name": "朗·希尔",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女儿",
+     "value": 42
+    },
+    {
+     "label": "打工",
+     "value": 47
+    },
+    {
+     "label": "剑术",
+     "value": 87
+    },
+    {
+     "label": "手法",
+     "value": 48
+    },
+    {
+     "label": "平衡",
+     "value": 74
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_128842",
+   "name": "克雷格·惠尔",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 75
+    },
+    {
+     "label": "魔法",
+     "value": 28
+    },
+    {
+     "label": "打工",
+     "value": 68
+    },
+    {
+     "label": "结局",
+     "value": 35
+    },
+    {
+     "label": "预兆",
+     "value": 52
+    },
+    {
+     "label": "通感",
+     "value": 82
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_129218",
+   "name": "丽贝卡·艾拉",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "养育",
+     "value": 85
+    },
+    {
+     "label": "剑术",
+     "value": 42
+    },
+    {
+     "label": "魔法",
+     "value": 45
+    },
+    {
+     "label": "打工",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 65
+    },
+    {
+     "label": "察言",
+     "value": 51
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_129219",
+   "name": "康妮·费科",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女儿",
+     "value": 89
+    },
+    {
+     "label": "养育",
+     "value": 32
+    },
+    {
+     "label": "剑术",
+     "value": 60
+    },
+    {
+     "label": "魔法",
+     "value": 53
+    },
+    {
+     "label": "静观",
+     "value": 27
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "volcano_princess_129220",
+   "name": "玛丽·罗根",
+   "source": "火山的女儿",
+   "work_id": "volcano_princess",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 42
+    },
+    {
+     "label": "养育",
+     "value": 59
+    },
+    {
+     "label": "女儿",
+     "value": 76
+    },
+    {
+     "label": "结局",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "soulcalibur_64531",
+   "name": "艾薇",
+   "source": "灵魂能力",
+   "work_id": "soulcalibur",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 58
+    },
+    {
+     "label": "连段",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 44
+    },
+    {
+     "label": "沉稳",
+     "value": 63
+    },
+    {
+     "label": "灵觉",
+     "value": 89
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "soulcalibur_64532",
+   "name": "成美那",
+   "source": "灵魂能力",
+   "work_id": "soulcalibur",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "侧移",
+     "value": 64
+    },
+    {
+     "label": "连段",
+     "value": 94
+    },
+    {
+     "label": "剑技",
+     "value": 92
+    },
+    {
+     "label": "武器",
+     "value": 26
+    },
+    {
+     "label": "平衡",
+     "value": 31
+    },
+    {
+     "label": "手法",
+     "value": 29
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "soulcalibur_64533",
+   "name": "索菲蒂亚·亚历山德鲁",
+   "source": "灵魂能力",
+   "work_id": "soulcalibur",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侧移",
+     "value": 64
+    },
+    {
+     "label": "灵魂",
+     "value": 43
+    },
+    {
+     "label": "剑技",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 53
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    },
+    {
+     "label": "计算",
+     "value": 94
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "soulcalibur_64534",
+   "name": "多喜",
+   "source": "灵魂能力",
+   "work_id": "soulcalibur",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "武器",
+     "value": 98
+    },
+    {
+     "label": "灵魂",
+     "value": 78
+    },
+    {
+     "label": "投技",
+     "value": 59
+    },
+    {
+     "label": "侧移",
+     "value": 70
+    },
+    {
+     "label": "说服",
+     "value": 67
+    },
+    {
+     "label": "察言",
+     "value": 93
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "soulcalibur_64536",
+   "name": "柴香华",
+   "source": "灵魂能力",
+   "work_id": "soulcalibur",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 35
+    },
+    {
+     "label": "侧移",
+     "value": 66
+    },
+    {
+     "label": "剑技",
+     "value": 87
+    },
+    {
+     "label": "压迫感",
+     "value": 75
+    },
+    {
+     "label": "耐力",
+     "value": 73
+    },
+    {
+     "label": "胆识",
+     "value": 95
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "bomberman_157078",
+   "name": "白炸弹人",
+   "source": "炸弹人",
+   "work_id": "bomberman",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "迷宫",
+     "value": 41
+    },
+    {
+     "label": "躲闪",
+     "value": 75
+    },
+    {
+     "label": "连锁",
+     "value": 87
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    },
+    {
+     "label": "爆发力",
+     "value": 51
+    },
+    {
+     "label": "应变",
+     "value": 59
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80757",
+   "name": "主人公",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "炼金",
+     "value": 56
+    },
+    {
+     "label": "调合",
+     "value": 57
+    },
+    {
+     "label": "采集",
+     "value": 85
+    },
+    {
+     "label": "配方",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 29
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80758",
+   "name": "主人公",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "配方",
+     "value": 43
+    },
+    {
+     "label": "冒险",
+     "value": 63
+    },
+    {
+     "label": "调合",
+     "value": 60
+    },
+    {
+     "label": "平衡",
+     "value": 92
+    },
+    {
+     "label": "节奏",
+     "value": 40
+    },
+    {
+     "label": "气场",
+     "value": 76
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80759",
+   "name": "凤仙花春兰",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "配方",
+     "value": 52
+    },
+    {
+     "label": "采集",
+     "value": 90
+    },
+    {
+     "label": "调合",
+     "value": 25
+    },
+    {
+     "label": "炼金",
+     "value": 48
+    },
+    {
+     "label": "直觉",
+     "value": 25
+    },
+    {
+     "label": "气势",
+     "value": 82
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80760",
+   "name": "凤仙花梅",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁锅",
+     "value": 33
+    },
+    {
+     "label": "调合",
+     "value": 76
+    },
+    {
+     "label": "通感",
+     "value": 47
+    },
+    {
+     "label": "灵觉",
+     "value": 76
+    },
+    {
+     "label": "预兆",
+     "value": 50
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80761",
+   "name": "薄荷",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "调合",
+     "value": 28
+    },
+    {
+     "label": "炼金",
+     "value": 54
+    },
+    {
+     "label": "冒险",
+     "value": 44
+    },
+    {
+     "label": "铁锅",
+     "value": 93
+    },
+    {
+     "label": "察言",
+     "value": 80
+    },
+    {
+     "label": "说服",
+     "value": 88
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80762",
+   "name": "索雷尔",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁锅",
+     "value": 85
+    },
+    {
+     "label": "炼金",
+     "value": 57
+    },
+    {
+     "label": "采集",
+     "value": 48
+    },
+    {
+     "label": "耐力",
+     "value": 71
+    },
+    {
+     "label": "直觉",
+     "value": 53
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80763",
+   "name": "索雷尔·奥泽尤",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "采集",
+     "value": 51
+    },
+    {
+     "label": "炼金",
+     "value": 87
+    },
+    {
+     "label": "铁锅",
+     "value": 32
+    },
+    {
+     "label": "压迫感",
+     "value": 28
+    },
+    {
+     "label": "爆发力",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 33
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "atelier_series_80764",
+   "name": "茴藿香",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冒险",
+     "value": 96
+    },
+    {
+     "label": "配方",
+     "value": 46
+    },
+    {
+     "label": "调合",
+     "value": 50
+    },
+    {
+     "label": "气势",
+     "value": 36
+    },
+    {
+     "label": "胆识",
+     "value": 75
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80765",
+   "name": "阿妮丝·弗尼克",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "配方",
+     "value": 47
+    },
+    {
+     "label": "冒险",
+     "value": 93
+    },
+    {
+     "label": "调合",
+     "value": 27
+    },
+    {
+     "label": "计算",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 40
+    },
+    {
+     "label": "应变",
+     "value": 59
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80766",
+   "name": "水芹",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁锅",
+     "value": 45
+    },
+    {
+     "label": "调合",
+     "value": 34
+    },
+    {
+     "label": "平衡",
+     "value": 46
+    },
+    {
+     "label": "精细",
+     "value": 97
+    },
+    {
+     "label": "专注",
+     "value": 69
+    },
+    {
+     "label": "察言",
+     "value": 96
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80767",
+   "name": "赫泽尔",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "配方",
+     "value": 94
+    },
+    {
+     "label": "采集",
+     "value": 43
+    },
+    {
+     "label": "调合",
+     "value": 93
+    },
+    {
+     "label": "炼金",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 42
+    },
+    {
+     "label": "执念",
+     "value": 78
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80768",
+   "name": "维斯提利亚",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金",
+     "value": 47
+    },
+    {
+     "label": "冒险",
+     "value": 64
+    },
+    {
+     "label": "铁锅",
+     "value": 94
+    },
+    {
+     "label": "配方",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 92
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80769",
+   "name": "希丝尔",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金",
+     "value": 74
+    },
+    {
+     "label": "铁锅",
+     "value": 28
+    },
+    {
+     "label": "采集",
+     "value": 55
+    },
+    {
+     "label": "察言",
+     "value": 95
+    },
+    {
+     "label": "义气",
+     "value": 73
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "atelier_series_80770",
+   "name": "圣约翰草",
+   "source": "炼金工房",
+   "work_id": "atelier_series",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁锅",
+     "value": 55
+    },
+    {
+     "label": "炼金",
+     "value": 74
+    },
+    {
+     "label": "采集",
+     "value": 87
+    },
+    {
+     "label": "说服",
+     "value": 96
+    },
+    {
+     "label": "气场",
+     "value": 32
+    },
+    {
+     "label": "察言",
+     "value": 80
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "bayonetta_19877",
+   "name": "贝优妮塔",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "时停",
+     "value": 56
+    },
+    {
+     "label": "双枪",
+     "value": 33
+    },
+    {
+     "label": "长发",
+     "value": 64
+    },
+    {
+     "label": "恶魔",
+     "value": 91
+    },
+    {
+     "label": "恢复",
+     "value": 26
+    },
+    {
+     "label": "韧性",
+     "value": 93
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "bayonetta_21430",
+   "name": "卢卡",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 95
+    },
+    {
+     "label": "高跟鞋",
+     "value": 34
+    },
+    {
+     "label": "双枪",
+     "value": 48
+    },
+    {
+     "label": "平衡",
+     "value": 33
+    },
+    {
+     "label": "精细",
+     "value": 66
+    },
+    {
+     "label": "专注",
+     "value": 84
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "bayonetta_21431",
+   "name": "贞德",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "高跟鞋",
+     "value": 64
+    },
+    {
+     "label": "时停",
+     "value": 82
+    },
+    {
+     "label": "双枪",
+     "value": 49
+    },
+    {
+     "label": "长发",
+     "value": 68
+    },
+    {
+     "label": "说服",
+     "value": 86
+    },
+    {
+     "label": "义气",
+     "value": 48
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "bayonetta_21432",
+   "name": "塞雷莎",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "长发",
+     "value": 58
+    },
+    {
+     "label": "时停",
+     "value": 62
+    },
+    {
+     "label": "连击",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "bayonetta_21433",
+   "name": "巴尔德",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "高跟鞋",
+     "value": 48
+    },
+    {
+     "label": "长发",
+     "value": 89
+    },
+    {
+     "label": "察言",
+     "value": 38
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    },
+    {
+     "label": "忍耐",
+     "value": 86
+    },
+    {
+     "label": "执念",
+     "value": 25
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "bayonetta_21434",
+   "name": "罗丹",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时停",
+     "value": 42
+    },
+    {
+     "label": "双枪",
+     "value": 30
+    },
+    {
+     "label": "长发",
+     "value": 75
+    },
+    {
+     "label": "恶魔",
+     "value": 84
+    },
+    {
+     "label": "谈判",
+     "value": 51
+    },
+    {
+     "label": "洞察",
+     "value": 95
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "bayonetta_21435",
+   "name": "恩佐",
+   "source": "猎天使魔女",
+   "work_id": "bayonetta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "长发",
+     "value": 92
+    },
+    {
+     "label": "时停",
+     "value": 95
+    },
+    {
+     "label": "连击",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 64
+    },
+    {
+     "label": "感知",
+     "value": 55
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  }
+ ]
+}

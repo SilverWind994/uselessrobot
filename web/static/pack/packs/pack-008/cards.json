@@ -1,0 +1,3749 @@
+{
+ "pack": "pack-008",
+ "cards": [
+  {
+   "id": "hunter_x_hunter_6497",
+   "name": "小杰·富力士",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 35
+    },
+    {
+     "label": "念兽",
+     "value": 89
+    },
+    {
+     "label": "杀气",
+     "value": 27
+    },
+    {
+     "label": "智斗",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_6550",
+   "name": "奇犽·揍敌客",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "念能力",
+     "value": 98
+    },
+    {
+     "label": "猎人执照",
+     "value": 26
+    },
+    {
+     "label": "杀气",
+     "value": 71
+    },
+    {
+     "label": "追踪",
+     "value": 34
+    },
+    {
+     "label": "静观",
+     "value": 31
+    },
+    {
+     "label": "隐秘",
+     "value": 85
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_6551",
+   "name": "酷拉皮卡",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "猎人执照",
+     "value": 46
+    },
+    {
+     "label": "追踪",
+     "value": 52
+    },
+    {
+     "label": "智斗",
+     "value": 93
+    },
+    {
+     "label": "念能力",
+     "value": 38
+    },
+    {
+     "label": "察言",
+     "value": 80
+    },
+    {
+     "label": "义气",
+     "value": 92
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_14097",
+   "name": "雷欧力·帕拉丁奈特",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 77
+    },
+    {
+     "label": "强化系",
+     "value": 92
+    },
+    {
+     "label": "追踪",
+     "value": 51
+    },
+    {
+     "label": "杀气",
+     "value": 31
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_5073",
+   "name": "西索·莫罗",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "强化系",
+     "value": 88
+    },
+    {
+     "label": "智斗",
+     "value": 95
+    },
+    {
+     "label": "念兽",
+     "value": 26
+    },
+    {
+     "label": "念能力",
+     "value": 35
+    },
+    {
+     "label": "忍耐",
+     "value": 46
+    },
+    {
+     "label": "执念",
+     "value": 78
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_8873",
+   "name": "米特",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人执照",
+     "value": 57
+    },
+    {
+     "label": "强化系",
+     "value": 39
+    },
+    {
+     "label": "念能力",
+     "value": 95
+    },
+    {
+     "label": "追踪",
+     "value": 30
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    },
+    {
+     "label": "爆发力",
+     "value": 38
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_23302",
+   "name": "艾萨克·尼特罗",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "念兽",
+     "value": 28
+    },
+    {
+     "label": "追踪",
+     "value": 96
+    },
+    {
+     "label": "念能力",
+     "value": 88
+    },
+    {
+     "label": "强化系",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 58
+    },
+    {
+     "label": "气场",
+     "value": 65
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_27039",
+   "name": "凯特",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人执照",
+     "value": 50
+    },
+    {
+     "label": "杀气",
+     "value": 84
+    },
+    {
+     "label": "追踪",
+     "value": 54
+    },
+    {
+     "label": "强化系",
+     "value": 63
+    },
+    {
+     "label": "通感",
+     "value": 91
+    },
+    {
+     "label": "预兆",
+     "value": 34
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_27148",
+   "name": "金·富力士",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "念能力",
+     "value": 40
+    },
+    {
+     "label": "追踪",
+     "value": 84
+    },
+    {
+     "label": "念兽",
+     "value": 67
+    },
+    {
+     "label": "杀气",
+     "value": 49
+    },
+    {
+     "label": "执念",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 46
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_36965",
+   "name": "库洛洛·鲁西鲁",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 61
+    },
+    {
+     "label": "念能力",
+     "value": 97
+    },
+    {
+     "label": "杀气",
+     "value": 69
+    },
+    {
+     "label": "强化系",
+     "value": 74
+    },
+    {
+     "label": "抗压",
+     "value": 31
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "hunter_x_hunter_65699",
+   "name": "派克诺妲",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 60
+    },
+    {
+     "label": "猎人执照",
+     "value": 69
+    },
+    {
+     "label": "念兽",
+     "value": 64
+    },
+    {
+     "label": "强化系",
+     "value": 62
+    },
+    {
+     "label": "计算",
+     "value": 46
+    },
+    {
+     "label": "应变",
+     "value": 96
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "hunter_x_hunter_65700",
+   "name": "信长·哈查马",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "念兽",
+     "value": 87
+    },
+    {
+     "label": "念能力",
+     "value": 71
+    },
+    {
+     "label": "猎人执照",
+     "value": 73
+    },
+    {
+     "label": "杀气",
+     "value": 78
+    },
+    {
+     "label": "计算",
+     "value": 49
+    },
+    {
+     "label": "布局",
+     "value": 91
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "hunter_x_hunter_65701",
+   "name": "席巴·揍敌客",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人执照",
+     "value": 54
+    },
+    {
+     "label": "杀气",
+     "value": 69
+    },
+    {
+     "label": "追踪",
+     "value": 87
+    },
+    {
+     "label": "强化系",
+     "value": 73
+    },
+    {
+     "label": "抗压",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 46
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "hunter_x_hunter_65702",
+   "name": "杰诺·揍敌客",
+   "source": "全职猎人",
+   "work_id": "hunter_x_hunter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 39
+    },
+    {
+     "label": "念兽",
+     "value": 62
+    },
+    {
+     "label": "念能力",
+     "value": 98
+    },
+    {
+     "label": "猎人执照",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 92
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_33119",
+   "name": "利姆鲁·特恩佩斯特",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "智囊",
+     "value": 25
+    },
+    {
+     "label": "技能",
+     "value": 91
+    },
+    {
+     "label": "拟态",
+     "value": 33
+    },
+    {
+     "label": "魔物",
+     "value": 85
+    },
+    {
+     "label": "亲和",
+     "value": 66
+    },
+    {
+     "label": "察言",
+     "value": 58
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_7908",
+   "name": "大贤者",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔物",
+     "value": 34
+    },
+    {
+     "label": "转生",
+     "value": 69
+    },
+    {
+     "label": "拟态",
+     "value": 68
+    },
+    {
+     "label": "吞噬",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 34
+    },
+    {
+     "label": "分寸",
+     "value": 92
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_63520",
+   "name": "维鲁多拉·特恩佩斯特",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "统率",
+     "value": 37
+    },
+    {
+     "label": "技能",
+     "value": 95
+    },
+    {
+     "label": "吞噬",
+     "value": 89
+    },
+    {
+     "label": "拟态",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 69
+    },
+    {
+     "label": "预兆",
+     "value": 42
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_63521",
+   "name": "井泽静江",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "统率",
+     "value": 71
+    },
+    {
+     "label": "拟态",
+     "value": 68
+    },
+    {
+     "label": "智囊",
+     "value": 86
+    },
+    {
+     "label": "吞噬",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 37
+    },
+    {
+     "label": "压迫感",
+     "value": 59
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_63814",
+   "name": "红丸",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吞噬",
+     "value": 91
+    },
+    {
+     "label": "魔物",
+     "value": 25
+    },
+    {
+     "label": "技能",
+     "value": 90
+    },
+    {
+     "label": "转生",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 66
+    },
+    {
+     "label": "耐力",
+     "value": 25
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_63815",
+   "name": "朱菜",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智囊",
+     "value": 50
+    },
+    {
+     "label": "魔物",
+     "value": 28
+    },
+    {
+     "label": "转生",
+     "value": 25
+    },
+    {
+     "label": "拟态",
+     "value": 88
+    },
+    {
+     "label": "隐秘",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 61
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_63816",
+   "name": "紫苑",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智囊",
+     "value": 63
+    },
+    {
+     "label": "统率",
+     "value": 69
+    },
+    {
+     "label": "技能",
+     "value": 35
+    },
+    {
+     "label": "吞噬",
+     "value": 82
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "沉稳",
+     "value": 87
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "slime_63817",
+   "name": "苍影",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "统率",
+     "value": 46
+    },
+    {
+     "label": "拟态",
+     "value": 86
+    },
+    {
+     "label": "智囊",
+     "value": 93
+    },
+    {
+     "label": "吞噬",
+     "value": 40
+    },
+    {
+     "label": "隐秘",
+     "value": 68
+    },
+    {
+     "label": "静观",
+     "value": 37
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "slime_63818",
+   "name": "白老",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 26
+    },
+    {
+     "label": "拟态",
+     "value": 95
+    },
+    {
+     "label": "吞噬",
+     "value": 88
+    },
+    {
+     "label": "技能",
+     "value": 64
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 65
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "slime_63819",
+   "name": "米莉姆·纳瓦",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔物",
+     "value": 84
+    },
+    {
+     "label": "统率",
+     "value": 33
+    },
+    {
+     "label": "吞噬",
+     "value": 71
+    },
+    {
+     "label": "转生",
+     "value": 47
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    },
+    {
+     "label": "平衡",
+     "value": 62
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "slime_65042",
+   "name": "黑兵卫",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 46
+    },
+    {
+     "label": "转生",
+     "value": 83
+    },
+    {
+     "label": "统率",
+     "value": 60
+    },
+    {
+     "label": "拟态",
+     "value": 70
+    },
+    {
+     "label": "气势",
+     "value": 42
+    },
+    {
+     "label": "耐力",
+     "value": 95
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "slime_65043",
+   "name": "兰加",
+   "source": "关于我转生变成史莱姆这档事",
+   "work_id": "slime",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吞噬",
+     "value": 79
+    },
+    {
+     "label": "统率",
+     "value": 47
+    },
+    {
+     "label": "魔物",
+     "value": 82
+    },
+    {
+     "label": "拟态",
+     "value": 46
+    },
+    {
+     "label": "耐力",
+     "value": 48
+    },
+    {
+     "label": "压迫感",
+     "value": 36
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "yuri_on_ice_39819",
+   "name": "胜生勇利",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "情感",
+     "value": 41
+    },
+    {
+     "label": "步伐",
+     "value": 95
+    },
+    {
+     "label": "冰上",
+     "value": 39
+    },
+    {
+     "label": "手艺",
+     "value": 94
+    },
+    {
+     "label": "平衡",
+     "value": 30
+    },
+    {
+     "label": "手法",
+     "value": 43
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "yuri_on_ice_39820",
+   "name": "维克托·尼基福罗夫",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "编舞",
+     "value": 92
+    },
+    {
+     "label": "教练",
+     "value": 63
+    },
+    {
+     "label": "四周跳",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 50
+    },
+    {
+     "label": "执念",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 37
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "yuri_on_ice_39821",
+   "name": "尤里·普利谢茨基",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "情感",
+     "value": 28
+    },
+    {
+     "label": "编舞",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "计算",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    },
+    {
+     "label": "精细",
+     "value": 97
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "yuri_on_ice_44137",
+   "name": "西郡豪",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "编舞",
+     "value": 45
+    },
+    {
+     "label": "情感",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 95
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "执念",
+     "value": 30
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "yuri_on_ice_44712",
+   "name": "奥塔别克·阿尔京",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情感",
+     "value": 30
+    },
+    {
+     "label": "四周跳",
+     "value": 87
+    },
+    {
+     "label": "冰上",
+     "value": 53
+    },
+    {
+     "label": "编舞",
+     "value": 91
+    },
+    {
+     "label": "隐秘",
+     "value": 43
+    },
+    {
+     "label": "预兆",
+     "value": 57
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44713",
+   "name": "季光虹",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "编舞",
+     "value": 96
+    },
+    {
+     "label": "四周跳",
+     "value": 34
+    },
+    {
+     "label": "教练",
+     "value": 38
+    },
+    {
+     "label": "压迫感",
+     "value": 95
+    },
+    {
+     "label": "胆识",
+     "value": 78
+    },
+    {
+     "label": "耐力",
+     "value": 31
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44714",
+   "name": "克里斯托夫·贾科梅蒂",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冰上",
+     "value": 30
+    },
+    {
+     "label": "教练",
+     "value": 34
+    },
+    {
+     "label": "气势",
+     "value": 85
+    },
+    {
+     "label": "胆识",
+     "value": 84
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    },
+    {
+     "label": "布局",
+     "value": 41
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44715",
+   "name": "让·雅克·勒罗伊",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冰上",
+     "value": 26
+    },
+    {
+     "label": "编舞",
+     "value": 33
+    },
+    {
+     "label": "步伐",
+     "value": 95
+    },
+    {
+     "label": "教练",
+     "value": 98
+    },
+    {
+     "label": "计算",
+     "value": 39
+    },
+    {
+     "label": "应变",
+     "value": 55
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44716",
+   "name": "皮奇特·楚拉农",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "四周跳",
+     "value": 73
+    },
+    {
+     "label": "冰上",
+     "value": 73
+    },
+    {
+     "label": "编舞",
+     "value": 52
+    },
+    {
+     "label": "步伐",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 42
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44717",
+   "name": "米凯莱·克里斯皮诺",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 34
+    },
+    {
+     "label": "四周跳",
+     "value": 54
+    },
+    {
+     "label": "编舞",
+     "value": 75
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    },
+    {
+     "label": "计算",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 39
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44718",
+   "name": "南健次郎",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情感",
+     "value": 49
+    },
+    {
+     "label": "编舞",
+     "value": 52
+    },
+    {
+     "label": "谈判",
+     "value": 72
+    },
+    {
+     "label": "计算",
+     "value": 57
+    },
+    {
+     "label": "记忆",
+     "value": 46
+    },
+    {
+     "label": "平衡",
+     "value": 95
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_44719",
+   "name": "李承吉",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 32
+    },
+    {
+     "label": "四周跳",
+     "value": 95
+    },
+    {
+     "label": "编舞",
+     "value": 96
+    },
+    {
+     "label": "抗压",
+     "value": 62
+    },
+    {
+     "label": "恢复",
+     "value": 65
+    },
+    {
+     "label": "沉稳",
+     "value": 47
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_45160",
+   "name": "诸冈久志",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冰上",
+     "value": 97
+    },
+    {
+     "label": "情感",
+     "value": 37
+    },
+    {
+     "label": "步伐",
+     "value": 97
+    },
+    {
+     "label": "通感",
+     "value": 71
+    },
+    {
+     "label": "静观",
+     "value": 33
+    },
+    {
+     "label": "预兆",
+     "value": 42
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "yuri_on_ice_45750",
+   "name": "埃米尔·内克拉",
+   "source": "冰上的尤里",
+   "work_id": "yuri_on_ice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冰上",
+     "value": 96
+    },
+    {
+     "label": "编舞",
+     "value": 27
+    },
+    {
+     "label": "步伐",
+     "value": 86
+    },
+    {
+     "label": "教练",
+     "value": 54
+    },
+    {
+     "label": "忍耐",
+     "value": 38
+    },
+    {
+     "label": "执念",
+     "value": 64
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "hyouka_14822",
+   "name": "折木奉太郎",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 35
+    },
+    {
+     "label": "推理",
+     "value": 82
+    },
+    {
+     "label": "古籍",
+     "value": 98
+    },
+    {
+     "label": "节能",
+     "value": 42
+    },
+    {
+     "label": "韧性",
+     "value": 25
+    },
+    {
+     "label": "沉稳",
+     "value": 62
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_14823",
+   "name": "千反田爱瑠",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 85
+    },
+    {
+     "label": "甜点",
+     "value": 65
+    },
+    {
+     "label": "好奇",
+     "value": 61
+    },
+    {
+     "label": "节能",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 31
+    },
+    {
+     "label": "感知",
+     "value": 50
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_14824",
+   "name": "福部里志",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 88
+    },
+    {
+     "label": "节能",
+     "value": 44
+    },
+    {
+     "label": "甜点",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 60
+    },
+    {
+     "label": "记忆",
+     "value": 65
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_14825",
+   "name": "伊原摩耶花",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "古籍",
+     "value": 76
+    },
+    {
+     "label": "甜点",
+     "value": 43
+    },
+    {
+     "label": "爆发力",
+     "value": 87
+    },
+    {
+     "label": "直觉",
+     "value": 33
+    },
+    {
+     "label": "气势",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 64
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15973",
+   "name": "远垣内将司",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古籍",
+     "value": 60
+    },
+    {
+     "label": "节能",
+     "value": 55
+    },
+    {
+     "label": "好奇",
+     "value": 37
+    },
+    {
+     "label": "甜点",
+     "value": 41
+    },
+    {
+     "label": "感知",
+     "value": 86
+    },
+    {
+     "label": "灵觉",
+     "value": 96
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15974",
+   "name": "折木供惠",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 33
+    },
+    {
+     "label": "古籍",
+     "value": 69
+    },
+    {
+     "label": "好奇",
+     "value": 63
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 84
+    },
+    {
+     "label": "感知",
+     "value": 79
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15975",
+   "name": "糸鱼川养子",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 85
+    },
+    {
+     "label": "古籍",
+     "value": 92
+    },
+    {
+     "label": "节能",
+     "value": 63
+    },
+    {
+     "label": "好奇",
+     "value": 66
+    },
+    {
+     "label": "气势",
+     "value": 56
+    },
+    {
+     "label": "爆发力",
+     "value": 48
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15976",
+   "name": "入须冬实",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "好奇",
+     "value": 53
+    },
+    {
+     "label": "节能",
+     "value": 51
+    },
+    {
+     "label": "古籍",
+     "value": 92
+    },
+    {
+     "label": "推理",
+     "value": 71
+    },
+    {
+     "label": "执念",
+     "value": 56
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15977",
+   "name": "江波仓子",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古籍",
+     "value": 29
+    },
+    {
+     "label": "好奇",
+     "value": 29
+    },
+    {
+     "label": "观察",
+     "value": 92
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "说服",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 68
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15978",
+   "name": "善名梨绘",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "甜点",
+     "value": 49
+    },
+    {
+     "label": "古籍",
+     "value": 84
+    },
+    {
+     "label": "手法",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 62
+    },
+    {
+     "label": "手艺",
+     "value": 68
+    },
+    {
+     "label": "说服",
+     "value": 55
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "hyouka_15979",
+   "name": "善名嘉代",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "好奇",
+     "value": 31
+    },
+    {
+     "label": "古籍",
+     "value": 52
+    },
+    {
+     "label": "观察",
+     "value": 68
+    },
+    {
+     "label": "记忆",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 83
+    },
+    {
+     "label": "布局",
+     "value": 78
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "hyouka_15980",
+   "name": "中城顺哉",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 76
+    },
+    {
+     "label": "节能",
+     "value": 92
+    },
+    {
+     "label": "甜点",
+     "value": 57
+    },
+    {
+     "label": "洞察",
+     "value": 65
+    },
+    {
+     "label": "计算",
+     "value": 29
+    },
+    {
+     "label": "应变",
+     "value": 54
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "hyouka_15981",
+   "name": "羽场智博",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古籍",
+     "value": 98
+    },
+    {
+     "label": "好奇",
+     "value": 27
+    },
+    {
+     "label": "观察",
+     "value": 90
+    },
+    {
+     "label": "察言",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 71
+    },
+    {
+     "label": "分寸",
+     "value": 47
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "hyouka_15982",
+   "name": "泽木口美崎",
+   "source": "冰菓",
+   "work_id": "hyouka",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 38
+    },
+    {
+     "label": "古籍",
+     "value": 29
+    },
+    {
+     "label": "好奇",
+     "value": 72
+    },
+    {
+     "label": "义气",
+     "value": 39
+    },
+    {
+     "label": "说服",
+     "value": 95
+    },
+    {
+     "label": "沉稳",
+     "value": 88
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72744",
+   "name": "伍六七",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "重情",
+     "value": 86
+    },
+    {
+     "label": "理发",
+     "value": 55
+    },
+    {
+     "label": "专注",
+     "value": 34
+    },
+    {
+     "label": "手法",
+     "value": 44
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "气场",
+     "value": 52
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72745",
+   "name": "鸡大保",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "刺客",
+     "value": 94
+    },
+    {
+     "label": "理发",
+     "value": 60
+    },
+    {
+     "label": "剪刀",
+     "value": 93
+    },
+    {
+     "label": "搞怪",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 74
+    },
+    {
+     "label": "抗压",
+     "value": 40
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72746",
+   "name": "梅花十三",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "剪刀",
+     "value": 35
+    },
+    {
+     "label": "重情",
+     "value": 93
+    },
+    {
+     "label": "刺客",
+     "value": 27
+    },
+    {
+     "label": "忍耐",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 46
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72747",
+   "name": "小飞鸡",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "理发",
+     "value": 50
+    },
+    {
+     "label": "粤语",
+     "value": 28
+    },
+    {
+     "label": "搞怪",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 27
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    },
+    {
+     "label": "气场",
+     "value": 82
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72748",
+   "name": "可乐",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刺客",
+     "value": 37
+    },
+    {
+     "label": "剪刀",
+     "value": 59
+    },
+    {
+     "label": "重情",
+     "value": 37
+    },
+    {
+     "label": "压迫感",
+     "value": 68
+    },
+    {
+     "label": "直觉",
+     "value": 93
+    },
+    {
+     "label": "耐力",
+     "value": 71
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72749",
+   "name": "何大春",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞怪",
+     "value": 56
+    },
+    {
+     "label": "粤语",
+     "value": 40
+    },
+    {
+     "label": "理发",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 32
+    },
+    {
+     "label": "气场",
+     "value": 60
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "scissor_seven_72750",
+   "name": "江惠莲",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞怪",
+     "value": 74
+    },
+    {
+     "label": "理发",
+     "value": 41
+    },
+    {
+     "label": "粤语",
+     "value": 58
+    },
+    {
+     "label": "精细",
+     "value": 97
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 77
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72751",
+   "name": "猫小咪",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剪刀",
+     "value": 57
+    },
+    {
+     "label": "粤语",
+     "value": 60
+    },
+    {
+     "label": "谈判",
+     "value": 34
+    },
+    {
+     "label": "应变",
+     "value": 33
+    },
+    {
+     "label": "专注",
+     "value": 93
+    },
+    {
+     "label": "精细",
+     "value": 69
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72752",
+   "name": "汪疯",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刺客",
+     "value": 64
+    },
+    {
+     "label": "重情",
+     "value": 71
+    },
+    {
+     "label": "剪刀",
+     "value": 95
+    },
+    {
+     "label": "察言",
+     "value": 91
+    },
+    {
+     "label": "气场",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 39
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72753",
+   "name": "神医",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "粤语",
+     "value": 85
+    },
+    {
+     "label": "理发",
+     "value": 80
+    },
+    {
+     "label": "搞怪",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72754",
+   "name": "陈阿婆",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刺客",
+     "value": 72
+    },
+    {
+     "label": "粤语",
+     "value": 91
+    },
+    {
+     "label": "重情",
+     "value": 90
+    },
+    {
+     "label": "搞怪",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 33
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72755",
+   "name": "陈伯",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "理发",
+     "value": 69
+    },
+    {
+     "label": "重情",
+     "value": 46
+    },
+    {
+     "label": "分寸",
+     "value": 77
+    },
+    {
+     "label": "察言",
+     "value": 95
+    },
+    {
+     "label": "说服",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 93
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_72756",
+   "name": "斯坦国王子",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剪刀",
+     "value": 38
+    },
+    {
+     "label": "刺客",
+     "value": 97
+    },
+    {
+     "label": "重情",
+     "value": 63
+    },
+    {
+     "label": "气场",
+     "value": 29
+    },
+    {
+     "label": "亲和",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 89
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "scissor_seven_184556",
+   "name": "梅花大侠",
+   "source": "刺客伍六七",
+   "work_id": "scissor_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剪刀",
+     "value": 66
+    },
+    {
+     "label": "重情",
+     "value": 90
+    },
+    {
+     "label": "刺客",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 26
+    },
+    {
+     "label": "隐秘",
+     "value": 27
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "code_geass_1",
+   "name": "鲁路修·兰佩路基",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 83
+    },
+    {
+     "label": "谋略",
+     "value": 82
+    },
+    {
+     "label": "面具",
+     "value": 41
+    },
+    {
+     "label": "皇位",
+     "value": 59
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    },
+    {
+     "label": "韧性",
+     "value": 50
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "code_geass_2",
+   "name": "枢木朱雀",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 30
+    },
+    {
+     "label": "王者",
+     "value": 56
+    },
+    {
+     "label": "谋略",
+     "value": 58
+    },
+    {
+     "label": "机甲",
+     "value": 91
+    },
+    {
+     "label": "直觉",
+     "value": 94
+    },
+    {
+     "label": "气势",
+     "value": 41
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "code_geass_3",
+   "name": "C.C.",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 70
+    },
+    {
+     "label": "皇位",
+     "value": 38
+    },
+    {
+     "label": "谋略",
+     "value": 90
+    },
+    {
+     "label": "反叛",
+     "value": 52
+    },
+    {
+     "label": "韧性",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_2243",
+   "name": "红月卡莲",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "反叛",
+     "value": 61
+    },
+    {
+     "label": "机甲",
+     "value": 79
+    },
+    {
+     "label": "王者",
+     "value": 40
+    },
+    {
+     "label": "皇位",
+     "value": 64
+    },
+    {
+     "label": "察言",
+     "value": 48
+    },
+    {
+     "label": "说服",
+     "value": 84
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3272",
+   "name": "娜娜莉·兰佩路基",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 65
+    },
+    {
+     "label": "演技",
+     "value": 71
+    },
+    {
+     "label": "面具",
+     "value": 93
+    },
+    {
+     "label": "王者",
+     "value": 97
+    },
+    {
+     "label": "胆识",
+     "value": 62
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3437",
+   "name": "夏莉·菲内特",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 95
+    },
+    {
+     "label": "王者",
+     "value": 51
+    },
+    {
+     "label": "谋略",
+     "value": 64
+    },
+    {
+     "label": "机甲",
+     "value": 39
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "气场",
+     "value": 37
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3438",
+   "name": "米蕾·阿什弗德",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反叛",
+     "value": 63
+    },
+    {
+     "label": "王者",
+     "value": 59
+    },
+    {
+     "label": "面具",
+     "value": 44
+    },
+    {
+     "label": "演技",
+     "value": 44
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    },
+    {
+     "label": "谈判",
+     "value": 83
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3441",
+   "name": "拉克夏塔·恰拉",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 66
+    },
+    {
+     "label": "王者",
+     "value": 91
+    },
+    {
+     "label": "皇位",
+     "value": 67
+    },
+    {
+     "label": "面具",
+     "value": 77
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    },
+    {
+     "label": "精细",
+     "value": 25
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3443",
+   "name": "克洛维斯·拉·布里塔尼亚",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 44
+    },
+    {
+     "label": "面具",
+     "value": 69
+    },
+    {
+     "label": "皇位",
+     "value": 67
+    },
+    {
+     "label": "王者",
+     "value": 87
+    },
+    {
+     "label": "隐秘",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 49
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3454",
+   "name": "筿崎咲世子",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 43
+    },
+    {
+     "label": "谋略",
+     "value": 70
+    },
+    {
+     "label": "面具",
+     "value": 88
+    },
+    {
+     "label": "皇位",
+     "value": 51
+    },
+    {
+     "label": "预兆",
+     "value": 88
+    },
+    {
+     "label": "静观",
+     "value": 58
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3456",
+   "name": "利瓦尔·卡尔德蒙德",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 54
+    },
+    {
+     "label": "面具",
+     "value": 34
+    },
+    {
+     "label": "皇位",
+     "value": 72
+    },
+    {
+     "label": "王者",
+     "value": 92
+    },
+    {
+     "label": "爆发力",
+     "value": 35
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3461",
+   "name": "维蕾塔·努",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 54
+    },
+    {
+     "label": "演技",
+     "value": 50
+    },
+    {
+     "label": "面具",
+     "value": 83
+    },
+    {
+     "label": "王者",
+     "value": 37
+    },
+    {
+     "label": "节奏",
+     "value": 28
+    },
+    {
+     "label": "手艺",
+     "value": 85
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "code_geass_3462",
+   "name": "巴特雷·阿斯普里乌斯",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 87
+    },
+    {
+     "label": "皇位",
+     "value": 77
+    },
+    {
+     "label": "反叛",
+     "value": 29
+    },
+    {
+     "label": "面具",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 48
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "code_geass_3464",
+   "name": "杰雷米亚·哥特瓦尔德",
+   "source": "反叛的鲁路修",
+   "work_id": "code_geass",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 92
+    },
+    {
+     "label": "谋略",
+     "value": 42
+    },
+    {
+     "label": "王者",
+     "value": 27
+    },
+    {
+     "label": "演技",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 71
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_122787",
+   "name": "罗峰",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "星空",
+     "value": 31
+    },
+    {
+     "label": "感悟",
+     "value": 84
+    },
+    {
+     "label": "境界",
+     "value": 91
+    },
+    {
+     "label": "执念",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    },
+    {
+     "label": "忍耐",
+     "value": 32
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_122788",
+   "name": "徐欣",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "境界",
+     "value": 97
+    },
+    {
+     "label": "战意",
+     "value": 61
+    },
+    {
+     "label": "感悟",
+     "value": 79
+    },
+    {
+     "label": "修炼",
+     "value": 79
+    },
+    {
+     "label": "应变",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208609",
+   "name": "张昊白",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "蛮力",
+     "value": 44
+    },
+    {
+     "label": "感悟",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 71
+    },
+    {
+     "label": "应变",
+     "value": 36
+    },
+    {
+     "label": "精细",
+     "value": 87
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208610",
+   "name": "张泽龙",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "修炼",
+     "value": 43
+    },
+    {
+     "label": "战意",
+     "value": 48
+    },
+    {
+     "label": "蛮力",
+     "value": 91
+    },
+    {
+     "label": "察言",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 78
+    },
+    {
+     "label": "说服",
+     "value": 45
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208611",
+   "name": "张泽虎",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "感悟",
+     "value": 54
+    },
+    {
+     "label": "蛮力",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 41
+    },
+    {
+     "label": "胆识",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 95
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208612",
+   "name": "魏文",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战意",
+     "value": 57
+    },
+    {
+     "label": "蛮力",
+     "value": 96
+    },
+    {
+     "label": "修炼",
+     "value": 64
+    },
+    {
+     "label": "韧性",
+     "value": 80
+    },
+    {
+     "label": "忍耐",
+     "value": 57
+    },
+    {
+     "label": "抗压",
+     "value": 45
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208613",
+   "name": "龚心兰",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "星空",
+     "value": 41
+    },
+    {
+     "label": "战意",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 37
+    },
+    {
+     "label": "节奏",
+     "value": 88
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208614",
+   "name": "罗洪国",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "境界",
+     "value": 48
+    },
+    {
+     "label": "蛮力",
+     "value": 86
+    },
+    {
+     "label": "星空",
+     "value": 54
+    },
+    {
+     "label": "修炼",
+     "value": 76
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    },
+    {
+     "label": "精细",
+     "value": 76
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208615",
+   "name": "江年",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "蛮力",
+     "value": 29
+    },
+    {
+     "label": "境界",
+     "value": 75
+    },
+    {
+     "label": "战意",
+     "value": 88
+    },
+    {
+     "label": "感悟",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 29
+    },
+    {
+     "label": "忍耐",
+     "value": 55
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208616",
+   "name": "朱喜",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "感悟",
+     "value": 79
+    },
+    {
+     "label": "修炼",
+     "value": 46
+    },
+    {
+     "label": "星空",
+     "value": 78
+    },
+    {
+     "label": "蛮力",
+     "value": 60
+    },
+    {
+     "label": "专注",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208617",
+   "name": "邬通",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "蛮力",
+     "value": 82
+    },
+    {
+     "label": "境界",
+     "value": 53
+    },
+    {
+     "label": "战意",
+     "value": 59
+    },
+    {
+     "label": "感悟",
+     "value": 94
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208618",
+   "name": "白阳",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "境界",
+     "value": 34
+    },
+    {
+     "label": "感悟",
+     "value": 30
+    },
+    {
+     "label": "星空",
+     "value": 31
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "静观",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 25
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208619",
+   "name": "杨武",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "境界",
+     "value": 63
+    },
+    {
+     "label": "星空",
+     "value": 50
+    },
+    {
+     "label": "感悟",
+     "value": 55
+    },
+    {
+     "label": "压迫感",
+     "value": 63
+    },
+    {
+     "label": "气势",
+     "value": 63
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "tun_shi_xing_kong_208683",
+   "name": "眼镜蛇",
+   "source": "吞噬星空",
+   "work_id": "tun_shi_xing_kong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "蛮力",
+     "value": 83
+    },
+    {
+     "label": "境界",
+     "value": 71
+    },
+    {
+     "label": "战意",
+     "value": 39
+    },
+    {
+     "label": "感悟",
+     "value": 42
+    },
+    {
+     "label": "手艺",
+     "value": 83
+    },
+    {
+     "label": "手法",
+     "value": 68
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  }
+ ]
+}

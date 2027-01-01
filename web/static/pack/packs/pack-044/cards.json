@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-044",
+ "cards": [
+  {
+   "id": "pantheon_124743",
+   "name": "麦迪·金",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "代码",
+     "value": 89
+    },
+    {
+     "label": "界面",
+     "value": 53
+    },
+    {
+     "label": "上载",
+     "value": 53
+    },
+    {
+     "label": "渗透",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 33
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124745",
+   "name": "大卫·金",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "安全",
+     "value": 82
+    },
+    {
+     "label": "超算",
+     "value": 52
+    },
+    {
+     "label": "渗透",
+     "value": 41
+    },
+    {
+     "label": "上载",
+     "value": 35
+    },
+    {
+     "label": "手法",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 46
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124751",
+   "name": "卡斯宾",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "代码",
+     "value": 71
+    },
+    {
+     "label": "超算",
+     "value": 85
+    },
+    {
+     "label": "上载",
+     "value": 61
+    },
+    {
+     "label": "通感",
+     "value": 51
+    },
+    {
+     "label": "隐秘",
+     "value": 88
+    },
+    {
+     "label": "耐力",
+     "value": 26
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124752",
+   "name": "劳里·洛厄尔",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "上载",
+     "value": 51
+    },
+    {
+     "label": "界面",
+     "value": 86
+    },
+    {
+     "label": "代码",
+     "value": 43
+    },
+    {
+     "label": "安全",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 68
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124753",
+   "name": "昌达·维诺德",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "安全",
+     "value": 80
+    },
+    {
+     "label": "代码",
+     "value": 85
+    },
+    {
+     "label": "界面",
+     "value": 42
+    },
+    {
+     "label": "上载",
+     "value": 29
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    },
+    {
+     "label": "手法",
+     "value": 27
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124744",
+   "name": "艾伦·金",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "界面",
+     "value": 67
+    },
+    {
+     "label": "超算",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 82
+    },
+    {
+     "label": "手艺",
+     "value": 46
+    },
+    {
+     "label": "精细",
+     "value": 37
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124746",
+   "name": "斯蒂芬·霍尔斯特罗姆",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "安全",
+     "value": 65
+    },
+    {
+     "label": "代码",
+     "value": 49
+    },
+    {
+     "label": "界面",
+     "value": 54
+    },
+    {
+     "label": "上载",
+     "value": 47
+    },
+    {
+     "label": "耐力",
+     "value": 86
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124747",
+   "name": "彼得·瓦克斯曼",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超算",
+     "value": 92
+    },
+    {
+     "label": "代码",
+     "value": 72
+    },
+    {
+     "label": "上载",
+     "value": 64
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "平衡",
+     "value": 70
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124748",
+   "name": "朱利叶斯·波普",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超算",
+     "value": 85
+    },
+    {
+     "label": "代码",
+     "value": 63
+    },
+    {
+     "label": "上载",
+     "value": 69
+    },
+    {
+     "label": "直觉",
+     "value": 48
+    },
+    {
+     "label": "压迫感",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 93
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124749",
+   "name": "凯里",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "界面",
+     "value": 40
+    },
+    {
+     "label": "代码",
+     "value": 70
+    },
+    {
+     "label": "安全",
+     "value": 93
+    },
+    {
+     "label": "超算",
+     "value": 94
+    },
+    {
+     "label": "节奏",
+     "value": 35
+    },
+    {
+     "label": "专注",
+     "value": 63
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "pantheon_124750",
+   "name": "蕾妮",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "上载",
+     "value": 48
+    },
+    {
+     "label": "超算",
+     "value": 44
+    },
+    {
+     "label": "代码",
+     "value": 65
+    },
+    {
+     "label": "通感",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 47
+    },
+    {
+     "label": "预兆",
+     "value": 44
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "pantheon_124754",
+   "name": "阿吉特·普拉萨德",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "代码",
+     "value": 91
+    },
+    {
+     "label": "上载",
+     "value": 53
+    },
+    {
+     "label": "超算",
+     "value": 64
+    },
+    {
+     "label": "义气",
+     "value": 75
+    },
+    {
+     "label": "察言",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 50
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "pantheon_124755",
+   "name": "科迪·洛厄尔",
+   "source": "万神殿",
+   "work_id": "pantheon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超算",
+     "value": 71
+    },
+    {
+     "label": "安全",
+     "value": 87
+    },
+    {
+     "label": "代码",
+     "value": 67
+    },
+    {
+     "label": "界面",
+     "value": 70
+    },
+    {
+     "label": "隐秘",
+     "value": 42
+    },
+    {
+     "label": "通感",
+     "value": 90
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_74475",
+   "name": "长瀞早瀬",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 55
+    },
+    {
+     "label": "捉弄",
+     "value": 44
+    },
+    {
+     "label": "学姐",
+     "value": 84
+    },
+    {
+     "label": "画室",
+     "value": 53
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_87078",
+   "name": "八王子直人",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 40
+    },
+    {
+     "label": "画室",
+     "value": 90
+    },
+    {
+     "label": "手法",
+     "value": 41
+    },
+    {
+     "label": "专注",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 61
+    },
+    {
+     "label": "气场",
+     "value": 95
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_87079",
+   "name": "嘎摩酱",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "捉弄",
+     "value": 71
+    },
+    {
+     "label": "心动",
+     "value": 64
+    },
+    {
+     "label": "游泳",
+     "value": 56
+    },
+    {
+     "label": "损友",
+     "value": 32
+    },
+    {
+     "label": "压迫感",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_87080",
+   "name": "小吉",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "游泳",
+     "value": 84
+    },
+    {
+     "label": "捉弄",
+     "value": 77
+    },
+    {
+     "label": "画室",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    },
+    {
+     "label": "计算",
+     "value": 41
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_87081",
+   "name": "樱",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学姐",
+     "value": 37
+    },
+    {
+     "label": "画室",
+     "value": 45
+    },
+    {
+     "label": "损友",
+     "value": 34
+    },
+    {
+     "label": "游泳",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 90
+    },
+    {
+     "label": "感知",
+     "value": 52
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "nagatoro_96954",
+   "name": "须之宫纱奈",
+   "source": "不要欺负我、长瀞同学",
+   "work_id": "nagatoro",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "画室",
+     "value": 70
+    },
+    {
+     "label": "损友",
+     "value": 51
+    },
+    {
+     "label": "游泳",
+     "value": 40
+    },
+    {
+     "label": "心动",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 87
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12944",
+   "name": "小野寺律",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "漫画",
+     "value": 34
+    },
+    {
+     "label": "编辑",
+     "value": 66
+    },
+    {
+     "label": "心动",
+     "value": 90
+    },
+    {
+     "label": "校对",
+     "value": 52
+    },
+    {
+     "label": "沉稳",
+     "value": 55
+    },
+    {
+     "label": "执念",
+     "value": 84
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12945",
+   "name": "高野政宗",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "编辑",
+     "value": 91
+    },
+    {
+     "label": "初恋",
+     "value": 42
+    },
+    {
+     "label": "校对",
+     "value": 54
+    },
+    {
+     "label": "沉稳",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    },
+    {
+     "label": "抗压",
+     "value": 66
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12946",
+   "name": "羽鸟芳雪",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职场",
+     "value": 70
+    },
+    {
+     "label": "编辑",
+     "value": 29
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 32
+    },
+    {
+     "label": "手法",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 31
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12947",
+   "name": "吉野千秋",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职场",
+     "value": 85
+    },
+    {
+     "label": "心动",
+     "value": 48
+    },
+    {
+     "label": "漫画",
+     "value": 30
+    },
+    {
+     "label": "谈判",
+     "value": 59
+    },
+    {
+     "label": "计算",
+     "value": 51
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12948",
+   "name": "木佐翔太",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职场",
+     "value": 32
+    },
+    {
+     "label": "漫画",
+     "value": 33
+    },
+    {
+     "label": "心动",
+     "value": 82
+    },
+    {
+     "label": "灵觉",
+     "value": 61
+    },
+    {
+     "label": "通感",
+     "value": 84
+    },
+    {
+     "label": "预兆",
+     "value": 34
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_12949",
+   "name": "雪名皇",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职场",
+     "value": 60
+    },
+    {
+     "label": "初恋",
+     "value": 86
+    },
+    {
+     "label": "漫画",
+     "value": 62
+    },
+    {
+     "label": "编辑",
+     "value": 66
+    },
+    {
+     "label": "平衡",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 33
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_13002",
+   "name": "柳瀬优",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "编辑",
+     "value": 78
+    },
+    {
+     "label": "心动",
+     "value": 63
+    },
+    {
+     "label": "校对",
+     "value": 83
+    },
+    {
+     "label": "职场",
+     "value": 75
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_34858",
+   "name": "横泽隆史",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "漫画",
+     "value": 39
+    },
+    {
+     "label": "初恋",
+     "value": 58
+    },
+    {
+     "label": "职场",
+     "value": 95
+    },
+    {
+     "label": "校对",
+     "value": 42
+    },
+    {
+     "label": "忍耐",
+     "value": 97
+    },
+    {
+     "label": "执念",
+     "value": 66
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_35256",
+   "name": "美浓奏",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 84
+    },
+    {
+     "label": "职场",
+     "value": 94
+    },
+    {
+     "label": "漫画",
+     "value": 34
+    },
+    {
+     "label": "应变",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 67
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "sekaiichi_hatsukoi_7975",
+   "name": "井坂龙一郎",
+   "source": "世界第一初恋",
+   "work_id": "sekaiichi_hatsukoi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职场",
+     "value": 27
+    },
+    {
+     "label": "漫画",
+     "value": 58
+    },
+    {
+     "label": "心动",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 57
+    },
+    {
+     "label": "精细",
+     "value": 87
+    },
+    {
+     "label": "手法",
+     "value": 61
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_godfathers_54533",
+   "name": "银",
+   "source": "东京教父",
+   "work_id": "tokyo_godfathers",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "弃婴",
+     "value": 63
+    },
+    {
+     "label": "奇迹",
+     "value": 71
+    },
+    {
+     "label": "流浪",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 96
+    },
+    {
+     "label": "感知",
+     "value": 55
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_godfathers_54534",
+   "name": "花",
+   "source": "东京教父",
+   "work_id": "tokyo_godfathers",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "弃婴",
+     "value": 41
+    },
+    {
+     "label": "都市",
+     "value": 59
+    },
+    {
+     "label": "执念",
+     "value": 88
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 48
+    },
+    {
+     "label": "隐秘",
+     "value": 68
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "tokyo_godfathers_54535",
+   "name": "美由纪",
+   "source": "东京教父",
+   "work_id": "tokyo_godfathers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "弃婴",
+     "value": 82
+    },
+    {
+     "label": "都市",
+     "value": 29
+    },
+    {
+     "label": "计算",
+     "value": 82
+    },
+    {
+     "label": "布局",
+     "value": 29
+    },
+    {
+     "label": "节奏",
+     "value": 35
+    },
+    {
+     "label": "手艺",
+     "value": 72
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "tokyo_godfathers_54541",
+   "name": "清子",
+   "source": "东京教父",
+   "work_id": "tokyo_godfathers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "三人",
+     "value": 73
+    },
+    {
+     "label": "圣诞",
+     "value": 83
+    },
+    {
+     "label": "都市",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 84
+    },
+    {
+     "label": "感知",
+     "value": 49
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "tokyo_godfathers_54540",
+   "name": "出租车司机",
+   "source": "东京教父",
+   "work_id": "tokyo_godfathers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "三人",
+     "value": 69
+    },
+    {
+     "label": "奇迹",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 48
+    },
+    {
+     "label": "义气",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    },
+    {
+     "label": "沉稳",
+     "value": 76
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_116363",
+   "name": "久保渚咲",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 88
+    },
+    {
+     "label": "看电影",
+     "value": 59
+    },
+    {
+     "label": "冷淡",
+     "value": 29
+    },
+    {
+     "label": "药妆店",
+     "value": 93
+    },
+    {
+     "label": "直觉",
+     "value": 30
+    },
+    {
+     "label": "爆发力",
+     "value": 52
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_116364",
+   "name": "白石纯太",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "药妆店",
+     "value": 89
+    },
+    {
+     "label": "捉弄",
+     "value": 27
+    },
+    {
+     "label": "同桌",
+     "value": 73
+    },
+    {
+     "label": "心动",
+     "value": 72
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "义气",
+     "value": 83
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_120044",
+   "name": "久保明菜",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冷淡",
+     "value": 85
+    },
+    {
+     "label": "心动",
+     "value": 47
+    },
+    {
+     "label": "捉弄",
+     "value": 74
+    },
+    {
+     "label": "计算",
+     "value": 97
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "应变",
+     "value": 60
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_120045",
+   "name": "久保沙贵",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冷淡",
+     "value": 41
+    },
+    {
+     "label": "同桌",
+     "value": 75
+    },
+    {
+     "label": "平衡",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 65
+    },
+    {
+     "label": "精细",
+     "value": 49
+    },
+    {
+     "label": "义气",
+     "value": 82
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_120046",
+   "name": "工藤叶月",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "同桌",
+     "value": 53
+    },
+    {
+     "label": "看电影",
+     "value": 93
+    },
+    {
+     "label": "药妆店",
+     "value": 33
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 44
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_120047",
+   "name": "平玉绪",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "捉弄",
+     "value": 92
+    },
+    {
+     "label": "药妆店",
+     "value": 33
+    },
+    {
+     "label": "冷淡",
+     "value": 52
+    },
+    {
+     "label": "看电影",
+     "value": 49
+    },
+    {
+     "label": "韧性",
+     "value": 43
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "kubo_san_228645",
+   "name": "白石由惠",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 96
+    },
+    {
+     "label": "同桌",
+     "value": 67
+    },
+    {
+     "label": "捉弄",
+     "value": 68
+    },
+    {
+     "label": "药妆店",
+     "value": 34
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "手法",
+     "value": 98
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "kubo_san_228646",
+   "name": "白石诚太",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 63
+    },
+    {
+     "label": "看电影",
+     "value": 85
+    },
+    {
+     "label": "冷淡",
+     "value": 71
+    },
+    {
+     "label": "药妆店",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 93
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "kubo_san_228672",
+   "name": "云仙先生",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 49
+    },
+    {
+     "label": "看电影",
+     "value": 57
+    },
+    {
+     "label": "冷淡",
+     "value": 86
+    },
+    {
+     "label": "药妆店",
+     "value": 29
+    },
+    {
+     "label": "感知",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 79
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "kubo_san_228859",
+   "name": "水原晴己",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 76
+    },
+    {
+     "label": "看电影",
+     "value": 25
+    },
+    {
+     "label": "冷淡",
+     "value": 86
+    },
+    {
+     "label": "药妆店",
+     "value": 52
+    },
+    {
+     "label": "平衡",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 93
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "kubo_san_228862",
+   "name": "上田勇辉",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "看电影",
+     "value": 65
+    },
+    {
+     "label": "捉弄",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 36
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    },
+    {
+     "label": "韧性",
+     "value": 84
+    },
+    {
+     "label": "预兆",
+     "value": 78
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "kubo_san_230214",
+   "name": "须藤勇真",
+   "source": "久保同学不放过我",
+   "work_id": "kubo_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "药妆店",
+     "value": 80
+    },
+    {
+     "label": "同桌",
+     "value": 48
+    },
+    {
+     "label": "看电影",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 76
+    },
+    {
+     "label": "通感",
+     "value": 95
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "giovanni_island_176597",
+   "name": "濑能宽太",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战火",
+     "value": 47
+    },
+    {
+     "label": "火车",
+     "value": 27
+    },
+    {
+     "label": "思念",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 71
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "giovanni_island_176598",
+   "name": "濑能淳平",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战火",
+     "value": 97
+    },
+    {
+     "label": "火车",
+     "value": 52
+    },
+    {
+     "label": "思念",
+     "value": 28
+    },
+    {
+     "label": "静观",
+     "value": 46
+    },
+    {
+     "label": "灵觉",
+     "value": 51
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "giovanni_island_176599",
+   "name": "秀夫",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "岛屿",
+     "value": 75
+    },
+    {
+     "label": "桦太",
+     "value": 91
+    },
+    {
+     "label": "兄妹",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 38
+    },
+    {
+     "label": "预兆",
+     "value": 52
+    },
+    {
+     "label": "通感",
+     "value": 83
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "giovanni_island_176600",
+   "name": "米酱",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战火",
+     "value": 95
+    },
+    {
+     "label": "火车",
+     "value": 34
+    },
+    {
+     "label": "思念",
+     "value": 89
+    },
+    {
+     "label": "沉稳",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 67
+    },
+    {
+     "label": "韧性",
+     "value": 60
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "giovanni_island_176601",
+   "name": "佐和子",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄妹",
+     "value": 35
+    },
+    {
+     "label": "桦太",
+     "value": 79
+    },
+    {
+     "label": "岛屿",
+     "value": 52
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 95
+    },
+    {
+     "label": "恢复",
+     "value": 30
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "giovanni_island_176602",
+   "name": "濑能源藏",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "桦太",
+     "value": 36
+    },
+    {
+     "label": "思念",
+     "value": 69
+    },
+    {
+     "label": "岛屿",
+     "value": 69
+    },
+    {
+     "label": "战火",
+     "value": 84
+    },
+    {
+     "label": "计算",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 51
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "giovanni_island_176603",
+   "name": "濑能辰夫",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战火",
+     "value": 55
+    },
+    {
+     "label": "岛屿",
+     "value": 55
+    },
+    {
+     "label": "思念",
+     "value": 51
+    },
+    {
+     "label": "桦太",
+     "value": 90
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "义气",
+     "value": 42
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "giovanni_island_176604",
+   "name": "塔尼娅",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火车",
+     "value": 75
+    },
+    {
+     "label": "兄妹",
+     "value": 63
+    },
+    {
+     "label": "战火",
+     "value": 72
+    },
+    {
+     "label": "岛屿",
+     "value": 65
+    },
+    {
+     "label": "通感",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 85
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "giovanni_island_176605",
+   "name": "村长",
+   "source": "乔瓦尼之岛",
+   "work_id": "giovanni_island",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄妹",
+     "value": 37
+    },
+    {
+     "label": "思念",
+     "value": 43
+    },
+    {
+     "label": "胆识",
+     "value": 95
+    },
+    {
+     "label": "气势",
+     "value": 75
+    },
+    {
+     "label": "压迫感",
+     "value": 94
+    },
+    {
+     "label": "应变",
+     "value": 76
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "nine_satra_102503",
+   "name": "9",
+   "source": "九战寺",
+   "work_id": "nine_satra",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "寺院",
+     "value": 32
+    },
+    {
+     "label": "僧人",
+     "value": 92
+    },
+    {
+     "label": "降妖",
+     "value": 58
+    },
+    {
+     "label": "隐秘",
+     "value": 52
+    },
+    {
+     "label": "感知",
+     "value": 69
+    },
+    {
+     "label": "静观",
+     "value": 96
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "nine_satra_95167",
+   "name": "1",
+   "source": "九战寺",
+   "work_id": "nine_satra",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "佛力",
+     "value": 57
+    },
+    {
+     "label": "僧人",
+     "value": 67
+    },
+    {
+     "label": "因果",
+     "value": 78
+    },
+    {
+     "label": "寺院",
+     "value": 58
+    },
+    {
+     "label": "洞察",
+     "value": 40
+    },
+    {
+     "label": "应变",
+     "value": 86
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_8676",
+   "name": "藤泽浩纪",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "思念",
+     "value": 86
+    },
+    {
+     "label": "约定",
+     "value": 34
+    },
+    {
+     "label": "手法",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 68
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_33064",
+   "name": "泽渡佐由理",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "高塔",
+     "value": 29
+    },
+    {
+     "label": "思念",
+     "value": 98
+    },
+    {
+     "label": "飞行",
+     "value": 44
+    },
+    {
+     "label": "滑翔",
+     "value": 84
+    },
+    {
+     "label": "压迫感",
+     "value": 68
+    },
+    {
+     "label": "耐力",
+     "value": 63
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_33065",
+   "name": "白川拓也",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "约定",
+     "value": 40
+    },
+    {
+     "label": "飞行",
+     "value": 38
+    },
+    {
+     "label": "高塔",
+     "value": 82
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    },
+    {
+     "label": "压迫感",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 49
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_85845",
+   "name": "水野理佳",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "约定",
+     "value": 84
+    },
+    {
+     "label": "滑翔",
+     "value": 93
+    },
+    {
+     "label": "飞行",
+     "value": 61
+    },
+    {
+     "label": "思念",
+     "value": 30
+    },
+    {
+     "label": "手法",
+     "value": 57
+    },
+    {
+     "label": "精细",
+     "value": 64
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_85846",
+   "name": "笠原真希",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 69
+    },
+    {
+     "label": "高塔",
+     "value": 64
+    },
+    {
+     "label": "约定",
+     "value": 69
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    },
+    {
+     "label": "布局",
+     "value": 74
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_89358",
+   "name": "冈部",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "约定",
+     "value": 66
+    },
+    {
+     "label": "飞行",
+     "value": 77
+    },
+    {
+     "label": "高塔",
+     "value": 49
+    },
+    {
+     "label": "执念",
+     "value": 40
+    },
+    {
+     "label": "抗压",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 86
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_place_promised_in_our_early_days_89359",
+   "name": "富泽常夫",
+   "source": "云之彼端约定的地方",
+   "work_id": "the_place_promised_in_our_early_days",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "滑翔",
+     "value": 34
+    },
+    {
+     "label": "飞行",
+     "value": 89
+    },
+    {
+     "label": "思念",
+     "value": 87
+    },
+    {
+     "label": "高塔",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 47
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "oseam_14883",
+   "name": "吉孙",
+   "source": "五岁庵",
+   "work_id": "oseam",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "山林",
+     "value": 75
+    },
+    {
+     "label": "思念",
+     "value": 62
+    },
+    {
+     "label": "佛经",
+     "value": 98
+    },
+    {
+     "label": "姐弟",
+     "value": 51
+    },
+    {
+     "label": "通感",
+     "value": 38
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_11019",
+   "name": "五十岚丸太",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "血战",
+     "value": 51
+    },
+    {
+     "label": "罪之枝",
+     "value": 76
+    },
+    {
+     "label": "自由",
+     "value": 73
+    },
+    {
+     "label": "亲和",
+     "value": 59
+    },
+    {
+     "label": "说服",
+     "value": 79
+    },
+    {
+     "label": "气场",
+     "value": 88
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_11020",
+   "name": "小白",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "狂气",
+     "value": 51
+    },
+    {
+     "label": "血战",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 71
+    },
+    {
+     "label": "胆识",
+     "value": 68
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    },
+    {
+     "label": "谈判",
+     "value": 54
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_12930",
+   "name": "玛琪娜",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "罪之枝",
+     "value": 89
+    },
+    {
+     "label": "狂气",
+     "value": 93
+    },
+    {
+     "label": "自由",
+     "value": 27
+    },
+    {
+     "label": "越狱",
+     "value": 72
+    },
+    {
+     "label": "布局",
+     "value": 76
+    },
+    {
+     "label": "应变",
+     "value": 58
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_12931",
+   "name": "鹰见水名月",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "死囚",
+     "value": 52
+    },
+    {
+     "label": "越狱",
+     "value": 91
+    },
+    {
+     "label": "狂气",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    },
+    {
+     "label": "布局",
+     "value": 38
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_12932",
+   "name": "千地清正",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自由",
+     "value": 73
+    },
+    {
+     "label": "越狱",
+     "value": 32
+    },
+    {
+     "label": "血战",
+     "value": 37
+    },
+    {
+     "label": "死囚",
+     "value": 57
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "deadman_wonderland_12933",
+   "name": "玉木常长",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血战",
+     "value": 26
+    },
+    {
+     "label": "越狱",
+     "value": 59
+    },
+    {
+     "label": "自由",
+     "value": 48
+    },
+    {
+     "label": "狂气",
+     "value": 96
+    },
+    {
+     "label": "静观",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 75
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_12934",
+   "name": "鹰见羊",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "罪之枝",
+     "value": 43
+    },
+    {
+     "label": "死囚",
+     "value": 93
+    },
+    {
+     "label": "血战",
+     "value": 67
+    },
+    {
+     "label": "越狱",
+     "value": 69
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    },
+    {
+     "label": "恢复",
+     "value": 51
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_12935",
+   "name": "春日今日子",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血战",
+     "value": 82
+    },
+    {
+     "label": "死囚",
+     "value": 82
+    },
+    {
+     "label": "罪之枝",
+     "value": 66
+    },
+    {
+     "label": "狂气",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "布局",
+     "value": 32
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_13350",
+   "name": "剑峰凪",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血战",
+     "value": 86
+    },
+    {
+     "label": "狂气",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 55
+    },
+    {
+     "label": "察言",
+     "value": 73
+    },
+    {
+     "label": "气场",
+     "value": 66
+    },
+    {
+     "label": "忍耐",
+     "value": 52
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_13351",
+   "name": "东弦角",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂气",
+     "value": 32
+    },
+    {
+     "label": "越狱",
+     "value": 27
+    },
+    {
+     "label": "死囚",
+     "value": 86
+    },
+    {
+     "label": "通感",
+     "value": 97
+    },
+    {
+     "label": "静观",
+     "value": 53
+    },
+    {
+     "label": "预兆",
+     "value": 60
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_13352",
+   "name": "咲神卜卜",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血战",
+     "value": 98
+    },
+    {
+     "label": "自由",
+     "value": 56
+    },
+    {
+     "label": "罪之枝",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 62
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_33548",
+   "name": "六路文堂",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "越狱",
+     "value": 95
+    },
+    {
+     "label": "血战",
+     "value": 64
+    },
+    {
+     "label": "死囚",
+     "value": 52
+    },
+    {
+     "label": "罪之枝",
+     "value": 91
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 50
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_33550",
+   "name": "橙火花",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂气",
+     "value": 26
+    },
+    {
+     "label": "死囚",
+     "value": 97
+    },
+    {
+     "label": "越狱",
+     "value": 60
+    },
+    {
+     "label": "直觉",
+     "value": 43
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 27
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "deadman_wonderland_17529",
+   "name": "路人角色",
+   "source": "亡者幻境",
+   "work_id": "deadman_wonderland",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "死囚",
+     "value": 97
+    },
+    {
+     "label": "越狱",
+     "value": 73
+    },
+    {
+     "label": "狂气",
+     "value": 44
+    },
+    {
+     "label": "洞察",
+     "value": 41
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 66
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "eureka_seven_3797",
+   "name": "兰顿·萨斯顿",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "滑空",
+     "value": 92
+    },
+    {
+     "label": "光粒子",
+     "value": 72
+    },
+    {
+     "label": "滑板",
+     "value": 88
+    },
+    {
+     "label": "成长",
+     "value": 25
+    },
+    {
+     "label": "专注",
+     "value": 31
+    },
+    {
+     "label": "手法",
+     "value": 67
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "eureka_seven_13282",
+   "name": "优莱卡",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "珊瑚",
+     "value": 68
+    },
+    {
+     "label": "滑空",
+     "value": 89
+    },
+    {
+     "label": "滑板",
+     "value": 79
+    },
+    {
+     "label": "说服",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 84
+    },
+    {
+     "label": "察言",
+     "value": 76
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3796",
+   "name": "阿涅莫涅",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 76
+    },
+    {
+     "label": "机甲",
+     "value": 67
+    },
+    {
+     "label": "光粒子",
+     "value": 25
+    },
+    {
+     "label": "计算",
+     "value": 90
+    },
+    {
+     "label": "应变",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 72
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3798",
+   "name": "塔尔荷·结城",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "滑空",
+     "value": 86
+    },
+    {
+     "label": "珊瑚",
+     "value": 45
+    },
+    {
+     "label": "滑板",
+     "value": 47
+    },
+    {
+     "label": "气场",
+     "value": 73
+    },
+    {
+     "label": "说服",
+     "value": 64
+    },
+    {
+     "label": "亲和",
+     "value": 29
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3816",
+   "name": "梅德尔",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "滑空",
+     "value": 96
+    },
+    {
+     "label": "光粒子",
+     "value": 28
+    },
+    {
+     "label": "滑板",
+     "value": 66
+    },
+    {
+     "label": "成长",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 53
+    },
+    {
+     "label": "手艺",
+     "value": 42
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3819",
+   "name": "霍兰德·诺瓦克",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 61
+    },
+    {
+     "label": "光粒子",
+     "value": 28
+    },
+    {
+     "label": "成长",
+     "value": 48
+    },
+    {
+     "label": "察言",
+     "value": 90
+    },
+    {
+     "label": "气场",
+     "value": 29
+    },
+    {
+     "label": "说服",
+     "value": 96
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3821",
+   "name": "希尔达",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 47
+    },
+    {
+     "label": "滑板",
+     "value": 63
+    },
+    {
+     "label": "察言",
+     "value": 43
+    },
+    {
+     "label": "说服",
+     "value": 76
+    },
+    {
+     "label": "分寸",
+     "value": 34
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3826",
+   "name": "健吾",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 59
+    },
+    {
+     "label": "光粒子",
+     "value": 50
+    },
+    {
+     "label": "成长",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 27
+    },
+    {
+     "label": "洞察",
+     "value": 90
+    },
+    {
+     "label": "谈判",
+     "value": 34
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3831",
+   "name": "贡吉",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "滑空",
+     "value": 30
+    },
+    {
+     "label": "滑板",
+     "value": 69
+    },
+    {
+     "label": "珊瑚",
+     "value": 84
+    },
+    {
+     "label": "计算",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 83
+    },
+    {
+     "label": "洞察",
+     "value": 72
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3833",
+   "name": "沃兹",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "滑板",
+     "value": 54
+    },
+    {
+     "label": "珊瑚",
+     "value": 44
+    },
+    {
+     "label": "滑空",
+     "value": 85
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "气势",
+     "value": 28
+    },
+    {
+     "label": "直觉",
+     "value": 74
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3834",
+   "name": "吉洁特",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 61
+    },
+    {
+     "label": "滑空",
+     "value": 27
+    },
+    {
+     "label": "亲和",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 28
+    },
+    {
+     "label": "执念",
+     "value": 36
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "eureka_seven_3835",
+   "name": "杜威·诺瓦克",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "珊瑚",
+     "value": 33
+    },
+    {
+     "label": "成长",
+     "value": 43
+    },
+    {
+     "label": "滑板",
+     "value": 45
+    },
+    {
+     "label": "光粒子",
+     "value": 74
+    },
+    {
+     "label": "手艺",
+     "value": 92
+    },
+    {
+     "label": "专注",
+     "value": 96
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "eureka_seven_3836",
+   "name": "玛丽亚·施奈德",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光粒子",
+     "value": 64
+    },
+    {
+     "label": "滑板",
+     "value": 98
+    },
+    {
+     "label": "成长",
+     "value": 91
+    },
+    {
+     "label": "珊瑚",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 68
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "eureka_seven_3839",
+   "name": "查尔斯·比姆斯",
+   "source": "交响诗篇",
+   "work_id": "eureka_seven",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "珊瑚",
+     "value": 92
+    },
+    {
+     "label": "滑板",
+     "value": 80
+    },
+    {
+     "label": "滑空",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    },
+    {
+     "label": "感知",
+     "value": 46
+    },
+    {
+     "label": "直觉",
+     "value": 98
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "jin_roh_9571",
+   "name": "伏一贵",
+   "source": "人狼",
+   "work_id": "jin_roh",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "伪装",
+     "value": 69
+    },
+    {
+     "label": "孤狼",
+     "value": 52
+    },
+    {
+     "label": "红头巾",
+     "value": 27
+    },
+    {
+     "label": "狼人",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 94
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "jin_roh_32904",
+   "name": "雨宫圭",
+   "source": "人狼",
+   "work_id": "jin_roh",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "孤狼",
+     "value": 35
+    },
+    {
+     "label": "伪装",
+     "value": 32
+    },
+    {
+     "label": "情报",
+     "value": 46
+    },
+    {
+     "label": "暗杀",
+     "value": 85
+    },
+    {
+     "label": "说服",
+     "value": 61
+    },
+    {
+     "label": "分寸",
+     "value": 26
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "jin_roh_32905",
+   "name": "阿川七生",
+   "source": "人狼",
+   "work_id": "jin_roh",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "伪装",
+     "value": 30
+    },
+    {
+     "label": "红头巾",
+     "value": 67
+    },
+    {
+     "label": "暗杀",
+     "value": 86
+    },
+    {
+     "label": "通感",
+     "value": 63
+    },
+    {
+     "label": "灵觉",
+     "value": 69
+    },
+    {
+     "label": "预兆",
+     "value": 87
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "jin_roh_32906",
+   "name": "边见敦",
+   "source": "人狼",
+   "work_id": "jin_roh",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤狼",
+     "value": 68
+    },
+    {
+     "label": "红头巾",
+     "value": 64
+    },
+    {
+     "label": "狼人",
+     "value": 37
+    },
+    {
+     "label": "暗杀",
+     "value": 50
+    },
+    {
+     "label": "布局",
+     "value": 93
+    },
+    {
+     "label": "应变",
+     "value": 83
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

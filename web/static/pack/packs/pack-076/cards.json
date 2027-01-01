@@ -1,0 +1,3632 @@
+{
+ "pack": "pack-076",
+ "cards": [
+  {
+   "id": "reverse_1999_129011",
+   "name": "十四行诗",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "时代",
+     "value": 30
+    },
+    {
+     "label": "暴雨",
+     "value": 49
+    },
+    {
+     "label": "神秘学",
+     "value": 91
+    },
+    {
+     "label": "怀表",
+     "value": 41
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "忍耐",
+     "value": 82
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_130810",
+   "name": "维尔汀",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "神秘学",
+     "value": 61
+    },
+    {
+     "label": "咒语",
+     "value": 77
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 37
+    },
+    {
+     "label": "感知",
+     "value": 44
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_95955",
+   "name": "佩雷斯一家",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神秘学",
+     "value": 41
+    },
+    {
+     "label": "暴雨",
+     "value": 52
+    },
+    {
+     "label": "时代",
+     "value": 57
+    },
+    {
+     "label": "咒语",
+     "value": 94
+    },
+    {
+     "label": "耐力",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 72
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_129012",
+   "name": "兔毛手袋",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仪式",
+     "value": 92
+    },
+    {
+     "label": "时代",
+     "value": 64
+    },
+    {
+     "label": "神秘学",
+     "value": 96
+    },
+    {
+     "label": "压迫感",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 57
+    },
+    {
+     "label": "耐力",
+     "value": 27
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_129013",
+   "name": "温妮弗雷德",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怀表",
+     "value": 42
+    },
+    {
+     "label": "仪式",
+     "value": 91
+    },
+    {
+     "label": "咒语",
+     "value": 29
+    },
+    {
+     "label": "时代",
+     "value": 42
+    },
+    {
+     "label": "谈判",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_129014",
+   "name": "喀嚓喀嚓",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 84
+    },
+    {
+     "label": "怀表",
+     "value": 98
+    },
+    {
+     "label": "暴雨",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 47
+    },
+    {
+     "label": "平衡",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 66
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_129015",
+   "name": "埃里克",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴雨",
+     "value": 60
+    },
+    {
+     "label": "神秘学",
+     "value": 65
+    },
+    {
+     "label": "怀表",
+     "value": 35
+    },
+    {
+     "label": "仪式",
+     "value": 35
+    },
+    {
+     "label": "通感",
+     "value": 97
+    },
+    {
+     "label": "隐秘",
+     "value": 66
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_130811",
+   "name": "星锑",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴雨",
+     "value": 69
+    },
+    {
+     "label": "时代",
+     "value": 85
+    },
+    {
+     "label": "咒语",
+     "value": 90
+    },
+    {
+     "label": "仪式",
+     "value": 65
+    },
+    {
+     "label": "压迫感",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 65
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_130983",
+   "name": "槲寄生",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时代",
+     "value": 47
+    },
+    {
+     "label": "怀表",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "分寸",
+     "value": 85
+    },
+    {
+     "label": "说服",
+     "value": 34
+    },
+    {
+     "label": "忍耐",
+     "value": 63
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_130984",
+   "name": "X",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 43
+    },
+    {
+     "label": "神秘学",
+     "value": 25
+    },
+    {
+     "label": "耐力",
+     "value": 49
+    },
+    {
+     "label": "直觉",
+     "value": 98
+    },
+    {
+     "label": "压迫感",
+     "value": 59
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "reverse_1999_130985",
+   "name": "苏芙比",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怀表",
+     "value": 92
+    },
+    {
+     "label": "咒语",
+     "value": 92
+    },
+    {
+     "label": "暴雨",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 46
+    },
+    {
+     "label": "洞察",
+     "value": 31
+    },
+    {
+     "label": "谈判",
+     "value": 37
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "reverse_1999_130986",
+   "name": "远旅",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴雨",
+     "value": 85
+    },
+    {
+     "label": "咒语",
+     "value": 56
+    },
+    {
+     "label": "怀表",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 56
+    },
+    {
+     "label": "执念",
+     "value": 55
+    },
+    {
+     "label": "沉稳",
+     "value": 46
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "reverse_1999_130987",
+   "name": "玛蒂尔达·布翁尼",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 61
+    },
+    {
+     "label": "怀表",
+     "value": 62
+    },
+    {
+     "label": "暴雨",
+     "value": 87
+    },
+    {
+     "label": "胆识",
+     "value": 76
+    },
+    {
+     "label": "压迫感",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 98
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "reverse_1999_130988",
+   "name": "红弩箭",
+   "source": "重返未来：1999",
+   "work_id": "reverse_1999",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 61
+    },
+    {
+     "label": "怀表",
+     "value": 51
+    },
+    {
+     "label": "暴雨",
+     "value": 94
+    },
+    {
+     "label": "执念",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 36
+    },
+    {
+     "label": "恢复",
+     "value": 71
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "metroid_2109",
+   "name": "萨姆斯·阿兰",
+   "source": "银河战士",
+   "work_id": "metroid",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "导弹",
+     "value": 28
+    },
+    {
+     "label": "装甲",
+     "value": 47
+    },
+    {
+     "label": "说服",
+     "value": 33
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    },
+    {
+     "label": "韧性",
+     "value": 87
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "fatal_frame_106425",
+   "name": "朵琳·乌伊萨尔",
+   "source": "零",
+   "work_id": "fatal_frame",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "怨灵",
+     "value": 61
+    },
+    {
+     "label": "探索",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "预兆",
+     "value": 26
+    },
+    {
+     "label": "静观",
+     "value": 26
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "fatal_frame_106426",
+   "name": "杰西卡·席尔利达",
+   "source": "零",
+   "work_id": "fatal_frame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 52
+    },
+    {
+     "label": "镜头",
+     "value": 66
+    },
+    {
+     "label": "手电",
+     "value": 62
+    },
+    {
+     "label": "怨灵",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 72
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "fatal_frame_106427",
+   "name": "尼赫鲁·布洛拉克斯",
+   "source": "零",
+   "work_id": "fatal_frame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 58
+    },
+    {
+     "label": "镜头",
+     "value": 91
+    },
+    {
+     "label": "手电",
+     "value": 86
+    },
+    {
+     "label": "怨灵",
+     "value": 43
+    },
+    {
+     "label": "气势",
+     "value": 69
+    },
+    {
+     "label": "压迫感",
+     "value": 49
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "fatal_frame_106428",
+   "name": "黑伊特·塞穆拉尔",
+   "source": "零",
+   "work_id": "fatal_frame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "手电",
+     "value": 58
+    },
+    {
+     "label": "怨灵",
+     "value": 35
+    },
+    {
+     "label": "相机",
+     "value": 91
+    },
+    {
+     "label": "恐惧",
+     "value": 66
+    },
+    {
+     "label": "爆发力",
+     "value": 39
+    },
+    {
+     "label": "气势",
+     "value": 88
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "professor_layton_11498",
+   "name": "艾尔夏尔·雷顿",
+   "source": "雷顿教授",
+   "work_id": "professor_layton",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谜题",
+     "value": 55
+    },
+    {
+     "label": "推理",
+     "value": 57
+    },
+    {
+     "label": "绅士",
+     "value": 91
+    },
+    {
+     "label": "助手",
+     "value": 55
+    },
+    {
+     "label": "气场",
+     "value": 31
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "professor_layton_11503",
+   "name": "路克·特莱顿",
+   "source": "雷顿教授",
+   "work_id": "professor_layton",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "伦敦",
+     "value": 67
+    },
+    {
+     "label": "线索",
+     "value": 42
+    },
+    {
+     "label": "谜题",
+     "value": 89
+    },
+    {
+     "label": "推理",
+     "value": 27
+    },
+    {
+     "label": "灵觉",
+     "value": 63
+    },
+    {
+     "label": "静观",
+     "value": 93
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "professor_layton_13096",
+   "name": "阿罗玛·莱因福德",
+   "source": "雷顿教授",
+   "work_id": "professor_layton",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 48
+    },
+    {
+     "label": "助手",
+     "value": 87
+    },
+    {
+     "label": "线索",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "义气",
+     "value": 56
+    },
+    {
+     "label": "察言",
+     "value": 56
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "onimusha_19883",
+   "name": "明智左马介秀満",
+   "source": "鬼武者",
+   "work_id": "onimusha",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 32
+    },
+    {
+     "label": "一闪",
+     "value": 76
+    },
+    {
+     "label": "妖怪",
+     "value": 37
+    },
+    {
+     "label": "气势",
+     "value": 90
+    },
+    {
+     "label": "压迫感",
+     "value": 78
+    },
+    {
+     "label": "直觉",
+     "value": 97
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_3235",
+   "name": "苍崎青子",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 53
+    },
+    {
+     "label": "魔眼",
+     "value": 92
+    },
+    {
+     "label": "使魔",
+     "value": 35
+    },
+    {
+     "label": "压迫感",
+     "value": 72
+    },
+    {
+     "label": "耐力",
+     "value": 27
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_11425",
+   "name": "久远寺有珠",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "夜行",
+     "value": 65
+    },
+    {
+     "label": "结界",
+     "value": 28
+    },
+    {
+     "label": "魔术",
+     "value": 82
+    },
+    {
+     "label": "胆识",
+     "value": 68
+    },
+    {
+     "label": "气势",
+     "value": 41
+    },
+    {
+     "label": "压迫感",
+     "value": 92
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_11426",
+   "name": "静希草十郎",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "结界",
+     "value": 51
+    },
+    {
+     "label": "魔术",
+     "value": 96
+    },
+    {
+     "label": "夜行",
+     "value": 46
+    },
+    {
+     "label": "气场",
+     "value": 57
+    },
+    {
+     "label": "察言",
+     "value": 91
+    },
+    {
+     "label": "义气",
+     "value": 46
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_3205",
+   "name": "苍崎橙子",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔术",
+     "value": 41
+    },
+    {
+     "label": "结界",
+     "value": 86
+    },
+    {
+     "label": "夜行",
+     "value": 37
+    },
+    {
+     "label": "分寸",
+     "value": 70
+    },
+    {
+     "label": "气场",
+     "value": 53
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24453",
+   "name": "久万梨金鹿",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 68
+    },
+    {
+     "label": "使魔",
+     "value": 91
+    },
+    {
+     "label": "咒文",
+     "value": 70
+    },
+    {
+     "label": "直觉",
+     "value": 30
+    },
+    {
+     "label": "爆发力",
+     "value": 47
+    },
+    {
+     "label": "气势",
+     "value": 97
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24465",
+   "name": "槻司鸢丸",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 86
+    },
+    {
+     "label": "魔术",
+     "value": 31
+    },
+    {
+     "label": "魔眼",
+     "value": 31
+    },
+    {
+     "label": "结界",
+     "value": 58
+    },
+    {
+     "label": "忍耐",
+     "value": 88
+    },
+    {
+     "label": "沉稳",
+     "value": 31
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24466",
+   "name": "木乃美芳助",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "使魔",
+     "value": 78
+    },
+    {
+     "label": "结界",
+     "value": 69
+    },
+    {
+     "label": "魔眼",
+     "value": 98
+    },
+    {
+     "label": "魔术",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 79
+    },
+    {
+     "label": "预兆",
+     "value": 25
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24467",
+   "name": "文柄咏梨",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔术",
+     "value": 65
+    },
+    {
+     "label": "魔眼",
+     "value": 87
+    },
+    {
+     "label": "结界",
+     "value": 96
+    },
+    {
+     "label": "使魔",
+     "value": 76
+    },
+    {
+     "label": "通感",
+     "value": 28
+    },
+    {
+     "label": "预兆",
+     "value": 38
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24468",
+   "name": "周瀬唯架",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夜行",
+     "value": 85
+    },
+    {
+     "label": "魔眼",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 41
+    },
+    {
+     "label": "记忆",
+     "value": 79
+    },
+    {
+     "label": "计算",
+     "value": 27
+    },
+    {
+     "label": "手法",
+     "value": 71
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_24469",
+   "name": "周瀬律架",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 88
+    },
+    {
+     "label": "使魔",
+     "value": 35
+    },
+    {
+     "label": "咒文",
+     "value": 49
+    },
+    {
+     "label": "手艺",
+     "value": 51
+    },
+    {
+     "label": "平衡",
+     "value": 97
+    },
+    {
+     "label": "手法",
+     "value": 30
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_29049",
+   "name": "鲁·贝奥武夫",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔术",
+     "value": 27
+    },
+    {
+     "label": "夜行",
+     "value": 73
+    },
+    {
+     "label": "结界",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 83
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    },
+    {
+     "label": "灵觉",
+     "value": 28
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_71752",
+   "name": "洛斯特·罗宾·隆德",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夜行",
+     "value": 54
+    },
+    {
+     "label": "魔术",
+     "value": 83
+    },
+    {
+     "label": "结界",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 29
+    },
+    {
+     "label": "通感",
+     "value": 68
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_71791",
+   "name": "山城和树",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔术",
+     "value": 83
+    },
+    {
+     "label": "夜行",
+     "value": 47
+    },
+    {
+     "label": "结界",
+     "value": 59
+    },
+    {
+     "label": "计算",
+     "value": 51
+    },
+    {
+     "label": "记忆",
+     "value": 89
+    },
+    {
+     "label": "应变",
+     "value": 50
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "mahoutsukai_no_yoru_71792",
+   "name": "土桔由里彦",
+   "source": "魔法使之夜",
+   "work_id": "mahoutsukai_no_yoru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔眼",
+     "value": 48
+    },
+    {
+     "label": "咒文",
+     "value": 90
+    },
+    {
+     "label": "使魔",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 38
+    },
+    {
+     "label": "胆识",
+     "value": 57
+    },
+    {
+     "label": "洞察",
+     "value": 82
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "ghost_n_goblins_72418",
+   "name": "亚瑟",
+   "source": "魔界村",
+   "work_id": "ghost_n_goblins",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 73
+    },
+    {
+     "label": "跳跃",
+     "value": 90
+    },
+    {
+     "label": "魔界",
+     "value": 42
+    },
+    {
+     "label": "通感",
+     "value": 67
+    },
+    {
+     "label": "静观",
+     "value": 37
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "dragon_dogma_24756",
+   "name": "艾莉诺雅",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 54
+    },
+    {
+     "label": "攀爬",
+     "value": 92
+    },
+    {
+     "label": "巨兽",
+     "value": 32
+    },
+    {
+     "label": "剑术",
+     "value": 51
+    },
+    {
+     "label": "计算",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "dragon_dogma_35532",
+   "name": "琪娜",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "巨兽",
+     "value": 32
+    },
+    {
+     "label": "剑术",
+     "value": 73
+    },
+    {
+     "label": "随从",
+     "value": 91
+    },
+    {
+     "label": "职业",
+     "value": 93
+    },
+    {
+     "label": "平衡",
+     "value": 38
+    },
+    {
+     "label": "手法",
+     "value": 32
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "dragon_dogma_146045",
+   "name": "塞蕾娜",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "巨兽",
+     "value": 39
+    },
+    {
+     "label": "职业",
+     "value": 87
+    },
+    {
+     "label": "计算",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 78
+    },
+    {
+     "label": "洞察",
+     "value": 55
+    },
+    {
+     "label": "专注",
+     "value": 29
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_dogma_152598",
+   "name": "覚者",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 50
+    },
+    {
+     "label": "职业",
+     "value": 74
+    },
+    {
+     "label": "攀爬",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 47
+    },
+    {
+     "label": "节奏",
+     "value": 37
+    },
+    {
+     "label": "专注",
+     "value": 84
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_dogma_35529",
+   "name": "朱利安",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "随从",
+     "value": 66
+    },
+    {
+     "label": "剑术",
+     "value": 68
+    },
+    {
+     "label": "巨兽",
+     "value": 54
+    },
+    {
+     "label": "攀爬",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 71
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_dogma_35530",
+   "name": "玛德琳",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "攀爬",
+     "value": 94
+    },
+    {
+     "label": "职业",
+     "value": 36
+    },
+    {
+     "label": "剑术",
+     "value": 76
+    },
+    {
+     "label": "分寸",
+     "value": 74
+    },
+    {
+     "label": "察言",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 82
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_dogma_35531",
+   "name": "梅塞德斯",
+   "source": "龙之信条",
+   "work_id": "dragon_dogma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 90
+    },
+    {
+     "label": "职业",
+     "value": 82
+    },
+    {
+     "label": "随从",
+     "value": 65
+    },
+    {
+     "label": "剑术",
+     "value": 25
+    },
+    {
+     "label": "直觉",
+     "value": 66
+    },
+    {
+     "label": "爆发力",
+     "value": 54
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_nest_113912",
+   "name": "兰伯特",
+   "source": "龙之谷",
+   "work_id": "dragon_nest",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 67
+    },
+    {
+     "label": "龙威",
+     "value": 64
+    },
+    {
+     "label": "公会",
+     "value": 90
+    },
+    {
+     "label": "副本",
+     "value": 47
+    },
+    {
+     "label": "压迫感",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 58
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_nest_113988",
+   "name": "贝思柯德",
+   "source": "龙之谷",
+   "work_id": "dragon_nest",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 73
+    },
+    {
+     "label": "龙威",
+     "value": 70
+    },
+    {
+     "label": "职业技能",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 77
+    },
+    {
+     "label": "察言",
+     "value": 84
+    },
+    {
+     "label": "沉稳",
+     "value": 89
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_nest_113997",
+   "name": "阿尔杰塔",
+   "source": "龙之谷",
+   "work_id": "dragon_nest",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "龙威",
+     "value": 78
+    },
+    {
+     "label": "连招",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 54
+    },
+    {
+     "label": "气场",
+     "value": 56
+    },
+    {
+     "label": "韧性",
+     "value": 43
+    },
+    {
+     "label": "忍耐",
+     "value": 29
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "dragon_nest_127921",
+   "name": "杰兰特",
+   "source": "龙之谷",
+   "work_id": "dragon_nest",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "公会",
+     "value": 63
+    },
+    {
+     "label": "装备",
+     "value": 72
+    },
+    {
+     "label": "连招",
+     "value": 41
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 71
+    },
+    {
+     "label": "布局",
+     "value": 42
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "ys_14020",
+   "name": "亚特鲁·克里斯汀",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "古代",
+     "value": 73
+    },
+    {
+     "label": "跳跃",
+     "value": 84
+    },
+    {
+     "label": "剑术",
+     "value": 40
+    },
+    {
+     "label": "说服",
+     "value": 60
+    },
+    {
+     "label": "义气",
+     "value": 77
+    },
+    {
+     "label": "韧性",
+     "value": 97
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "ys_16007",
+   "name": "多奇",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 88
+    },
+    {
+     "label": "古代",
+     "value": 71
+    },
+    {
+     "label": "冒险",
+     "value": 25
+    },
+    {
+     "label": "剑术",
+     "value": 54
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    },
+    {
+     "label": "察言",
+     "value": 64
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16008",
+   "name": "艾夏",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 55
+    },
+    {
+     "label": "红发",
+     "value": 50
+    },
+    {
+     "label": "冒险",
+     "value": 73
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 76
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16009",
+   "name": "加修",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 87
+    },
+    {
+     "label": "冒险",
+     "value": 52
+    },
+    {
+     "label": "直觉",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 97
+    },
+    {
+     "label": "爆发力",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 50
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16010",
+   "name": "艾尔克",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 77
+    },
+    {
+     "label": "冒险",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 66
+    },
+    {
+     "label": "应变",
+     "value": 69
+    },
+    {
+     "label": "布局",
+     "value": 87
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16011",
+   "name": "迪亚",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 27
+    },
+    {
+     "label": "跳跃",
+     "value": 87
+    },
+    {
+     "label": "古代",
+     "value": 31
+    },
+    {
+     "label": "记忆",
+     "value": 45
+    },
+    {
+     "label": "洞察",
+     "value": 95
+    },
+    {
+     "label": "手法",
+     "value": 48
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16012",
+   "name": "玛雅",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "红发",
+     "value": 29
+    },
+    {
+     "label": "冒险",
+     "value": 86
+    },
+    {
+     "label": "疾风",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    },
+    {
+     "label": "计算",
+     "value": 69
+    },
+    {
+     "label": "记忆",
+     "value": 37
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16013",
+   "name": "穆斯塔法",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 32
+    },
+    {
+     "label": "红发",
+     "value": 76
+    },
+    {
+     "label": "冒险",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    },
+    {
+     "label": "亲和",
+     "value": 59
+    },
+    {
+     "label": "说服",
+     "value": 38
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16014",
+   "name": "赛亚斯",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 61
+    },
+    {
+     "label": "红发",
+     "value": 34
+    },
+    {
+     "label": "冒险",
+     "value": 49
+    },
+    {
+     "label": "手艺",
+     "value": 83
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 90
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16015",
+   "name": "玛伊雪拉",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 91
+    },
+    {
+     "label": "红发",
+     "value": 50
+    },
+    {
+     "label": "冒险",
+     "value": 59
+    },
+    {
+     "label": "压迫感",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 69
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_16016",
+   "name": "库露雪",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古代",
+     "value": 30
+    },
+    {
+     "label": "跳跃",
+     "value": 54
+    },
+    {
+     "label": "剑术",
+     "value": 59
+    },
+    {
+     "label": "执念",
+     "value": 44
+    },
+    {
+     "label": "韧性",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "ys_69906",
+   "name": "希格伦",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 46
+    },
+    {
+     "label": "剑术",
+     "value": 96
+    },
+    {
+     "label": "古代",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 73
+    },
+    {
+     "label": "爆发力",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 97
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "ys_182446",
+   "name": "凯马尔",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "疾风",
+     "value": 53
+    },
+    {
+     "label": "剑术",
+     "value": 61
+    },
+    {
+     "label": "通感",
+     "value": 96
+    },
+    {
+     "label": "感知",
+     "value": 34
+    },
+    {
+     "label": "灵觉",
+     "value": 95
+    },
+    {
+     "label": "压迫感",
+     "value": 40
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "ys_182447",
+   "name": "法蒂玛",
+   "source": "伊苏",
+   "work_id": "ys",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古代",
+     "value": 52
+    },
+    {
+     "label": "跳跃",
+     "value": 67
+    },
+    {
+     "label": "剑术",
+     "value": 83
+    },
+    {
+     "label": "直觉",
+     "value": 75
+    },
+    {
+     "label": "气势",
+     "value": 91
+    },
+    {
+     "label": "爆发力",
+     "value": 76
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_754",
+   "name": "兰斯",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战力",
+     "value": 49
+    },
+    {
+     "label": "整活",
+     "value": 64
+    },
+    {
+     "label": "冒险",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 61
+    },
+    {
+     "label": "气势",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_755",
+   "name": "希露·普莱恩",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战力",
+     "value": 97
+    },
+    {
+     "label": "整活",
+     "value": 54
+    },
+    {
+     "label": "冒险",
+     "value": 72
+    },
+    {
+     "label": "谈判",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    },
+    {
+     "label": "布局",
+     "value": 68
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_756",
+   "name": "上杉谦信",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 54
+    },
+    {
+     "label": "整活",
+     "value": 25
+    },
+    {
+     "label": "交涉",
+     "value": 78
+    },
+    {
+     "label": "战力",
+     "value": 39
+    },
+    {
+     "label": "直觉",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_757",
+   "name": "山本五十六",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 64
+    },
+    {
+     "label": "后宫",
+     "value": 91
+    },
+    {
+     "label": "剑术",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "气势",
+     "value": 76
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_758",
+   "name": "南条兰",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 40
+    },
+    {
+     "label": "整活",
+     "value": 50
+    },
+    {
+     "label": "交涉",
+     "value": 94
+    },
+    {
+     "label": "战力",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 63
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_13427",
+   "name": "铃女",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 98
+    },
+    {
+     "label": "冒险",
+     "value": 46
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 94
+    },
+    {
+     "label": "平衡",
+     "value": 55
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_26634",
+   "name": "织田信长",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战力",
+     "value": 71
+    },
+    {
+     "label": "交涉",
+     "value": 40
+    },
+    {
+     "label": "整活",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 88
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "rance_26635",
+   "name": "香姫",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "后宫",
+     "value": 66
+    },
+    {
+     "label": "剑术",
+     "value": 40
+    },
+    {
+     "label": "交涉",
+     "value": 87
+    },
+    {
+     "label": "专注",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 56
+    },
+    {
+     "label": "说服",
+     "value": 95
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_193657",
+   "name": "织田家",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 63
+    },
+    {
+     "label": "冒险",
+     "value": 75
+    },
+    {
+     "label": "后宫",
+     "value": 63
+    },
+    {
+     "label": "战力",
+     "value": 29
+    },
+    {
+     "label": "手艺",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 48
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_22097",
+   "name": "见当加奈美",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 44
+    },
+    {
+     "label": "后宫",
+     "value": 65
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    },
+    {
+     "label": "感知",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 27
+    },
+    {
+     "label": "气势",
+     "value": 51
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_23090",
+   "name": "德川千",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冒险",
+     "value": 96
+    },
+    {
+     "label": "战力",
+     "value": 31
+    },
+    {
+     "label": "整活",
+     "value": 27
+    },
+    {
+     "label": "爆发力",
+     "value": 35
+    },
+    {
+     "label": "直觉",
+     "value": 27
+    },
+    {
+     "label": "气势",
+     "value": 95
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_32883",
+   "name": "玛丽亚·卡斯塔德",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战力",
+     "value": 44
+    },
+    {
+     "label": "后宫",
+     "value": 85
+    },
+    {
+     "label": "冒险",
+     "value": 92
+    },
+    {
+     "label": "剑术",
+     "value": 64
+    },
+    {
+     "label": "静观",
+     "value": 31
+    },
+    {
+     "label": "隐秘",
+     "value": 33
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_36458",
+   "name": "来水美树",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 68
+    },
+    {
+     "label": "后宫",
+     "value": 37
+    },
+    {
+     "label": "察言",
+     "value": 51
+    },
+    {
+     "label": "说服",
+     "value": 58
+    },
+    {
+     "label": "分寸",
+     "value": 69
+    },
+    {
+     "label": "抗压",
+     "value": 86
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "rance_36459",
+   "name": "小川健太郎",
+   "source": "兰斯",
+   "work_id": "rance",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冒险",
+     "value": 93
+    },
+    {
+     "label": "交涉",
+     "value": 51
+    },
+    {
+     "label": "气势",
+     "value": 80
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 38
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "catherine_14918",
+   "name": "凯瑟琳",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "诱惑",
+     "value": 93
+    },
+    {
+     "label": "梦境",
+     "value": 51
+    },
+    {
+     "label": "绵羊",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 40
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 53
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "catherine_14919",
+   "name": "凯萨琳",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "绵羊",
+     "value": 39
+    },
+    {
+     "label": "诱惑",
+     "value": 97
+    },
+    {
+     "label": "梦境",
+     "value": 73
+    },
+    {
+     "label": "节奏",
+     "value": 40
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 98
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "catherine_14920",
+   "name": "文森特",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "推箱",
+     "value": 61
+    },
+    {
+     "label": "绵羊",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 32
+    },
+    {
+     "label": "分寸",
+     "value": 29
+    },
+    {
+     "label": "亲和",
+     "value": 64
+    },
+    {
+     "label": "执念",
+     "value": 54
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "catherine_14921",
+   "name": "托比亚斯",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 29
+    },
+    {
+     "label": "抉择",
+     "value": 82
+    },
+    {
+     "label": "绵羊",
+     "value": 85
+    },
+    {
+     "label": "酒吧",
+     "value": 56
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "洞察",
+     "value": 68
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "catherine_14922",
+   "name": "乔纳森",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抉择",
+     "value": 42
+    },
+    {
+     "label": "诱惑",
+     "value": 95
+    },
+    {
+     "label": "气场",
+     "value": 59
+    },
+    {
+     "label": "说服",
+     "value": 39
+    },
+    {
+     "label": "亲和",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 77
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "catherine_14923",
+   "name": "奥兰多",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抉择",
+     "value": 33
+    },
+    {
+     "label": "诱惑",
+     "value": 82
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 60
+    },
+    {
+     "label": "压迫感",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 80
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "catherine_14924",
+   "name": "艾莉卡",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "诱惑",
+     "value": 33
+    },
+    {
+     "label": "梦境",
+     "value": 71
+    },
+    {
+     "label": "绵羊",
+     "value": 79
+    },
+    {
+     "label": "应变",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 78
+    },
+    {
+     "label": "计算",
+     "value": 78
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "catherine_14925",
+   "name": "主人",
+   "source": "凯瑟琳",
+   "work_id": "catherine",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 97
+    },
+    {
+     "label": "诱惑",
+     "value": 91
+    },
+    {
+     "label": "绵羊",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 59
+    },
+    {
+     "label": "义气",
+     "value": 38
+    },
+    {
+     "label": "亲和",
+     "value": 65
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157688",
+   "name": "波库",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "家庭",
+     "value": 69
+    },
+    {
+     "label": "旅行",
+     "value": 25
+    },
+    {
+     "label": "棒球",
+     "value": 25
+    },
+    {
+     "label": "节奏",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 96
+    },
+    {
+     "label": "手艺",
+     "value": 27
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157689",
+   "name": "罗伊德",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "乐天",
+     "value": 95
+    },
+    {
+     "label": "家庭",
+     "value": 62
+    },
+    {
+     "label": "超能力",
+     "value": 84
+    },
+    {
+     "label": "棒球",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "沉稳",
+     "value": 52
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157690",
+   "name": "安娜",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐天",
+     "value": 36
+    },
+    {
+     "label": "家庭",
+     "value": 68
+    },
+    {
+     "label": "超能力",
+     "value": 62
+    },
+    {
+     "label": "棒球",
+     "value": 50
+    },
+    {
+     "label": "静观",
+     "value": 89
+    },
+    {
+     "label": "预兆",
+     "value": 82
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157691",
+   "name": "泰迪",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旅行",
+     "value": 59
+    },
+    {
+     "label": "超能力",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 87
+    },
+    {
+     "label": "抗压",
+     "value": 47
+    },
+    {
+     "label": "隐秘",
+     "value": 46
+    },
+    {
+     "label": "通感",
+     "value": 29
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157692",
+   "name": "斯内克",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 85
+    },
+    {
+     "label": "旅行",
+     "value": 82
+    },
+    {
+     "label": "乐天",
+     "value": 39
+    },
+    {
+     "label": "家庭",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 65
+    },
+    {
+     "label": "韧性",
+     "value": 44
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "mother_earthbound_157693",
+   "name": "星人",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超能力",
+     "value": 92
+    },
+    {
+     "label": "家庭",
+     "value": 72
+    },
+    {
+     "label": "乐天",
+     "value": 60
+    },
+    {
+     "label": "旅行",
+     "value": 82
+    },
+    {
+     "label": "谈判",
+     "value": 63
+    },
+    {
+     "label": "洞察",
+     "value": 51
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "mother_earthbound_157694",
+   "name": "阿姨",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 95
+    },
+    {
+     "label": "旅行",
+     "value": 97
+    },
+    {
+     "label": "乐天",
+     "value": 60
+    },
+    {
+     "label": "家庭",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 25
+    },
+    {
+     "label": "直觉",
+     "value": 46
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "mother_earthbound_157695",
+   "name": "戴伍德",
+   "source": "地球冒险",
+   "work_id": "mother_earthbound",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棒球",
+     "value": 32
+    },
+    {
+     "label": "友情",
+     "value": 61
+    },
+    {
+     "label": "旅行",
+     "value": 58
+    },
+    {
+     "label": "乐天",
+     "value": 67
+    },
+    {
+     "label": "亲和",
+     "value": 88
+    },
+    {
+     "label": "分寸",
+     "value": 82
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  }
+ ]
+}

@@ -1,0 +1,3827 @@
+{
+ "pack": "pack-037",
+ "cards": [
+  {
+   "id": "toriko_12029",
+   "name": "阿虏",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "猎捕",
+     "value": 89
+    },
+    {
+     "label": "叉子",
+     "value": 70
+    },
+    {
+     "label": "食材",
+     "value": 85
+    },
+    {
+     "label": "美食屋",
+     "value": 37
+    },
+    {
+     "label": "专注",
+     "value": 27
+    },
+    {
+     "label": "节奏",
+     "value": 73
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16030",
+   "name": "小松",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "美食屋",
+     "value": 97
+    },
+    {
+     "label": "猎捕",
+     "value": 44
+    },
+    {
+     "label": "执念",
+     "value": 80
+    },
+    {
+     "label": "忍耐",
+     "value": 58
+    },
+    {
+     "label": "恢复",
+     "value": 32
+    },
+    {
+     "label": "感知",
+     "value": 92
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16022",
+   "name": "萨尼",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "食材",
+     "value": 41
+    },
+    {
+     "label": "美食细胞",
+     "value": 28
+    },
+    {
+     "label": "猎捕",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 33
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16031",
+   "name": "可可",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "美食细胞",
+     "value": 50
+    },
+    {
+     "label": "食材",
+     "value": 82
+    },
+    {
+     "label": "猎捕",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 47
+    },
+    {
+     "label": "灵觉",
+     "value": 91
+    },
+    {
+     "label": "感知",
+     "value": 39
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16278",
+   "name": "泽布拉",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎捕",
+     "value": 30
+    },
+    {
+     "label": "叉子",
+     "value": 41
+    },
+    {
+     "label": "食材",
+     "value": 56
+    },
+    {
+     "label": "美食屋",
+     "value": 92
+    },
+    {
+     "label": "亲和",
+     "value": 57
+    },
+    {
+     "label": "分寸",
+     "value": 87
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16279",
+   "name": "一龙",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "食材",
+     "value": 83
+    },
+    {
+     "label": "美食屋",
+     "value": 63
+    },
+    {
+     "label": "美食细胞",
+     "value": 74
+    },
+    {
+     "label": "料理",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 73
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16280",
+   "name": "茂松",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "美食细胞",
+     "value": 63
+    },
+    {
+     "label": "叉子",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 59
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 65
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16281",
+   "name": "曼萨姆",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "美食屋",
+     "value": 96
+    },
+    {
+     "label": "叉子",
+     "value": 76
+    },
+    {
+     "label": "料理",
+     "value": 29
+    },
+    {
+     "label": "抗压",
+     "value": 41
+    },
+    {
+     "label": "忍耐",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 63
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16282",
+   "name": "乌门梅田",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "叉子",
+     "value": 54
+    },
+    {
+     "label": "美食屋",
+     "value": 79
+    },
+    {
+     "label": "料理",
+     "value": 66
+    },
+    {
+     "label": "专注",
+     "value": 61
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    },
+    {
+     "label": "平衡",
+     "value": 43
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16283",
+   "name": "约翰内斯",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎捕",
+     "value": 95
+    },
+    {
+     "label": "食材",
+     "value": 31
+    },
+    {
+     "label": "美食细胞",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 78
+    },
+    {
+     "label": "气场",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 63
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "toriko_16284",
+   "name": "蒂娜",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎捕",
+     "value": 69
+    },
+    {
+     "label": "叉子",
+     "value": 82
+    },
+    {
+     "label": "食材",
+     "value": 97
+    },
+    {
+     "label": "美食屋",
+     "value": 42
+    },
+    {
+     "label": "胆识",
+     "value": 29
+    },
+    {
+     "label": "爆发力",
+     "value": 30
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "toriko_16285",
+   "name": "琳",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "食材",
+     "value": 66
+    },
+    {
+     "label": "叉子",
+     "value": 75
+    },
+    {
+     "label": "猎捕",
+     "value": 27
+    },
+    {
+     "label": "料理",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 36
+    },
+    {
+     "label": "布局",
+     "value": 82
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "toriko_16286",
+   "name": "十梦",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 66
+    },
+    {
+     "label": "猎捕",
+     "value": 70
+    },
+    {
+     "label": "叉子",
+     "value": 82
+    },
+    {
+     "label": "食材",
+     "value": 72
+    },
+    {
+     "label": "通感",
+     "value": 98
+    },
+    {
+     "label": "感知",
+     "value": 26
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "toriko_16287",
+   "name": "次郎",
+   "source": "美食的俘虏",
+   "work_id": "toriko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎捕",
+     "value": 40
+    },
+    {
+     "label": "叉子",
+     "value": 54
+    },
+    {
+     "label": "食材",
+     "value": 31
+    },
+    {
+     "label": "美食屋",
+     "value": 66
+    },
+    {
+     "label": "沉稳",
+     "value": 84
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "shu_ke_bei_ta_86702",
+   "name": "贝塔",
+   "source": "舒克和贝塔",
+   "work_id": "shu_ke_bei_ta",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 61
+    },
+    {
+     "label": "伙伴",
+     "value": 62
+    },
+    {
+     "label": "机智",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 69
+    },
+    {
+     "label": "察言",
+     "value": 82
+    },
+    {
+     "label": "气场",
+     "value": 76
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "shu_ke_bei_ta_86937",
+   "name": "舒克",
+   "source": "舒克和贝塔",
+   "work_id": "shu_ke_bei_ta",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "伙伴",
+     "value": 71
+    },
+    {
+     "label": "坦克",
+     "value": 94
+    },
+    {
+     "label": "灵觉",
+     "value": 68
+    },
+    {
+     "label": "感知",
+     "value": 83
+    },
+    {
+     "label": "通感",
+     "value": 73
+    },
+    {
+     "label": "压迫感",
+     "value": 76
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "shu_ke_bei_ta_86414",
+   "name": "臭球",
+   "source": "舒克和贝塔",
+   "work_id": "shu_ke_bei_ta",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "伙伴",
+     "value": 62
+    },
+    {
+     "label": "机智",
+     "value": 39
+    },
+    {
+     "label": "飞行",
+     "value": 87
+    },
+    {
+     "label": "专注",
+     "value": 46
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    },
+    {
+     "label": "精细",
+     "value": 96
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164802",
+   "name": "维尔特",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "歌谣",
+     "value": 96
+    },
+    {
+     "label": "南瓜",
+     "value": 61
+    },
+    {
+     "label": "枫叶",
+     "value": 96
+    },
+    {
+     "label": "迷路",
+     "value": 37
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 53
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164803",
+   "name": "格雷戈里",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "迷路",
+     "value": 38
+    },
+    {
+     "label": "南瓜",
+     "value": 89
+    },
+    {
+     "label": "幽暗",
+     "value": 78
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    },
+    {
+     "label": "沉稳",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 46
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164804",
+   "name": "比阿特丽斯",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "兄妹",
+     "value": 66
+    },
+    {
+     "label": "枫叶",
+     "value": 97
+    },
+    {
+     "label": "歌谣",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    },
+    {
+     "label": "感知",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 54
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164805",
+   "name": "樵夫",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "迷路",
+     "value": 56
+    },
+    {
+     "label": "枫叶",
+     "value": 93
+    },
+    {
+     "label": "南瓜",
+     "value": 91
+    },
+    {
+     "label": "歌谣",
+     "value": 71
+    },
+    {
+     "label": "义气",
+     "value": 46
+    },
+    {
+     "label": "说服",
+     "value": 44
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164806",
+   "name": "伊诺克",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "南瓜",
+     "value": 30
+    },
+    {
+     "label": "迷路",
+     "value": 31
+    },
+    {
+     "label": "幽暗",
+     "value": 59
+    },
+    {
+     "label": "手法",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 41
+    },
+    {
+     "label": "亲和",
+     "value": 34
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164807",
+   "name": "拉里",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枫叶",
+     "value": 75
+    },
+    {
+     "label": "兄妹",
+     "value": 26
+    },
+    {
+     "label": "歌谣",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 43
+    },
+    {
+     "label": "平衡",
+     "value": 85
+    },
+    {
+     "label": "手艺",
+     "value": 75
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164808",
+   "name": "爱德华",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "南瓜",
+     "value": 96
+    },
+    {
+     "label": "迷路",
+     "value": 47
+    },
+    {
+     "label": "幽暗",
+     "value": 53
+    },
+    {
+     "label": "忍耐",
+     "value": 47
+    },
+    {
+     "label": "抗压",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 37
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164809",
+   "name": "兰特里",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌谣",
+     "value": 65
+    },
+    {
+     "label": "兄妹",
+     "value": 55
+    },
+    {
+     "label": "枫叶",
+     "value": 87
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    },
+    {
+     "label": "执念",
+     "value": 71
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164810",
+   "name": "兰特里之父",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幽暗",
+     "value": 37
+    },
+    {
+     "label": "枫叶",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 66
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    },
+    {
+     "label": "沉稳",
+     "value": 41
+    },
+    {
+     "label": "灵觉",
+     "value": 52
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164811",
+   "name": "车夫",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枫叶",
+     "value": 67
+    },
+    {
+     "label": "歌谣",
+     "value": 48
+    },
+    {
+     "label": "兄妹",
+     "value": 48
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    },
+    {
+     "label": "应变",
+     "value": 34
+    },
+    {
+     "label": "布局",
+     "value": 54
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164812",
+   "name": "酒馆老板",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枫叶",
+     "value": 79
+    },
+    {
+     "label": "歌谣",
+     "value": 97
+    },
+    {
+     "label": "兄妹",
+     "value": 33
+    },
+    {
+     "label": "执念",
+     "value": 40
+    },
+    {
+     "label": "忍耐",
+     "value": 86
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164813",
+   "name": "弗雷德",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "迷路",
+     "value": 44
+    },
+    {
+     "label": "歌谣",
+     "value": 54
+    },
+    {
+     "label": "记忆",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 83
+    },
+    {
+     "label": "节奏",
+     "value": 27
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164814",
+   "name": "昆西·恩迪科特",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌谣",
+     "value": 44
+    },
+    {
+     "label": "枫叶",
+     "value": 34
+    },
+    {
+     "label": "兄妹",
+     "value": 90
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    },
+    {
+     "label": "分寸",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 39
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "over_the_garden_wall_164815",
+   "name": "玛格丽特·格雷格",
+   "source": "花园墙外",
+   "work_id": "over_the_garden_wall",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幽暗",
+     "value": 75
+    },
+    {
+     "label": "枫叶",
+     "value": 64
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    },
+    {
+     "label": "计算",
+     "value": 42
+    },
+    {
+     "label": "谈判",
+     "value": 33
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "boys_over_flowers_17602",
+   "name": "牧野杉菜",
+   "source": "花样男子",
+   "work_id": "boys_over_flowers",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 93
+    },
+    {
+     "label": "整活",
+     "value": 56
+    },
+    {
+     "label": "富贵",
+     "value": 73
+    },
+    {
+     "label": "打架",
+     "value": 54
+    },
+    {
+     "label": "谈判",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 91
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "boys_over_flowers_17603",
+   "name": "道明寺司",
+   "source": "花样男子",
+   "work_id": "boys_over_flowers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 87
+    },
+    {
+     "label": "打架",
+     "value": 64
+    },
+    {
+     "label": "家世",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 42
+    },
+    {
+     "label": "压迫感",
+     "value": 72
+    },
+    {
+     "label": "气势",
+     "value": 67
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "boys_over_flowers_17604",
+   "name": "花泽类",
+   "source": "花样男子",
+   "work_id": "boys_over_flowers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 82
+    },
+    {
+     "label": "家世",
+     "value": 33
+    },
+    {
+     "label": "打架",
+     "value": 47
+    },
+    {
+     "label": "手法",
+     "value": 71
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "boys_over_flowers_17605",
+   "name": "西门総二郎",
+   "source": "花样男子",
+   "work_id": "boys_over_flowers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "家世",
+     "value": 57
+    },
+    {
+     "label": "整活",
+     "value": 34
+    },
+    {
+     "label": "打架",
+     "value": 33
+    },
+    {
+     "label": "布局",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 92
+    },
+    {
+     "label": "记忆",
+     "value": 71
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "boys_over_flowers_17606",
+   "name": "美作明",
+   "source": "花样男子",
+   "work_id": "boys_over_flowers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 79
+    },
+    {
+     "label": "恋爱",
+     "value": 28
+    },
+    {
+     "label": "家世",
+     "value": 98
+    },
+    {
+     "label": "温柔",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 79
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "chihayafuru_13414",
+   "name": "绫瀬千早",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "抢牌",
+     "value": 58
+    },
+    {
+     "label": "歌牌",
+     "value": 65
+    },
+    {
+     "label": "听力",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 82
+    },
+    {
+     "label": "手艺",
+     "value": 58
+    },
+    {
+     "label": "平衡",
+     "value": 92
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "chihayafuru_13418",
+   "name": "绵谷新",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "和歌",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 32
+    },
+    {
+     "label": "姿势",
+     "value": 71
+    },
+    {
+     "label": "隐秘",
+     "value": 27
+    },
+    {
+     "label": "灵觉",
+     "value": 42
+    },
+    {
+     "label": "感知",
+     "value": 87
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "chihayafuru_13419",
+   "name": "真岛太一",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "抢牌",
+     "value": 47
+    },
+    {
+     "label": "和歌",
+     "value": 57
+    },
+    {
+     "label": "听力",
+     "value": 84
+    },
+    {
+     "label": "姿势",
+     "value": 91
+    },
+    {
+     "label": "分寸",
+     "value": 72
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "chihayafuru_13420",
+   "name": "大江奏",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "和歌",
+     "value": 34
+    },
+    {
+     "label": "听力",
+     "value": 72
+    },
+    {
+     "label": "姿势",
+     "value": 67
+    },
+    {
+     "label": "歌牌",
+     "value": 84
+    },
+    {
+     "label": "说服",
+     "value": 59
+    },
+    {
+     "label": "气场",
+     "value": 91
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "chihayafuru_13421",
+   "name": "西田优征",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 44
+    },
+    {
+     "label": "抢牌",
+     "value": 93
+    },
+    {
+     "label": "和歌",
+     "value": 53
+    },
+    {
+     "label": "听力",
+     "value": 34
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 69
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_13422",
+   "name": "驹野勉",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌牌",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 77
+    },
+    {
+     "label": "抢牌",
+     "value": 83
+    },
+    {
+     "label": "和歌",
+     "value": 39
+    },
+    {
+     "label": "静观",
+     "value": 58
+    },
+    {
+     "label": "隐秘",
+     "value": 85
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_13423",
+   "name": "若宫诗畅",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "和歌",
+     "value": 65
+    },
+    {
+     "label": "歌牌",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 92
+    },
+    {
+     "label": "爆发力",
+     "value": 73
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "布局",
+     "value": 54
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_13424",
+   "name": "山本由美",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌牌",
+     "value": 90
+    },
+    {
+     "label": "姿势",
+     "value": 69
+    },
+    {
+     "label": "听力",
+     "value": 90
+    },
+    {
+     "label": "和歌",
+     "value": 38
+    },
+    {
+     "label": "计算",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 75
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_13425",
+   "name": "周防久志",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌牌",
+     "value": 73
+    },
+    {
+     "label": "和歌",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 79
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "恢复",
+     "value": 72
+    },
+    {
+     "label": "隐秘",
+     "value": 37
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_17765",
+   "name": "宫内妙子",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "和歌",
+     "value": 84
+    },
+    {
+     "label": "抢牌",
+     "value": 76
+    },
+    {
+     "label": "记忆",
+     "value": 36
+    },
+    {
+     "label": "歌牌",
+     "value": 47
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "说服",
+     "value": 57
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_18743",
+   "name": "木梨浩",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "姿势",
+     "value": 90
+    },
+    {
+     "label": "抢牌",
+     "value": 71
+    },
+    {
+     "label": "亲和",
+     "value": 41
+    },
+    {
+     "label": "察言",
+     "value": 55
+    },
+    {
+     "label": "韧性",
+     "value": 63
+    },
+    {
+     "label": "恢复",
+     "value": 79
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_18744",
+   "name": "须藤暁人",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌牌",
+     "value": 72
+    },
+    {
+     "label": "听力",
+     "value": 88
+    },
+    {
+     "label": "抢牌",
+     "value": 87
+    },
+    {
+     "label": "预兆",
+     "value": 79
+    },
+    {
+     "label": "隐秘",
+     "value": 43
+    },
+    {
+     "label": "灵觉",
+     "value": 44
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_69868",
+   "name": "原田秀雄",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 59
+    },
+    {
+     "label": "听力",
+     "value": 65
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    },
+    {
+     "label": "应变",
+     "value": 89
+    },
+    {
+     "label": "计算",
+     "value": 29
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "chihayafuru_69869",
+   "name": "坪口广史",
+   "source": "花牌情缘",
+   "work_id": "chihayafuru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "姿势",
+     "value": 92
+    },
+    {
+     "label": "和歌",
+     "value": 68
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    },
+    {
+     "label": "隐秘",
+     "value": 29
+    },
+    {
+     "label": "静观",
+     "value": 48
+    },
+    {
+     "label": "感知",
+     "value": 73
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "cang_lan_jue_113910",
+   "name": "小兰花",
+   "source": "苍兰诀",
+   "work_id": "cang_lan_jue",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔尊",
+     "value": 31
+    },
+    {
+     "label": "情劫",
+     "value": 76
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    },
+    {
+     "label": "精细",
+     "value": 91
+    },
+    {
+     "label": "专注",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 84
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "cang_lan_jue_113911",
+   "name": "东方青苍",
+   "source": "苍兰诀",
+   "work_id": "cang_lan_jue",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "月族",
+     "value": 46
+    },
+    {
+     "label": "情劫",
+     "value": 25
+    },
+    {
+     "label": "仙术",
+     "value": 80
+    },
+    {
+     "label": "专注",
+     "value": 83
+    },
+    {
+     "label": "平衡",
+     "value": 85
+    },
+    {
+     "label": "精细",
+     "value": 38
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88578",
+   "name": "矢口八虎",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "素描",
+     "value": 38
+    },
+    {
+     "label": "用色",
+     "value": 48
+    },
+    {
+     "label": "忍耐",
+     "value": 98
+    },
+    {
+     "label": "执念",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 50
+    },
+    {
+     "label": "静观",
+     "value": 53
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88579",
+   "name": "鲇川龙二",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "苦修",
+     "value": 91
+    },
+    {
+     "label": "油画",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 68
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    },
+    {
+     "label": "韧性",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 37
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88580",
+   "name": "高桥世田介",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "素描",
+     "value": 75
+    },
+    {
+     "label": "油画",
+     "value": 25
+    },
+    {
+     "label": "联考",
+     "value": 57
+    },
+    {
+     "label": "用色",
+     "value": 98
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88581",
+   "name": "森圆",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "联考",
+     "value": 34
+    },
+    {
+     "label": "构图",
+     "value": 92
+    },
+    {
+     "label": "爆发力",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    },
+    {
+     "label": "气势",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 60
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88582",
+   "name": "佐伯昌子",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "素描",
+     "value": 54
+    },
+    {
+     "label": "构图",
+     "value": 95
+    },
+    {
+     "label": "苦修",
+     "value": 34
+    },
+    {
+     "label": "用色",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 34
+    },
+    {
+     "label": "说服",
+     "value": 34
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88583",
+   "name": "海野",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "油画",
+     "value": 77
+    },
+    {
+     "label": "联考",
+     "value": 75
+    },
+    {
+     "label": "用色",
+     "value": 39
+    },
+    {
+     "label": "苦修",
+     "value": 84
+    },
+    {
+     "label": "通感",
+     "value": 91
+    },
+    {
+     "label": "隐秘",
+     "value": 34
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88584",
+   "name": "白井",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "油画",
+     "value": 92
+    },
+    {
+     "label": "苦修",
+     "value": 75
+    },
+    {
+     "label": "说服",
+     "value": 36
+    },
+    {
+     "label": "气场",
+     "value": 42
+    },
+    {
+     "label": "察言",
+     "value": 68
+    },
+    {
+     "label": "恢复",
+     "value": 90
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88585",
+   "name": "城田",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "用色",
+     "value": 82
+    },
+    {
+     "label": "苦修",
+     "value": 91
+    },
+    {
+     "label": "构图",
+     "value": 71
+    },
+    {
+     "label": "素描",
+     "value": 54
+    },
+    {
+     "label": "说服",
+     "value": 60
+    },
+    {
+     "label": "察言",
+     "value": 62
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "blue_period_88586",
+   "name": "山本先辈",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "苦修",
+     "value": 45
+    },
+    {
+     "label": "构图",
+     "value": 85
+    },
+    {
+     "label": "素描",
+     "value": 42
+    },
+    {
+     "label": "油画",
+     "value": 94
+    },
+    {
+     "label": "气场",
+     "value": 58
+    },
+    {
+     "label": "察言",
+     "value": 27
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "blue_period_88587",
+   "name": "歌岛",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "素描",
+     "value": 90
+    },
+    {
+     "label": "用色",
+     "value": 53
+    },
+    {
+     "label": "爆发力",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "气势",
+     "value": 30
+    },
+    {
+     "label": "计算",
+     "value": 26
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "blue_period_88588",
+   "name": "恋洼",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "构图",
+     "value": 82
+    },
+    {
+     "label": "油画",
+     "value": 28
+    },
+    {
+     "label": "用色",
+     "value": 43
+    },
+    {
+     "label": "分寸",
+     "value": 68
+    },
+    {
+     "label": "义气",
+     "value": 26
+    },
+    {
+     "label": "察言",
+     "value": 96
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "blue_period_88589",
+   "name": "桑名真希",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "构图",
+     "value": 43
+    },
+    {
+     "label": "油画",
+     "value": 92
+    },
+    {
+     "label": "用色",
+     "value": 39
+    },
+    {
+     "label": "感知",
+     "value": 36
+    },
+    {
+     "label": "静观",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 33
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "blue_period_88594",
+   "name": "桥田悠",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "用色",
+     "value": 58
+    },
+    {
+     "label": "构图",
+     "value": 51
+    },
+    {
+     "label": "油画",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 59
+    },
+    {
+     "label": "压迫感",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 61
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "blue_period_88595",
+   "name": "大叶真由",
+   "source": "蓝色时期",
+   "work_id": "blue_period",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "油画",
+     "value": 60
+    },
+    {
+     "label": "联考",
+     "value": 83
+    },
+    {
+     "label": "用色",
+     "value": 54
+    },
+    {
+     "label": "苦修",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 63
+    },
+    {
+     "label": "手法",
+     "value": 38
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "look_back_106397",
+   "name": "藤野步",
+   "source": "蓦然回首",
+   "work_id": "look_back",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "背影",
+     "value": 74
+    },
+    {
+     "label": "画笔",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 84
+    },
+    {
+     "label": "通感",
+     "value": 67
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "look_back_106398",
+   "name": "京本奏",
+   "source": "蓦然回首",
+   "work_id": "look_back",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "背影",
+     "value": 47
+    },
+    {
+     "label": "分镜",
+     "value": 86
+    },
+    {
+     "label": "漫画",
+     "value": 71
+    },
+    {
+     "label": "画笔",
+     "value": 25
+    },
+    {
+     "label": "胆识",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "look_back_17529",
+   "name": "路人角色",
+   "source": "蓦然回首",
+   "work_id": "look_back",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "回忆",
+     "value": 28
+    },
+    {
+     "label": "四季",
+     "value": 51
+    },
+    {
+     "label": "背影",
+     "value": 98
+    },
+    {
+     "label": "分镜",
+     "value": 70
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 38
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "vivy_209903",
+   "name": "薇薇",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "人工智能",
+     "value": 42
+    },
+    {
+     "label": "使命",
+     "value": 98
+    },
+    {
+     "label": "百年",
+     "value": 25
+    },
+    {
+     "label": "战斗",
+     "value": 69
+    },
+    {
+     "label": "韧性",
+     "value": 55
+    },
+    {
+     "label": "沉稳",
+     "value": 35
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "vivy_209902",
+   "name": "松本",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "音色",
+     "value": 63
+    },
+    {
+     "label": "战斗",
+     "value": 67
+    },
+    {
+     "label": "百年",
+     "value": 87
+    },
+    {
+     "label": "使命",
+     "value": 90
+    },
+    {
+     "label": "气场",
+     "value": 73
+    },
+    {
+     "label": "察言",
+     "value": 36
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_215276",
+   "name": "艾丝黛拉",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "歌唱",
+     "value": 34
+    },
+    {
+     "label": "音色",
+     "value": 32
+    },
+    {
+     "label": "战斗",
+     "value": 90
+    },
+    {
+     "label": "百年",
+     "value": 73
+    },
+    {
+     "label": "亲和",
+     "value": 47
+    },
+    {
+     "label": "察言",
+     "value": 84
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_215277",
+   "name": "格蕾丝",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 37
+    },
+    {
+     "label": "百年",
+     "value": 96
+    },
+    {
+     "label": "使命",
+     "value": 68
+    },
+    {
+     "label": "人工智能",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_215278",
+   "name": "奥菲莉亚",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "百年",
+     "value": 26
+    },
+    {
+     "label": "人工智能",
+     "value": 84
+    },
+    {
+     "label": "音色",
+     "value": 27
+    },
+    {
+     "label": "恢复",
+     "value": 57
+    },
+    {
+     "label": "执念",
+     "value": 88
+    },
+    {
+     "label": "忍耐",
+     "value": 54
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216423",
+   "name": "雾岛桃香",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "人工智能",
+     "value": 74
+    },
+    {
+     "label": "使命",
+     "value": 91
+    },
+    {
+     "label": "百年",
+     "value": 30
+    },
+    {
+     "label": "战斗",
+     "value": 85
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    },
+    {
+     "label": "记忆",
+     "value": 32
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216424",
+   "name": "松本修",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "百年",
+     "value": 88
+    },
+    {
+     "label": "使命",
+     "value": 79
+    },
+    {
+     "label": "人工智能",
+     "value": 33
+    },
+    {
+     "label": "歌唱",
+     "value": 85
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "义气",
+     "value": 30
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216425",
+   "name": "相川阳一",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 98
+    },
+    {
+     "label": "使命",
+     "value": 44
+    },
+    {
+     "label": "歌唱",
+     "value": 61
+    },
+    {
+     "label": "布局",
+     "value": 63
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    },
+    {
+     "label": "谈判",
+     "value": 51
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216426",
+   "name": "娜比",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "人工智能",
+     "value": 84
+    },
+    {
+     "label": "使命",
+     "value": 71
+    },
+    {
+     "label": "百年",
+     "value": 27
+    },
+    {
+     "label": "战斗",
+     "value": 89
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    },
+    {
+     "label": "应变",
+     "value": 39
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216427",
+   "name": "档案",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "歌唱",
+     "value": 54
+    },
+    {
+     "label": "使命",
+     "value": 73
+    },
+    {
+     "label": "战斗",
+     "value": 30
+    },
+    {
+     "label": "感知",
+     "value": 97
+    },
+    {
+     "label": "预兆",
+     "value": 69
+    },
+    {
+     "label": "爆发力",
+     "value": 77
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216436",
+   "name": "桑名",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 49
+    },
+    {
+     "label": "歌唱",
+     "value": 94
+    },
+    {
+     "label": "使命",
+     "value": 34
+    },
+    {
+     "label": "胆识",
+     "value": 80
+    },
+    {
+     "label": "耐力",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 56
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "vivy_216437",
+   "name": "垣谷悠吾",
+   "source": "薇薇 萤石眼之歌",
+   "work_id": "vivy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "歌唱",
+     "value": 77
+    },
+    {
+     "label": "战斗",
+     "value": 55
+    },
+    {
+     "label": "使命",
+     "value": 97
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    },
+    {
+     "label": "感知",
+     "value": 43
+    },
+    {
+     "label": "静观",
+     "value": 69
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_66614",
+   "name": "岩永琴子",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "读解",
+     "value": 54
+    },
+    {
+     "label": "虚构",
+     "value": 70
+    },
+    {
+     "label": "推理",
+     "value": 89
+    },
+    {
+     "label": "怪谈",
+     "value": 58
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "耐力",
+     "value": 32
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_68374",
+   "name": "樱川九郎",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "读解",
+     "value": 38
+    },
+    {
+     "label": "冷静",
+     "value": 97
+    },
+    {
+     "label": "推理",
+     "value": 72
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 27
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_68375",
+   "name": "弓原纱季",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 88
+    },
+    {
+     "label": "妖异",
+     "value": 51
+    },
+    {
+     "label": "耐力",
+     "value": 31
+    },
+    {
+     "label": "爆发力",
+     "value": 34
+    },
+    {
+     "label": "胆识",
+     "value": 94
+    },
+    {
+     "label": "应变",
+     "value": 65
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_68376",
+   "name": "樱川六花",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虚构",
+     "value": 59
+    },
+    {
+     "label": "推理",
+     "value": 66
+    },
+    {
+     "label": "怪谈",
+     "value": 27
+    },
+    {
+     "label": "冷静",
+     "value": 97
+    },
+    {
+     "label": "执念",
+     "value": 88
+    },
+    {
+     "label": "恢复",
+     "value": 75
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_72354",
+   "name": "七濑花凛",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虚构",
+     "value": 64
+    },
+    {
+     "label": "冷静",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 69
+    },
+    {
+     "label": "气势",
+     "value": 28
+    },
+    {
+     "label": "爆发力",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 97
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "kyokou_suiri_74619",
+   "name": "寺田刑事",
+   "source": "虚构推理",
+   "work_id": "kyokou_suiri",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "读解",
+     "value": 27
+    },
+    {
+     "label": "怪谈",
+     "value": 65
+    },
+    {
+     "label": "沉稳",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 91
+    },
+    {
+     "label": "抗压",
+     "value": 65
+    },
+    {
+     "label": "隐秘",
+     "value": 75
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "honey_and_clover_6885",
+   "name": "竹本祐太",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "迷惘",
+     "value": 88
+    },
+    {
+     "label": "暗恋",
+     "value": 45
+    },
+    {
+     "label": "才华",
+     "value": 93
+    },
+    {
+     "label": "察言",
+     "value": 46
+    },
+    {
+     "label": "说服",
+     "value": 38
+    },
+    {
+     "label": "分寸",
+     "value": 29
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "honey_and_clover_6887",
+   "name": "花本叶久美",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "美术",
+     "value": 93
+    },
+    {
+     "label": "暗恋",
+     "value": 54
+    },
+    {
+     "label": "毕业",
+     "value": 68
+    },
+    {
+     "label": "才华",
+     "value": 46
+    },
+    {
+     "label": "说服",
+     "value": 65
+    },
+    {
+     "label": "气场",
+     "value": 97
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "honey_and_clover_6889",
+   "name": "真山巧",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "美术",
+     "value": 54
+    },
+    {
+     "label": "毕业",
+     "value": 40
+    },
+    {
+     "label": "兄弟",
+     "value": 75
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 96
+    },
+    {
+     "label": "节奏",
+     "value": 60
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "honey_and_clover_8385",
+   "name": "原田理花",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "美术",
+     "value": 87
+    },
+    {
+     "label": "才华",
+     "value": 63
+    },
+    {
+     "label": "专注",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 90
+    },
+    {
+     "label": "分寸",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 44
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_13114",
+   "name": "山田亚由美",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "美术",
+     "value": 77
+    },
+    {
+     "label": "迷惘",
+     "value": 73
+    },
+    {
+     "label": "兄弟",
+     "value": 67
+    },
+    {
+     "label": "才华",
+     "value": 73
+    },
+    {
+     "label": "义气",
+     "value": 57
+    },
+    {
+     "label": "气场",
+     "value": 96
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_16803",
+   "name": "森田忍",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "暗恋",
+     "value": 61
+    },
+    {
+     "label": "毕业",
+     "value": 62
+    },
+    {
+     "label": "才华",
+     "value": 79
+    },
+    {
+     "label": "兄弟",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 74
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_55754",
+   "name": "花本修司",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "迷惘",
+     "value": 68
+    },
+    {
+     "label": "美术",
+     "value": 78
+    },
+    {
+     "label": "暗恋",
+     "value": 44
+    },
+    {
+     "label": "毕业",
+     "value": 85
+    },
+    {
+     "label": "亲和",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 69
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_8386",
+   "name": "合田稼头男",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "迷惘",
+     "value": 68
+    },
+    {
+     "label": "兄弟",
+     "value": 65
+    },
+    {
+     "label": "才华",
+     "value": 71
+    },
+    {
+     "label": "毕业",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 26
+    },
+    {
+     "label": "亲和",
+     "value": 88
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_8387",
+   "name": "德大寺",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "毕业",
+     "value": 97
+    },
+    {
+     "label": "迷惘",
+     "value": 51
+    },
+    {
+     "label": "察言",
+     "value": 67
+    },
+    {
+     "label": "亲和",
+     "value": 54
+    },
+    {
+     "label": "抗压",
+     "value": 27
+    },
+    {
+     "label": "忍耐",
+     "value": 94
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_8388",
+   "name": "森田馨",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄弟",
+     "value": 87
+    },
+    {
+     "label": "才华",
+     "value": 32
+    },
+    {
+     "label": "毕业",
+     "value": 56
+    },
+    {
+     "label": "暗恋",
+     "value": 31
+    },
+    {
+     "label": "亲和",
+     "value": 47
+    },
+    {
+     "label": "义气",
+     "value": 98
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  },
+  {
+   "id": "honey_and_clover_8389",
+   "name": "野宫匠",
+   "source": "蜂蜜与四叶草",
+   "work_id": "honey_and_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "才华",
+     "value": 69
+    },
+    {
+     "label": "暗恋",
+     "value": 89
+    },
+    {
+     "label": "迷惘",
+     "value": 46
+    },
+    {
+     "label": "计算",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 76
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 9
+   }
+  }
+ ]
+}

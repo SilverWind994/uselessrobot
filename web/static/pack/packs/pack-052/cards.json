@@ -1,0 +1,3437 @@
+{
+ "pack": "pack-052",
+ "cards": [
+  {
+   "id": "slime_300_years_72391",
+   "name": "梓·相泽",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "锻炼",
+     "value": 57
+    },
+    {
+     "label": "高原",
+     "value": 40
+    },
+    {
+     "label": "长生",
+     "value": 90
+    },
+    {
+     "label": "魔力",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 68
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72392",
+   "name": "莱卡",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "悠闲",
+     "value": 89
+    },
+    {
+     "label": "高原",
+     "value": 68
+    },
+    {
+     "label": "魔力",
+     "value": 84
+    },
+    {
+     "label": "记忆",
+     "value": 35
+    },
+    {
+     "label": "计算",
+     "value": 60
+    },
+    {
+     "label": "谈判",
+     "value": 30
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72393",
+   "name": "法露法",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "高原",
+     "value": 83
+    },
+    {
+     "label": "长生",
+     "value": 65
+    },
+    {
+     "label": "魔力",
+     "value": 43
+    },
+    {
+     "label": "史莱姆",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 68
+    },
+    {
+     "label": "义气",
+     "value": 54
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72394",
+   "name": "夏露夏",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悠闲",
+     "value": 62
+    },
+    {
+     "label": "史莱姆",
+     "value": 36
+    },
+    {
+     "label": "魔力",
+     "value": 73
+    },
+    {
+     "label": "长生",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 60
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72395",
+   "name": "哈尔卡拉",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悠闲",
+     "value": 86
+    },
+    {
+     "label": "魔力",
+     "value": 39
+    },
+    {
+     "label": "高原",
+     "value": 55
+    },
+    {
+     "label": "手艺",
+     "value": 32
+    },
+    {
+     "label": "专注",
+     "value": 96
+    },
+    {
+     "label": "节奏",
+     "value": 45
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72396",
+   "name": "别西卜",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔力",
+     "value": 36
+    },
+    {
+     "label": "史莱姆",
+     "value": 61
+    },
+    {
+     "label": "悠闲",
+     "value": 35
+    },
+    {
+     "label": "锻炼",
+     "value": 74
+    },
+    {
+     "label": "分寸",
+     "value": 95
+    },
+    {
+     "label": "说服",
+     "value": 92
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72397",
+   "name": "芙拉特露黛",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "高原",
+     "value": 29
+    },
+    {
+     "label": "史莱姆",
+     "value": 84
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    },
+    {
+     "label": "压迫感",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 50
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_72398",
+   "name": "罗莎莉",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悠闲",
+     "value": 87
+    },
+    {
+     "label": "魔力",
+     "value": 56
+    },
+    {
+     "label": "高原",
+     "value": 29
+    },
+    {
+     "label": "韧性",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 97
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_95942",
+   "name": "佩可拉",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔力",
+     "value": 95
+    },
+    {
+     "label": "高原",
+     "value": 66
+    },
+    {
+     "label": "悠闲",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 54
+    },
+    {
+     "label": "执念",
+     "value": 58
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_96649",
+   "name": "艾诺",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "锻炼",
+     "value": 96
+    },
+    {
+     "label": "高原",
+     "value": 42
+    },
+    {
+     "label": "长生",
+     "value": 86
+    },
+    {
+     "label": "魔力",
+     "value": 39
+    },
+    {
+     "label": "恢复",
+     "value": 54
+    },
+    {
+     "label": "抗压",
+     "value": 77
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "slime_300_years_96980",
+   "name": "库库",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "史莱姆",
+     "value": 93
+    },
+    {
+     "label": "魔力",
+     "value": 73
+    },
+    {
+     "label": "长生",
+     "value": 68
+    },
+    {
+     "label": "高原",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 97
+    },
+    {
+     "label": "韧性",
+     "value": 50
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_300_years_173671",
+   "name": "梅加梅加",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "史莱姆",
+     "value": 35
+    },
+    {
+     "label": "高原",
+     "value": 69
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 46
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "精细",
+     "value": 50
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_300_years_173672",
+   "name": "娜塔莉",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "高原",
+     "value": 36
+    },
+    {
+     "label": "魔力",
+     "value": 92
+    },
+    {
+     "label": "悠闲",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 67
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    },
+    {
+     "label": "计算",
+     "value": 83
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "slime_300_years_174158",
+   "name": "瓦妮亚",
+   "source": "持续杀了史莱姆300年",
+   "work_id": "slime_300_years",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔力",
+     "value": 45
+    },
+    {
+     "label": "悠闲",
+     "value": 58
+    },
+    {
+     "label": "高原",
+     "value": 32
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "洞察",
+     "value": 84
+    },
+    {
+     "label": "专注",
+     "value": 97
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_132865",
+   "name": "糸瀬雪",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 27
+    },
+    {
+     "label": "唇语",
+     "value": 87
+    },
+    {
+     "label": "手语",
+     "value": 27
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    },
+    {
+     "label": "沉稳",
+     "value": 43
+    },
+    {
+     "label": "韧性",
+     "value": 39
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_132866",
+   "name": "波岐逸臣",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "唇语",
+     "value": 98
+    },
+    {
+     "label": "听障",
+     "value": 72
+    },
+    {
+     "label": "手语",
+     "value": 52
+    },
+    {
+     "label": "温柔",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 86
+    },
+    {
+     "label": "隐秘",
+     "value": 59
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_140023",
+   "name": "芦冲樱志",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 48
+    },
+    {
+     "label": "唇语",
+     "value": 55
+    },
+    {
+     "label": "手语",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 92
+    },
+    {
+     "label": "恢复",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 35
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_140024",
+   "name": "波岐京弥",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "唇语",
+     "value": 40
+    },
+    {
+     "label": "绘画",
+     "value": 55
+    },
+    {
+     "label": "手语",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 66
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_140025",
+   "name": "藤白凛",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 72
+    },
+    {
+     "label": "手语",
+     "value": 71
+    },
+    {
+     "label": "执念",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 60
+    },
+    {
+     "label": "恢复",
+     "value": 34
+    },
+    {
+     "label": "隐秘",
+     "value": 71
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_144535",
+   "name": "中园艾玛",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 69
+    },
+    {
+     "label": "听障",
+     "value": 75
+    },
+    {
+     "label": "心动",
+     "value": 58
+    },
+    {
+     "label": "义气",
+     "value": 89
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    },
+    {
+     "label": "亲和",
+     "value": 73
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_144537",
+   "name": "伊柳心",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 29
+    },
+    {
+     "label": "唇语",
+     "value": 89
+    },
+    {
+     "label": "听障",
+     "value": 48
+    },
+    {
+     "label": "手语",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 68
+    },
+    {
+     "label": "通感",
+     "value": 52
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_150408",
+   "name": "三反畑康广",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "唇语",
+     "value": 87
+    },
+    {
+     "label": "绘画",
+     "value": 74
+    },
+    {
+     "label": "手语",
+     "value": 42
+    },
+    {
+     "label": "平衡",
+     "value": 85
+    },
+    {
+     "label": "节奏",
+     "value": 62
+    },
+    {
+     "label": "气场",
+     "value": 73
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_150409",
+   "name": "一嶌深时",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 91
+    },
+    {
+     "label": "温柔",
+     "value": 75
+    },
+    {
+     "label": "手语",
+     "value": 59
+    },
+    {
+     "label": "听障",
+     "value": 44
+    },
+    {
+     "label": "隐秘",
+     "value": 83
+    },
+    {
+     "label": "灵觉",
+     "value": 73
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_150410",
+   "name": "雪之母",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "手语",
+     "value": 47
+    },
+    {
+     "label": "温柔",
+     "value": 95
+    },
+    {
+     "label": "绘画",
+     "value": 38
+    },
+    {
+     "label": "心动",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 63
+    },
+    {
+     "label": "静观",
+     "value": 73
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_150719",
+   "name": "吉季泉",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 39
+    },
+    {
+     "label": "手语",
+     "value": 58
+    },
+    {
+     "label": "唇语",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 92
+    },
+    {
+     "label": "专注",
+     "value": 52
+    },
+    {
+     "label": "精细",
+     "value": 45
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_150720",
+   "name": "樱濑圆",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 41
+    },
+    {
+     "label": "手语",
+     "value": 89
+    },
+    {
+     "label": "唇语",
+     "value": 69
+    },
+    {
+     "label": "灵觉",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 31
+    },
+    {
+     "label": "预兆",
+     "value": 44
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_152606",
+   "name": "芦冲实樱",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 58
+    },
+    {
+     "label": "手语",
+     "value": 83
+    },
+    {
+     "label": "唇语",
+     "value": 29
+    },
+    {
+     "label": "预兆",
+     "value": 37
+    },
+    {
+     "label": "通感",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 48
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "yubisaki_to_renren_152607",
+   "name": "辻村",
+   "source": "指尖相触恋恋不舍",
+   "work_id": "yubisaki_to_renren",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "唇语",
+     "value": 83
+    },
+    {
+     "label": "温柔",
+     "value": 34
+    },
+    {
+     "label": "说服",
+     "value": 42
+    },
+    {
+     "label": "义气",
+     "value": 40
+    },
+    {
+     "label": "韧性",
+     "value": 97
+    },
+    {
+     "label": "抗压",
+     "value": 44
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "iwakakeru_167621",
+   "name": "笠原好",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 54
+    },
+    {
+     "label": "少女",
+     "value": 84
+    },
+    {
+     "label": "怕高",
+     "value": 88
+    },
+    {
+     "label": "攀岩",
+     "value": 36
+    },
+    {
+     "label": "隐秘",
+     "value": 37
+    },
+    {
+     "label": "通感",
+     "value": 57
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "iwakakeru_167697",
+   "name": "上原隼",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "攀岩",
+     "value": 96
+    },
+    {
+     "label": "速度",
+     "value": 78
+    },
+    {
+     "label": "精细",
+     "value": 58
+    },
+    {
+     "label": "平衡",
+     "value": 25
+    },
+    {
+     "label": "专注",
+     "value": 67
+    },
+    {
+     "label": "气场",
+     "value": 84
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "iwakakeru_167698",
+   "name": "杉浦野野花",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 27
+    },
+    {
+     "label": "少女",
+     "value": 56
+    },
+    {
+     "label": "怕高",
+     "value": 68
+    },
+    {
+     "label": "攀岩",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 65
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_167699",
+   "name": "四叶沙夜",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技巧",
+     "value": 89
+    },
+    {
+     "label": "攀岩",
+     "value": 37
+    },
+    {
+     "label": "少女",
+     "value": 88
+    },
+    {
+     "label": "平衡",
+     "value": 26
+    },
+    {
+     "label": "手法",
+     "value": 79
+    },
+    {
+     "label": "精细",
+     "value": 66
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182401",
+   "name": "佐村莉奈",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抱石",
+     "value": 56
+    },
+    {
+     "label": "技巧",
+     "value": 62
+    },
+    {
+     "label": "速度",
+     "value": 90
+    },
+    {
+     "label": "少女",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 50
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182402",
+   "name": "岩峰千成",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怕高",
+     "value": 37
+    },
+    {
+     "label": "抱石",
+     "value": 25
+    },
+    {
+     "label": "速度",
+     "value": 53
+    },
+    {
+     "label": "压迫感",
+     "value": 97
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182403",
+   "name": "熊谷千草",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抱石",
+     "value": 39
+    },
+    {
+     "label": "速度",
+     "value": 51
+    },
+    {
+     "label": "怕高",
+     "value": 49
+    },
+    {
+     "label": "分寸",
+     "value": 94
+    },
+    {
+     "label": "气场",
+     "value": 85
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182404",
+   "name": "藤田真澄",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "攀岩",
+     "value": 45
+    },
+    {
+     "label": "少女",
+     "value": 93
+    },
+    {
+     "label": "技巧",
+     "value": 55
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    },
+    {
+     "label": "手法",
+     "value": 74
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182405",
+   "name": "大场久玲爱",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技巧",
+     "value": 76
+    },
+    {
+     "label": "怕高",
+     "value": 86
+    },
+    {
+     "label": "气势",
+     "value": 62
+    },
+    {
+     "label": "直觉",
+     "value": 29
+    },
+    {
+     "label": "爆发力",
+     "value": 87
+    },
+    {
+     "label": "计算",
+     "value": 74
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_182406",
+   "name": "久留栖安",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抱石",
+     "value": 66
+    },
+    {
+     "label": "攀岩",
+     "value": 57
+    },
+    {
+     "label": "怕高",
+     "value": 60
+    },
+    {
+     "label": "少女",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 33
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_192048",
+   "name": "佐藤圆乃",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抱石",
+     "value": 83
+    },
+    {
+     "label": "速度",
+     "value": 50
+    },
+    {
+     "label": "怕高",
+     "value": 49
+    },
+    {
+     "label": "气势",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    },
+    {
+     "label": "爆发力",
+     "value": 28
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "iwakakeru_192049",
+   "name": "红花一二三",
+   "source": "攀岩少女",
+   "work_id": "iwakakeru",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技巧",
+     "value": 69
+    },
+    {
+     "label": "怕高",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 77
+    },
+    {
+     "label": "手艺",
+     "value": 96
+    },
+    {
+     "label": "手法",
+     "value": 95
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176395",
+   "name": "天乐",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 43
+    },
+    {
+     "label": "召唤",
+     "value": 27
+    },
+    {
+     "label": "属性",
+     "value": 65
+    },
+    {
+     "label": "斗龙",
+     "value": 58
+    },
+    {
+     "label": "压迫感",
+     "value": 29
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176397",
+   "name": "达力古",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 92
+    },
+    {
+     "label": "战斗",
+     "value": 61
+    },
+    {
+     "label": "进化",
+     "value": 67
+    },
+    {
+     "label": "斗龙",
+     "value": 87
+    },
+    {
+     "label": "应变",
+     "value": 76
+    },
+    {
+     "label": "布局",
+     "value": 76
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176401",
+   "name": "欧阳零",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 96
+    },
+    {
+     "label": "战斗",
+     "value": 91
+    },
+    {
+     "label": "斗龙",
+     "value": 68
+    },
+    {
+     "label": "静观",
+     "value": 63
+    },
+    {
+     "label": "通感",
+     "value": 70
+    },
+    {
+     "label": "感知",
+     "value": 29
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176402",
+   "name": "海纳斯",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 55
+    },
+    {
+     "label": "斗龙",
+     "value": 91
+    },
+    {
+     "label": "战斗",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 33
+    },
+    {
+     "label": "谈判",
+     "value": 36
+    },
+    {
+     "label": "记忆",
+     "value": 31
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176404",
+   "name": "汪美含",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 36
+    },
+    {
+     "label": "斗龙",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 62
+    },
+    {
+     "label": "谈判",
+     "value": 44
+    },
+    {
+     "label": "计算",
+     "value": 28
+    },
+    {
+     "label": "专注",
+     "value": 91
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176405",
+   "name": "卡布",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "进化",
+     "value": 26
+    },
+    {
+     "label": "斗龙",
+     "value": 44
+    },
+    {
+     "label": "属性",
+     "value": 75
+    },
+    {
+     "label": "召唤",
+     "value": 98
+    },
+    {
+     "label": "手法",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176406",
+   "name": "安小达",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 49
+    },
+    {
+     "label": "召唤",
+     "value": 57
+    },
+    {
+     "label": "属性",
+     "value": 82
+    },
+    {
+     "label": "斗龙",
+     "value": 67
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 59
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176407",
+   "name": "木拉多",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 78
+    },
+    {
+     "label": "召唤",
+     "value": 52
+    },
+    {
+     "label": "斗龙",
+     "value": 83
+    },
+    {
+     "label": "直觉",
+     "value": 74
+    },
+    {
+     "label": "胆识",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176408",
+   "name": "欧阳坤",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 67
+    },
+    {
+     "label": "召唤",
+     "value": 94
+    },
+    {
+     "label": "斗龙",
+     "value": 25
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 79
+    },
+    {
+     "label": "手法",
+     "value": 60
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176410",
+   "name": "丘比",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "进化",
+     "value": 84
+    },
+    {
+     "label": "斗龙",
+     "value": 50
+    },
+    {
+     "label": "属性",
+     "value": 51
+    },
+    {
+     "label": "召唤",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 82
+    },
+    {
+     "label": "计算",
+     "value": 32
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176411",
+   "name": "米拉",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗龙",
+     "value": 96
+    },
+    {
+     "label": "召唤",
+     "value": 73
+    },
+    {
+     "label": "战斗",
+     "value": 90
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    },
+    {
+     "label": "执念",
+     "value": 70
+    },
+    {
+     "label": "忍耐",
+     "value": 46
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176412",
+   "name": "路子园",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 51
+    },
+    {
+     "label": "斗龙",
+     "value": 84
+    },
+    {
+     "label": "战斗",
+     "value": 80
+    },
+    {
+     "label": "亲和",
+     "value": 53
+    },
+    {
+     "label": "说服",
+     "value": 40
+    },
+    {
+     "label": "气场",
+     "value": 61
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "dou_long_zhan_shi_176413",
+   "name": "路子涛",
+   "source": "斗龙战士",
+   "work_id": "dou_long_zhan_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 50
+    },
+    {
+     "label": "召唤",
+     "value": 52
+    },
+    {
+     "label": "斗龙",
+     "value": 82
+    },
+    {
+     "label": "专注",
+     "value": 56
+    },
+    {
+     "label": "手法",
+     "value": 59
+    },
+    {
+     "label": "察言",
+     "value": 89
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68715",
+   "name": "柊奈奈",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 63
+    },
+    {
+     "label": "演技",
+     "value": 34
+    },
+    {
+     "label": "观察",
+     "value": 70
+    },
+    {
+     "label": "察言",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 40
+    },
+    {
+     "label": "分寸",
+     "value": 91
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68717",
+   "name": "小野寺恭也",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "无能力",
+     "value": 48
+    },
+    {
+     "label": "推理",
+     "value": 76
+    },
+    {
+     "label": "暗杀",
+     "value": 48
+    },
+    {
+     "label": "布局",
+     "value": 80
+    },
+    {
+     "label": "洞察",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68718",
+   "name": "犬饲满",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 78
+    },
+    {
+     "label": "暗杀",
+     "value": 77
+    },
+    {
+     "label": "无能力",
+     "value": 42
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    },
+    {
+     "label": "手法",
+     "value": 54
+    },
+    {
+     "label": "精细",
+     "value": 32
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68716",
+   "name": "中岛七男",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗杀",
+     "value": 91
+    },
+    {
+     "label": "无能力",
+     "value": 30
+    },
+    {
+     "label": "推理",
+     "value": 56
+    },
+    {
+     "label": "耐力",
+     "value": 49
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 93
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68719",
+   "name": "橘慎",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗杀",
+     "value": 86
+    },
+    {
+     "label": "演技",
+     "value": 93
+    },
+    {
+     "label": "推理",
+     "value": 40
+    },
+    {
+     "label": "孤岛",
+     "value": 37
+    },
+    {
+     "label": "亲和",
+     "value": 30
+    },
+    {
+     "label": "察言",
+     "value": 38
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68720",
+   "name": "饭岛莫古",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 49
+    },
+    {
+     "label": "孤岛",
+     "value": 97
+    },
+    {
+     "label": "无能力",
+     "value": 93
+    },
+    {
+     "label": "观察",
+     "value": 69
+    },
+    {
+     "label": "计算",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 69
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68721",
+   "name": "郡圣也",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 64
+    },
+    {
+     "label": "孤岛",
+     "value": 51
+    },
+    {
+     "label": "演技",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 30
+    },
+    {
+     "label": "通感",
+     "value": 96
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "munou_na_nana_68722",
+   "name": "涩泽洋平",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 96
+    },
+    {
+     "label": "演技",
+     "value": 67
+    },
+    {
+     "label": "暗杀",
+     "value": 85
+    },
+    {
+     "label": "观察",
+     "value": 62
+    },
+    {
+     "label": "隐秘",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 73
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68723",
+   "name": "叶多平常吉",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 34
+    },
+    {
+     "label": "推理",
+     "value": 68
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "执念",
+     "value": 30
+    },
+    {
+     "label": "隐秘",
+     "value": 83
+    },
+    {
+     "label": "通感",
+     "value": 92
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68724",
+   "name": "风间真司",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无能力",
+     "value": 98
+    },
+    {
+     "label": "演技",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 27
+    },
+    {
+     "label": "谈判",
+     "value": 44
+    },
+    {
+     "label": "手艺",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 72
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68725",
+   "name": "佐佐木优香",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 42
+    },
+    {
+     "label": "观察",
+     "value": 66
+    },
+    {
+     "label": "演技",
+     "value": 92
+    },
+    {
+     "label": "精细",
+     "value": 79
+    },
+    {
+     "label": "手艺",
+     "value": 95
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68726",
+   "name": "羽生绮罗罗",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗杀",
+     "value": 56
+    },
+    {
+     "label": "推理",
+     "value": 98
+    },
+    {
+     "label": "无能力",
+     "value": 40
+    },
+    {
+     "label": "平衡",
+     "value": 45
+    },
+    {
+     "label": "精细",
+     "value": 42
+    },
+    {
+     "label": "专注",
+     "value": 97
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68727",
+   "name": "高梨香织",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗杀",
+     "value": 33
+    },
+    {
+     "label": "观察",
+     "value": 30
+    },
+    {
+     "label": "无能力",
+     "value": 26
+    },
+    {
+     "label": "孤岛",
+     "value": 86
+    },
+    {
+     "label": "精细",
+     "value": 42
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "munou_na_nana_68728",
+   "name": "石井龙二",
+   "source": "无能的奈奈",
+   "work_id": "munou_na_nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 29
+    },
+    {
+     "label": "暗杀",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 65
+    },
+    {
+     "label": "计算",
+     "value": 56
+    },
+    {
+     "label": "洞察",
+     "value": 60
+    },
+    {
+     "label": "手法",
+     "value": 85
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "voices_of_a_distant_star_2766",
+   "name": "长峰美加子",
+   "source": "星之声",
+   "work_id": "voices_of_a_distant_star",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "思念",
+     "value": 58
+    },
+    {
+     "label": "宇宙",
+     "value": 73
+    },
+    {
+     "label": "短信",
+     "value": 40
+    },
+    {
+     "label": "执念",
+     "value": 27
+    },
+    {
+     "label": "恢复",
+     "value": 82
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "voices_of_a_distant_star_27785",
+   "name": "寺尾升",
+   "source": "星之声",
+   "work_id": "voices_of_a_distant_star",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "思念",
+     "value": 39
+    },
+    {
+     "label": "短信",
+     "value": 25
+    },
+    {
+     "label": "宇宙",
+     "value": 55
+    },
+    {
+     "label": "分寸",
+     "value": 86
+    },
+    {
+     "label": "说服",
+     "value": 74
+    },
+    {
+     "label": "察言",
+     "value": 96
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "outlaw_star_73495",
+   "name": "艾莎·克兰克兰",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "赏金",
+     "value": 44
+    },
+    {
+     "label": "宇宙",
+     "value": 51
+    },
+    {
+     "label": "嘴硬",
+     "value": 98
+    },
+    {
+     "label": "海盗",
+     "value": 92
+    },
+    {
+     "label": "预兆",
+     "value": 61
+    },
+    {
+     "label": "静观",
+     "value": 78
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "outlaw_star_78701",
+   "name": "梅露菲娜",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "海盗",
+     "value": 31
+    },
+    {
+     "label": "刀术",
+     "value": 96
+    },
+    {
+     "label": "飞船",
+     "value": 65
+    },
+    {
+     "label": "赏金",
+     "value": 27
+    },
+    {
+     "label": "压迫感",
+     "value": 33
+    },
+    {
+     "label": "爆发力",
+     "value": 87
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "outlaw_star_78702",
+   "name": "铃鹿",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 93
+    },
+    {
+     "label": "海盗",
+     "value": 98
+    },
+    {
+     "label": "飞船",
+     "value": 69
+    },
+    {
+     "label": "手艺",
+     "value": 53
+    },
+    {
+     "label": "平衡",
+     "value": 26
+    },
+    {
+     "label": "手法",
+     "value": 34
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "outlaw_star_90683",
+   "name": "吉恩·斯达温德",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 51
+    },
+    {
+     "label": "赏金",
+     "value": 69
+    },
+    {
+     "label": "嘴硬",
+     "value": 93
+    },
+    {
+     "label": "感知",
+     "value": 67
+    },
+    {
+     "label": "通感",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 47
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "outlaw_star_90684",
+   "name": "吉姆·霍金",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赏金",
+     "value": 87
+    },
+    {
+     "label": "刀术",
+     "value": 41
+    },
+    {
+     "label": "嘴硬",
+     "value": 93
+    },
+    {
+     "label": "压迫感",
+     "value": 72
+    },
+    {
+     "label": "胆识",
+     "value": 73
+    },
+    {
+     "label": "耐力",
+     "value": 31
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "outlaw_star_165425",
+   "name": "希尔达",
+   "source": "星方武侠",
+   "work_id": "outlaw_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赏金",
+     "value": 76
+    },
+    {
+     "label": "嘴硬",
+     "value": 35
+    },
+    {
+     "label": "刀术",
+     "value": 92
+    },
+    {
+     "label": "隐秘",
+     "value": 90
+    },
+    {
+     "label": "感知",
+     "value": 65
+    },
+    {
+     "label": "静观",
+     "value": 39
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_6526",
+   "name": "田名部爱",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "垃圾回收",
+     "value": 97
+    },
+    {
+     "label": "太空",
+     "value": 31
+    },
+    {
+     "label": "团队",
+     "value": 34
+    },
+    {
+     "label": "轨道",
+     "value": 70
+    },
+    {
+     "label": "洞察",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 56
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_12937",
+   "name": "星野八郎太",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "轨道",
+     "value": 60
+    },
+    {
+     "label": "梦想",
+     "value": 37
+    },
+    {
+     "label": "舱外",
+     "value": 86
+    },
+    {
+     "label": "垃圾回收",
+     "value": 92
+    },
+    {
+     "label": "通感",
+     "value": 75
+    },
+    {
+     "label": "隐秘",
+     "value": 70
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_12929",
+   "name": "地球君",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "垃圾回收",
+     "value": 98
+    },
+    {
+     "label": "梦想",
+     "value": 34
+    },
+    {
+     "label": "团队",
+     "value": 67
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    },
+    {
+     "label": "忍耐",
+     "value": 90
+    },
+    {
+     "label": "执念",
+     "value": 57
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_12938",
+   "name": "菲·卡迈克尔",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 82
+    },
+    {
+     "label": "垃圾回收",
+     "value": 89
+    },
+    {
+     "label": "梦想",
+     "value": 48
+    },
+    {
+     "label": "沉稳",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 47
+    },
+    {
+     "label": "隐秘",
+     "value": 51
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_12939",
+   "name": "克莱尔·朗多",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 54
+    },
+    {
+     "label": "垃圾回收",
+     "value": 86
+    },
+    {
+     "label": "梦想",
+     "value": 57
+    },
+    {
+     "label": "抗压",
+     "value": 80
+    },
+    {
+     "label": "执念",
+     "value": 63
+    },
+    {
+     "label": "灵觉",
+     "value": 82
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "planetes_12940",
+   "name": "尤里·米哈伊尔科夫",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舱外",
+     "value": 36
+    },
+    {
+     "label": "梦想",
+     "value": 87
+    },
+    {
+     "label": "轨道",
+     "value": 26
+    },
+    {
+     "label": "团队",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 89
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_12941",
+   "name": "阿尔文德·拉比",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦想",
+     "value": 77
+    },
+    {
+     "label": "太空",
+     "value": 89
+    },
+    {
+     "label": "察言",
+     "value": 39
+    },
+    {
+     "label": "义气",
+     "value": 52
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 52
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_12942",
+   "name": "艾德尔加德·里维拉",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "轨道",
+     "value": 89
+    },
+    {
+     "label": "团队",
+     "value": 45
+    },
+    {
+     "label": "太空",
+     "value": 59
+    },
+    {
+     "label": "垃圾回收",
+     "value": 85
+    },
+    {
+     "label": "忍耐",
+     "value": 26
+    },
+    {
+     "label": "沉稳",
+     "value": 52
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_12943",
+   "name": "菲利普·迈耶斯",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舱外",
+     "value": 98
+    },
+    {
+     "label": "梦想",
+     "value": 30
+    },
+    {
+     "label": "轨道",
+     "value": 56
+    },
+    {
+     "label": "团队",
+     "value": 55
+    },
+    {
+     "label": "谈判",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 62
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_71011",
+   "name": "诺诺",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦想",
+     "value": 67
+    },
+    {
+     "label": "团队",
+     "value": 34
+    },
+    {
+     "label": "垃圾回收",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 93
+    },
+    {
+     "label": "义气",
+     "value": 97
+    },
+    {
+     "label": "执念",
+     "value": 32
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_71018",
+   "name": "星野九太郎",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太空",
+     "value": 63
+    },
+    {
+     "label": "垃圾回收",
+     "value": 25
+    },
+    {
+     "label": "舱外",
+     "value": 79
+    },
+    {
+     "label": "梦想",
+     "value": 70
+    },
+    {
+     "label": "洞察",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_71019",
+   "name": "列奥诺夫·诺尔施泰因",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦想",
+     "value": 80
+    },
+    {
+     "label": "轨道",
+     "value": 82
+    },
+    {
+     "label": "团队",
+     "value": 57
+    },
+    {
+     "label": "太空",
+     "value": 40
+    },
+    {
+     "label": "预兆",
+     "value": 70
+    },
+    {
+     "label": "通感",
+     "value": 94
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "planetes_71096",
+   "name": "哈利·罗兰",
+   "source": "星空清理者",
+   "work_id": "planetes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 78
+    },
+    {
+     "label": "垃圾回收",
+     "value": 98
+    },
+    {
+     "label": "梦想",
+     "value": 72
+    },
+    {
+     "label": "执念",
+     "value": 36
+    },
+    {
+     "label": "恢复",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  }
+ ]
+}

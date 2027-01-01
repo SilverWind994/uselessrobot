@@ -1,0 +1,3710 @@
+{
+ "pack": "pack-019",
+ "cards": [
+  {
+   "id": "shokugeki_no_soma_19452",
+   "name": "幸平创真",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 67
+    },
+    {
+     "label": "嗅觉",
+     "value": 96
+    },
+    {
+     "label": "创意",
+     "value": 65
+    },
+    {
+     "label": "对决",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 39
+    },
+    {
+     "label": "计算",
+     "value": 60
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_19453",
+   "name": "薙切绘里奈",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 35
+    },
+    {
+     "label": "对决",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    },
+    {
+     "label": "手法",
+     "value": 85
+    },
+    {
+     "label": "节奏",
+     "value": 80
+    },
+    {
+     "label": "说服",
+     "value": 85
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_19454",
+   "name": "田所惠",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 95
+    },
+    {
+     "label": "料理",
+     "value": 29
+    },
+    {
+     "label": "刀工",
+     "value": 30
+    },
+    {
+     "label": "火候",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 56
+    },
+    {
+     "label": "手艺",
+     "value": 32
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_19946",
+   "name": "一色慧",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 35
+    },
+    {
+     "label": "嗅觉",
+     "value": 27
+    },
+    {
+     "label": "创意",
+     "value": 54
+    },
+    {
+     "label": "对决",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 43
+    },
+    {
+     "label": "察言",
+     "value": 91
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_19947",
+   "name": "吉野悠姫",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 48
+    },
+    {
+     "label": "嗅觉",
+     "value": 51
+    },
+    {
+     "label": "火候",
+     "value": 80
+    },
+    {
+     "label": "刀工",
+     "value": 82
+    },
+    {
+     "label": "韧性",
+     "value": 49
+    },
+    {
+     "label": "忍耐",
+     "value": 64
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_19948",
+   "name": "榊凉子",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 32
+    },
+    {
+     "label": "对决",
+     "value": 87
+    },
+    {
+     "label": "料理",
+     "value": 34
+    },
+    {
+     "label": "刀工",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 47
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20104",
+   "name": "伊武崎峻",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 96
+    },
+    {
+     "label": "创意",
+     "value": 34
+    },
+    {
+     "label": "火候",
+     "value": 28
+    },
+    {
+     "label": "分寸",
+     "value": 68
+    },
+    {
+     "label": "气场",
+     "value": 98
+    },
+    {
+     "label": "恢复",
+     "value": 63
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20105",
+   "name": "丸井善二",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 74
+    },
+    {
+     "label": "创意",
+     "value": 28
+    },
+    {
+     "label": "火候",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 62
+    },
+    {
+     "label": "感知",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 26
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20106",
+   "name": "水户郁魅",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 35
+    },
+    {
+     "label": "创意",
+     "value": 73
+    },
+    {
+     "label": "嗅觉",
+     "value": 55
+    },
+    {
+     "label": "火候",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    },
+    {
+     "label": "精细",
+     "value": 76
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20107",
+   "name": "塔克米·阿尔迪尼",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 30
+    },
+    {
+     "label": "对决",
+     "value": 30
+    },
+    {
+     "label": "记忆",
+     "value": 70
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 93
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20108",
+   "name": "伊萨米·阿尔迪尼",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "嗅觉",
+     "value": 61
+    },
+    {
+     "label": "火候",
+     "value": 25
+    },
+    {
+     "label": "刀工",
+     "value": 84
+    },
+    {
+     "label": "料理",
+     "value": 41
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "抗压",
+     "value": 75
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20109",
+   "name": "小西寛一",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 83
+    },
+    {
+     "label": "创意",
+     "value": 63
+    },
+    {
+     "label": "嗅觉",
+     "value": 27
+    },
+    {
+     "label": "火候",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 34
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20110",
+   "name": "豪田林清志",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 65
+    },
+    {
+     "label": "火候",
+     "value": 85
+    },
+    {
+     "label": "料理",
+     "value": 84
+    },
+    {
+     "label": "手法",
+     "value": 27
+    },
+    {
+     "label": "精细",
+     "value": 39
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "shokugeki_no_soma_20111",
+   "name": "薙切仙左卫门",
+   "source": "食戟之灵",
+   "work_id": "shokugeki_no_soma",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 69
+    },
+    {
+     "label": "嗅觉",
+     "value": 73
+    },
+    {
+     "label": "刀工",
+     "value": 69
+    },
+    {
+     "label": "察言",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 79
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221004",
+   "name": "波杰克",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "对白",
+     "value": 29
+    },
+    {
+     "label": "酒精",
+     "value": 84
+    },
+    {
+     "label": "马术",
+     "value": 33
+    },
+    {
+     "label": "手法",
+     "value": 78
+    },
+    {
+     "label": "节奏",
+     "value": 31
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221005",
+   "name": "戴安",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "抑郁",
+     "value": 89
+    },
+    {
+     "label": "马术",
+     "value": 68
+    },
+    {
+     "label": "抗压",
+     "value": 41
+    },
+    {
+     "label": "忍耐",
+     "value": 49
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 31
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221006",
+   "name": "花生酱先生",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "马术",
+     "value": 46
+    },
+    {
+     "label": "酒精",
+     "value": 46
+    },
+    {
+     "label": "对白",
+     "value": 84
+    },
+    {
+     "label": "韧性",
+     "value": 69
+    },
+    {
+     "label": "恢复",
+     "value": 94
+    },
+    {
+     "label": "灵觉",
+     "value": 72
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221007",
+   "name": "卡洛琳公主",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "自嘲",
+     "value": 73
+    },
+    {
+     "label": "抑郁",
+     "value": 78
+    },
+    {
+     "label": "好莱坞",
+     "value": 54
+    },
+    {
+     "label": "预兆",
+     "value": 88
+    },
+    {
+     "label": "隐秘",
+     "value": 94
+    },
+    {
+     "label": "灵觉",
+     "value": 30
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221008",
+   "name": "陶德",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "对白",
+     "value": 64
+    },
+    {
+     "label": "自嘲",
+     "value": 96
+    },
+    {
+     "label": "马术",
+     "value": 94
+    },
+    {
+     "label": "好莱坞",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 29
+    },
+    {
+     "label": "感知",
+     "value": 42
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "bojack_horseman_221009",
+   "name": "莎拉·琳",
+   "source": "马男波杰克",
+   "work_id": "bojack_horseman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "酒精",
+     "value": 75
+    },
+    {
+     "label": "抑郁",
+     "value": 71
+    },
+    {
+     "label": "对白",
+     "value": 97
+    },
+    {
+     "label": "自嘲",
+     "value": 73
+    },
+    {
+     "label": "应变",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "god_of_high_school_76973",
+   "name": "진모리",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "力量",
+     "value": 52
+    },
+    {
+     "label": "拳法",
+     "value": 63
+    },
+    {
+     "label": "踢技",
+     "value": 61
+    },
+    {
+     "label": "擂台",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76974",
+   "name": "한대위",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "腿法",
+     "value": 57
+    },
+    {
+     "label": "力量",
+     "value": 44
+    },
+    {
+     "label": "拳法",
+     "value": 85
+    },
+    {
+     "label": "踢技",
+     "value": 34
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "预兆",
+     "value": 43
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76975",
+   "name": "유미라",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "踢技",
+     "value": 87
+    },
+    {
+     "label": "力量",
+     "value": 73
+    },
+    {
+     "label": "格斗",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 26
+    },
+    {
+     "label": "察言",
+     "value": 72
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76976",
+   "name": "박무진",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳法",
+     "value": 94
+    },
+    {
+     "label": "格斗",
+     "value": 36
+    },
+    {
+     "label": "平衡",
+     "value": 60
+    },
+    {
+     "label": "手艺",
+     "value": 50
+    },
+    {
+     "label": "专注",
+     "value": 43
+    },
+    {
+     "label": "察言",
+     "value": 76
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76977",
+   "name": "강만석",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳法",
+     "value": 92
+    },
+    {
+     "label": "擂台",
+     "value": 86
+    },
+    {
+     "label": "腿法",
+     "value": 80
+    },
+    {
+     "label": "亲和",
+     "value": 37
+    },
+    {
+     "label": "分寸",
+     "value": 38
+    },
+    {
+     "label": "义气",
+     "value": 29
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76978",
+   "name": "欧",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "擂台",
+     "value": 33
+    },
+    {
+     "label": "拳法",
+     "value": 55
+    },
+    {
+     "label": "腿法",
+     "value": 60
+    },
+    {
+     "label": "应变",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 88
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76979",
+   "name": "皮",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "踢技",
+     "value": 39
+    },
+    {
+     "label": "腿法",
+     "value": 30
+    },
+    {
+     "label": "谈判",
+     "value": 42
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    },
+    {
+     "label": "布局",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 88
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76980",
+   "name": "丘",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "力量",
+     "value": 58
+    },
+    {
+     "label": "擂台",
+     "value": 90
+    },
+    {
+     "label": "爆发力",
+     "value": 55
+    },
+    {
+     "label": "耐力",
+     "value": 91
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    },
+    {
+     "label": "计算",
+     "value": 38
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76981",
+   "name": "阿尔",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳法",
+     "value": 42
+    },
+    {
+     "label": "腿法",
+     "value": 89
+    },
+    {
+     "label": "擂台",
+     "value": 73
+    },
+    {
+     "label": "爆发力",
+     "value": 88
+    },
+    {
+     "label": "耐力",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 77
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_76982",
+   "name": "提",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "力量",
+     "value": 58
+    },
+    {
+     "label": "拳法",
+     "value": 77
+    },
+    {
+     "label": "踢技",
+     "value": 98
+    },
+    {
+     "label": "擂台",
+     "value": 60
+    },
+    {
+     "label": "通感",
+     "value": 28
+    },
+    {
+     "label": "预兆",
+     "value": 83
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "god_of_high_school_92638",
+   "name": "백승철",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "踢技",
+     "value": 82
+    },
+    {
+     "label": "擂台",
+     "value": 39
+    },
+    {
+     "label": "格斗",
+     "value": 35
+    },
+    {
+     "label": "腿法",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "god_of_high_school_92639",
+   "name": "마미선",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "腿法",
+     "value": 38
+    },
+    {
+     "label": "擂台",
+     "value": 58
+    },
+    {
+     "label": "拳法",
+     "value": 90
+    },
+    {
+     "label": "分寸",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 70
+    },
+    {
+     "label": "察言",
+     "value": 84
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "god_of_high_school_92640",
+   "name": "박일표",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "力量",
+     "value": 32
+    },
+    {
+     "label": "腿法",
+     "value": 55
+    },
+    {
+     "label": "格斗",
+     "value": 94
+    },
+    {
+     "label": "擂台",
+     "value": 41
+    },
+    {
+     "label": "义气",
+     "value": 50
+    },
+    {
+     "label": "气场",
+     "value": 97
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "god_of_high_school_92641",
+   "name": "제갈택",
+   "source": "高校之神",
+   "work_id": "god_of_high_school",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 75
+    },
+    {
+     "label": "拳法",
+     "value": 32
+    },
+    {
+     "label": "察言",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 90
+    },
+    {
+     "label": "说服",
+     "value": 63
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_2765",
+   "name": "木之本樱",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 76
+    },
+    {
+     "label": "库洛牌",
+     "value": 68
+    },
+    {
+     "label": "封印",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 96
+    },
+    {
+     "label": "分寸",
+     "value": 40
+    },
+    {
+     "label": "说服",
+     "value": 96
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_6527",
+   "name": "李小狼",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔杖",
+     "value": 48
+    },
+    {
+     "label": "库洛牌",
+     "value": 46
+    },
+    {
+     "label": "友情",
+     "value": 85
+    },
+    {
+     "label": "变身",
+     "value": 68
+    },
+    {
+     "label": "平衡",
+     "value": 47
+    },
+    {
+     "label": "手法",
+     "value": 83
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_6528",
+   "name": "可鲁贝洛斯",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "库洛牌",
+     "value": 73
+    },
+    {
+     "label": "变身",
+     "value": 51
+    },
+    {
+     "label": "封印",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 54
+    },
+    {
+     "label": "压迫感",
+     "value": 44
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_7998",
+   "name": "大道寺知世",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "封印",
+     "value": 70
+    },
+    {
+     "label": "魔杖",
+     "value": 82
+    },
+    {
+     "label": "库洛牌",
+     "value": 84
+    },
+    {
+     "label": "友情",
+     "value": 52
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "布局",
+     "value": 71
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_7999",
+   "name": "月",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔杖",
+     "value": 53
+    },
+    {
+     "label": "封印",
+     "value": 46
+    },
+    {
+     "label": "封印牌",
+     "value": 88
+    },
+    {
+     "label": "变身",
+     "value": 93
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    },
+    {
+     "label": "韧性",
+     "value": 47
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_8091",
+   "name": "木之本桃矢",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "封印牌",
+     "value": 25
+    },
+    {
+     "label": "变身",
+     "value": 25
+    },
+    {
+     "label": "友情",
+     "value": 69
+    },
+    {
+     "label": "库洛牌",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_9370",
+   "name": "月城雪兔",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "封印",
+     "value": 84
+    },
+    {
+     "label": "库洛牌",
+     "value": 57
+    },
+    {
+     "label": "变身",
+     "value": 27
+    },
+    {
+     "label": "爆发力",
+     "value": 95
+    },
+    {
+     "label": "直觉",
+     "value": 75
+    },
+    {
+     "label": "气势",
+     "value": 48
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_31201",
+   "name": "松本真树",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 96
+    },
+    {
+     "label": "魔杖",
+     "value": 75
+    },
+    {
+     "label": "封印牌",
+     "value": 67
+    },
+    {
+     "label": "恢复",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 68
+    },
+    {
+     "label": "执念",
+     "value": 88
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_31204",
+   "name": "三原千春",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 40
+    },
+    {
+     "label": "封印牌",
+     "value": 94
+    },
+    {
+     "label": "封印",
+     "value": 77
+    },
+    {
+     "label": "魔杖",
+     "value": 91
+    },
+    {
+     "label": "气势",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 27
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_31205",
+   "name": "柳泽奈绪子",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "封印牌",
+     "value": 74
+    },
+    {
+     "label": "友情",
+     "value": 63
+    },
+    {
+     "label": "魔杖",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 55
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    },
+    {
+     "label": "计算",
+     "value": 95
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_31207",
+   "name": "佐々木利佳",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "封印",
+     "value": 39
+    },
+    {
+     "label": "魔杖",
+     "value": 67
+    },
+    {
+     "label": "库洛牌",
+     "value": 54
+    },
+    {
+     "label": "友情",
+     "value": 89
+    },
+    {
+     "label": "耐力",
+     "value": 25
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_31217",
+   "name": "木之本藤隆",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "库洛牌",
+     "value": 83
+    },
+    {
+     "label": "封印",
+     "value": 25
+    },
+    {
+     "label": "变身",
+     "value": 29
+    },
+    {
+     "label": "节奏",
+     "value": 92
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    },
+    {
+     "label": "手法",
+     "value": 65
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_43274",
+   "name": "木之本抚子",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "封印牌",
+     "value": 83
+    },
+    {
+     "label": "库洛牌",
+     "value": 88
+    },
+    {
+     "label": "记忆",
+     "value": 63
+    },
+    {
+     "label": "谈判",
+     "value": 34
+    },
+    {
+     "label": "布局",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "cardcaptor_sakura_43275",
+   "name": "李苺铃",
+   "source": "魔卡少女樱",
+   "work_id": "cardcaptor_sakura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 47
+    },
+    {
+     "label": "库洛牌",
+     "value": 87
+    },
+    {
+     "label": "魔杖",
+     "value": 43
+    },
+    {
+     "label": "封印",
+     "value": 40
+    },
+    {
+     "label": "节奏",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 97
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "kikis_delivery_service_14327",
+   "name": "琪琪",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 67
+    },
+    {
+     "label": "魔女",
+     "value": 87
+    },
+    {
+     "label": "独立",
+     "value": 43
+    },
+    {
+     "label": "黑猫",
+     "value": 66
+    },
+    {
+     "label": "手法",
+     "value": 35
+    },
+    {
+     "label": "精细",
+     "value": 83
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "kikis_delivery_service_10360",
+   "name": "吉吉",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 53
+    },
+    {
+     "label": "魔女",
+     "value": 46
+    },
+    {
+     "label": "独立",
+     "value": 43
+    },
+    {
+     "label": "黑猫",
+     "value": 96
+    },
+    {
+     "label": "说服",
+     "value": 84
+    },
+    {
+     "label": "分寸",
+     "value": 75
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68214",
+   "name": "柯奇丽",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 38
+    },
+    {
+     "label": "扫帚",
+     "value": 89
+    },
+    {
+     "label": "快递",
+     "value": 28
+    },
+    {
+     "label": "黑猫",
+     "value": 55
+    },
+    {
+     "label": "平衡",
+     "value": 66
+    },
+    {
+     "label": "手法",
+     "value": 72
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68215",
+   "name": "欧琪诺",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 91
+    },
+    {
+     "label": "魔女",
+     "value": 75
+    },
+    {
+     "label": "黑猫",
+     "value": 40
+    },
+    {
+     "label": "计算",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    },
+    {
+     "label": "洞察",
+     "value": 64
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68216",
+   "name": "蜻蜓",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 98
+    },
+    {
+     "label": "独立",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    },
+    {
+     "label": "压迫感",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 28
+    },
+    {
+     "label": "计算",
+     "value": 46
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68217",
+   "name": "先辈魔女",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "独立",
+     "value": 61
+    },
+    {
+     "label": "飞行",
+     "value": 53
+    },
+    {
+     "label": "快递",
+     "value": 32
+    },
+    {
+     "label": "精细",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 38
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68218",
+   "name": "阿索诺",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 34
+    },
+    {
+     "label": "飞行",
+     "value": 91
+    },
+    {
+     "label": "扫帚",
+     "value": 54
+    },
+    {
+     "label": "快递",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 52
+    },
+    {
+     "label": "气势",
+     "value": 40
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68219",
+   "name": "福雄",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "独立",
+     "value": 61
+    },
+    {
+     "label": "飞行",
+     "value": 80
+    },
+    {
+     "label": "快递",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 51
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68220",
+   "name": "乌露丝拉",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 41
+    },
+    {
+     "label": "快递",
+     "value": 76
+    },
+    {
+     "label": "静观",
+     "value": 26
+    },
+    {
+     "label": "预兆",
+     "value": 93
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68221",
+   "name": "多拉",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 34
+    },
+    {
+     "label": "魔女",
+     "value": 75
+    },
+    {
+     "label": "黑猫",
+     "value": 80
+    },
+    {
+     "label": "恢复",
+     "value": 69
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 67
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68222",
+   "name": "玛琪",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "黑猫",
+     "value": 33
+    },
+    {
+     "label": "扫帚",
+     "value": 95
+    },
+    {
+     "label": "魔女",
+     "value": 88
+    },
+    {
+     "label": "胆识",
+     "value": 30
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68223",
+   "name": "莉莉",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 73
+    },
+    {
+     "label": "扫帚",
+     "value": 47
+    },
+    {
+     "label": "快递",
+     "value": 29
+    },
+    {
+     "label": "黑猫",
+     "value": 25
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68224",
+   "name": "凯特",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "快递",
+     "value": 47
+    },
+    {
+     "label": "扫帚",
+     "value": 68
+    },
+    {
+     "label": "飞行",
+     "value": 75
+    },
+    {
+     "label": "魔女",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 87
+    },
+    {
+     "label": "义气",
+     "value": 62
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "kikis_delivery_service_68225",
+   "name": "杰夫",
+   "source": "魔女宅急便",
+   "work_id": "kikis_delivery_service",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 43
+    },
+    {
+     "label": "快递",
+     "value": 75
+    },
+    {
+     "label": "独立",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15185",
+   "name": "黑子哲也",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 34
+    },
+    {
+     "label": "投篮",
+     "value": 68
+    },
+    {
+     "label": "传球",
+     "value": 35
+    },
+    {
+     "label": "团队",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 58
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15186",
+   "name": "火神大我",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 66
+    },
+    {
+     "label": "防守",
+     "value": 64
+    },
+    {
+     "label": "传球",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 63
+    },
+    {
+     "label": "预兆",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 37
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15187",
+   "name": "相田理子",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 62
+    },
+    {
+     "label": "团队",
+     "value": 91
+    },
+    {
+     "label": "执念",
+     "value": 70
+    },
+    {
+     "label": "忍耐",
+     "value": 45
+    },
+    {
+     "label": "恢复",
+     "value": 54
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15188",
+   "name": "日向顺平",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 88
+    },
+    {
+     "label": "投篮",
+     "value": 35
+    },
+    {
+     "label": "韧性",
+     "value": 44
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 73
+    },
+    {
+     "label": "静观",
+     "value": 49
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15189",
+   "name": "小金井慎二",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 29
+    },
+    {
+     "label": "传球",
+     "value": 61
+    },
+    {
+     "label": "搭档",
+     "value": 64
+    },
+    {
+     "label": "通感",
+     "value": 91
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 62
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15190",
+   "name": "土田聡史",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 28
+    },
+    {
+     "label": "传球",
+     "value": 47
+    },
+    {
+     "label": "搭档",
+     "value": 90
+    },
+    {
+     "label": "抗压",
+     "value": 62
+    },
+    {
+     "label": "沉稳",
+     "value": 67
+    },
+    {
+     "label": "韧性",
+     "value": 87
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15192",
+   "name": "伊月俊",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 83
+    },
+    {
+     "label": "团队",
+     "value": 53
+    },
+    {
+     "label": "平衡",
+     "value": 34
+    },
+    {
+     "label": "手艺",
+     "value": 84
+    },
+    {
+     "label": "专注",
+     "value": 38
+    },
+    {
+     "label": "察言",
+     "value": 42
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15194",
+   "name": "水户部凛之助",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 96
+    },
+    {
+     "label": "视线诱导",
+     "value": 27
+    },
+    {
+     "label": "防守",
+     "value": 53
+    },
+    {
+     "label": "投篮",
+     "value": 82
+    },
+    {
+     "label": "察言",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 39
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15195",
+   "name": "笠松幸男",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "投篮",
+     "value": 78
+    },
+    {
+     "label": "团队",
+     "value": 88
+    },
+    {
+     "label": "视线诱导",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 82
+    },
+    {
+     "label": "计算",
+     "value": 79
+    },
+    {
+     "label": "洞察",
+     "value": 30
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15196",
+   "name": "黄瀬凉太",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "防守",
+     "value": 25
+    },
+    {
+     "label": "团队",
+     "value": 26
+    },
+    {
+     "label": "感知",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15799",
+   "name": "绿间真太郎",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "投篮",
+     "value": 93
+    },
+    {
+     "label": "搭档",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 47
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "谈判",
+     "value": 26
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15800",
+   "name": "高尾和成",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "视线诱导",
+     "value": 28
+    },
+    {
+     "label": "防守",
+     "value": 89
+    },
+    {
+     "label": "投篮",
+     "value": 53
+    },
+    {
+     "label": "传球",
+     "value": 48
+    },
+    {
+     "label": "手法",
+     "value": 46
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15803",
+   "name": "桃井五月",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "投篮",
+     "value": 91
+    },
+    {
+     "label": "传球",
+     "value": 25
+    },
+    {
+     "label": "团队",
+     "value": 53
+    },
+    {
+     "label": "搭档",
+     "value": 91
+    },
+    {
+     "label": "应变",
+     "value": 62
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "kuroko_no_basuke_15804",
+   "name": "青峰大辉",
+   "source": "黑子的篮球",
+   "work_id": "kuroko_no_basuke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "视线诱导",
+     "value": 51
+    },
+    {
+     "label": "投篮",
+     "value": 82
+    },
+    {
+     "label": "团队",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 27
+    },
+    {
+     "label": "直觉",
+     "value": 37
+    },
+    {
+     "label": "谈判",
+     "value": 29
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "hei_mao_jing_zhang_13312",
+   "name": "黑猫警长",
+   "source": "黑猫警长",
+   "work_id": "hei_mao_jing_zhang",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "正义",
+     "value": 41
+    },
+    {
+     "label": "手枪",
+     "value": 73
+    },
+    {
+     "label": "机智",
+     "value": 95
+    },
+    {
+     "label": "恢复",
+     "value": 37
+    },
+    {
+     "label": "执念",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 89
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "hei_mao_jing_zhang_13321",
+   "name": "一只耳",
+   "source": "黑猫警长",
+   "work_id": "hei_mao_jing_zhang",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 59
+    },
+    {
+     "label": "警长",
+     "value": 44
+    },
+    {
+     "label": "义气",
+     "value": 89
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "气场",
+     "value": 40
+    },
+    {
+     "label": "执念",
+     "value": 59
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "hei_mao_jing_zhang_39489",
+   "name": "白猫班长",
+   "source": "黑猫警长",
+   "work_id": "hei_mao_jing_zhang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "老鼠",
+     "value": 60
+    },
+    {
+     "label": "警长",
+     "value": 87
+    },
+    {
+     "label": "破案",
+     "value": 61
+    },
+    {
+     "label": "爆发力",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 82
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "hei_mao_jing_zhang_39491",
+   "name": "红裤兔",
+   "source": "黑猫警长",
+   "work_id": "hei_mao_jing_zhang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "破案",
+     "value": 33
+    },
+    {
+     "label": "警长",
+     "value": 83
+    },
+    {
+     "label": "老鼠",
+     "value": 51
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 77
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "hei_mao_jing_zhang_174839",
+   "name": "食猴鹰",
+   "source": "黑猫警长",
+   "work_id": "hei_mao_jing_zhang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "警长",
+     "value": 88
+    },
+    {
+     "label": "手枪",
+     "value": 69
+    },
+    {
+     "label": "破案",
+     "value": 80
+    },
+    {
+     "label": "机智",
+     "value": 77
+    },
+    {
+     "label": "专注",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_49953",
+   "name": "阿斯塔",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 95
+    },
+    {
+     "label": "魔导书",
+     "value": 63
+    },
+    {
+     "label": "体术",
+     "value": 28
+    },
+    {
+     "label": "精细",
+     "value": 85
+    },
+    {
+     "label": "手艺",
+     "value": 48
+    },
+    {
+     "label": "说服",
+     "value": 35
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_49954",
+   "name": "尤诺",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 43
+    },
+    {
+     "label": "努力",
+     "value": 26
+    },
+    {
+     "label": "魔导书",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 93
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    },
+    {
+     "label": "胆识",
+     "value": 45
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56746",
+   "name": "夜见介大",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔导书",
+     "value": 84
+    },
+    {
+     "label": "体术",
+     "value": 96
+    },
+    {
+     "label": "努力",
+     "value": 51
+    },
+    {
+     "label": "节奏",
+     "value": 64
+    },
+    {
+     "label": "专注",
+     "value": 28
+    },
+    {
+     "label": "手艺",
+     "value": 27
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56747",
+   "name": "诺艾尔·希尔巴",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔导书",
+     "value": 87
+    },
+    {
+     "label": "努力",
+     "value": 51
+    },
+    {
+     "label": "体术",
+     "value": 69
+    },
+    {
+     "label": "应变",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 30
+    },
+    {
+     "label": "计算",
+     "value": 46
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56748",
+   "name": "芬拉尔·卢拉凯伊斯",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 35
+    },
+    {
+     "label": "努力",
+     "value": 28
+    },
+    {
+     "label": "骑士团",
+     "value": 96
+    },
+    {
+     "label": "体术",
+     "value": 74
+    },
+    {
+     "label": "察言",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56749",
+   "name": "马格纳·斯温格",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 57
+    },
+    {
+     "label": "骑士团",
+     "value": 77
+    },
+    {
+     "label": "努力",
+     "value": 54
+    },
+    {
+     "label": "魔法",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    },
+    {
+     "label": "爆发力",
+     "value": 92
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56750",
+   "name": "拉克·波尔提亚",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 29
+    },
+    {
+     "label": "魔导书",
+     "value": 40
+    },
+    {
+     "label": "努力",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 98
+    },
+    {
+     "label": "沉稳",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56751",
+   "name": "戈休·阿德雷",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "骑士团",
+     "value": 80
+    },
+    {
+     "label": "灭魔",
+     "value": 73
+    },
+    {
+     "label": "魔法",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 60
+    },
+    {
+     "label": "义气",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 89
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56752",
+   "name": "芭妮莎·艾诺泰卡",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 78
+    },
+    {
+     "label": "体术",
+     "value": 34
+    },
+    {
+     "label": "气势",
+     "value": 69
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 46
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "black_clover_56753",
+   "name": "恰米·帕比特松",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "骑士团",
+     "value": 76
+    },
+    {
+     "label": "魔导书",
+     "value": 25
+    },
+    {
+     "label": "计算",
+     "value": 67
+    },
+    {
+     "label": "应变",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 31
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "black_clover_56754",
+   "name": "戈登·阿格里帕",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 79
+    },
+    {
+     "label": "灭魔",
+     "value": 83
+    },
+    {
+     "label": "洞察",
+     "value": 36
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 28
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "black_clover_56755",
+   "name": "格雷",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 36
+    },
+    {
+     "label": "魔法",
+     "value": 40
+    },
+    {
+     "label": "魔导书",
+     "value": 58
+    },
+    {
+     "label": "灭魔",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 53
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "black_clover_57117",
+   "name": "诺泽尔·希尔巴",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔导书",
+     "value": 93
+    },
+    {
+     "label": "灭魔",
+     "value": 61
+    },
+    {
+     "label": "体术",
+     "value": 59
+    },
+    {
+     "label": "骑士团",
+     "value": 49
+    },
+    {
+     "label": "爆发力",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "black_clover_57118",
+   "name": "费根雷翁·凡米利安",
+   "source": "黑色五叶草",
+   "work_id": "black_clover",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "骑士团",
+     "value": 41
+    },
+    {
+     "label": "灭魔",
+     "value": 57
+    },
+    {
+     "label": "魔法",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 48
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  }
+ ]
+}

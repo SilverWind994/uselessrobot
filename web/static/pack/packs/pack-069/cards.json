@@ -1,0 +1,3710 @@
+{
+ "pack": "pack-069",
+ "cards": [
+  {
+   "id": "fallout_new_vegas_71773",
+   "name": "克雷格·布恩",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 31
+    },
+    {
+     "label": "哔哔小子",
+     "value": 29
+    },
+    {
+     "label": "阵营",
+     "value": 73
+    },
+    {
+     "label": "口才",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 83
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_96923",
+   "name": "迪恩·多米诺",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 91
+    },
+    {
+     "label": "枪械",
+     "value": 67
+    },
+    {
+     "label": "口才",
+     "value": 75
+    },
+    {
+     "label": "潜行",
+     "value": 97
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    },
+    {
+     "label": "精细",
+     "value": 38
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_103519",
+   "name": "马库斯",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 62
+    },
+    {
+     "label": "口才",
+     "value": 27
+    },
+    {
+     "label": "枪械",
+     "value": 83
+    },
+    {
+     "label": "阵营",
+     "value": 50
+    },
+    {
+     "label": "计算",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 53
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_104291",
+   "name": "莫比乌斯",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "哔哔小子",
+     "value": 95
+    },
+    {
+     "label": "赌场",
+     "value": 49
+    },
+    {
+     "label": "潜行",
+     "value": 44
+    },
+    {
+     "label": "口才",
+     "value": 29
+    },
+    {
+     "label": "直觉",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114122",
+   "name": "维罗妮卡·桑坦杰罗",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 96
+    },
+    {
+     "label": "废土",
+     "value": 77
+    },
+    {
+     "label": "口才",
+     "value": 67
+    },
+    {
+     "label": "哔哔小子",
+     "value": 95
+    },
+    {
+     "label": "洞察",
+     "value": 32
+    },
+    {
+     "label": "布局",
+     "value": 36
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114141",
+   "name": "比格尔",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 67
+    },
+    {
+     "label": "废土",
+     "value": 96
+    },
+    {
+     "label": "赌场",
+     "value": 41
+    },
+    {
+     "label": "口才",
+     "value": 43
+    },
+    {
+     "label": "忍耐",
+     "value": 82
+    },
+    {
+     "label": "执念",
+     "value": 47
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114142",
+   "name": "本尼",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赌场",
+     "value": 87
+    },
+    {
+     "label": "枪械",
+     "value": 30
+    },
+    {
+     "label": "哔哔小子",
+     "value": 97
+    },
+    {
+     "label": "口才",
+     "value": 43
+    },
+    {
+     "label": "气场",
+     "value": 45
+    },
+    {
+     "label": "察言",
+     "value": 34
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114143",
+   "name": "好好先生",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "哔哔小子",
+     "value": 67
+    },
+    {
+     "label": "口才",
+     "value": 28
+    },
+    {
+     "label": "废土",
+     "value": 49
+    },
+    {
+     "label": "潜行",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    },
+    {
+     "label": "耐力",
+     "value": 77
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114144",
+   "name": "凯撒",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赌场",
+     "value": 92
+    },
+    {
+     "label": "哔哔小子",
+     "value": 46
+    },
+    {
+     "label": "废土",
+     "value": 68
+    },
+    {
+     "label": "阵营",
+     "value": 32
+    },
+    {
+     "label": "通感",
+     "value": 50
+    },
+    {
+     "label": "静观",
+     "value": 44
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114161",
+   "name": "卡西迪",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 50
+    },
+    {
+     "label": "哔哔小子",
+     "value": 73
+    },
+    {
+     "label": "枪械",
+     "value": 82
+    },
+    {
+     "label": "赌场",
+     "value": 56
+    },
+    {
+     "label": "说服",
+     "value": 97
+    },
+    {
+     "label": "察言",
+     "value": 60
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114242",
+   "name": "佩瑟",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赌场",
+     "value": 68
+    },
+    {
+     "label": "阵营",
+     "value": 79
+    },
+    {
+     "label": "潜行",
+     "value": 56
+    },
+    {
+     "label": "废土",
+     "value": 86
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    },
+    {
+     "label": "执念",
+     "value": 51
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114494",
+   "name": "乔安娜",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 88
+    },
+    {
+     "label": "赌场",
+     "value": 59
+    },
+    {
+     "label": "哔哔小子",
+     "value": 97
+    },
+    {
+     "label": "废土",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 39
+    },
+    {
+     "label": "恢复",
+     "value": 40
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114914",
+   "name": "莉莉·鲍恩",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 26
+    },
+    {
+     "label": "口才",
+     "value": 68
+    },
+    {
+     "label": "赌场",
+     "value": 80
+    },
+    {
+     "label": "废土",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 86
+    },
+    {
+     "label": "说服",
+     "value": 29
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout_new_vegas_114915",
+   "name": "阿凯德·加农",
+   "source": "辐射 新维加斯",
+   "work_id": "fallout_new_vegas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废土",
+     "value": 56
+    },
+    {
+     "label": "潜行",
+     "value": 77
+    },
+    {
+     "label": "阵营",
+     "value": 82
+    },
+    {
+     "label": "赌场",
+     "value": 65
+    },
+    {
+     "label": "平衡",
+     "value": 79
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_221241",
+   "name": "唯一幸存者",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 48
+    },
+    {
+     "label": "建造",
+     "value": 31
+    },
+    {
+     "label": "废土",
+     "value": 59
+    },
+    {
+     "label": "动力甲",
+     "value": 41
+    },
+    {
+     "label": "义气",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 89
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_113709",
+   "name": "劳伦斯·希格斯",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "建造",
+     "value": 94
+    },
+    {
+     "label": "枪械",
+     "value": 33
+    },
+    {
+     "label": "队友",
+     "value": 78
+    },
+    {
+     "label": "变异",
+     "value": 40
+    },
+    {
+     "label": "洞察",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 63
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_115968",
+   "name": "雷克斯·古德曼",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废土",
+     "value": 87
+    },
+    {
+     "label": "动力甲",
+     "value": 32
+    },
+    {
+     "label": "变异",
+     "value": 30
+    },
+    {
+     "label": "队友",
+     "value": 37
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "耐力",
+     "value": 95
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_126693",
+   "name": "蒂娜·德卢卡",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废土",
+     "value": 92
+    },
+    {
+     "label": "队友",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 65
+    },
+    {
+     "label": "说服",
+     "value": 74
+    },
+    {
+     "label": "分寸",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 38
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_126756",
+   "name": "露西亚",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 39
+    },
+    {
+     "label": "枪械",
+     "value": 34
+    },
+    {
+     "label": "废土",
+     "value": 83
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 52
+    },
+    {
+     "label": "执念",
+     "value": 47
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_158644",
+   "name": "凯德",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废土",
+     "value": 48
+    },
+    {
+     "label": "建造",
+     "value": 61
+    },
+    {
+     "label": "枪械",
+     "value": 94
+    },
+    {
+     "label": "队友",
+     "value": 33
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 64
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "fallout4_221239",
+   "name": "尼克·瓦伦丁",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 95
+    },
+    {
+     "label": "建造",
+     "value": 54
+    },
+    {
+     "label": "感知",
+     "value": 83
+    },
+    {
+     "label": "预兆",
+     "value": 47
+    },
+    {
+     "label": "气势",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 25
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221240",
+   "name": "凯特",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 43
+    },
+    {
+     "label": "枪械",
+     "value": 68
+    },
+    {
+     "label": "建造",
+     "value": 70
+    },
+    {
+     "label": "废土",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 55
+    },
+    {
+     "label": "手艺",
+     "value": 30
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221242",
+   "name": "狗肉",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 73
+    },
+    {
+     "label": "队友",
+     "value": 71
+    },
+    {
+     "label": "变异",
+     "value": 71
+    },
+    {
+     "label": "动力甲",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 73
+    },
+    {
+     "label": "应变",
+     "value": 96
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221243",
+   "name": "派普·莱特",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "建造",
+     "value": 64
+    },
+    {
+     "label": "动力甲",
+     "value": 48
+    },
+    {
+     "label": "队友",
+     "value": 46
+    },
+    {
+     "label": "忍耐",
+     "value": 86
+    },
+    {
+     "label": "恢复",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 65
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221244",
+   "name": "普雷斯顿·加维",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 54
+    },
+    {
+     "label": "变异",
+     "value": 98
+    },
+    {
+     "label": "动力甲",
+     "value": 70
+    },
+    {
+     "label": "废土",
+     "value": 98
+    },
+    {
+     "label": "感知",
+     "value": 35
+    },
+    {
+     "label": "隐秘",
+     "value": 25
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221245",
+   "name": "卡兹沃斯",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废土",
+     "value": 78
+    },
+    {
+     "label": "建造",
+     "value": 85
+    },
+    {
+     "label": "枪械",
+     "value": 92
+    },
+    {
+     "label": "队友",
+     "value": 70
+    },
+    {
+     "label": "静观",
+     "value": 28
+    },
+    {
+     "label": "隐秘",
+     "value": 63
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221246",
+   "name": "圣骑士丹斯",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "建造",
+     "value": 78
+    },
+    {
+     "label": "动力甲",
+     "value": 42
+    },
+    {
+     "label": "队友",
+     "value": 74
+    },
+    {
+     "label": "韧性",
+     "value": 94
+    },
+    {
+     "label": "恢复",
+     "value": 79
+    },
+    {
+     "label": "通感",
+     "value": 83
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "fallout4_221247",
+   "name": "迪肯",
+   "source": "辐射4",
+   "work_id": "fallout4",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "建造",
+     "value": 68
+    },
+    {
+     "label": "动力甲",
+     "value": 90
+    },
+    {
+     "label": "队友",
+     "value": 71
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 61
+    },
+    {
+     "label": "气势",
+     "value": 26
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "nishuihan_123208",
+   "name": "顾惜朝",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 78
+    },
+    {
+     "label": "轻功",
+     "value": 67
+    },
+    {
+     "label": "情缘",
+     "value": 53
+    },
+    {
+     "label": "江湖",
+     "value": 72
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "专注",
+     "value": 70
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "nishuihan_123209",
+   "name": "戚少商",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 88
+    },
+    {
+     "label": "情缘",
+     "value": 34
+    },
+    {
+     "label": "内功",
+     "value": 28
+    },
+    {
+     "label": "抗压",
+     "value": 77
+    },
+    {
+     "label": "执念",
+     "value": 47
+    },
+    {
+     "label": "通感",
+     "value": 48
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "nishuihan_123371",
+   "name": "息红泪",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑法",
+     "value": 50
+    },
+    {
+     "label": "情缘",
+     "value": 97
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 38
+    },
+    {
+     "label": "隐秘",
+     "value": 73
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_123205",
+   "name": "铁手",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "轻功",
+     "value": 96
+    },
+    {
+     "label": "剑法",
+     "value": 78
+    },
+    {
+     "label": "江湖",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 95
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 37
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_123206",
+   "name": "追命",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "轻功",
+     "value": 89
+    },
+    {
+     "label": "江湖",
+     "value": 56
+    },
+    {
+     "label": "剑法",
+     "value": 52
+    },
+    {
+     "label": "爆发力",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 57
+    },
+    {
+     "label": "气势",
+     "value": 69
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_123207",
+   "name": "冷血",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情缘",
+     "value": 59
+    },
+    {
+     "label": "内功",
+     "value": 90
+    },
+    {
+     "label": "副本",
+     "value": 82
+    },
+    {
+     "label": "压迫感",
+     "value": 50
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    },
+    {
+     "label": "胆识",
+     "value": 47
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_166987",
+   "name": "无情",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑法",
+     "value": 47
+    },
+    {
+     "label": "轻功",
+     "value": 51
+    },
+    {
+     "label": "江湖",
+     "value": 44
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 92
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_182279",
+   "name": "旅妹",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情缘",
+     "value": 57
+    },
+    {
+     "label": "内功",
+     "value": 67
+    },
+    {
+     "label": "副本",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 73
+    },
+    {
+     "label": "手法",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 89
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "nishuihan_182568",
+   "name": "柔福",
+   "source": "逆水寒",
+   "work_id": "nishuihan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "内功",
+     "value": 62
+    },
+    {
+     "label": "副本",
+     "value": 48
+    },
+    {
+     "label": "情缘",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 39
+    },
+    {
+     "label": "平衡",
+     "value": 77
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "ace_attorney_396",
+   "name": "成步堂龙一",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "证词",
+     "value": 47
+    },
+    {
+     "label": "法庭",
+     "value": 57
+    },
+    {
+     "label": "证据",
+     "value": 92
+    },
+    {
+     "label": "辩护",
+     "value": 32
+    },
+    {
+     "label": "隐秘",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 43
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "ace_attorney_397",
+   "name": "绫里千寻",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "异议",
+     "value": 51
+    },
+    {
+     "label": "证词",
+     "value": 48
+    },
+    {
+     "label": "法庭",
+     "value": 36
+    },
+    {
+     "label": "证据",
+     "value": 46
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 39
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "ace_attorney_398",
+   "name": "绫里真宵",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "辩护",
+     "value": 42
+    },
+    {
+     "label": "气场",
+     "value": 72
+    },
+    {
+     "label": "异议",
+     "value": 89
+    },
+    {
+     "label": "证词",
+     "value": 84
+    },
+    {
+     "label": "手艺",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 31
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "ace_attorney_400",
+   "name": "矢张政志",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "证据",
+     "value": 54
+    },
+    {
+     "label": "异议",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 58
+    },
+    {
+     "label": "谈判",
+     "value": 33
+    },
+    {
+     "label": "洞察",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 36
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_401",
+   "name": "糸锯圭介",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "证词",
+     "value": 86
+    },
+    {
+     "label": "法庭",
+     "value": 49
+    },
+    {
+     "label": "证据",
+     "value": 45
+    },
+    {
+     "label": "辩护",
+     "value": 77
+    },
+    {
+     "label": "感知",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 31
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_402",
+   "name": "御剑怜侍",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "法庭",
+     "value": 73
+    },
+    {
+     "label": "辩护",
+     "value": 82
+    },
+    {
+     "label": "异议",
+     "value": 53
+    },
+    {
+     "label": "手艺",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 97
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_403",
+   "name": "狩魔豪",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气场",
+     "value": 28
+    },
+    {
+     "label": "辩护",
+     "value": 44
+    },
+    {
+     "label": "证据",
+     "value": 86
+    },
+    {
+     "label": "法庭",
+     "value": 93
+    },
+    {
+     "label": "执念",
+     "value": 66
+    },
+    {
+     "label": "恢复",
+     "value": 62
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_405",
+   "name": "亚内武文",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "辩护",
+     "value": 71
+    },
+    {
+     "label": "证词",
+     "value": 94
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "韧性",
+     "value": 68
+    },
+    {
+     "label": "灵觉",
+     "value": 44
+    },
+    {
+     "label": "隐秘",
+     "value": 83
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_20315",
+   "name": "裁判长",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "证据",
+     "value": 92
+    },
+    {
+     "label": "证词",
+     "value": 30
+    },
+    {
+     "label": "气场",
+     "value": 34
+    },
+    {
+     "label": "胆识",
+     "value": 82
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_40586",
+   "name": "松竹梅世",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法庭",
+     "value": 51
+    },
+    {
+     "label": "异议",
+     "value": 27
+    },
+    {
+     "label": "辩护",
+     "value": 64
+    },
+    {
+     "label": "精细",
+     "value": 28
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_40588",
+   "name": "星影宇宙之介",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气场",
+     "value": 71
+    },
+    {
+     "label": "异议",
+     "value": 26
+    },
+    {
+     "label": "证词",
+     "value": 65
+    },
+    {
+     "label": "法庭",
+     "value": 56
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_40589",
+   "name": "小中大",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "证词",
+     "value": 72
+    },
+    {
+     "label": "辩护",
+     "value": 28
+    },
+    {
+     "label": "通感",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 80
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_41103",
+   "name": "高日美佳",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "异议",
+     "value": 66
+    },
+    {
+     "label": "证词",
+     "value": 55
+    },
+    {
+     "label": "法庭",
+     "value": 67
+    },
+    {
+     "label": "证据",
+     "value": 42
+    },
+    {
+     "label": "手艺",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 37
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "ace_attorney_41105",
+   "name": "绫里舞子",
+   "source": "逆转裁判",
+   "work_id": "ace_attorney",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "辩护",
+     "value": 96
+    },
+    {
+     "label": "异议",
+     "value": 33
+    },
+    {
+     "label": "法庭",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 40
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    },
+    {
+     "label": "计算",
+     "value": 33
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "tekken_41988",
+   "name": "凌晓雨",
+   "source": "铁拳",
+   "work_id": "tekken",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "格挡",
+     "value": 47
+    },
+    {
+     "label": "擒摔",
+     "value": 61
+    },
+    {
+     "label": "铁拳",
+     "value": 86
+    },
+    {
+     "label": "手法",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 98
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "shovel_knight_77759",
+   "name": "铲子骑士",
+   "source": "铲子骑士",
+   "work_id": "shovel_knight",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "盔甲",
+     "value": 27
+    },
+    {
+     "label": "挖掘",
+     "value": 98
+    },
+    {
+     "label": "决斗",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 50
+    },
+    {
+     "label": "洞察",
+     "value": 73
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "shovel_knight_77215",
+   "name": "莫娜",
+   "source": "铲子骑士",
+   "work_id": "shovel_knight",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "遗物",
+     "value": 65
+    },
+    {
+     "label": "挖掘",
+     "value": 34
+    },
+    {
+     "label": "韧性",
+     "value": 90
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    },
+    {
+     "label": "通感",
+     "value": 94
+    },
+    {
+     "label": "隐秘",
+     "value": 60
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "shovel_knight_77760",
+   "name": "瘟疫骑士",
+   "source": "铲子骑士",
+   "work_id": "shovel_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盔甲",
+     "value": 33
+    },
+    {
+     "label": "遗物",
+     "value": 34
+    },
+    {
+     "label": "决斗",
+     "value": 61
+    },
+    {
+     "label": "铲子",
+     "value": 89
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "精细",
+     "value": 41
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "shovel_knight_77761",
+   "name": "幽灵骑士",
+   "source": "铲子骑士",
+   "work_id": "shovel_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "遗物",
+     "value": 28
+    },
+    {
+     "label": "挖掘",
+     "value": 58
+    },
+    {
+     "label": "义气",
+     "value": 37
+    },
+    {
+     "label": "气场",
+     "value": 87
+    },
+    {
+     "label": "亲和",
+     "value": 52
+    },
+    {
+     "label": "恢复",
+     "value": 73
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "shovel_knight_77762",
+   "name": "国王骑士",
+   "source": "铲子骑士",
+   "work_id": "shovel_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盔甲",
+     "value": 70
+    },
+    {
+     "label": "遗物",
+     "value": 63
+    },
+    {
+     "label": "决斗",
+     "value": 65
+    },
+    {
+     "label": "铲子",
+     "value": 96
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "察言",
+     "value": 32
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "onmyoji_47415",
+   "name": "晴明",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "御魂",
+     "value": 45
+    },
+    {
+     "label": "妖气",
+     "value": 51
+    },
+    {
+     "label": "式神",
+     "value": 33
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 71
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "onmyoji_47416",
+   "name": "神楽",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "符咒",
+     "value": 54
+    },
+    {
+     "label": "召唤",
+     "value": 51
+    },
+    {
+     "label": "阴阳术",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 76
+    },
+    {
+     "label": "义气",
+     "value": 75
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "onmyoji_47417",
+   "name": "源博雅",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "符咒",
+     "value": 88
+    },
+    {
+     "label": "御魂",
+     "value": 43
+    },
+    {
+     "label": "阴阳术",
+     "value": 77
+    },
+    {
+     "label": "妖气",
+     "value": 84
+    },
+    {
+     "label": "隐秘",
+     "value": 65
+    },
+    {
+     "label": "静观",
+     "value": 67
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "onmyoji_47418",
+   "name": "八百比丘尼",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖气",
+     "value": 93
+    },
+    {
+     "label": "阴阳术",
+     "value": 69
+    },
+    {
+     "label": "御魂",
+     "value": 44
+    },
+    {
+     "label": "符咒",
+     "value": 68
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    },
+    {
+     "label": "感知",
+     "value": 33
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_51899",
+   "name": "小白",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖气",
+     "value": 78
+    },
+    {
+     "label": "召唤",
+     "value": 95
+    },
+    {
+     "label": "式神",
+     "value": 28
+    },
+    {
+     "label": "符咒",
+     "value": 42
+    },
+    {
+     "label": "直觉",
+     "value": 36
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_47419",
+   "name": "阎魔",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 86
+    },
+    {
+     "label": "式神",
+     "value": 73
+    },
+    {
+     "label": "符咒",
+     "value": 78
+    },
+    {
+     "label": "御魂",
+     "value": 66
+    },
+    {
+     "label": "隐秘",
+     "value": 59
+    },
+    {
+     "label": "预兆",
+     "value": 87
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_48188",
+   "name": "萤草",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 76
+    },
+    {
+     "label": "符咒",
+     "value": 42
+    },
+    {
+     "label": "阴阳术",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 32
+    },
+    {
+     "label": "分寸",
+     "value": 85
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_49977",
+   "name": "茨木童子",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "式神",
+     "value": 40
+    },
+    {
+     "label": "御魂",
+     "value": 93
+    },
+    {
+     "label": "妖气",
+     "value": 40
+    },
+    {
+     "label": "爆发力",
+     "value": 35
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50552",
+   "name": "大天狗",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 41
+    },
+    {
+     "label": "阴阳术",
+     "value": 61
+    },
+    {
+     "label": "符咒",
+     "value": 98
+    },
+    {
+     "label": "说服",
+     "value": 70
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    },
+    {
+     "label": "察言",
+     "value": 39
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50553",
+   "name": "荒川之主",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 97
+    },
+    {
+     "label": "式神",
+     "value": 51
+    },
+    {
+     "label": "符咒",
+     "value": 61
+    },
+    {
+     "label": "御魂",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 28
+    },
+    {
+     "label": "静观",
+     "value": 41
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50555",
+   "name": "青行灯",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 75
+    },
+    {
+     "label": "阴阳术",
+     "value": 46
+    },
+    {
+     "label": "符咒",
+     "value": 64
+    },
+    {
+     "label": "义气",
+     "value": 53
+    },
+    {
+     "label": "亲和",
+     "value": 96
+    },
+    {
+     "label": "气场",
+     "value": 51
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50556",
+   "name": "黑无常",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "御魂",
+     "value": 86
+    },
+    {
+     "label": "妖气",
+     "value": 67
+    },
+    {
+     "label": "式神",
+     "value": 40
+    },
+    {
+     "label": "计算",
+     "value": 92
+    },
+    {
+     "label": "洞察",
+     "value": 39
+    },
+    {
+     "label": "应变",
+     "value": 80
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50557",
+   "name": "白无常",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 82
+    },
+    {
+     "label": "符咒",
+     "value": 65
+    },
+    {
+     "label": "阴阳术",
+     "value": 30
+    },
+    {
+     "label": "恢复",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "onmyoji_50558",
+   "name": "妖狐",
+   "source": "阴阳师",
+   "work_id": "onmyoji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符咒",
+     "value": 40
+    },
+    {
+     "label": "妖气",
+     "value": 48
+    },
+    {
+     "label": "韧性",
+     "value": 94
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    },
+    {
+     "label": "抗压",
+     "value": 75
+    },
+    {
+     "label": "感知",
+     "value": 41
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_6794",
+   "name": "但丁",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "双枪",
+     "value": 94
+    },
+    {
+     "label": "挑衅",
+     "value": 56
+    },
+    {
+     "label": "魔人",
+     "value": 51
+    },
+    {
+     "label": "说服",
+     "value": 52
+    },
+    {
+     "label": "气场",
+     "value": 64
+    },
+    {
+     "label": "察言",
+     "value": 95
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_19799",
+   "name": "尼禄·安杰洛",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "挑衅",
+     "value": 97
+    },
+    {
+     "label": "剑术",
+     "value": 58
+    },
+    {
+     "label": "气场",
+     "value": 41
+    },
+    {
+     "label": "说服",
+     "value": 55
+    },
+    {
+     "label": "亲和",
+     "value": 59
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_19800",
+   "name": "翠西",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔人",
+     "value": 38
+    },
+    {
+     "label": "连击",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "洞察",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 38
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_19803",
+   "name": "魔帝蒙德斯",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连击",
+     "value": 72
+    },
+    {
+     "label": "魔人",
+     "value": 65
+    },
+    {
+     "label": "隐秘",
+     "value": 90
+    },
+    {
+     "label": "预兆",
+     "value": 77
+    },
+    {
+     "label": "静观",
+     "value": 44
+    },
+    {
+     "label": "爆发力",
+     "value": 90
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_19790",
+   "name": "维吉尔",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "挑衅",
+     "value": 50
+    },
+    {
+     "label": "连击",
+     "value": 86
+    },
+    {
+     "label": "双枪",
+     "value": 43
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "通感",
+     "value": 90
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_19804",
+   "name": "斯巴达",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "挑衅",
+     "value": 30
+    },
+    {
+     "label": "连击",
+     "value": 29
+    },
+    {
+     "label": "双枪",
+     "value": 96
+    },
+    {
+     "label": "剑术",
+     "value": 32
+    },
+    {
+     "label": "灵觉",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 83
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_69136",
+   "name": "伊娃",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔人",
+     "value": 84
+    },
+    {
+     "label": "连击",
+     "value": 59
+    },
+    {
+     "label": "气场",
+     "value": 39
+    },
+    {
+     "label": "分寸",
+     "value": 95
+    },
+    {
+     "label": "沉稳",
+     "value": 29
+    },
+    {
+     "label": "恢复",
+     "value": 53
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "devil_may_cry_214885",
+   "name": "雷刃魔神阿拉斯托",
+   "source": "鬼泣",
+   "work_id": "devil_may_cry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "挑衅",
+     "value": 65
+    },
+    {
+     "label": "风格",
+     "value": 88
+    },
+    {
+     "label": "魔人",
+     "value": 72
+    },
+    {
+     "label": "剑术",
+     "value": 75
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "contra_158342",
+   "name": "比尔·雷泽",
+   "source": "魂斗罗",
+   "work_id": "contra",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 92
+    },
+    {
+     "label": "潜行",
+     "value": 38
+    },
+    {
+     "label": "义气",
+     "value": 89
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    },
+    {
+     "label": "亲和",
+     "value": 26
+    },
+    {
+     "label": "恢复",
+     "value": 35
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "contra_158343",
+   "name": "兰斯·比恩",
+   "source": "魂斗罗",
+   "work_id": "contra",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 91
+    },
+    {
+     "label": "射击",
+     "value": 56
+    },
+    {
+     "label": "爆破",
+     "value": 52
+    },
+    {
+     "label": "平衡",
+     "value": 72
+    },
+    {
+     "label": "专注",
+     "value": 72
+    },
+    {
+     "label": "精细",
+     "value": 90
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_38704",
+   "name": "希尔瓦娜斯·风行者",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "天赋",
+     "value": 43
+    },
+    {
+     "label": "装备",
+     "value": 54
+    },
+    {
+     "label": "分寸",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    },
+    {
+     "label": "说服",
+     "value": 26
+    },
+    {
+     "label": "忍耐",
+     "value": 97
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51765",
+   "name": "萨尔",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 37
+    },
+    {
+     "label": "阵营",
+     "value": 56
+    },
+    {
+     "label": "天赋",
+     "value": 62
+    },
+    {
+     "label": "气场",
+     "value": 79
+    },
+    {
+     "label": "分寸",
+     "value": 95
+    },
+    {
+     "label": "执念",
+     "value": 73
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51766",
+   "name": "加尔鲁什·地狱咆哮",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 68
+    },
+    {
+     "label": "职业",
+     "value": 31
+    },
+    {
+     "label": "天赋",
+     "value": 68
+    },
+    {
+     "label": "副本",
+     "value": 87
+    },
+    {
+     "label": "精细",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 70
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_38697",
+   "name": "麦迪文",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "职业",
+     "value": 59
+    },
+    {
+     "label": "天赋",
+     "value": 43
+    },
+    {
+     "label": "副本",
+     "value": 87
+    },
+    {
+     "label": "团队",
+     "value": 36
+    },
+    {
+     "label": "静观",
+     "value": 86
+    },
+    {
+     "label": "隐秘",
+     "value": 29
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_38703",
+   "name": "吉安娜·普罗德摩尔",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 68
+    },
+    {
+     "label": "团队",
+     "value": 27
+    },
+    {
+     "label": "天赋",
+     "value": 42
+    },
+    {
+     "label": "通感",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    },
+    {
+     "label": "灵觉",
+     "value": 95
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51758",
+   "name": "玛法里奥·怒风",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 45
+    },
+    {
+     "label": "天赋",
+     "value": 26
+    },
+    {
+     "label": "职业",
+     "value": 58
+    },
+    {
+     "label": "阵营",
+     "value": 36
+    },
+    {
+     "label": "专注",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 87
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51763",
+   "name": "安度因·乌瑞恩",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 45
+    },
+    {
+     "label": "装备",
+     "value": 58
+    },
+    {
+     "label": "团队",
+     "value": 43
+    },
+    {
+     "label": "副本",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    },
+    {
+     "label": "应变",
+     "value": 25
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51764",
+   "name": "瓦莉拉·萨古纳尔",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 64
+    },
+    {
+     "label": "副本",
+     "value": 89
+    },
+    {
+     "label": "天赋",
+     "value": 45
+    },
+    {
+     "label": "职业",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 61
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51890",
+   "name": "奥蕾莉亚·风行者",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵营",
+     "value": 56
+    },
+    {
+     "label": "职业",
+     "value": 65
+    },
+    {
+     "label": "天赋",
+     "value": 87
+    },
+    {
+     "label": "副本",
+     "value": 87
+    },
+    {
+     "label": "专注",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 59
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "world_of_warcraft_51896",
+   "name": "麦格尼·铜须",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "天赋",
+     "value": 71
+    },
+    {
+     "label": "职业",
+     "value": 55
+    },
+    {
+     "label": "阵营",
+     "value": 93
+    },
+    {
+     "label": "装备",
+     "value": 32
+    },
+    {
+     "label": "计算",
+     "value": 89
+    },
+    {
+     "label": "布局",
+     "value": 59
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "world_of_warcraft_114630",
+   "name": "塔莉萨",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 25
+    },
+    {
+     "label": "阵营",
+     "value": 29
+    },
+    {
+     "label": "天赋",
+     "value": 50
+    },
+    {
+     "label": "义气",
+     "value": 87
+    },
+    {
+     "label": "说服",
+     "value": 43
+    },
+    {
+     "label": "抗压",
+     "value": 44
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "world_of_warcraft_116952",
+   "name": "凯瑞丝缇亚",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 89
+    },
+    {
+     "label": "装备",
+     "value": 58
+    },
+    {
+     "label": "阵营",
+     "value": 54
+    },
+    {
+     "label": "职业",
+     "value": 77
+    },
+    {
+     "label": "布局",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 96
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "world_of_warcraft_152489",
+   "name": "阿尔科娜琳·星影",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 92
+    },
+    {
+     "label": "阵营",
+     "value": 76
+    },
+    {
+     "label": "职业",
+     "value": 85
+    },
+    {
+     "label": "天赋",
+     "value": 63
+    },
+    {
+     "label": "布局",
+     "value": 55
+    },
+    {
+     "label": "计算",
+     "value": 48
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "world_of_warcraft_38670",
+   "name": "安度因·洛萨",
+   "source": "魔兽世界",
+   "work_id": "world_of_warcraft",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "副本",
+     "value": 92
+    },
+    {
+     "label": "天赋",
+     "value": 62
+    },
+    {
+     "label": "职业",
+     "value": 85
+    },
+    {
+     "label": "阵营",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 47
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  }
+ ]
+}

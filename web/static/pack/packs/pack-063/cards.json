@@ -1,0 +1,3398 @@
+{
+ "pack": "pack-063",
+ "cards": [
+  {
+   "id": "resident_evil_19855",
+   "name": "克里斯·雷德菲尔德",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "草药",
+     "value": 89
+    },
+    {
+     "label": "枪械",
+     "value": 75
+    },
+    {
+     "label": "变异",
+     "value": 69
+    },
+    {
+     "label": "韧性",
+     "value": 74
+    },
+    {
+     "label": "沉稳",
+     "value": 96
+    },
+    {
+     "label": "抗压",
+     "value": 70
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_28589",
+   "name": "吉尔·瓦伦丁",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 67
+    },
+    {
+     "label": "枪械",
+     "value": 57
+    },
+    {
+     "label": "病毒",
+     "value": 70
+    },
+    {
+     "label": "变异",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 70
+    },
+    {
+     "label": "义气",
+     "value": 48
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_26612",
+   "name": "蕾贝卡·钱伯斯",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 46
+    },
+    {
+     "label": "草药",
+     "value": 25
+    },
+    {
+     "label": "变异",
+     "value": 63
+    },
+    {
+     "label": "抗压",
+     "value": 83
+    },
+    {
+     "label": "忍耐",
+     "value": 88
+    },
+    {
+     "label": "韧性",
+     "value": 57
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_32258",
+   "name": "阿尔伯特·威斯克",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 69
+    },
+    {
+     "label": "逃亡",
+     "value": 74
+    },
+    {
+     "label": "草药",
+     "value": 72
+    },
+    {
+     "label": "解谜",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 85
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_40393",
+   "name": "巴瑞·伯顿",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃亡",
+     "value": 46
+    },
+    {
+     "label": "变异",
+     "value": 33
+    },
+    {
+     "label": "病毒",
+     "value": 35
+    },
+    {
+     "label": "枪械",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    },
+    {
+     "label": "执念",
+     "value": 48
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127332",
+   "name": "约瑟夫·弗罗斯特",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃亡",
+     "value": 62
+    },
+    {
+     "label": "病毒",
+     "value": 48
+    },
+    {
+     "label": "解谜",
+     "value": 50
+    },
+    {
+     "label": "韧性",
+     "value": 95
+    },
+    {
+     "label": "沉稳",
+     "value": 92
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127333",
+   "name": "布拉德·维克斯",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃亡",
+     "value": 71
+    },
+    {
+     "label": "解谜",
+     "value": 51
+    },
+    {
+     "label": "病毒",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 37
+    },
+    {
+     "label": "谈判",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 93
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127334",
+   "name": "恩里科·马里尼",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 89
+    },
+    {
+     "label": "病毒",
+     "value": 64
+    },
+    {
+     "label": "枪械",
+     "value": 44
+    },
+    {
+     "label": "解谜",
+     "value": 77
+    },
+    {
+     "label": "预兆",
+     "value": 77
+    },
+    {
+     "label": "感知",
+     "value": 42
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127335",
+   "name": "肯尼斯·J·沙利文",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "病毒",
+     "value": 83
+    },
+    {
+     "label": "逃亡",
+     "value": 54
+    },
+    {
+     "label": "解谜",
+     "value": 75
+    },
+    {
+     "label": "胆识",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 28
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127336",
+   "name": "佛瑞斯特·斯派尔",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 28
+    },
+    {
+     "label": "逃亡",
+     "value": 72
+    },
+    {
+     "label": "病毒",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 77
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 61
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "resident_evil_127337",
+   "name": "爱德华·杜威",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 25
+    },
+    {
+     "label": "草药",
+     "value": 64
+    },
+    {
+     "label": "变异",
+     "value": 73
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "布局",
+     "value": 36
+    },
+    {
+     "label": "记忆",
+     "value": 98
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "resident_evil_6790",
+   "name": "保护伞公司",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 87
+    },
+    {
+     "label": "草药",
+     "value": 61
+    },
+    {
+     "label": "枪械",
+     "value": 76
+    },
+    {
+     "label": "压迫感",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "resident_evil_19856",
+   "name": "艾达·王",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "病毒",
+     "value": 67
+    },
+    {
+     "label": "逃亡",
+     "value": 87
+    },
+    {
+     "label": "解谜",
+     "value": 31
+    },
+    {
+     "label": "气场",
+     "value": 35
+    },
+    {
+     "label": "察言",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 86
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "resident_evil_204204",
+   "name": "奥斯威尔·E·斯宾塞",
+   "source": "生化危机",
+   "work_id": "resident_evil",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 87
+    },
+    {
+     "label": "病毒",
+     "value": 92
+    },
+    {
+     "label": "枪械",
+     "value": 66
+    },
+    {
+     "label": "解谜",
+     "value": 60
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 72
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "uncharted_20469",
+   "name": "内森·德雷克",
+   "source": "神秘海域",
+   "work_id": "uncharted",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "寻宝",
+     "value": 95
+    },
+    {
+     "label": "攀爬",
+     "value": 41
+    },
+    {
+     "label": "搭档",
+     "value": 74
+    },
+    {
+     "label": "遗迹",
+     "value": 82
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    },
+    {
+     "label": "恢复",
+     "value": 45
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "uncharted_27429",
+   "name": "维克多·苏利文",
+   "source": "神秘海域",
+   "work_id": "uncharted",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 33
+    },
+    {
+     "label": "枪战",
+     "value": 74
+    },
+    {
+     "label": "寻宝",
+     "value": 97
+    },
+    {
+     "label": "攀爬",
+     "value": 42
+    },
+    {
+     "label": "记忆",
+     "value": 97
+    },
+    {
+     "label": "布局",
+     "value": 34
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "uncharted_41876",
+   "name": "埃琳娜·费舍尔",
+   "source": "神秘海域",
+   "work_id": "uncharted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 90
+    },
+    {
+     "label": "枪战",
+     "value": 43
+    },
+    {
+     "label": "寻宝",
+     "value": 47
+    },
+    {
+     "label": "攀爬",
+     "value": 48
+    },
+    {
+     "label": "手法",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "hollow_knight_103813",
+   "name": "小骑士",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "护符",
+     "value": 36
+    },
+    {
+     "label": "虫族",
+     "value": 83
+    },
+    {
+     "label": "探索",
+     "value": 88
+    },
+    {
+     "label": "骨钉",
+     "value": 44
+    },
+    {
+     "label": "精细",
+     "value": 27
+    },
+    {
+     "label": "手法",
+     "value": 30
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "hollow_knight_103814",
+   "name": "大黄蜂",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "骨钉",
+     "value": 97
+    },
+    {
+     "label": "灵魂",
+     "value": 40
+    },
+    {
+     "label": "跳刺",
+     "value": 91
+    },
+    {
+     "label": "护符",
+     "value": 69
+    },
+    {
+     "label": "抗压",
+     "value": 41
+    },
+    {
+     "label": "执念",
+     "value": 26
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "hollow_knight_103815",
+   "name": "奎若",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 26
+    },
+    {
+     "label": "虫族",
+     "value": 55
+    },
+    {
+     "label": "护符",
+     "value": 93
+    },
+    {
+     "label": "跳刺",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "hollow_knight_103816",
+   "name": "左特",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "护符",
+     "value": 35
+    },
+    {
+     "label": "虫族",
+     "value": 95
+    },
+    {
+     "label": "探索",
+     "value": 47
+    },
+    {
+     "label": "骨钉",
+     "value": 58
+    },
+    {
+     "label": "静观",
+     "value": 86
+    },
+    {
+     "label": "预兆",
+     "value": 69
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_103817",
+   "name": "格林",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 42
+    },
+    {
+     "label": "护符",
+     "value": 35
+    },
+    {
+     "label": "探索",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 73
+    },
+    {
+     "label": "察言",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 76
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_103818",
+   "name": "辐光",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 86
+    },
+    {
+     "label": "护符",
+     "value": 37
+    },
+    {
+     "label": "灵魂",
+     "value": 59
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "灵觉",
+     "value": 33
+    },
+    {
+     "label": "爆发力",
+     "value": 91
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_103819",
+   "name": "空洞骑士",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "骨钉",
+     "value": 54
+    },
+    {
+     "label": "跳刺",
+     "value": 30
+    },
+    {
+     "label": "虫族",
+     "value": 70
+    },
+    {
+     "label": "忍耐",
+     "value": 39
+    },
+    {
+     "label": "执念",
+     "value": 97
+    },
+    {
+     "label": "恢复",
+     "value": 85
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_103820",
+   "name": "粪球骑士",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 79
+    },
+    {
+     "label": "虫族",
+     "value": 70
+    },
+    {
+     "label": "护符",
+     "value": 86
+    },
+    {
+     "label": "跳刺",
+     "value": 89
+    },
+    {
+     "label": "沉稳",
+     "value": 51
+    },
+    {
+     "label": "韧性",
+     "value": 62
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_103821",
+   "name": "苍白之王",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 40
+    },
+    {
+     "label": "跳刺",
+     "value": 88
+    },
+    {
+     "label": "护符",
+     "value": 94
+    },
+    {
+     "label": "虫族",
+     "value": 61
+    },
+    {
+     "label": "亲和",
+     "value": 63
+    },
+    {
+     "label": "气场",
+     "value": 67
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_109940",
+   "name": "寻神者",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 64
+    },
+    {
+     "label": "骨钉",
+     "value": 55
+    },
+    {
+     "label": "探索",
+     "value": 65
+    },
+    {
+     "label": "虫族",
+     "value": 49
+    },
+    {
+     "label": "韧性",
+     "value": 27
+    },
+    {
+     "label": "抗压",
+     "value": 90
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_109942",
+   "name": "白色夫人",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵魂",
+     "value": 79
+    },
+    {
+     "label": "护符",
+     "value": 61
+    },
+    {
+     "label": "探索",
+     "value": 93
+    },
+    {
+     "label": "胆识",
+     "value": 79
+    },
+    {
+     "label": "爆发力",
+     "value": 84
+    },
+    {
+     "label": "耐力",
+     "value": 27
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_126305",
+   "name": "柯尼法",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虫族",
+     "value": 85
+    },
+    {
+     "label": "护符",
+     "value": 67
+    },
+    {
+     "label": "跳刺",
+     "value": 39
+    },
+    {
+     "label": "灵魂",
+     "value": 28
+    },
+    {
+     "label": "分寸",
+     "value": 50
+    },
+    {
+     "label": "义气",
+     "value": 89
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_126306",
+   "name": "斯莱",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虫族",
+     "value": 38
+    },
+    {
+     "label": "灵魂",
+     "value": 61
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "压迫感",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 46
+    },
+    {
+     "label": "布局",
+     "value": 92
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "hollow_knight_126307",
+   "name": "最后的雄鹿",
+   "source": "空洞骑士",
+   "work_id": "hollow_knight",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虫族",
+     "value": 45
+    },
+    {
+     "label": "骨钉",
+     "value": 48
+    },
+    {
+     "label": "跳刺",
+     "value": 30
+    },
+    {
+     "label": "忍耐",
+     "value": 62
+    },
+    {
+     "label": "恢复",
+     "value": 82
+    },
+    {
+     "label": "执念",
+     "value": 98
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_106926",
+   "name": "梅琳娜",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "骨灰",
+     "value": 66
+    },
+    {
+     "label": "褪色",
+     "value": 83
+    },
+    {
+     "label": "精细",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "亲和",
+     "value": 41
+    },
+    {
+     "label": "说服",
+     "value": 97
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107699",
+   "name": "魔女拉妮",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "赐福",
+     "value": 98
+    },
+    {
+     "label": "骨灰",
+     "value": 51
+    },
+    {
+     "label": "法术",
+     "value": 40
+    },
+    {
+     "label": "大剑",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "耐力",
+     "value": 70
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_121766",
+   "name": "褪色者",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战技",
+     "value": 67
+    },
+    {
+     "label": "赐福",
+     "value": 98
+    },
+    {
+     "label": "骨灰",
+     "value": 98
+    },
+    {
+     "label": "法术",
+     "value": 69
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    },
+    {
+     "label": "沉稳",
+     "value": 65
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_78843",
+   "name": "帕奇",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战技",
+     "value": 43
+    },
+    {
+     "label": "大剑",
+     "value": 28
+    },
+    {
+     "label": "骨灰",
+     "value": 62
+    },
+    {
+     "label": "通感",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 49
+    },
+    {
+     "label": "预兆",
+     "value": 90
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107700",
+   "name": "死眠少女菲雅",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 68
+    },
+    {
+     "label": "褪色",
+     "value": 65
+    },
+    {
+     "label": "赐福",
+     "value": 45
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 83
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107714",
+   "name": "调灵师罗德里卡",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "褪色",
+     "value": 44
+    },
+    {
+     "label": "大剑",
+     "value": 71
+    },
+    {
+     "label": "法术",
+     "value": 86
+    },
+    {
+     "label": "骨灰",
+     "value": 90
+    },
+    {
+     "label": "韧性",
+     "value": 63
+    },
+    {
+     "label": "忍耐",
+     "value": 80
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107715",
+   "name": "米莉森",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "褪色",
+     "value": 84
+    },
+    {
+     "label": "大剑",
+     "value": 55
+    },
+    {
+     "label": "法术",
+     "value": 36
+    },
+    {
+     "label": "骨灰",
+     "value": 94
+    },
+    {
+     "label": "应变",
+     "value": 50
+    },
+    {
+     "label": "记忆",
+     "value": 41
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107716",
+   "name": "伊蕾娜",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "大剑",
+     "value": 47
+    },
+    {
+     "label": "法术",
+     "value": 75
+    },
+    {
+     "label": "骨灰",
+     "value": 51
+    },
+    {
+     "label": "赐福",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 31
+    },
+    {
+     "label": "预兆",
+     "value": 65
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107717",
+   "name": "半狼布莱斯",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "大剑",
+     "value": 34
+    },
+    {
+     "label": "法术",
+     "value": 63
+    },
+    {
+     "label": "骨灰",
+     "value": 90
+    },
+    {
+     "label": "赐福",
+     "value": 43
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "察言",
+     "value": 46
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "elden_ring_107718",
+   "name": "魔术教授塞尔维斯",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "骨灰",
+     "value": 33
+    },
+    {
+     "label": "法术",
+     "value": 89
+    },
+    {
+     "label": "大剑",
+     "value": 70
+    },
+    {
+     "label": "褪色",
+     "value": 59
+    },
+    {
+     "label": "静观",
+     "value": 48
+    },
+    {
+     "label": "灵觉",
+     "value": 94
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "elden_ring_107719",
+   "name": "碎星英雄拉塔恩",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战技",
+     "value": 35
+    },
+    {
+     "label": "赐福",
+     "value": 42
+    },
+    {
+     "label": "骨灰",
+     "value": 88
+    },
+    {
+     "label": "法术",
+     "value": 55
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    },
+    {
+     "label": "爆发力",
+     "value": 69
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "elden_ring_107720",
+   "name": "玛莲妮亚",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "骨灰",
+     "value": 46
+    },
+    {
+     "label": "赐福",
+     "value": 76
+    },
+    {
+     "label": "战技",
+     "value": 29
+    },
+    {
+     "label": "褪色",
+     "value": 58
+    },
+    {
+     "label": "直觉",
+     "value": 90
+    },
+    {
+     "label": "压迫感",
+     "value": 95
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "elden_ring_107800",
+   "name": "米利耶尔",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战技",
+     "value": 94
+    },
+    {
+     "label": "法术",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 66
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    },
+    {
+     "label": "计算",
+     "value": 78
+    },
+    {
+     "label": "平衡",
+     "value": 62
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "elden_ring_109860",
+   "name": "瑟濂",
+   "source": "艾尔登法环",
+   "work_id": "elden_ring",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 62
+    },
+    {
+     "label": "大剑",
+     "value": 64
+    },
+    {
+     "label": "褪色",
+     "value": 28
+    },
+    {
+     "label": "战技",
+     "value": 93
+    },
+    {
+     "label": "直觉",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2121",
+   "name": "艾希",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "对线",
+     "value": 44
+    },
+    {
+     "label": "游走",
+     "value": 52
+    },
+    {
+     "label": "技能",
+     "value": 88
+    },
+    {
+     "label": "义气",
+     "value": 77
+    },
+    {
+     "label": "分寸",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 54
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2156",
+   "name": "艾尼维亚",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "补刀",
+     "value": 57
+    },
+    {
+     "label": "游走",
+     "value": 79
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    },
+    {
+     "label": "气场",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 68
+    },
+    {
+     "label": "恢复",
+     "value": 88
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2157",
+   "name": "阿木木",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "游走",
+     "value": 77
+    },
+    {
+     "label": "团战",
+     "value": 88
+    },
+    {
+     "label": "对线",
+     "value": 61
+    },
+    {
+     "label": "补刀",
+     "value": 26
+    },
+    {
+     "label": "隐秘",
+     "value": 95
+    },
+    {
+     "label": "感知",
+     "value": 35
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2158",
+   "name": "阿卡丽",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "游走",
+     "value": 64
+    },
+    {
+     "label": "技能",
+     "value": 67
+    },
+    {
+     "label": "对线",
+     "value": 78
+    },
+    {
+     "label": "隐秘",
+     "value": 70
+    },
+    {
+     "label": "静观",
+     "value": 93
+    },
+    {
+     "label": "感知",
+     "value": 83
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2160",
+   "name": "亚托克斯",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 66
+    },
+    {
+     "label": "补刀",
+     "value": 83
+    },
+    {
+     "label": "团战",
+     "value": 91
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "义气",
+     "value": 42
+    },
+    {
+     "label": "分寸",
+     "value": 54
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "league_of_legends_2163",
+   "name": "娑娜",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "团战",
+     "value": 34
+    },
+    {
+     "label": "对线",
+     "value": 91
+    },
+    {
+     "label": "补刀",
+     "value": 60
+    },
+    {
+     "label": "技能",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 97
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2165",
+   "name": "阿狸",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "补刀",
+     "value": 42
+    },
+    {
+     "label": "团战",
+     "value": 67
+    },
+    {
+     "label": "装备",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    },
+    {
+     "label": "计算",
+     "value": 37
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2230",
+   "name": "卡西奥佩娅",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "对线",
+     "value": 62
+    },
+    {
+     "label": "技能",
+     "value": 85
+    },
+    {
+     "label": "游走",
+     "value": 93
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 74
+    },
+    {
+     "label": "气场",
+     "value": 25
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2231",
+   "name": "凯特琳",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "补刀",
+     "value": 91
+    },
+    {
+     "label": "游走",
+     "value": 35
+    },
+    {
+     "label": "灵觉",
+     "value": 53
+    },
+    {
+     "label": "预兆",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 70
+    },
+    {
+     "label": "爆发力",
+     "value": 74
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2232",
+   "name": "布隆",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 68
+    },
+    {
+     "label": "团战",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 82
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 66
+    },
+    {
+     "label": "手法",
+     "value": 70
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2233",
+   "name": "布兰德",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 29
+    },
+    {
+     "label": "补刀",
+     "value": 49
+    },
+    {
+     "label": "团战",
+     "value": 94
+    },
+    {
+     "label": "预兆",
+     "value": 49
+    },
+    {
+     "label": "隐秘",
+     "value": 34
+    },
+    {
+     "label": "灵觉",
+     "value": 91
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2234",
+   "name": "布里茨",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 95
+    },
+    {
+     "label": "游走",
+     "value": 83
+    },
+    {
+     "label": "团战",
+     "value": 62
+    },
+    {
+     "label": "对线",
+     "value": 25
+    },
+    {
+     "label": "爆发力",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 44
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_2236",
+   "name": "阿兹尔",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "装备",
+     "value": 30
+    },
+    {
+     "label": "团战",
+     "value": 91
+    },
+    {
+     "label": "补刀",
+     "value": 47
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    },
+    {
+     "label": "分寸",
+     "value": 72
+    },
+    {
+     "label": "义气",
+     "value": 79
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "league_of_legends_26146",
+   "name": "安妮",
+   "source": "英雄联盟",
+   "work_id": "league_of_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 31
+    },
+    {
+     "label": "装备",
+     "value": 93
+    },
+    {
+     "label": "游走",
+     "value": 93
+    },
+    {
+     "label": "团战",
+     "value": 46
+    },
+    {
+     "label": "分寸",
+     "value": 65
+    },
+    {
+     "label": "义气",
+     "value": 65
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "black_myth_wukong_163256",
+   "name": "天命人",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "变化",
+     "value": 38
+    },
+    {
+     "label": "神通",
+     "value": 85
+    },
+    {
+     "label": "棍法",
+     "value": 78
+    },
+    {
+     "label": "变身",
+     "value": 84
+    },
+    {
+     "label": "感知",
+     "value": 60
+    },
+    {
+     "label": "预兆",
+     "value": 59
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "black_myth_wukong_163183",
+   "name": "孙悟空",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 84
+    },
+    {
+     "label": "神通",
+     "value": 26
+    },
+    {
+     "label": "变身",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    },
+    {
+     "label": "应变",
+     "value": 72
+    },
+    {
+     "label": "布局",
+     "value": 74
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163184",
+   "name": "二郎显圣真君",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "神通",
+     "value": 75
+    },
+    {
+     "label": "变身",
+     "value": 87
+    },
+    {
+     "label": "妖怪",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 28
+    },
+    {
+     "label": "隐秘",
+     "value": 51
+    },
+    {
+     "label": "静观",
+     "value": 31
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163185",
+   "name": "老猴子",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 51
+    },
+    {
+     "label": "变化",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 80
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    },
+    {
+     "label": "专注",
+     "value": 48
+    },
+    {
+     "label": "分寸",
+     "value": 28
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163186",
+   "name": "黑风山土地",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 35
+    },
+    {
+     "label": "神通",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 51
+    },
+    {
+     "label": "专注",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 92
+    },
+    {
+     "label": "气场",
+     "value": 36
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163187",
+   "name": "广智",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "棍法",
+     "value": 84
+    },
+    {
+     "label": "变化",
+     "value": 59
+    },
+    {
+     "label": "法术",
+     "value": 53
+    },
+    {
+     "label": "压迫感",
+     "value": 68
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 82
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163188",
+   "name": "马天霸",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 89
+    },
+    {
+     "label": "变化",
+     "value": 79
+    },
+    {
+     "label": "神通",
+     "value": 46
+    },
+    {
+     "label": "棍法",
+     "value": 77
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 30
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163189",
+   "name": "袁守诚",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 56
+    },
+    {
+     "label": "棍法",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 52
+    },
+    {
+     "label": "记忆",
+     "value": 28
+    },
+    {
+     "label": "手艺",
+     "value": 46
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163190",
+   "name": "广谋",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神通",
+     "value": 75
+    },
+    {
+     "label": "法术",
+     "value": 69
+    },
+    {
+     "label": "分寸",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 26
+    },
+    {
+     "label": "说服",
+     "value": 57
+    },
+    {
+     "label": "抗压",
+     "value": 93
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163191",
+   "name": "申猴",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 35
+    },
+    {
+     "label": "神通",
+     "value": 40
+    },
+    {
+     "label": "变身",
+     "value": 64
+    },
+    {
+     "label": "精细",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "专注",
+     "value": 63
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163192",
+   "name": "白衣秀士",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 56
+    },
+    {
+     "label": "变化",
+     "value": 78
+    },
+    {
+     "label": "静观",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 64
+    },
+    {
+     "label": "爆发力",
+     "value": 54
+    },
+    {
+     "label": "压迫感",
+     "value": 87
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "black_myth_wukong_163193",
+   "name": "金池长老",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变化",
+     "value": 29
+    },
+    {
+     "label": "变身",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 71
+    },
+    {
+     "label": "灵觉",
+     "value": 37
+    },
+    {
+     "label": "预兆",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 46
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "black_myth_wukong_163194",
+   "name": "黑风大王",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 76
+    },
+    {
+     "label": "棍法",
+     "value": 84
+    },
+    {
+     "label": "手艺",
+     "value": 85
+    },
+    {
+     "label": "节奏",
+     "value": 31
+    },
+    {
+     "label": "手法",
+     "value": 34
+    },
+    {
+     "label": "义气",
+     "value": 30
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "black_myth_wukong_163195",
+   "name": "观世音菩萨",
+   "source": "黑神话：悟空",
+   "work_id": "black_myth_wukong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 28
+    },
+    {
+     "label": "棍法",
+     "value": 40
+    },
+    {
+     "label": "变化",
+     "value": 40
+    },
+    {
+     "label": "记忆",
+     "value": 27
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 88
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69015",
+   "name": "班加罗尔",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 56
+    },
+    {
+     "label": "机动",
+     "value": 72
+    },
+    {
+     "label": "治疗",
+     "value": 39
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "洞察",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 64
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69016",
+   "name": "寻血猎犬",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 71
+    },
+    {
+     "label": "机动",
+     "value": 85
+    },
+    {
+     "label": "治疗",
+     "value": 54
+    },
+    {
+     "label": "忍耐",
+     "value": 79
+    },
+    {
+     "label": "抗压",
+     "value": 88
+    },
+    {
+     "label": "恢复",
+     "value": 30
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69017",
+   "name": "腐蚀",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "机动",
+     "value": 95
+    },
+    {
+     "label": "治疗",
+     "value": 62
+    },
+    {
+     "label": "小队",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 65
+    },
+    {
+     "label": "义气",
+     "value": 31
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69018",
+   "name": "直布罗陀",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "治疗",
+     "value": 96
+    },
+    {
+     "label": "小队",
+     "value": 69
+    },
+    {
+     "label": "机动",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 28
+    },
+    {
+     "label": "计算",
+     "value": 48
+    },
+    {
+     "label": "洞察",
+     "value": 63
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69019",
+   "name": "生命线",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 30
+    },
+    {
+     "label": "枪法",
+     "value": 97
+    },
+    {
+     "label": "滑铲",
+     "value": 59
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "压迫感",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 75
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69020",
+   "name": "幻象",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "机动",
+     "value": 79
+    },
+    {
+     "label": "技能",
+     "value": 48
+    },
+    {
+     "label": "小队",
+     "value": 86
+    },
+    {
+     "label": "滑铲",
+     "value": 49
+    },
+    {
+     "label": "隐秘",
+     "value": 55
+    },
+    {
+     "label": "通感",
+     "value": 92
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69021",
+   "name": "探路者",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 66
+    },
+    {
+     "label": "机动",
+     "value": 52
+    },
+    {
+     "label": "治疗",
+     "value": 96
+    },
+    {
+     "label": "忍耐",
+     "value": 98
+    },
+    {
+     "label": "恢复",
+     "value": 68
+    },
+    {
+     "label": "执念",
+     "value": 58
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "apex_legends_69022",
+   "name": "幽灵",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 43
+    },
+    {
+     "label": "枪法",
+     "value": 88
+    },
+    {
+     "label": "手艺",
+     "value": 55
+    },
+    {
+     "label": "手法",
+     "value": 42
+    },
+    {
+     "label": "节奏",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 55
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_75795",
+   "name": "加密",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 88
+    },
+    {
+     "label": "枪法",
+     "value": 50
+    },
+    {
+     "label": "专注",
+     "value": 76
+    },
+    {
+     "label": "平衡",
+     "value": 28
+    },
+    {
+     "label": "精细",
+     "value": 85
+    },
+    {
+     "label": "说服",
+     "value": 35
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_75796",
+   "name": "亡灵",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪法",
+     "value": 86
+    },
+    {
+     "label": "滑铲",
+     "value": 59
+    },
+    {
+     "label": "技能",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_75797",
+   "name": "沃特森",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪法",
+     "value": 89
+    },
+    {
+     "label": "机动",
+     "value": 63
+    },
+    {
+     "label": "技能",
+     "value": 66
+    },
+    {
+     "label": "小队",
+     "value": 64
+    },
+    {
+     "label": "灵觉",
+     "value": 26
+    },
+    {
+     "label": "隐秘",
+     "value": 54
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_75798",
+   "name": "辛烷",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 69
+    },
+    {
+     "label": "滑铲",
+     "value": 87
+    },
+    {
+     "label": "枪法",
+     "value": 53
+    },
+    {
+     "label": "通感",
+     "value": 44
+    },
+    {
+     "label": "感知",
+     "value": 63
+    },
+    {
+     "label": "灵觉",
+     "value": 82
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_109795",
+   "name": "灰烬",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪法",
+     "value": 90
+    },
+    {
+     "label": "小队",
+     "value": 25
+    },
+    {
+     "label": "抗压",
+     "value": 26
+    },
+    {
+     "label": "韧性",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 53
+    },
+    {
+     "label": "感知",
+     "value": 97
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "apex_legends_109796",
+   "name": "引信",
+   "source": "Apex英雄",
+   "work_id": "apex_legends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "小队",
+     "value": 83
+    },
+    {
+     "label": "机动",
+     "value": 82
+    },
+    {
+     "label": "治疗",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 54
+    },
+    {
+     "label": "爆发力",
+     "value": 71
+    },
+    {
+     "label": "胆识",
+     "value": 66
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  }
+ ]
+}

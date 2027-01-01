@@ -1,0 +1,3749 @@
+{
+ "pack": "pack-059",
+ "cards": [
+  {
+   "id": "hanebado_60700",
+   "name": "羽咲绫乃",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "扣杀",
+     "value": 41
+    },
+    {
+     "label": "体能",
+     "value": 63
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 60
+    },
+    {
+     "label": "静观",
+     "value": 60
+    },
+    {
+     "label": "胆识",
+     "value": 43
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_60701",
+   "name": "荒垣渚",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "执念",
+     "value": 88
+    },
+    {
+     "label": "羽毛球",
+     "value": 37
+    },
+    {
+     "label": "扣杀",
+     "value": 63
+    },
+    {
+     "label": "训练",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 73
+    },
+    {
+     "label": "精细",
+     "value": 42
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_61547",
+   "name": "立花健太郎",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "执念",
+     "value": 51
+    },
+    {
+     "label": "教练",
+     "value": 96
+    },
+    {
+     "label": "扣杀",
+     "value": 63
+    },
+    {
+     "label": "通感",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 71
+    },
+    {
+     "label": "灵觉",
+     "value": 58
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63373",
+   "name": "泉理子",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体能",
+     "value": 73
+    },
+    {
+     "label": "教练",
+     "value": 77
+    },
+    {
+     "label": "训练",
+     "value": 69
+    },
+    {
+     "label": "扣杀",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 45
+    },
+    {
+     "label": "灵觉",
+     "value": 90
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63374",
+   "name": "藤泽艾蕾娜",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羽毛球",
+     "value": 68
+    },
+    {
+     "label": "教练",
+     "value": 58
+    },
+    {
+     "label": "直觉",
+     "value": 59
+    },
+    {
+     "label": "胆识",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 69
+    },
+    {
+     "label": "应变",
+     "value": 84
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63375",
+   "name": "太郎丸美也子",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羽毛球",
+     "value": 68
+    },
+    {
+     "label": "扣杀",
+     "value": 60
+    },
+    {
+     "label": "训练",
+     "value": 82
+    },
+    {
+     "label": "教练",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 95
+    },
+    {
+     "label": "亲和",
+     "value": 65
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63376",
+   "name": "羽咲有千夏",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羽毛球",
+     "value": 55
+    },
+    {
+     "label": "训练",
+     "value": 79
+    },
+    {
+     "label": "体能",
+     "value": 68
+    },
+    {
+     "label": "感知",
+     "value": 85
+    },
+    {
+     "label": "静观",
+     "value": 93
+    },
+    {
+     "label": "隐秘",
+     "value": 49
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63535",
+   "name": "芹谷薰子",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羽毛球",
+     "value": 95
+    },
+    {
+     "label": "扣杀",
+     "value": 41
+    },
+    {
+     "label": "训练",
+     "value": 32
+    },
+    {
+     "label": "教练",
+     "value": 57
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "手法",
+     "value": 83
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63536",
+   "name": "康妮·克里斯滕森",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扣杀",
+     "value": 64
+    },
+    {
+     "label": "训练",
+     "value": 92
+    },
+    {
+     "label": "教练",
+     "value": 61
+    },
+    {
+     "label": "体能",
+     "value": 43
+    },
+    {
+     "label": "节奏",
+     "value": 42
+    },
+    {
+     "label": "精细",
+     "value": 85
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63537",
+   "name": "志波姫唯华",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 65
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "扣杀",
+     "value": 55
+    },
+    {
+     "label": "分寸",
+     "value": 44
+    },
+    {
+     "label": "说服",
+     "value": 56
+    },
+    {
+     "label": "察言",
+     "value": 86
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "hanebado_63538",
+   "name": "石泽望",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扣杀",
+     "value": 91
+    },
+    {
+     "label": "教练",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 34
+    },
+    {
+     "label": "专注",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 34
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "hanebado_64426",
+   "name": "三浦纪子",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体能",
+     "value": 79
+    },
+    {
+     "label": "执念",
+     "value": 43
+    },
+    {
+     "label": "羽毛球",
+     "value": 87
+    },
+    {
+     "label": "扣杀",
+     "value": 92
+    },
+    {
+     "label": "察言",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 42
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "hanebado_64428",
+   "name": "海老名悠",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 92
+    },
+    {
+     "label": "训练",
+     "value": 48
+    },
+    {
+     "label": "扣杀",
+     "value": 84
+    },
+    {
+     "label": "羽毛球",
+     "value": 52
+    },
+    {
+     "label": "察言",
+     "value": 47
+    },
+    {
+     "label": "气场",
+     "value": 61
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "hanebado_64429",
+   "name": "伊势原空",
+   "source": "轻羽飞扬",
+   "work_id": "hanebado",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体能",
+     "value": 31
+    },
+    {
+     "label": "训练",
+     "value": 44
+    },
+    {
+     "label": "羽毛球",
+     "value": 34
+    },
+    {
+     "label": "义气",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_tale_of_princess_kaguya_76253",
+   "name": "辉夜姬",
+   "source": "辉夜姬物语",
+   "work_id": "the_tale_of_princess_kaguya",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "和歌",
+     "value": 71
+    },
+    {
+     "label": "月宫",
+     "value": 28
+    },
+    {
+     "label": "乡野",
+     "value": 92
+    },
+    {
+     "label": "宿命",
+     "value": 37
+    },
+    {
+     "label": "布局",
+     "value": 36
+    },
+    {
+     "label": "计算",
+     "value": 91
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_tale_of_princess_kaguya_86196",
+   "name": "舍丸",
+   "source": "辉夜姬物语",
+   "work_id": "the_tale_of_princess_kaguya",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "乡野",
+     "value": 60
+    },
+    {
+     "label": "宿命",
+     "value": 70
+    },
+    {
+     "label": "竹取",
+     "value": 97
+    },
+    {
+     "label": "公主",
+     "value": 92
+    },
+    {
+     "label": "精细",
+     "value": 35
+    },
+    {
+     "label": "节奏",
+     "value": 68
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_tale_of_princess_kaguya_86205",
+   "name": "翁",
+   "source": "辉夜姬物语",
+   "work_id": "the_tale_of_princess_kaguya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "月宫",
+     "value": 90
+    },
+    {
+     "label": "和歌",
+     "value": 41
+    },
+    {
+     "label": "公主",
+     "value": 95
+    },
+    {
+     "label": "竹取",
+     "value": 56
+    },
+    {
+     "label": "韧性",
+     "value": 49
+    },
+    {
+     "label": "执念",
+     "value": 40
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_tale_of_princess_kaguya_86206",
+   "name": "媪",
+   "source": "辉夜姬物语",
+   "work_id": "the_tale_of_princess_kaguya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "竹取",
+     "value": 98
+    },
+    {
+     "label": "公主",
+     "value": 85
+    },
+    {
+     "label": "和歌",
+     "value": 70
+    },
+    {
+     "label": "月宫",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 47
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_14463",
+   "name": "渡瀬明日菜",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "少年",
+     "value": 96
+    },
+    {
+     "label": "地下世界",
+     "value": 91
+    },
+    {
+     "label": "追寻",
+     "value": 38
+    },
+    {
+     "label": "耐力",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 27
+    },
+    {
+     "label": "压迫感",
+     "value": 38
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_59687",
+   "name": "瞬",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "闭门",
+     "value": 75
+    },
+    {
+     "label": "追寻",
+     "value": 82
+    },
+    {
+     "label": "生死",
+     "value": 25
+    },
+    {
+     "label": "少年",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 52
+    },
+    {
+     "label": "气势",
+     "value": 40
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_175380",
+   "name": "森崎龙司",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "老师",
+     "value": 82
+    },
+    {
+     "label": "闭门",
+     "value": 46
+    },
+    {
+     "label": "生死",
+     "value": 26
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "义气",
+     "value": 71
+    },
+    {
+     "label": "分寸",
+     "value": 33
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222417",
+   "name": "心",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "地下世界",
+     "value": 64
+    },
+    {
+     "label": "生死",
+     "value": 73
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    },
+    {
+     "label": "手法",
+     "value": 90
+    },
+    {
+     "label": "手艺",
+     "value": 27
+    },
+    {
+     "label": "义气",
+     "value": 62
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222418",
+   "name": "咪咪",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闭门",
+     "value": 44
+    },
+    {
+     "label": "生死",
+     "value": 52
+    },
+    {
+     "label": "老师",
+     "value": 69
+    },
+    {
+     "label": "爆发力",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 57
+    },
+    {
+     "label": "气势",
+     "value": 83
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222419",
+   "name": "明日菜的母亲",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地下世界",
+     "value": 38
+    },
+    {
+     "label": "少年",
+     "value": 37
+    },
+    {
+     "label": "追寻",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 86
+    },
+    {
+     "label": "计算",
+     "value": 35
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222420",
+   "name": "森崎丽莎",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "老师",
+     "value": 44
+    },
+    {
+     "label": "生死",
+     "value": 58
+    },
+    {
+     "label": "闭门",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 80
+    },
+    {
+     "label": "沉稳",
+     "value": 40
+    },
+    {
+     "label": "执念",
+     "value": 85
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222421",
+   "name": "阿莫罗特老人",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闭门",
+     "value": 53
+    },
+    {
+     "label": "少年",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 73
+    },
+    {
+     "label": "执念",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 71
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222422",
+   "name": "玛娜",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "生死",
+     "value": 91
+    },
+    {
+     "label": "老师",
+     "value": 52
+    },
+    {
+     "label": "闭门",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 75
+    },
+    {
+     "label": "计算",
+     "value": 75
+    },
+    {
+     "label": "谈判",
+     "value": 62
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222423",
+   "name": "塞莉",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "老师",
+     "value": 54
+    },
+    {
+     "label": "追寻",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 43
+    },
+    {
+     "label": "压迫感",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 37
+    },
+    {
+     "label": "洞察",
+     "value": 33
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222424",
+   "name": "僧兵队长",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少年",
+     "value": 67
+    },
+    {
+     "label": "生死",
+     "value": 54
+    },
+    {
+     "label": "追寻",
+     "value": 55
+    },
+    {
+     "label": "闭门",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 96
+    },
+    {
+     "label": "说服",
+     "value": 72
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222425",
+   "name": "长老",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少年",
+     "value": 32
+    },
+    {
+     "label": "追寻",
+     "value": 85
+    },
+    {
+     "label": "地下世界",
+     "value": 65
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 77
+    },
+    {
+     "label": "气势",
+     "value": 46
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "children_who_chase_lost_voices_222426",
+   "name": "明日菜的父亲",
+   "source": "追逐繁星的孩子",
+   "work_id": "children_who_chase_lost_voices",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "老师",
+     "value": 62
+    },
+    {
+     "label": "追寻",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 83
+    },
+    {
+     "label": "专注",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 63
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "giant_killing_39340",
+   "name": "达海猛",
+   "source": "逆转监督",
+   "work_id": "giant_killing",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "足球",
+     "value": 38
+    },
+    {
+     "label": "弱旅",
+     "value": 83
+    },
+    {
+     "label": "战术",
+     "value": 72
+    },
+    {
+     "label": "义气",
+     "value": 39
+    },
+    {
+     "label": "说服",
+     "value": 34
+    },
+    {
+     "label": "忍耐",
+     "value": 45
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_174159",
+   "name": "千云兮",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "妃子",
+     "value": 85
+    },
+    {
+     "label": "通灵",
+     "value": 88
+    },
+    {
+     "label": "日常",
+     "value": 74
+    },
+    {
+     "label": "法术",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    },
+    {
+     "label": "气势",
+     "value": 77
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_211169",
+   "name": "夜幽冥",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 84
+    },
+    {
+     "label": "恋爱",
+     "value": 54
+    },
+    {
+     "label": "搞笑",
+     "value": 89
+    },
+    {
+     "label": "妃子",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 63
+    },
+    {
+     "label": "计算",
+     "value": 57
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224977",
+   "name": "玉子墨",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 78
+    },
+    {
+     "label": "搞笑",
+     "value": 62
+    },
+    {
+     "label": "妃子",
+     "value": 69
+    },
+    {
+     "label": "通灵",
+     "value": 37
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224971",
+   "name": "千云裳",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妃子",
+     "value": 66
+    },
+    {
+     "label": "恋爱",
+     "value": 39
+    },
+    {
+     "label": "日常",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 62
+    },
+    {
+     "label": "抗压",
+     "value": 94
+    },
+    {
+     "label": "忍耐",
+     "value": 70
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224972",
+   "name": "千傲天",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 42
+    },
+    {
+     "label": "日常",
+     "value": 29
+    },
+    {
+     "label": "通灵",
+     "value": 30
+    },
+    {
+     "label": "妃子",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 83
+    },
+    {
+     "label": "谈判",
+     "value": 97
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224973",
+   "name": "千夫人",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 41
+    },
+    {
+     "label": "法术",
+     "value": 88
+    },
+    {
+     "label": "恋爱",
+     "value": 76
+    },
+    {
+     "label": "搞笑",
+     "value": 68
+    },
+    {
+     "label": "压迫感",
+     "value": 59
+    },
+    {
+     "label": "气势",
+     "value": 57
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224988",
+   "name": "苏容",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 30
+    },
+    {
+     "label": "搞笑",
+     "value": 63
+    },
+    {
+     "label": "通灵",
+     "value": 53
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_224992",
+   "name": "芝麻豆",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 49
+    },
+    {
+     "label": "搞笑",
+     "value": 85
+    },
+    {
+     "label": "洞察",
+     "value": 47
+    },
+    {
+     "label": "谈判",
+     "value": 40
+    },
+    {
+     "label": "计算",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 95
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "tong_ling_fei_225011",
+   "name": "墨影",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "通灵",
+     "value": 91
+    },
+    {
+     "label": "搞笑",
+     "value": 39
+    },
+    {
+     "label": "法术",
+     "value": 43
+    },
+    {
+     "label": "节奏",
+     "value": 30
+    },
+    {
+     "label": "专注",
+     "value": 33
+    },
+    {
+     "label": "手艺",
+     "value": 27
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "tong_ling_fei_225014",
+   "name": "南清婉",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妃子",
+     "value": 30
+    },
+    {
+     "label": "日常",
+     "value": 86
+    },
+    {
+     "label": "恋爱",
+     "value": 64
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    },
+    {
+     "label": "专注",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 95
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "tong_ling_fei_225019",
+   "name": "君亦清",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 42
+    },
+    {
+     "label": "法术",
+     "value": 89
+    },
+    {
+     "label": "通灵",
+     "value": 52
+    },
+    {
+     "label": "应变",
+     "value": 97
+    },
+    {
+     "label": "记忆",
+     "value": 52
+    },
+    {
+     "label": "计算",
+     "value": 37
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "tong_ling_fei_225020",
+   "name": "北堂烈",
+   "source": "通灵妃",
+   "work_id": "tong_ling_fei",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 58
+    },
+    {
+     "label": "恋爱",
+     "value": 70
+    },
+    {
+     "label": "妃子",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 95
+    },
+    {
+     "label": "洞察",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 30
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62004",
+   "name": "大空遥",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 33
+    },
+    {
+     "label": "夏日",
+     "value": 95
+    },
+    {
+     "label": "汗水",
+     "value": 71
+    },
+    {
+     "label": "沙滩排球",
+     "value": 95
+    },
+    {
+     "label": "洞察",
+     "value": 66
+    },
+    {
+     "label": "应变",
+     "value": 35
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62005",
+   "name": "比嘉彼方",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "汗水",
+     "value": 26
+    },
+    {
+     "label": "少女",
+     "value": 46
+    },
+    {
+     "label": "接球",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 97
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    },
+    {
+     "label": "布局",
+     "value": 51
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62006",
+   "name": "托马斯·红爱",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "汗水",
+     "value": 98
+    },
+    {
+     "label": "接球",
+     "value": 52
+    },
+    {
+     "label": "少女",
+     "value": 89
+    },
+    {
+     "label": "通感",
+     "value": 64
+    },
+    {
+     "label": "隐秘",
+     "value": 69
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62007",
+   "name": "托马斯·惠美理",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "沙滩排球",
+     "value": 87
+    },
+    {
+     "label": "夏日",
+     "value": 90
+    },
+    {
+     "label": "搭档",
+     "value": 49
+    },
+    {
+     "label": "灵觉",
+     "value": 69
+    },
+    {
+     "label": "隐秘",
+     "value": 75
+    },
+    {
+     "label": "预兆",
+     "value": 66
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62008",
+   "name": "远井成美",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 97
+    },
+    {
+     "label": "接球",
+     "value": 69
+    },
+    {
+     "label": "汗水",
+     "value": 70
+    },
+    {
+     "label": "精细",
+     "value": 75
+    },
+    {
+     "label": "平衡",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 34
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62009",
+   "name": "立花彩纱",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 44
+    },
+    {
+     "label": "少女",
+     "value": 85
+    },
+    {
+     "label": "夏日",
+     "value": 36
+    },
+    {
+     "label": "汗水",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 59
+    },
+    {
+     "label": "节奏",
+     "value": 28
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "harukana_receive_62010",
+   "name": "大城明",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夏日",
+     "value": 78
+    },
+    {
+     "label": "搭档",
+     "value": 80
+    },
+    {
+     "label": "沙滩排球",
+     "value": 25
+    },
+    {
+     "label": "沉稳",
+     "value": 96
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 41
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "harukana_receive_65741",
+   "name": "棚原爱衣",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 93
+    },
+    {
+     "label": "夏日",
+     "value": 72
+    },
+    {
+     "label": "汗水",
+     "value": 58
+    },
+    {
+     "label": "沙滩排球",
+     "value": 42
+    },
+    {
+     "label": "爆发力",
+     "value": 57
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "harukana_receive_65742",
+   "name": "砂川舞",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "沙滩排球",
+     "value": 65
+    },
+    {
+     "label": "夏日",
+     "value": 92
+    },
+    {
+     "label": "搭档",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 34
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "harukana_receive_65744",
+   "name": "托马斯·玛丽莎",
+   "source": "遥的接球",
+   "work_id": "harukana_receive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 73
+    },
+    {
+     "label": "沙滩排球",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    },
+    {
+     "label": "手法",
+     "value": 35
+    },
+    {
+     "label": "手艺",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 48
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "jin_hou_jiang_yao_11864",
+   "name": "孙悟空",
+   "source": "金猴降妖",
+   "work_id": "jin_hou_jiang_yao",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "变化",
+     "value": 46
+    },
+    {
+     "label": "猴王",
+     "value": 30
+    },
+    {
+     "label": "天兵",
+     "value": 82
+    },
+    {
+     "label": "神通",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "察言",
+     "value": 55
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_8999",
+   "name": "高岭清麿",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔书",
+     "value": 46
+    },
+    {
+     "label": "友情",
+     "value": 72
+    },
+    {
+     "label": "雷电",
+     "value": 97
+    },
+    {
+     "label": "魔物",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    },
+    {
+     "label": "说服",
+     "value": 76
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_206400",
+   "name": "卡修·贝尔",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔书",
+     "value": 92
+    },
+    {
+     "label": "魔物",
+     "value": 84
+    },
+    {
+     "label": "耐力",
+     "value": 49
+    },
+    {
+     "label": "气势",
+     "value": 53
+    },
+    {
+     "label": "计算",
+     "value": 74
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_179608",
+   "name": "蒂欧",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔书",
+     "value": 49
+    },
+    {
+     "label": "雷电",
+     "value": 68
+    },
+    {
+     "label": "搭档",
+     "value": 75
+    },
+    {
+     "label": "布局",
+     "value": 84
+    },
+    {
+     "label": "洞察",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 42
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_206401",
+   "name": "大海惠",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔物",
+     "value": 73
+    },
+    {
+     "label": "咒语",
+     "value": 88
+    },
+    {
+     "label": "友情",
+     "value": 52
+    },
+    {
+     "label": "韧性",
+     "value": 69
+    },
+    {
+     "label": "执念",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 98
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_215735",
+   "name": "强乔美",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 53
+    },
+    {
+     "label": "搭档",
+     "value": 58
+    },
+    {
+     "label": "魔物",
+     "value": 58
+    },
+    {
+     "label": "雷电",
+     "value": 42
+    },
+    {
+     "label": "感知",
+     "value": 31
+    },
+    {
+     "label": "预兆",
+     "value": 88
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "gash_bell_215736",
+   "name": "帕尔科·福尔戈雷",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔物",
+     "value": 57
+    },
+    {
+     "label": "搭档",
+     "value": 91
+    },
+    {
+     "label": "咒语",
+     "value": 97
+    },
+    {
+     "label": "魔书",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 78
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215737",
+   "name": "马贡",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 71
+    },
+    {
+     "label": "魔书",
+     "value": 27
+    },
+    {
+     "label": "雷电",
+     "value": 44
+    },
+    {
+     "label": "忍耐",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 68
+    },
+    {
+     "label": "执念",
+     "value": 82
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215738",
+   "name": "卡夫卡·桑比姆",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔物",
+     "value": 43
+    },
+    {
+     "label": "咒语",
+     "value": 98
+    },
+    {
+     "label": "友情",
+     "value": 32
+    },
+    {
+     "label": "韧性",
+     "value": 42
+    },
+    {
+     "label": "抗压",
+     "value": 31
+    },
+    {
+     "label": "沉稳",
+     "value": 29
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215739",
+   "name": "布拉戈",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 97
+    },
+    {
+     "label": "搭档",
+     "value": 55
+    },
+    {
+     "label": "魔物",
+     "value": 30
+    },
+    {
+     "label": "雷电",
+     "value": 97
+    },
+    {
+     "label": "平衡",
+     "value": 60
+    },
+    {
+     "label": "节奏",
+     "value": 32
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215740",
+   "name": "雪莉·贝尔蒙德",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 96
+    },
+    {
+     "label": "魔书",
+     "value": 74
+    },
+    {
+     "label": "咒语",
+     "value": 63
+    },
+    {
+     "label": "搭档",
+     "value": 28
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 80
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215742",
+   "name": "佐菲斯",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搭档",
+     "value": 97
+    },
+    {
+     "label": "咒语",
+     "value": 43
+    },
+    {
+     "label": "魔书",
+     "value": 67
+    },
+    {
+     "label": "友情",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 56
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215743",
+   "name": "可可",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 50
+    },
+    {
+     "label": "搭档",
+     "value": 25
+    },
+    {
+     "label": "魔物",
+     "value": 90
+    },
+    {
+     "label": "雷电",
+     "value": 77
+    },
+    {
+     "label": "爆发力",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 25
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "gash_bell_215744",
+   "name": "里奥",
+   "source": "金色卡修",
+   "work_id": "gash_bell",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 86
+    },
+    {
+     "label": "魔物",
+     "value": 82
+    },
+    {
+     "label": "咒语",
+     "value": 62
+    },
+    {
+     "label": "沉稳",
+     "value": 39
+    },
+    {
+     "label": "忍耐",
+     "value": 37
+    },
+    {
+     "label": "预兆",
+     "value": 76
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_114478",
+   "name": "安西心",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 73
+    },
+    {
+     "label": "城堡",
+     "value": 84
+    },
+    {
+     "label": "狼性",
+     "value": 65
+    },
+    {
+     "label": "执念",
+     "value": 40
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 84
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117868",
+   "name": "水守理音",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "城堡",
+     "value": 50
+    },
+    {
+     "label": "少女",
+     "value": 88
+    },
+    {
+     "label": "狼性",
+     "value": 25
+    },
+    {
+     "label": "抗压",
+     "value": 58
+    },
+    {
+     "label": "恢复",
+     "value": 61
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117869",
+   "name": "井上晶子",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 29
+    },
+    {
+     "label": "救赎",
+     "value": 73
+    },
+    {
+     "label": "镜子",
+     "value": 96
+    },
+    {
+     "label": "平衡",
+     "value": 34
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "精细",
+     "value": 74
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117870",
+   "name": "长久昴",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "救赎",
+     "value": 93
+    },
+    {
+     "label": "镜子",
+     "value": 59
+    },
+    {
+     "label": "孤岛",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 76
+    },
+    {
+     "label": "应变",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 71
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117871",
+   "name": "长谷川风歌",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "镜子",
+     "value": 46
+    },
+    {
+     "label": "孤岛",
+     "value": 80
+    },
+    {
+     "label": "救赎",
+     "value": 70
+    },
+    {
+     "label": "布局",
+     "value": 86
+    },
+    {
+     "label": "应变",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 50
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117872",
+   "name": "政宗青澄",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狼性",
+     "value": 73
+    },
+    {
+     "label": "救赎",
+     "value": 85
+    },
+    {
+     "label": "少女",
+     "value": 60
+    },
+    {
+     "label": "孤岛",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 33
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117873",
+   "name": "嬉野遥",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 96
+    },
+    {
+     "label": "少女",
+     "value": 66
+    },
+    {
+     "label": "救赎",
+     "value": 77
+    },
+    {
+     "label": "狼性",
+     "value": 77
+    },
+    {
+     "label": "布局",
+     "value": 71
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117874",
+   "name": "心的母亲",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狼性",
+     "value": 35
+    },
+    {
+     "label": "救赎",
+     "value": 44
+    },
+    {
+     "label": "少女",
+     "value": 76
+    },
+    {
+     "label": "孤岛",
+     "value": 84
+    },
+    {
+     "label": "布局",
+     "value": 55
+    },
+    {
+     "label": "谈判",
+     "value": 79
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117875",
+   "name": "喜多嶋先生",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤岛",
+     "value": 78
+    },
+    {
+     "label": "狼性",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 37
+    },
+    {
+     "label": "韧性",
+     "value": 65
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    },
+    {
+     "label": "感知",
+     "value": 55
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_117877",
+   "name": "狼大人",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狼性",
+     "value": 59
+    },
+    {
+     "label": "城堡",
+     "value": 86
+    },
+    {
+     "label": "少女",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 91
+    },
+    {
+     "label": "灵觉",
+     "value": 70
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_138399",
+   "name": "水守实生",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "镜子",
+     "value": 66
+    },
+    {
+     "label": "城堡",
+     "value": 89
+    },
+    {
+     "label": "孤岛",
+     "value": 72
+    },
+    {
+     "label": "少女",
+     "value": 44
+    },
+    {
+     "label": "专注",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 43
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_138400",
+   "name": "东条萌",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "城堡",
+     "value": 64
+    },
+    {
+     "label": "孤岛",
+     "value": 87
+    },
+    {
+     "label": "少女",
+     "value": 73
+    },
+    {
+     "label": "救赎",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 57
+    },
+    {
+     "label": "胆识",
+     "value": 39
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_138401",
+   "name": "真田美织",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 33
+    },
+    {
+     "label": "镜子",
+     "value": 52
+    },
+    {
+     "label": "沉稳",
+     "value": 72
+    },
+    {
+     "label": "恢复",
+     "value": 88
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 92
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "lonely_castle_in_the_mirror_138402",
+   "name": "伊田先生",
+   "source": "镜之孤城",
+   "work_id": "lonely_castle_in_the_mirror",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 85
+    },
+    {
+     "label": "城堡",
+     "value": 76
+    },
+    {
+     "label": "狼性",
+     "value": 69
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 27
+    },
+    {
+     "label": "手法",
+     "value": 54
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_99190",
+   "name": "阿波连玲奈",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 42
+    },
+    {
+     "label": "数学",
+     "value": 93
+    },
+    {
+     "label": "同桌",
+     "value": 54
+    },
+    {
+     "label": "距离",
+     "value": 52
+    },
+    {
+     "label": "执念",
+     "value": 44
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_99191",
+   "name": "莱德",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "同桌",
+     "value": 35
+    },
+    {
+     "label": "距离",
+     "value": 51
+    },
+    {
+     "label": "小声",
+     "value": 89
+    },
+    {
+     "label": "整活",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 90
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_9589",
+   "name": "佐藤花子",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 48
+    },
+    {
+     "label": "整活",
+     "value": 98
+    },
+    {
+     "label": "小声",
+     "value": 93
+    },
+    {
+     "label": "距离",
+     "value": 45
+    },
+    {
+     "label": "手法",
+     "value": 45
+    },
+    {
+     "label": "手艺",
+     "value": 74
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_9590",
+   "name": "石川",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 36
+    },
+    {
+     "label": "数学",
+     "value": 77
+    },
+    {
+     "label": "同桌",
+     "value": 76
+    },
+    {
+     "label": "距离",
+     "value": 95
+    },
+    {
+     "label": "说服",
+     "value": 87
+    },
+    {
+     "label": "义气",
+     "value": 54
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_103535",
+   "name": "大城美月",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "数学",
+     "value": 40
+    },
+    {
+     "label": "整活",
+     "value": 90
+    },
+    {
+     "label": "距离",
+     "value": 38
+    },
+    {
+     "label": "预兆",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 71
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_103536",
+   "name": "桃原先生",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "距离",
+     "value": 82
+    },
+    {
+     "label": "整活",
+     "value": 43
+    },
+    {
+     "label": "数学",
+     "value": 45
+    },
+    {
+     "label": "灵觉",
+     "value": 29
+    },
+    {
+     "label": "通感",
+     "value": 82
+    },
+    {
+     "label": "预兆",
+     "value": 30
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_104954",
+   "name": "宫平先生",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "数学",
+     "value": 82
+    },
+    {
+     "label": "同桌",
+     "value": 76
+    },
+    {
+     "label": "距离",
+     "value": 89
+    },
+    {
+     "label": "小声",
+     "value": 61
+    },
+    {
+     "label": "静观",
+     "value": 32
+    },
+    {
+     "label": "隐秘",
+     "value": 31
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_106486",
+   "name": "莱德妹",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 43
+    },
+    {
+     "label": "数学",
+     "value": 33
+    },
+    {
+     "label": "距离",
+     "value": 34
+    },
+    {
+     "label": "压迫感",
+     "value": 90
+    },
+    {
+     "label": "气势",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 91
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "aharen_san_106505",
+   "name": "双叶",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 38
+    },
+    {
+     "label": "同桌",
+     "value": 29
+    },
+    {
+     "label": "小声",
+     "value": 67
+    },
+    {
+     "label": "节奏",
+     "value": 86
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 77
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "aharen_san_106506",
+   "name": "阿敦",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "小声",
+     "value": 47
+    },
+    {
+     "label": "同桌",
+     "value": 39
+    },
+    {
+     "label": "恋爱",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 37
+    },
+    {
+     "label": "爆发力",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "aharen_san_110397",
+   "name": "阿波连莲",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 48
+    },
+    {
+     "label": "同桌",
+     "value": 83
+    },
+    {
+     "label": "亲和",
+     "value": 44
+    },
+    {
+     "label": "气场",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 47
+    },
+    {
+     "label": "韧性",
+     "value": 64
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "aharen_san_111152",
+   "name": "阿波连绘留",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 96
+    },
+    {
+     "label": "整活",
+     "value": 29
+    },
+    {
+     "label": "小声",
+     "value": 91
+    },
+    {
+     "label": "距离",
+     "value": 71
+    },
+    {
+     "label": "爆发力",
+     "value": 25
+    },
+    {
+     "label": "直觉",
+     "value": 76
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "aharen_san_111154",
+   "name": "努伊",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "数学",
+     "value": 87
+    },
+    {
+     "label": "同桌",
+     "value": 48
+    },
+    {
+     "label": "距离",
+     "value": 39
+    },
+    {
+     "label": "小声",
+     "value": 53
+    },
+    {
+     "label": "布局",
+     "value": 89
+    },
+    {
+     "label": "洞察",
+     "value": 29
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "aharen_san_174260",
+   "name": "莱德母",
+   "source": "阿波连同学",
+   "work_id": "aharen_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 54
+    },
+    {
+     "label": "整活",
+     "value": 87
+    },
+    {
+     "label": "小声",
+     "value": 78
+    },
+    {
+     "label": "距离",
+     "value": 58
+    },
+    {
+     "label": "专注",
+     "value": 62
+    },
+    {
+     "label": "手艺",
+     "value": 83
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  }
+ ]
+}

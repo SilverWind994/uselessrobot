@@ -1,0 +1,3632 @@
+{
+ "pack": "pack-056",
+ "cards": [
+  {
+   "id": "gatchaman_210962",
+   "name": "科学忍者",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 45
+    },
+    {
+     "label": "武器",
+     "value": 85
+    },
+    {
+     "label": "战队",
+     "value": 94
+    },
+    {
+     "label": "科学",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    },
+    {
+     "label": "谈判",
+     "value": 39
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "gatchaman_210964",
+   "name": "乔",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 75
+    },
+    {
+     "label": "科学",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 94
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    },
+    {
+     "label": "记忆",
+     "value": 52
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "gatchaman_210965",
+   "name": "纯",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "鸟装",
+     "value": 73
+    },
+    {
+     "label": "科学",
+     "value": 69
+    },
+    {
+     "label": "武器",
+     "value": 54
+    },
+    {
+     "label": "专注",
+     "value": 89
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "平衡",
+     "value": 91
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "gatchaman_210966",
+   "name": "甚平",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 82
+    },
+    {
+     "label": "鸟装",
+     "value": 80
+    },
+    {
+     "label": "忍术",
+     "value": 48
+    },
+    {
+     "label": "科学",
+     "value": 90
+    },
+    {
+     "label": "静观",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 57
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "gatchaman_210967",
+   "name": "龙",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "科学",
+     "value": 90
+    },
+    {
+     "label": "合体",
+     "value": 66
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    },
+    {
+     "label": "平衡",
+     "value": 80
+    },
+    {
+     "label": "说服",
+     "value": 60
+    },
+    {
+     "label": "亲和",
+     "value": 56
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "gatchaman_210968",
+   "name": "南部博士",
+   "source": "科学忍者队",
+   "work_id": "gatchaman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 63
+    },
+    {
+     "label": "忍术",
+     "value": 87
+    },
+    {
+     "label": "战队",
+     "value": 56
+    },
+    {
+     "label": "应变",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 43
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139425",
+   "name": "沈清秋",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "配角",
+     "value": 56
+    },
+    {
+     "label": "计谋",
+     "value": 50
+    },
+    {
+     "label": "改命",
+     "value": 96
+    },
+    {
+     "label": "穿书",
+     "value": 50
+    },
+    {
+     "label": "感知",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 71
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139426",
+   "name": "洛冰河",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 62
+    },
+    {
+     "label": "配角",
+     "value": 92
+    },
+    {
+     "label": "改命",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 29
+    },
+    {
+     "label": "说服",
+     "value": 76
+    },
+    {
+     "label": "亲和",
+     "value": 33
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139427",
+   "name": "岳清源",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "改命",
+     "value": 42
+    },
+    {
+     "label": "配角",
+     "value": 78
+    },
+    {
+     "label": "搞笑",
+     "value": 91
+    },
+    {
+     "label": "气场",
+     "value": 84
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    },
+    {
+     "label": "义气",
+     "value": 37
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139428",
+   "name": "柳清歌",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剧情",
+     "value": 98
+    },
+    {
+     "label": "穿书",
+     "value": 89
+    },
+    {
+     "label": "计谋",
+     "value": 76
+    },
+    {
+     "label": "胆识",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 43
+    },
+    {
+     "label": "压迫感",
+     "value": 49
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139429",
+   "name": "宁婴婴",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剧情",
+     "value": 90
+    },
+    {
+     "label": "穿书",
+     "value": 53
+    },
+    {
+     "label": "计谋",
+     "value": 76
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "专注",
+     "value": 32
+    },
+    {
+     "label": "精细",
+     "value": 65
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139449",
+   "name": "纱华铃",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "配角",
+     "value": 28
+    },
+    {
+     "label": "改命",
+     "value": 85
+    },
+    {
+     "label": "搞笑",
+     "value": 95
+    },
+    {
+     "label": "洞察",
+     "value": 39
+    },
+    {
+     "label": "谈判",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 66
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "chuan_shu_zi_jiu_139450",
+   "name": "柳溟烟",
+   "source": "穿书自救指南",
+   "work_id": "chuan_shu_zi_jiu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "配角",
+     "value": 82
+    },
+    {
+     "label": "穿书",
+     "value": 82
+    },
+    {
+     "label": "气势",
+     "value": 47
+    },
+    {
+     "label": "爆发力",
+     "value": 62
+    },
+    {
+     "label": "直觉",
+     "value": 28
+    },
+    {
+     "label": "计算",
+     "value": 80
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103555",
+   "name": "夏驰",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "游戏",
+     "value": 84
+    },
+    {
+     "label": "关卡",
+     "value": 80
+    },
+    {
+     "label": "脑域",
+     "value": 65
+    },
+    {
+     "label": "沉稳",
+     "value": 38
+    },
+    {
+     "label": "抗压",
+     "value": 37
+    },
+    {
+     "label": "韧性",
+     "value": 90
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103556",
+   "name": "晴知",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 55
+    },
+    {
+     "label": "游戏",
+     "value": 59
+    },
+    {
+     "label": "博弈",
+     "value": 93
+    },
+    {
+     "label": "脑域",
+     "value": 59
+    },
+    {
+     "label": "节奏",
+     "value": 55
+    },
+    {
+     "label": "专注",
+     "value": 78
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103557",
+   "name": "孟秦",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 67
+    },
+    {
+     "label": "推理",
+     "value": 49
+    },
+    {
+     "label": "博弈",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 71
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103558",
+   "name": "春絮香",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 38
+    },
+    {
+     "label": "脑域",
+     "value": 74
+    },
+    {
+     "label": "博弈",
+     "value": 77
+    },
+    {
+     "label": "游戏",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 64
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103559",
+   "name": "博卞",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "博弈",
+     "value": 89
+    },
+    {
+     "label": "脑域",
+     "value": 63
+    },
+    {
+     "label": "解谜",
+     "value": 95
+    },
+    {
+     "label": "关卡",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 63
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_103560",
+   "name": "艾七",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "博弈",
+     "value": 73
+    },
+    {
+     "label": "关卡",
+     "value": 92
+    },
+    {
+     "label": "韧性",
+     "value": 32
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_191803",
+   "name": "刘伊雅",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 86
+    },
+    {
+     "label": "博弈",
+     "value": 70
+    },
+    {
+     "label": "推理",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 27
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "duan_nao_191805",
+   "name": "石宽",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "脑域",
+     "value": 55
+    },
+    {
+     "label": "推理",
+     "value": 77
+    },
+    {
+     "label": "平衡",
+     "value": 40
+    },
+    {
+     "label": "精细",
+     "value": 84
+    },
+    {
+     "label": "专注",
+     "value": 69
+    },
+    {
+     "label": "说服",
+     "value": 86
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_191819",
+   "name": "薛鑫",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "博弈",
+     "value": 69
+    },
+    {
+     "label": "推理",
+     "value": 72
+    },
+    {
+     "label": "解谜",
+     "value": 80
+    },
+    {
+     "label": "义气",
+     "value": 95
+    },
+    {
+     "label": "气场",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 61
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_192213",
+   "name": "1号光头",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 77
+    },
+    {
+     "label": "脑域",
+     "value": 30
+    },
+    {
+     "label": "静观",
+     "value": 50
+    },
+    {
+     "label": "感知",
+     "value": 65
+    },
+    {
+     "label": "隐秘",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_192215",
+   "name": "2号长发女",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 80
+    },
+    {
+     "label": "关卡",
+     "value": 68
+    },
+    {
+     "label": "推理",
+     "value": 93
+    },
+    {
+     "label": "游戏",
+     "value": 40
+    },
+    {
+     "label": "抗压",
+     "value": 49
+    },
+    {
+     "label": "执念",
+     "value": 88
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_192216",
+   "name": "4号",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "游戏",
+     "value": 32
+    },
+    {
+     "label": "关卡",
+     "value": 80
+    },
+    {
+     "label": "脑域",
+     "value": 72
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    },
+    {
+     "label": "专注",
+     "value": 80
+    },
+    {
+     "label": "精细",
+     "value": 82
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_192217",
+   "name": "6号青年",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "脑域",
+     "value": 66
+    },
+    {
+     "label": "博弈",
+     "value": 92
+    },
+    {
+     "label": "游戏",
+     "value": 40
+    },
+    {
+     "label": "推理",
+     "value": 38
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 54
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "duan_nao_192253",
+   "name": "9号男",
+   "source": "端脑",
+   "work_id": "duan_nao",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "关卡",
+     "value": 93
+    },
+    {
+     "label": "推理",
+     "value": 63
+    },
+    {
+     "label": "游戏",
+     "value": 67
+    },
+    {
+     "label": "博弈",
+     "value": 41
+    },
+    {
+     "label": "抗压",
+     "value": 57
+    },
+    {
+     "label": "执念",
+     "value": 90
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "zi_chuan_281264",
+   "name": "紫川秀",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "权谋",
+     "value": 41
+    },
+    {
+     "label": "战场",
+     "value": 63
+    },
+    {
+     "label": "察言",
+     "value": 63
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 87
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "zi_chuan_36309",
+   "name": "旁白",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "将才",
+     "value": 26
+    },
+    {
+     "label": "家族",
+     "value": 58
+    },
+    {
+     "label": "灵觉",
+     "value": 96
+    },
+    {
+     "label": "预兆",
+     "value": 63
+    },
+    {
+     "label": "通感",
+     "value": 36
+    },
+    {
+     "label": "气势",
+     "value": 95
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "zi_chuan_281266",
+   "name": "斯特林",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 74
+    },
+    {
+     "label": "忠义",
+     "value": 34
+    },
+    {
+     "label": "权谋",
+     "value": 84
+    },
+    {
+     "label": "记忆",
+     "value": 41
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "布局",
+     "value": 83
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "zi_chuan_281267",
+   "name": "帝林",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "忠义",
+     "value": 56
+    },
+    {
+     "label": "军略",
+     "value": 73
+    },
+    {
+     "label": "爆发力",
+     "value": 30
+    },
+    {
+     "label": "气势",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    },
+    {
+     "label": "计算",
+     "value": 90
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281268",
+   "name": "明宇",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "忠义",
+     "value": 72
+    },
+    {
+     "label": "战场",
+     "value": 41
+    },
+    {
+     "label": "家族",
+     "value": 52
+    },
+    {
+     "label": "军略",
+     "value": 66
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281269",
+   "name": "紫川宁",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "忠义",
+     "value": 68
+    },
+    {
+     "label": "将才",
+     "value": 68
+    },
+    {
+     "label": "权谋",
+     "value": 39
+    },
+    {
+     "label": "军略",
+     "value": 82
+    },
+    {
+     "label": "沉稳",
+     "value": 47
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281270",
+   "name": "雷古",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "权谋",
+     "value": 97
+    },
+    {
+     "label": "战场",
+     "value": 60
+    },
+    {
+     "label": "布局",
+     "value": 49
+    },
+    {
+     "label": "计算",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 96
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281271",
+   "name": "白川",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战场",
+     "value": 31
+    },
+    {
+     "label": "家族",
+     "value": 48
+    },
+    {
+     "label": "军略",
+     "value": 34
+    },
+    {
+     "label": "权谋",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 40
+    },
+    {
+     "label": "精细",
+     "value": 96
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281272",
+   "name": "罗杰",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "军略",
+     "value": 45
+    },
+    {
+     "label": "权谋",
+     "value": 64
+    },
+    {
+     "label": "将才",
+     "value": 93
+    },
+    {
+     "label": "忠义",
+     "value": 42
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281276",
+   "name": "紫川参星",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战场",
+     "value": 30
+    },
+    {
+     "label": "权谋",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 27
+    },
+    {
+     "label": "布局",
+     "value": 91
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281277",
+   "name": "杨明华",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战场",
+     "value": 33
+    },
+    {
+     "label": "忠义",
+     "value": 29
+    },
+    {
+     "label": "将才",
+     "value": 49
+    },
+    {
+     "label": "权谋",
+     "value": 95
+    },
+    {
+     "label": "计算",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 61
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "zi_chuan_281278",
+   "name": "罗波",
+   "source": "紫川",
+   "work_id": "zi_chuan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "忠义",
+     "value": 32
+    },
+    {
+     "label": "军略",
+     "value": 75
+    },
+    {
+     "label": "气势",
+     "value": 36
+    },
+    {
+     "label": "爆发力",
+     "value": 87
+    },
+    {
+     "label": "直觉",
+     "value": 59
+    },
+    {
+     "label": "洞察",
+     "value": 88
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "porco_rosso_10361",
+   "name": "菲奥·皮科罗",
+   "source": "红猪",
+   "work_id": "porco_rosso",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "空战",
+     "value": 61
+    },
+    {
+     "label": "猪突",
+     "value": 35
+    },
+    {
+     "label": "飞行艇",
+     "value": 27
+    },
+    {
+     "label": "海上空战",
+     "value": 95
+    },
+    {
+     "label": "压迫感",
+     "value": 36
+    },
+    {
+     "label": "爆发力",
+     "value": 86
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "porco_rosso_14539",
+   "name": "马可·帕哥特",
+   "source": "红猪",
+   "work_id": "porco_rosso",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "空战",
+     "value": 90
+    },
+    {
+     "label": "浪漫",
+     "value": 78
+    },
+    {
+     "label": "老兵",
+     "value": 85
+    },
+    {
+     "label": "海上空战",
+     "value": 59
+    },
+    {
+     "label": "通感",
+     "value": 59
+    },
+    {
+     "label": "隐秘",
+     "value": 48
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "porco_rosso_27787",
+   "name": "吉娜夫人",
+   "source": "红猪",
+   "work_id": "porco_rosso",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "海上空战",
+     "value": 97
+    },
+    {
+     "label": "浪漫",
+     "value": 58
+    },
+    {
+     "label": "猪突",
+     "value": 39
+    },
+    {
+     "label": "亲和",
+     "value": 82
+    },
+    {
+     "label": "气场",
+     "value": 54
+    },
+    {
+     "label": "义气",
+     "value": 39
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "porco_rosso_143634",
+   "name": "唐纳德·柯蒂斯",
+   "source": "红猪",
+   "work_id": "porco_rosso",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "老兵",
+     "value": 96
+    },
+    {
+     "label": "飞行艇",
+     "value": 87
+    },
+    {
+     "label": "空战",
+     "value": 76
+    },
+    {
+     "label": "专注",
+     "value": 44
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 53
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "porco_rosso_14078",
+   "name": "贝蒂娃娃",
+   "source": "红猪",
+   "work_id": "porco_rosso",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "飞行艇",
+     "value": 79
+    },
+    {
+     "label": "空战",
+     "value": 88
+    },
+    {
+     "label": "老兵",
+     "value": 49
+    },
+    {
+     "label": "胆识",
+     "value": 94
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_22143",
+   "name": "千叶敦子",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "幻象",
+     "value": 32
+    },
+    {
+     "label": "梦境",
+     "value": 46
+    },
+    {
+     "label": "布局",
+     "value": 39
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 93
+    },
+    {
+     "label": "节奏",
+     "value": 75
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126146",
+   "name": "岛寅太郎",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 74
+    },
+    {
+     "label": "治疗",
+     "value": 76
+    },
+    {
+     "label": "潜入",
+     "value": 77
+    },
+    {
+     "label": "幻象",
+     "value": 54
+    },
+    {
+     "label": "隐秘",
+     "value": 97
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126147",
+   "name": "时田浩作",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 37
+    },
+    {
+     "label": "潜入",
+     "value": 49
+    },
+    {
+     "label": "游行",
+     "value": 44
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    },
+    {
+     "label": "感知",
+     "value": 29
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126148",
+   "name": "粉川利美",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 96
+    },
+    {
+     "label": "幻象",
+     "value": 53
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "灵觉",
+     "value": 66
+    },
+    {
+     "label": "感知",
+     "value": 43
+    },
+    {
+     "label": "爆发力",
+     "value": 65
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126149",
+   "name": "乾精次郎",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "心理",
+     "value": 64
+    },
+    {
+     "label": "潜入",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 75
+    },
+    {
+     "label": "抗压",
+     "value": 66
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126150",
+   "name": "小山内守雄",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "幻象",
+     "value": 31
+    },
+    {
+     "label": "治疗",
+     "value": 90
+    },
+    {
+     "label": "心理",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 69
+    },
+    {
+     "label": "沉稳",
+     "value": 46
+    },
+    {
+     "label": "恢复",
+     "value": 27
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "paprika_126153",
+   "name": "红辣椒",
+   "source": "红辣椒",
+   "work_id": "paprika",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "游行",
+     "value": 95
+    },
+    {
+     "label": "幻象",
+     "value": 84
+    },
+    {
+     "label": "潜入",
+     "value": 59
+    },
+    {
+     "label": "治疗",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 78
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_63028",
+   "name": "小糸侑",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 27
+    },
+    {
+     "label": "演技",
+     "value": 96
+    },
+    {
+     "label": "学生会",
+     "value": 90
+    },
+    {
+     "label": "耐力",
+     "value": 39
+    },
+    {
+     "label": "直觉",
+     "value": 77
+    },
+    {
+     "label": "压迫感",
+     "value": 51
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_63029",
+   "name": "七海灯子",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 72
+    },
+    {
+     "label": "演技",
+     "value": 83
+    },
+    {
+     "label": "少女",
+     "value": 39
+    },
+    {
+     "label": "义气",
+     "value": 37
+    },
+    {
+     "label": "察言",
+     "value": 67
+    },
+    {
+     "label": "气场",
+     "value": 92
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_65746",
+   "name": "佐伯沙弥香",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 39
+    },
+    {
+     "label": "告白",
+     "value": 55
+    },
+    {
+     "label": "演技",
+     "value": 29
+    },
+    {
+     "label": "心动",
+     "value": 94
+    },
+    {
+     "label": "隐秘",
+     "value": 88
+    },
+    {
+     "label": "灵觉",
+     "value": 67
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_65976",
+   "name": "槙圣司",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 82
+    },
+    {
+     "label": "学生会",
+     "value": 52
+    },
+    {
+     "label": "告白",
+     "value": 53
+    },
+    {
+     "label": "演技",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 76
+    },
+    {
+     "label": "专注",
+     "value": 76
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_66551",
+   "name": "堂岛卓",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 98
+    },
+    {
+     "label": "心动",
+     "value": 97
+    },
+    {
+     "label": "演技",
+     "value": 60
+    },
+    {
+     "label": "告白",
+     "value": 65
+    },
+    {
+     "label": "气场",
+     "value": 35
+    },
+    {
+     "label": "察言",
+     "value": 39
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_67205",
+   "name": "叶历",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 76
+    },
+    {
+     "label": "少女",
+     "value": 75
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 56
+    },
+    {
+     "label": "忍耐",
+     "value": 38
+    },
+    {
+     "label": "隐秘",
+     "value": 94
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_67223",
+   "name": "柚木千枝",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 57
+    },
+    {
+     "label": "演技",
+     "value": 71
+    },
+    {
+     "label": "手法",
+     "value": 45
+    },
+    {
+     "label": "平衡",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 61
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_67690",
+   "name": "箱崎理子",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 93
+    },
+    {
+     "label": "学生会",
+     "value": 50
+    },
+    {
+     "label": "告白",
+     "value": 56
+    },
+    {
+     "label": "演技",
+     "value": 90
+    },
+    {
+     "label": "静观",
+     "value": 32
+    },
+    {
+     "label": "感知",
+     "value": 63
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_73988",
+   "name": "日向朱里",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 83
+    },
+    {
+     "label": "少女",
+     "value": 77
+    },
+    {
+     "label": "学生会",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 30
+    },
+    {
+     "label": "应变",
+     "value": 74
+    },
+    {
+     "label": "计算",
+     "value": 92
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "bloom_into_you_73989",
+   "name": "小糸怜",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 45
+    },
+    {
+     "label": "心动",
+     "value": 40
+    },
+    {
+     "label": "告白",
+     "value": 30
+    },
+    {
+     "label": "精细",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    },
+    {
+     "label": "专注",
+     "value": 69
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "bloom_into_you_73991",
+   "name": "弘君",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 35
+    },
+    {
+     "label": "学生会",
+     "value": 31
+    },
+    {
+     "label": "静观",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 31
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "bloom_into_you_73992",
+   "name": "儿玉都",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 55
+    },
+    {
+     "label": "心动",
+     "value": 44
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 89
+    },
+    {
+     "label": "压迫感",
+     "value": 41
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "bloom_into_you_73994",
+   "name": "园村菜月",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 63
+    },
+    {
+     "label": "少女",
+     "value": 87
+    },
+    {
+     "label": "心动",
+     "value": 44
+    },
+    {
+     "label": "演技",
+     "value": 73
+    },
+    {
+     "label": "灵觉",
+     "value": 52
+    },
+    {
+     "label": "静观",
+     "value": 82
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "bloom_into_you_73995",
+   "name": "吉田爱果",
+   "source": "终将成为你",
+   "work_id": "bloom_into_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 87
+    },
+    {
+     "label": "舞台",
+     "value": 68
+    },
+    {
+     "label": "告白",
+     "value": 60
+    },
+    {
+     "label": "灵觉",
+     "value": 40
+    },
+    {
+     "label": "预兆",
+     "value": 55
+    },
+    {
+     "label": "通感",
+     "value": 91
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_35495",
+   "name": "马渊·京马",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "收藏",
+     "value": 79
+    },
+    {
+     "label": "维度",
+     "value": 95
+    },
+    {
+     "label": "隐秘",
+     "value": 94
+    },
+    {
+     "label": "通感",
+     "value": 58
+    },
+    {
+     "label": "压迫感",
+     "value": 74
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_35496",
+   "name": "百合崎米拉",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "维度",
+     "value": 34
+    },
+    {
+     "label": "能量",
+     "value": 50
+    },
+    {
+     "label": "陷阱",
+     "value": 68
+    },
+    {
+     "label": "收藏",
+     "value": 54
+    },
+    {
+     "label": "气势",
+     "value": 94
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_35497",
+   "name": "阿尔贝特·舒曼",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人",
+     "value": 27
+    },
+    {
+     "label": "维度",
+     "value": 26
+    },
+    {
+     "label": "陷阱",
+     "value": 29
+    },
+    {
+     "label": "气场",
+     "value": 39
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "义气",
+     "value": 83
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_35498",
+   "name": "玛丽",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人",
+     "value": 86
+    },
+    {
+     "label": "能量",
+     "value": 95
+    },
+    {
+     "label": "手法",
+     "value": 31
+    },
+    {
+     "label": "专注",
+     "value": 41
+    },
+    {
+     "label": "义气",
+     "value": 42
+    },
+    {
+     "label": "察言",
+     "value": 56
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_35499",
+   "name": "伊丽莎白·格林豪＝史密斯",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "维度",
+     "value": 82
+    },
+    {
+     "label": "收藏",
+     "value": 91
+    },
+    {
+     "label": "应变",
+     "value": 52
+    },
+    {
+     "label": "谈判",
+     "value": 67
+    },
+    {
+     "label": "平衡",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 25
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "dimension_w_37135",
+   "name": "蟋蟀",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "能量",
+     "value": 37
+    },
+    {
+     "label": "收藏",
+     "value": 88
+    },
+    {
+     "label": "侦探",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 29
+    },
+    {
+     "label": "手艺",
+     "value": 48
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_37136",
+   "name": "福尔",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人",
+     "value": 76
+    },
+    {
+     "label": "能量",
+     "value": 32
+    },
+    {
+     "label": "直觉",
+     "value": 63
+    },
+    {
+     "label": "胆识",
+     "value": 31
+    },
+    {
+     "label": "布局",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 63
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_37137",
+   "name": "鲁泽",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侦探",
+     "value": 63
+    },
+    {
+     "label": "收藏",
+     "value": 65
+    },
+    {
+     "label": "能量",
+     "value": 53
+    },
+    {
+     "label": "计算",
+     "value": 68
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "洞察",
+     "value": 31
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_37222",
+   "name": "萨尔瓦＝艾内＝蒂贝斯蒂",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "陷阱",
+     "value": 45
+    },
+    {
+     "label": "维度",
+     "value": 41
+    },
+    {
+     "label": "猎人",
+     "value": 88
+    },
+    {
+     "label": "灵觉",
+     "value": 78
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 93
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_37223",
+   "name": "鲁瓦伊＝奥拉＝蒂贝斯蒂",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "陷阱",
+     "value": 65
+    },
+    {
+     "label": "收藏",
+     "value": 77
+    },
+    {
+     "label": "猎人",
+     "value": 82
+    },
+    {
+     "label": "侦探",
+     "value": 62
+    },
+    {
+     "label": "应变",
+     "value": 70
+    },
+    {
+     "label": "谈判",
+     "value": 85
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_37224",
+   "name": "百合崎士堂",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侦探",
+     "value": 74
+    },
+    {
+     "label": "维度",
+     "value": 75
+    },
+    {
+     "label": "能量",
+     "value": 96
+    },
+    {
+     "label": "陷阱",
+     "value": 60
+    },
+    {
+     "label": "专注",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 41
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_38438",
+   "name": "克蕾亚·斯凯哈特",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猎人",
+     "value": 36
+    },
+    {
+     "label": "维度",
+     "value": 92
+    },
+    {
+     "label": "陷阱",
+     "value": 66
+    },
+    {
+     "label": "察言",
+     "value": 74
+    },
+    {
+     "label": "亲和",
+     "value": 82
+    },
+    {
+     "label": "韧性",
+     "value": 26
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_38554",
+   "name": "榊四十郎",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "维度",
+     "value": 90
+    },
+    {
+     "label": "猎人",
+     "value": 28
+    },
+    {
+     "label": "陷阱",
+     "value": 62
+    },
+    {
+     "label": "专注",
+     "value": 92
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    },
+    {
+     "label": "精细",
+     "value": 52
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "dimension_w_38555",
+   "name": "神木四郎",
+   "source": "维度战记",
+   "work_id": "dimension_w",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "能量",
+     "value": 62
+    },
+    {
+     "label": "陷阱",
+     "value": 35
+    },
+    {
+     "label": "收藏",
+     "value": 95
+    },
+    {
+     "label": "猎人",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "说服",
+     "value": 66
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "fune_wo_amu_44486",
+   "name": "马缔光也",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "辞典",
+     "value": 88
+    },
+    {
+     "label": "执着",
+     "value": 79
+    },
+    {
+     "label": "校对",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 37
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "fune_wo_amu_44487",
+   "name": "林香具矢",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "校对",
+     "value": 29
+    },
+    {
+     "label": "辞典",
+     "value": 71
+    },
+    {
+     "label": "执着",
+     "value": 63
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 90
+    },
+    {
+     "label": "义气",
+     "value": 65
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_44488",
+   "name": "西冈正志",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "航海",
+     "value": 67
+    },
+    {
+     "label": "校对",
+     "value": 39
+    },
+    {
+     "label": "执念",
+     "value": 34
+    },
+    {
+     "label": "沉稳",
+     "value": 42
+    },
+    {
+     "label": "恢复",
+     "value": 87
+    },
+    {
+     "label": "感知",
+     "value": 27
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_45870",
+   "name": "荒木公平",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "执着",
+     "value": 93
+    },
+    {
+     "label": "编集",
+     "value": 48
+    },
+    {
+     "label": "专注",
+     "value": 86
+    },
+    {
+     "label": "手法",
+     "value": 36
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    },
+    {
+     "label": "气场",
+     "value": 30
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_45888",
+   "name": "松本朋佑",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "辞典",
+     "value": 97
+    },
+    {
+     "label": "编集",
+     "value": 46
+    },
+    {
+     "label": "校对",
+     "value": 82
+    },
+    {
+     "label": "词条",
+     "value": 48
+    },
+    {
+     "label": "手艺",
+     "value": 28
+    },
+    {
+     "label": "节奏",
+     "value": 68
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_45896",
+   "name": "佐々木薫",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "词条",
+     "value": 26
+    },
+    {
+     "label": "执着",
+     "value": 65
+    },
+    {
+     "label": "航海",
+     "value": 52
+    },
+    {
+     "label": "辞典",
+     "value": 67
+    },
+    {
+     "label": "气场",
+     "value": 88
+    },
+    {
+     "label": "分寸",
+     "value": 97
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_45898",
+   "name": "三好丽美",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "校对",
+     "value": 53
+    },
+    {
+     "label": "航海",
+     "value": 91
+    },
+    {
+     "label": "压迫感",
+     "value": 26
+    },
+    {
+     "label": "气势",
+     "value": 44
+    },
+    {
+     "label": "胆识",
+     "value": 96
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_45901",
+   "name": "岸边绿",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "编集",
+     "value": 49
+    },
+    {
+     "label": "校对",
+     "value": 80
+    },
+    {
+     "label": "词条",
+     "value": 94
+    },
+    {
+     "label": "执着",
+     "value": 57
+    },
+    {
+     "label": "手法",
+     "value": 69
+    },
+    {
+     "label": "节奏",
+     "value": 85
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_47382",
+   "name": "林竹",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "执着",
+     "value": 38
+    },
+    {
+     "label": "辞典",
+     "value": 25
+    },
+    {
+     "label": "校对",
+     "value": 73
+    },
+    {
+     "label": "抗压",
+     "value": 88
+    },
+    {
+     "label": "忍耐",
+     "value": 71
+    },
+    {
+     "label": "韧性",
+     "value": 86
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_60731",
+   "name": "宫本慎一郎",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "航海",
+     "value": 64
+    },
+    {
+     "label": "词条",
+     "value": 56
+    },
+    {
+     "label": "编集",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 59
+    },
+    {
+     "label": "抗压",
+     "value": 71
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_28115",
+   "name": "播音员",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "航海",
+     "value": 75
+    },
+    {
+     "label": "词条",
+     "value": 84
+    },
+    {
+     "label": "编集",
+     "value": 87
+    },
+    {
+     "label": "静观",
+     "value": 35
+    },
+    {
+     "label": "感知",
+     "value": 34
+    },
+    {
+     "label": "隐秘",
+     "value": 27
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "fune_wo_amu_47383",
+   "name": "小海",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "辞典",
+     "value": 84
+    },
+    {
+     "label": "词条",
+     "value": 66
+    },
+    {
+     "label": "谈判",
+     "value": 63
+    },
+    {
+     "label": "记忆",
+     "value": 66
+    },
+    {
+     "label": "布局",
+     "value": 80
+    },
+    {
+     "label": "节奏",
+     "value": 83
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "fune_wo_amu_47384",
+   "name": "广志",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "编集",
+     "value": 35
+    },
+    {
+     "label": "辞典",
+     "value": 57
+    },
+    {
+     "label": "航海",
+     "value": 76
+    },
+    {
+     "label": "执着",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 49
+    },
+    {
+     "label": "专注",
+     "value": 93
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "fune_wo_amu_47385",
+   "name": "琳太",
+   "source": "编舟记",
+   "work_id": "fune_wo_amu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "编集",
+     "value": 60
+    },
+    {
+     "label": "辞典",
+     "value": 74
+    },
+    {
+     "label": "航海",
+     "value": 98
+    },
+    {
+     "label": "执着",
+     "value": 88
+    },
+    {
+     "label": "精细",
+     "value": 47
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  }
+ ]
+}

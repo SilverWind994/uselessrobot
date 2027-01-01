@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>串子小车 · 网页端</title>
-  <link rel="stylesheet" href="/static/style.css?v=43">
+  <link rel="stylesheet" href="/static/style.css?v=44">
+  <link rel="stylesheet" href="/static/cardgame.css?v=8">
 </head>
 <body>
   <div class="bg-glow"></div>
@@ -17,6 +18,7 @@
     <nav id="main-nav" class="main-nav hidden">
       <button class="nav-tab is-active" data-tab="expedition" type="button">喵喵远征队</button>
       <button class="nav-tab" data-tab="games" type="button">小游戏</button>
+      <button class="nav-tab" data-tab="cardgame" type="button">卡牌</button>
       <button class="nav-tab" data-tab="stock" type="button">喵股市</button>
       <button class="nav-tab" data-tab="feedback" type="button">意见栏</button>
       <button class="nav-tab" data-tab="tournament" type="button">锦标赛</button>
@@ -42,6 +44,8 @@
           <input id="input-pwd" type="password" placeholder="6~32 位，不含空格" required>
         </label>
         <button id="btn-login" class="btn btn-primary" type="submit">登录</button>
+        <button id="btn-guest" class="btn btn-ghost" type="button" style="margin-top: 10px; width: 100%;">游客模式 · 只玩卡牌</button>
+        <p class="tips-note">游客模式不用 QQ 号，存档只放在本机浏览器里；不能参与猫眼石相关的玩法。</p>
         <p id="login-msg" class="msg"></p>
       </form>
 
@@ -73,7 +77,7 @@
           </div>
         </div>
 
-        <div class="stats">
+        <div class="stats" id="player-stats">
           <div class="stat"><div class="stat-num" id="stat-fish">0</div><div class="stat-label">鱼干</div></div>
           <div class="stat"><div class="stat-num" id="stat-stone">0</div><div class="stat-label">猫眼石</div></div>
           <div class="stat"><div class="stat-num" id="stat-cats">0</div><div class="stat-label">喵喵</div></div>
@@ -244,6 +248,7 @@
 
       <!-- ========== 页面二：小游戏 ========== -->
       <section id="tab-games" class="tab-pane hidden">
+        <p id="games-msg" class="msg"></p>
         <h2 class="section-title">对战游戏</h2>
         <div class="game-grid">
           <div class="card game-card">
@@ -275,6 +280,195 @@
             <div class="game-name">海战棋</div>
             <div class="game-desc">10×10 棋盘、5 艘舰船，轮流开炮先把对手全灭 · 玩家对战 / 人机对战</div>
             <button id="btn-battleship" class="btn btn-primary btn-sm" type="button">进入大厅</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 页面：卡牌抽卡 ========== -->
+      <section id="tab-cardgame" class="tab-pane hidden">
+        <div class="card cg-topbar">
+          <div class="cg-wallet">
+            <span class="cg-yarn">🧶 <b id="cg-yarn">0</b> 毛线球</span>
+            <span class="cg-collect" id="cg-collect">已收集 0 / —</span>
+          </div>
+          <div class="cg-pool-status" id="cg-pool-status">卡池待加载</div>
+        </div>
+
+        <div class="subtabs cg-subtabs" id="cg-subtabs">
+          <button class="subtab is-active" data-cgsub="open" type="button">抽卡</button>
+          <button class="subtab" data-cgsub="shop" type="button">商店</button>
+          <button class="subtab" data-cgsub="vault" type="button">仓库</button>
+          <button class="subtab" data-cgsub="feedback" type="button">反馈</button>
+        </div>
+
+        <!-- 抽卡（撕包） -->
+        <div id="cgsub-open" class="sub-pane">
+          <div class="card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">我的卡包</div>
+                <div class="panel-sub">领下来的卡包会一直攒在这里，想什么时候抽就什么时候抽</div>
+              </div>
+            </div>
+            <div id="cg-inv" class="cg-inv"></div>
+            <p id="cg-open-msg" class="msg"></p>
+          </div>
+
+          <div class="card">
+            <div class="panel-title">最近开包</div>
+            <div id="cg-history" class="cg-history"></div>
+          </div>
+
+          <div class="card">
+            <div class="panel-title">卡包说明</div>
+            <div class="cg-rules">
+              <div class="cg-rule-item">
+                <div class="cg-rule-name">📦 普通卡包</div>
+                <div class="cg-rule-desc">开出 1 张卡牌，稀有度按 70 / 28.889 / 1 / 0.1 / 0.01 / 0.001 抽取</div>
+              </div>
+              <div class="cg-rule-item">
+                <div class="cg-rule-name">🎁 大卡包</div>
+                <div class="cg-rule-desc">一次开出 3 张卡牌，每张的概率与普通卡包相同</div>
+              </div>
+              <div class="cg-rule-item">
+                <div class="cg-rule-name">💠 稀有卡包</div>
+                <div class="cg-rule-desc">一定开出稀有及以上的卡牌，剩下的稀有度之间比例不变</div>
+              </div>
+            </div>
+            <p class="hint" style="margin-top: 12px;">抽到重复的卡牌会自动变成毛线球：普通 1 · 稀有 2 · 史诗 4 · 辉煌 8 · 传说 16 · 璀璨 32。毛线球可以在商店直接买卡包。</p>
+          </div>
+        </div>
+
+        <!-- 商店 -->
+        <div id="cgsub-shop" class="sub-pane hidden">
+          <div class="card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">免费卡包</div>
+                <div class="panel-sub">普通卡包每 5 分钟刷 1 个，大卡包与稀有卡包每 15 分钟各刷 1 个 · 要自己点领取，没领就停在原地不刷新，最多攒 3 个</div>
+              </div>
+              <button id="cg-claim-all" class="btn btn-primary btn-sm" type="button">全部领取</button>
+            </div>
+            <div id="cg-free-list" class="cg-free-list"></div>
+            <p id="cg-gacha-msg" class="msg"></p>
+          </div>
+
+          <div class="card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">商店</div>
+                <div class="panel-sub">用毛线球买卡包 · 普通 120，大卡包 / 稀有卡包各 300</div>
+              </div>
+            </div>
+            <div id="cg-shop" class="cg-shop"></div>
+            <p id="cg-shop-msg" class="msg"></p>
+          </div>
+
+          <div class="card">
+            <div class="panel-title">重复卡牌换毛线球</div>
+            <div class="cg-yarn-table">
+              <div class="cg-yarn-cell"><b>1</b><span>普通</span></div>
+              <div class="cg-yarn-cell"><b>2</b><span>稀有</span></div>
+              <div class="cg-yarn-cell"><b>4</b><span>史诗</span></div>
+              <div class="cg-yarn-cell"><b>8</b><span>辉煌</span></div>
+              <div class="cg-yarn-cell"><b>16</b><span>传说</span></div>
+              <div class="cg-yarn-cell"><b>32</b><span>璀璨</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 仓库 -->
+        <div id="cgsub-vault" class="sub-pane hidden">
+          <div class="card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">仓库</div>
+                <div class="panel-sub" id="cg-vault-sub">已拥有 0 张</div>
+              </div>
+              <div class="seg" id="cg-sort">
+                <button class="seg-btn is-active" data-sort="total" type="button">按总评</button>
+                <button class="seg-btn" data-sort="rarity" type="button">按稀有度</button>
+                <button class="seg-btn" data-sort="name" type="button">按名字</button>
+              </div>
+            </div>
+            <div class="cg-filters">
+              <label class="field inline">
+                <span>稀有度</span>
+                <select id="cg-filter-rarity"></select>
+              </label>
+              <label class="field inline cg-suggest-field">
+                <span>作品</span>
+                <input id="cg-filter-work" type="text" autocomplete="off" placeholder="输入作品名，从匹配里选">
+                <div class="cg-sugg hidden" id="cg-sugg-work"></div>
+              </label>
+              <label class="field inline cg-suggest-field">
+                <span>名字</span>
+                <input id="cg-filter-name" type="text" autocomplete="off" placeholder="输入角色名，从匹配里选">
+                <div class="cg-sugg hidden" id="cg-sugg-name"></div>
+              </label>
+              <button id="cg-filter-reset" class="btn btn-ghost btn-sm" type="button">清空条件</button>
+            </div>
+            <div id="cg-vault" class="cg-card-grid"></div>
+            <div id="cg-more-wrap" class="cg-more-wrap hidden">
+              <button id="cg-more" class="btn btn-ghost" type="button">加载更多</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 卡牌问题反馈 -->
+        <div id="cgsub-feedback" class="sub-pane hidden">
+          <div class="card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">卡牌问题反馈</div>
+                <div class="panel-sub">图片不对、名字有错、六维离谱都可以提；登录状态下会直接进「意见栏」，未登录先记在本机</div>
+              </div>
+            </div>
+            <div class="cg-fb-form">
+              <label class="cg-fb-row">
+                <span>卡牌</span>
+                <input id="cg-fb-card" type="text" maxlength="40" autocomplete="off" placeholder="卡名；在仓库点开卡牌再点「反馈」会自动填好">
+              </label>
+              <label class="cg-fb-row">
+                <span>问题类型</span>
+                <select id="cg-fb-type">
+                  <option>图片不对</option>
+                  <option>名字有错</option>
+                  <option>作品归类错</option>
+                  <option>六维不合理</option>
+                  <option>稀有度不合理</option>
+                  <option>其他</option>
+                </select>
+              </label>
+              <label class="cg-fb-row">
+                <span>说明</span>
+                <textarea id="cg-fb-text" rows="3" maxlength="300" placeholder="比如：这张图不是这个角色 / 名字应该是简体 xx / 六维里的「XX」不是她的能力"></textarea>
+              </label>
+              <div class="cg-fb-actions">
+                <button id="cg-fb-submit" class="btn btn-primary btn-sm" type="button">提交反馈</button>
+                <button id="cg-fb-clear" class="btn btn-ghost btn-sm" type="button">清空</button>
+              </div>
+              <p id="cg-fb-msg" class="msg"></p>
+            </div>
+          </div>
+          <div class="card hidden" id="cg-admin-card">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">反馈处理 · 管理员</div>
+                <div class="panel-sub" id="cg-admin-sub">加载中…</div>
+              </div>
+              <div class="seg" id="cg-admin-filter">
+                <button class="seg-btn is-active" data-fb-filter="pending" type="button">待处理</button>
+                <button class="seg-btn" data-fb-filter="done" type="button">已处理</button>
+                <button class="seg-btn" data-fb-filter="all" type="button">全部</button>
+              </div>
+            </div>
+            <p id="cg-admin-msg" class="msg"></p>
+            <div id="cg-admin-list" class="cg-fb-list"></div>
+          </div>
+          <div class="card">
+            <div class="panel-title">我提过的</div>
+            <div id="cg-fb-list" class="cg-fb-list"></div>
           </div>
         </div>
       </section>
@@ -1208,6 +1402,7 @@
 
   <footer class="foot">串子小车 · 网页端</footer>
 
-  <script src="/static/app.js?v=75"></script>
+  <script src="/static/cardgame.js?v=10"></script>
+  <script src="/static/app.js?v=78"></script>
 </body>
 </html>

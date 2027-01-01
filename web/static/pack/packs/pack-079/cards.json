@@ -1,0 +1,3905 @@
+{
+ "pack": "pack-079",
+ "cards": [
+  {
+   "id": "the_king_avatar_53261",
+   "name": "叶修",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "荣耀",
+     "value": 86
+    },
+    {
+     "label": "银武",
+     "value": 33
+    },
+    {
+     "label": "战队",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 63
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53262",
+   "name": "陈果",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战队",
+     "value": 30
+    },
+    {
+     "label": "荣耀",
+     "value": 49
+    },
+    {
+     "label": "银武",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 76
+    },
+    {
+     "label": "谈判",
+     "value": 37
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53263",
+   "name": "苏沐橙",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "荣耀",
+     "value": 62
+    },
+    {
+     "label": "战队",
+     "value": 28
+    },
+    {
+     "label": "银武",
+     "value": 98
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    },
+    {
+     "label": "计算",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53264",
+   "name": "魏琛",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战队",
+     "value": 70
+    },
+    {
+     "label": "荣耀",
+     "value": 94
+    },
+    {
+     "label": "银武",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 51
+    },
+    {
+     "label": "气势",
+     "value": 66
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53265",
+   "name": "唐柔",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 70
+    },
+    {
+     "label": "手速",
+     "value": 53
+    },
+    {
+     "label": "职业",
+     "value": 71
+    },
+    {
+     "label": "灵觉",
+     "value": 89
+    },
+    {
+     "label": "静观",
+     "value": 97
+    },
+    {
+     "label": "直觉",
+     "value": 54
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53266",
+   "name": "包荣兴",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "银武",
+     "value": 64
+    },
+    {
+     "label": "战术",
+     "value": 67
+    },
+    {
+     "label": "平衡",
+     "value": 72
+    },
+    {
+     "label": "专注",
+     "value": 42
+    },
+    {
+     "label": "精细",
+     "value": 91
+    },
+    {
+     "label": "分寸",
+     "value": 86
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_54067",
+   "name": "乔一帆",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "银武",
+     "value": 88
+    },
+    {
+     "label": "职业",
+     "value": 71
+    },
+    {
+     "label": "荣耀",
+     "value": 94
+    },
+    {
+     "label": "战术",
+     "value": 64
+    },
+    {
+     "label": "灵觉",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_63608",
+   "name": "方锐",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "荣耀",
+     "value": 55
+    },
+    {
+     "label": "职业",
+     "value": 96
+    },
+    {
+     "label": "银武",
+     "value": 61
+    },
+    {
+     "label": "手速",
+     "value": 65
+    },
+    {
+     "label": "耐力",
+     "value": 73
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53267",
+   "name": "黄少天",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 43
+    },
+    {
+     "label": "手速",
+     "value": 94
+    },
+    {
+     "label": "职业",
+     "value": 29
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    },
+    {
+     "label": "应变",
+     "value": 68
+    },
+    {
+     "label": "布局",
+     "value": 92
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53268",
+   "name": "许博远",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战队",
+     "value": 70
+    },
+    {
+     "label": "战术",
+     "value": 93
+    },
+    {
+     "label": "荣耀",
+     "value": 66
+    },
+    {
+     "label": "职业",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "压迫感",
+     "value": 67
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_king_avatar_53269",
+   "name": "韩文清",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "荣耀",
+     "value": 71
+    },
+    {
+     "label": "职业",
+     "value": 26
+    },
+    {
+     "label": "银武",
+     "value": 86
+    },
+    {
+     "label": "手速",
+     "value": 91
+    },
+    {
+     "label": "执念",
+     "value": 26
+    },
+    {
+     "label": "忍耐",
+     "value": 53
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_king_avatar_54022",
+   "name": "王杰希",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "银武",
+     "value": 87
+    },
+    {
+     "label": "手速",
+     "value": 68
+    },
+    {
+     "label": "战队",
+     "value": 72
+    },
+    {
+     "label": "战术",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 86
+    },
+    {
+     "label": "手艺",
+     "value": 65
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_king_avatar_54677",
+   "name": "喻文州",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "银武",
+     "value": 75
+    },
+    {
+     "label": "荣耀",
+     "value": 96
+    },
+    {
+     "label": "战队",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 34
+    },
+    {
+     "label": "察言",
+     "value": 53
+    },
+    {
+     "label": "说服",
+     "value": 32
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_king_avatar_55375",
+   "name": "罗辑",
+   "source": "全职高手",
+   "work_id": "the_king_avatar",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "荣耀",
+     "value": 89
+    },
+    {
+     "label": "战队",
+     "value": 42
+    },
+    {
+     "label": "银武",
+     "value": 57
+    },
+    {
+     "label": "义气",
+     "value": 31
+    },
+    {
+     "label": "说服",
+     "value": 42
+    },
+    {
+     "label": "忍耐",
+     "value": 88
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_song_of_ice_and_fire_2108",
+   "name": "丹妮莉丝·坦格利安",
+   "source": "冰与火之歌",
+   "work_id": "a_song_of_ice_and_fire",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "权谋",
+     "value": 93
+    },
+    {
+     "label": "龙威",
+     "value": 79
+    },
+    {
+     "label": "骑士",
+     "value": 86
+    },
+    {
+     "label": "家族",
+     "value": 35
+    },
+    {
+     "label": "计算",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 61
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_song_of_ice_and_fire_2110",
+   "name": "琼恩·雪诺",
+   "source": "冰与火之歌",
+   "work_id": "a_song_of_ice_and_fire",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "骑士",
+     "value": 82
+    },
+    {
+     "label": "龙威",
+     "value": 94
+    },
+    {
+     "label": "权谋",
+     "value": 55
+    },
+    {
+     "label": "剑术",
+     "value": 47
+    },
+    {
+     "label": "手法",
+     "value": 31
+    },
+    {
+     "label": "手艺",
+     "value": 68
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_record_of_mortal_157795",
+   "name": "韩立",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "法宝",
+     "value": 38
+    },
+    {
+     "label": "修仙",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 97
+    },
+    {
+     "label": "分寸",
+     "value": 49
+    },
+    {
+     "label": "抗压",
+     "value": 65
+    },
+    {
+     "label": "执念",
+     "value": 44
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_record_of_mortal_169885",
+   "name": "南宫婉",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法宝",
+     "value": 86
+    },
+    {
+     "label": "算计",
+     "value": 76
+    },
+    {
+     "label": "炼丹",
+     "value": 57
+    },
+    {
+     "label": "修仙",
+     "value": 95
+    },
+    {
+     "label": "义气",
+     "value": 73
+    },
+    {
+     "label": "气场",
+     "value": 69
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_record_of_mortal_169886",
+   "name": "紫灵",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼丹",
+     "value": 60
+    },
+    {
+     "label": "凡人",
+     "value": 39
+    },
+    {
+     "label": "抗压",
+     "value": 60
+    },
+    {
+     "label": "韧性",
+     "value": 98
+    },
+    {
+     "label": "沉稳",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 53
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183482",
+   "name": "元瑶",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵药",
+     "value": 98
+    },
+    {
+     "label": "凡人",
+     "value": 69
+    },
+    {
+     "label": "法宝",
+     "value": 70
+    },
+    {
+     "label": "算计",
+     "value": 86
+    },
+    {
+     "label": "忍耐",
+     "value": 56
+    },
+    {
+     "label": "沉稳",
+     "value": 35
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183485",
+   "name": "玄骨上人",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "算计",
+     "value": 34
+    },
+    {
+     "label": "法宝",
+     "value": 91
+    },
+    {
+     "label": "凡人",
+     "value": 34
+    },
+    {
+     "label": "灵药",
+     "value": 97
+    },
+    {
+     "label": "亲和",
+     "value": 47
+    },
+    {
+     "label": "察言",
+     "value": 50
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183488",
+   "name": "银月",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凡人",
+     "value": 48
+    },
+    {
+     "label": "灵药",
+     "value": 39
+    },
+    {
+     "label": "修仙",
+     "value": 41
+    },
+    {
+     "label": "炼丹",
+     "value": 59
+    },
+    {
+     "label": "气场",
+     "value": 66
+    },
+    {
+     "label": "察言",
+     "value": 85
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183489",
+   "name": "风希",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "算计",
+     "value": 76
+    },
+    {
+     "label": "灵药",
+     "value": 39
+    },
+    {
+     "label": "隐秘",
+     "value": 64
+    },
+    {
+     "label": "感知",
+     "value": 62
+    },
+    {
+     "label": "静观",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 86
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183490",
+   "name": "慕沛灵",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼丹",
+     "value": 35
+    },
+    {
+     "label": "法宝",
+     "value": 38
+    },
+    {
+     "label": "灵药",
+     "value": 69
+    },
+    {
+     "label": "感知",
+     "value": 64
+    },
+    {
+     "label": "静观",
+     "value": 72
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_183491",
+   "name": "温天仁",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼丹",
+     "value": 84
+    },
+    {
+     "label": "修仙",
+     "value": 94
+    },
+    {
+     "label": "灵药",
+     "value": 54
+    },
+    {
+     "label": "凡人",
+     "value": 47
+    },
+    {
+     "label": "平衡",
+     "value": 72
+    },
+    {
+     "label": "专注",
+     "value": 53
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_185630",
+   "name": "墨居仁",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凡人",
+     "value": 98
+    },
+    {
+     "label": "法宝",
+     "value": 29
+    },
+    {
+     "label": "算计",
+     "value": 66
+    },
+    {
+     "label": "炼丹",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 68
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_185633",
+   "name": "厉飞雨",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凡人",
+     "value": 29
+    },
+    {
+     "label": "炼丹",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 61
+    },
+    {
+     "label": "爆发力",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 95
+    },
+    {
+     "label": "计算",
+     "value": 49
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_185635",
+   "name": "张铁",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵药",
+     "value": 26
+    },
+    {
+     "label": "修仙",
+     "value": 70
+    },
+    {
+     "label": "炼丹",
+     "value": 97
+    },
+    {
+     "label": "算计",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "执念",
+     "value": 45
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_185636",
+   "name": "墨彩环",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法宝",
+     "value": 88
+    },
+    {
+     "label": "算计",
+     "value": 80
+    },
+    {
+     "label": "炼丹",
+     "value": 84
+    },
+    {
+     "label": "修仙",
+     "value": 59
+    },
+    {
+     "label": "记忆",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 43
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "a_record_of_mortal_185637",
+   "name": "万小山",
+   "source": "凡人修仙传",
+   "work_id": "a_record_of_mortal",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凡人",
+     "value": 34
+    },
+    {
+     "label": "炼丹",
+     "value": 40
+    },
+    {
+     "label": "察言",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    },
+    {
+     "label": "忍耐",
+     "value": 98
+    },
+    {
+     "label": "执念",
+     "value": 90
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "danmachi_29212",
+   "name": "赫斯缇雅",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 43
+    },
+    {
+     "label": "眷族",
+     "value": 82
+    },
+    {
+     "label": "压迫感",
+     "value": 78
+    },
+    {
+     "label": "直觉",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 67
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_29539",
+   "name": "贝尔·克朗尼",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 49
+    },
+    {
+     "label": "剑术",
+     "value": 39
+    },
+    {
+     "label": "冒险者",
+     "value": 98
+    },
+    {
+     "label": "魔法",
+     "value": 41
+    },
+    {
+     "label": "隐秘",
+     "value": 87
+    },
+    {
+     "label": "灵觉",
+     "value": 75
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_29540",
+   "name": "艾丝·华伦斯坦",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "眷族",
+     "value": 73
+    },
+    {
+     "label": "剑术",
+     "value": 74
+    },
+    {
+     "label": "专注",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 98
+    },
+    {
+     "label": "义气",
+     "value": 33
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_29541",
+   "name": "莉莉露卡·亚迪",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "眷族",
+     "value": 38
+    },
+    {
+     "label": "冒险者",
+     "value": 36
+    },
+    {
+     "label": "地下城",
+     "value": 87
+    },
+    {
+     "label": "静观",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_33044",
+   "name": "韦尔夫·克罗佐",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 71
+    },
+    {
+     "label": "冒险者",
+     "value": 62
+    },
+    {
+     "label": "眷族",
+     "value": 91
+    },
+    {
+     "label": "预兆",
+     "value": 78
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    },
+    {
+     "label": "通感",
+     "value": 54
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_584",
+   "name": "赫尔墨斯",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 90
+    },
+    {
+     "label": "剑术",
+     "value": 66
+    },
+    {
+     "label": "神威",
+     "value": 51
+    },
+    {
+     "label": "气场",
+     "value": 49
+    },
+    {
+     "label": "察言",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 52
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_29542",
+   "name": "埃伊娜·祖尔",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 92
+    },
+    {
+     "label": "冒险者",
+     "value": 66
+    },
+    {
+     "label": "眷族",
+     "value": 86
+    },
+    {
+     "label": "隐秘",
+     "value": 41
+    },
+    {
+     "label": "通感",
+     "value": 43
+    },
+    {
+     "label": "压迫感",
+     "value": 63
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_29543",
+   "name": "希儿·福罗瓦",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 76
+    },
+    {
+     "label": "眷族",
+     "value": 60
+    },
+    {
+     "label": "神威",
+     "value": 71
+    },
+    {
+     "label": "地下城",
+     "value": 91
+    },
+    {
+     "label": "手法",
+     "value": 40
+    },
+    {
+     "label": "节奏",
+     "value": 64
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_31246",
+   "name": "洛基",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 53
+    },
+    {
+     "label": "眷族",
+     "value": 28
+    },
+    {
+     "label": "冒险者",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 29
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_31247",
+   "name": "芙蕾雅",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神威",
+     "value": 86
+    },
+    {
+     "label": "冒险者",
+     "value": 37
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 74
+    },
+    {
+     "label": "精细",
+     "value": 82
+    },
+    {
+     "label": "察言",
+     "value": 55
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "danmachi_31248",
+   "name": "贝特·罗加",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 29
+    },
+    {
+     "label": "剑术",
+     "value": 71
+    },
+    {
+     "label": "冒险者",
+     "value": 49
+    },
+    {
+     "label": "魔法",
+     "value": 92
+    },
+    {
+     "label": "恢复",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 90
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "danmachi_31249",
+   "name": "琉·璃昂",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地下城",
+     "value": 56
+    },
+    {
+     "label": "剑术",
+     "value": 46
+    },
+    {
+     "label": "冒险者",
+     "value": 87
+    },
+    {
+     "label": "魔法",
+     "value": 37
+    },
+    {
+     "label": "记忆",
+     "value": 51
+    },
+    {
+     "label": "布局",
+     "value": 88
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "danmachi_32358",
+   "name": "克罗艾·罗洛",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 79
+    },
+    {
+     "label": "剑术",
+     "value": 88
+    },
+    {
+     "label": "神威",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 53
+    },
+    {
+     "label": "抗压",
+     "value": 77
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "danmachi_41948",
+   "name": "蕾菲亚·维里迪斯",
+   "source": "在地下城寻求邂逅是否搞错了什么",
+   "work_id": "danmachi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 77
+    },
+    {
+     "label": "地下城",
+     "value": 80
+    },
+    {
+     "label": "沉稳",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "韧性",
+     "value": 39
+    },
+    {
+     "label": "感知",
+     "value": 89
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "da_feng_da_geng_ren_169166",
+   "name": "许七安",
+   "source": "大奉打更人",
+   "work_id": "da_feng_da_geng_ren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "查案",
+     "value": 60
+    },
+    {
+     "label": "打更",
+     "value": 28
+    },
+    {
+     "label": "术法",
+     "value": 53
+    },
+    {
+     "label": "仙术",
+     "value": 85
+    },
+    {
+     "label": "感知",
+     "value": 82
+    },
+    {
+     "label": "灵觉",
+     "value": 53
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87563",
+   "name": "谢怜",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "信仰",
+     "value": 51
+    },
+    {
+     "label": "仙君",
+     "value": 28
+    },
+    {
+     "label": "纸伞",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 42
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    },
+    {
+     "label": "布局",
+     "value": 97
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87564",
+   "name": "花城",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "情义",
+     "value": 25
+    },
+    {
+     "label": "纸伞",
+     "value": 61
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "手艺",
+     "value": 84
+    },
+    {
+     "label": "平衡",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 80
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87565",
+   "name": "风信",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "信仰",
+     "value": 60
+    },
+    {
+     "label": "仙君",
+     "value": 46
+    },
+    {
+     "label": "纸伞",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 64
+    },
+    {
+     "label": "通感",
+     "value": 51
+    },
+    {
+     "label": "感知",
+     "value": 65
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87566",
+   "name": "慕情",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "信仰",
+     "value": 92
+    },
+    {
+     "label": "纸伞",
+     "value": 73
+    },
+    {
+     "label": "仙君",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 42
+    },
+    {
+     "label": "手法",
+     "value": 28
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87568",
+   "name": "灵文",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纸伞",
+     "value": 54
+    },
+    {
+     "label": "仙君",
+     "value": 91
+    },
+    {
+     "label": "信仰",
+     "value": 36
+    },
+    {
+     "label": "感知",
+     "value": 28
+    },
+    {
+     "label": "预兆",
+     "value": 86
+    },
+    {
+     "label": "气势",
+     "value": 69
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87571",
+   "name": "宣姬",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仙君",
+     "value": 49
+    },
+    {
+     "label": "法力",
+     "value": 51
+    },
+    {
+     "label": "纸伞",
+     "value": 68
+    },
+    {
+     "label": "符咒",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 58
+    },
+    {
+     "label": "精细",
+     "value": 88
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87665",
+   "name": "明仪",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符咒",
+     "value": 68
+    },
+    {
+     "label": "仙君",
+     "value": 76
+    },
+    {
+     "label": "精细",
+     "value": 34
+    },
+    {
+     "label": "平衡",
+     "value": 45
+    },
+    {
+     "label": "专注",
+     "value": 83
+    },
+    {
+     "label": "气场",
+     "value": 75
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87668",
+   "name": "半月",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仙君",
+     "value": 52
+    },
+    {
+     "label": "纸伞",
+     "value": 89
+    },
+    {
+     "label": "信仰",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    },
+    {
+     "label": "气势",
+     "value": 80
+    },
+    {
+     "label": "直觉",
+     "value": 76
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87672",
+   "name": "师青玄",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仙君",
+     "value": 57
+    },
+    {
+     "label": "符咒",
+     "value": 30
+    },
+    {
+     "label": "分寸",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 92
+    },
+    {
+     "label": "察言",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 33
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87684",
+   "name": "师无渡",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符咒",
+     "value": 44
+    },
+    {
+     "label": "法力",
+     "value": 98
+    },
+    {
+     "label": "情义",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 49
+    },
+    {
+     "label": "耐力",
+     "value": 37
+    },
+    {
+     "label": "爆发力",
+     "value": 59
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "heaven_officials_blessing_87685",
+   "name": "小萤",
+   "source": "天官赐福",
+   "work_id": "heaven_officials_blessing",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情义",
+     "value": 46
+    },
+    {
+     "label": "法力",
+     "value": 85
+    },
+    {
+     "label": "符咒",
+     "value": 87
+    },
+    {
+     "label": "直觉",
+     "value": 38
+    },
+    {
+     "label": "气势",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 57
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "yougisha_x_no_kenshin_522",
+   "name": "石神哲哉",
+   "source": "嫌疑人X的献身",
+   "work_id": "yougisha_x_no_kenshin",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "真相",
+     "value": 32
+    },
+    {
+     "label": "跟踪",
+     "value": 68
+    },
+    {
+     "label": "逻辑",
+     "value": 35
+    },
+    {
+     "label": "献身",
+     "value": 45
+    },
+    {
+     "label": "义气",
+     "value": 96
+    },
+    {
+     "label": "分寸",
+     "value": 69
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "yougisha_x_no_kenshin_523",
+   "name": "花冈靖子",
+   "source": "嫌疑人X的献身",
+   "work_id": "yougisha_x_no_kenshin",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 40
+    },
+    {
+     "label": "真相",
+     "value": 61
+    },
+    {
+     "label": "逻辑",
+     "value": 82
+    },
+    {
+     "label": "抗压",
+     "value": 37
+    },
+    {
+     "label": "忍耐",
+     "value": 51
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "eminence_in_shadow_104269",
+   "name": "希德·卡盖诺",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "暗影",
+     "value": 87
+    },
+    {
+     "label": "剑术",
+     "value": 26
+    },
+    {
+     "label": "影之实力",
+     "value": 45
+    },
+    {
+     "label": "预兆",
+     "value": 56
+    },
+    {
+     "label": "隐秘",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 36
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "eminence_in_shadow_103288",
+   "name": "阿蕾克希亚·米德加",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "影之实力",
+     "value": 85
+    },
+    {
+     "label": "剑术",
+     "value": 78
+    },
+    {
+     "label": "暗影",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 54
+    },
+    {
+     "label": "静观",
+     "value": 37
+    },
+    {
+     "label": "感知",
+     "value": 82
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "eminence_in_shadow_103289",
+   "name": "贝塔",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗影",
+     "value": 60
+    },
+    {
+     "label": "魔法",
+     "value": 38
+    },
+    {
+     "label": "气势",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 90
+    },
+    {
+     "label": "谈判",
+     "value": 66
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_103295",
+   "name": "伊普西龙",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 25
+    },
+    {
+     "label": "暗影",
+     "value": 87
+    },
+    {
+     "label": "影之实力",
+     "value": 74
+    },
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "计算",
+     "value": 82
+    },
+    {
+     "label": "谈判",
+     "value": 61
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_103296",
+   "name": "萝丝·奥里亚纳",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 47
+    },
+    {
+     "label": "影之实力",
+     "value": 44
+    },
+    {
+     "label": "装傻",
+     "value": 56
+    },
+    {
+     "label": "暗影",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 86
+    },
+    {
+     "label": "气势",
+     "value": 66
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_104270",
+   "name": "艾莉丝·米德加",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗影",
+     "value": 93
+    },
+    {
+     "label": "剑术",
+     "value": 82
+    },
+    {
+     "label": "影之实力",
+     "value": 38
+    },
+    {
+     "label": "说服",
+     "value": 40
+    },
+    {
+     "label": "察言",
+     "value": 66
+    },
+    {
+     "label": "分寸",
+     "value": 37
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_106382",
+   "name": "阿尔法",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "影之实力",
+     "value": 71
+    },
+    {
+     "label": "装傻",
+     "value": 27
+    },
+    {
+     "label": "暗影",
+     "value": 64
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    },
+    {
+     "label": "精细",
+     "value": 53
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_106383",
+   "name": "伽马",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 29
+    },
+    {
+     "label": "影之实力",
+     "value": 46
+    },
+    {
+     "label": "装傻",
+     "value": 75
+    },
+    {
+     "label": "暗影",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 62
+    },
+    {
+     "label": "说服",
+     "value": 87
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_106384",
+   "name": "德尔塔",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 55
+    },
+    {
+     "label": "装傻",
+     "value": 40
+    },
+    {
+     "label": "预兆",
+     "value": 92
+    },
+    {
+     "label": "静观",
+     "value": 38
+    },
+    {
+     "label": "通感",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 36
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_106385",
+   "name": "泽塔",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暗影",
+     "value": 85
+    },
+    {
+     "label": "剑术",
+     "value": 54
+    },
+    {
+     "label": "影之实力",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 75
+    },
+    {
+     "label": "记忆",
+     "value": 76
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_106386",
+   "name": "伊塔",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 84
+    },
+    {
+     "label": "暗影",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 70
+    },
+    {
+     "label": "计算",
+     "value": 39
+    },
+    {
+     "label": "洞察",
+     "value": 41
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_115780",
+   "name": "克蕾雅·卡盖诺",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "装傻",
+     "value": 49
+    },
+    {
+     "label": "暗影",
+     "value": 60
+    },
+    {
+     "label": "妄想",
+     "value": 93
+    },
+    {
+     "label": "剑术",
+     "value": 47
+    },
+    {
+     "label": "义气",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "eminence_in_shadow_115781",
+   "name": "雪莉·巴内特",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妄想",
+     "value": 62
+    },
+    {
+     "label": "装傻",
+     "value": 88
+    },
+    {
+     "label": "魔法",
+     "value": 25
+    },
+    {
+     "label": "谈判",
+     "value": 67
+    },
+    {
+     "label": "布局",
+     "value": 63
+    },
+    {
+     "label": "记忆",
+     "value": 98
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "eminence_in_shadow_115983",
+   "name": "希罗·加里",
+   "source": "想要成为影之实力者",
+   "work_id": "eminence_in_shadow",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妄想",
+     "value": 56
+    },
+    {
+     "label": "剑术",
+     "value": 85
+    },
+    {
+     "label": "魔法",
+     "value": 33
+    },
+    {
+     "label": "影之实力",
+     "value": 72
+    },
+    {
+     "label": "计算",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124850",
+   "name": "斎森美世",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "婚约",
+     "value": 62
+    },
+    {
+     "label": "雪景",
+     "value": 84
+    },
+    {
+     "label": "异能",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 40
+    },
+    {
+     "label": "专注",
+     "value": 35
+    },
+    {
+     "label": "手艺",
+     "value": 29
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124851",
+   "name": "久堂清霞",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "婚约",
+     "value": 48
+    },
+    {
+     "label": "治愈",
+     "value": 25
+    },
+    {
+     "label": "分寸",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    },
+    {
+     "label": "说服",
+     "value": 69
+    },
+    {
+     "label": "韧性",
+     "value": 62
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124852",
+   "name": "辰石幸次",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "雪景",
+     "value": 61
+    },
+    {
+     "label": "礼仪",
+     "value": 83
+    },
+    {
+     "label": "婚约",
+     "value": 36
+    },
+    {
+     "label": "家族",
+     "value": 65
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 98
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124853",
+   "name": "斎森香耶",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 69
+    },
+    {
+     "label": "雪景",
+     "value": 63
+    },
+    {
+     "label": "洞察",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 79
+    },
+    {
+     "label": "计算",
+     "value": 32
+    },
+    {
+     "label": "专注",
+     "value": 86
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124854",
+   "name": "五道佳斗",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 79
+    },
+    {
+     "label": "礼仪",
+     "value": 43
+    },
+    {
+     "label": "治愈",
+     "value": 60
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "说服",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 44
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_124855",
+   "name": "百合江",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "礼仪",
+     "value": 80
+    },
+    {
+     "label": "治愈",
+     "value": 91
+    },
+    {
+     "label": "家族",
+     "value": 63
+    },
+    {
+     "label": "气势",
+     "value": 68
+    },
+    {
+     "label": "胆识",
+     "value": 58
+    },
+    {
+     "label": "爆发力",
+     "value": 85
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_130972",
+   "name": "鹤木新",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "治愈",
+     "value": 36
+    },
+    {
+     "label": "婚约",
+     "value": 91
+    },
+    {
+     "label": "手法",
+     "value": 35
+    },
+    {
+     "label": "平衡",
+     "value": 48
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    },
+    {
+     "label": "分寸",
+     "value": 44
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_132258",
+   "name": "辰石一志",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "异能",
+     "value": 84
+    },
+    {
+     "label": "治愈",
+     "value": 61
+    },
+    {
+     "label": "雪景",
+     "value": 43
+    },
+    {
+     "label": "礼仪",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 92
+    },
+    {
+     "label": "沉稳",
+     "value": 67
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_132259",
+   "name": "尧人",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "异能",
+     "value": 88
+    },
+    {
+     "label": "治愈",
+     "value": 45
+    },
+    {
+     "label": "雪景",
+     "value": 69
+    },
+    {
+     "label": "礼仪",
+     "value": 71
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    },
+    {
+     "label": "气势",
+     "value": 49
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_132261",
+   "name": "斎森真一",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "治愈",
+     "value": 88
+    },
+    {
+     "label": "婚约",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 65
+    },
+    {
+     "label": "静观",
+     "value": 44
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_132262",
+   "name": "斎森香乃子",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 52
+    },
+    {
+     "label": "雪景",
+     "value": 57
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    },
+    {
+     "label": "察言",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 29
+    },
+    {
+     "label": "执念",
+     "value": 89
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_132263",
+   "name": "辰石实",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "雪景",
+     "value": 26
+    },
+    {
+     "label": "治愈",
+     "value": 86
+    },
+    {
+     "label": "异能",
+     "value": 37
+    },
+    {
+     "label": "家族",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 48
+    },
+    {
+     "label": "韧性",
+     "value": 28
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_133077",
+   "name": "薄刃澄美",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 30
+    },
+    {
+     "label": "礼仪",
+     "value": 48
+    },
+    {
+     "label": "治愈",
+     "value": 98
+    },
+    {
+     "label": "手法",
+     "value": 69
+    },
+    {
+     "label": "精细",
+     "value": 96
+    },
+    {
+     "label": "节奏",
+     "value": 28
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "watashi_no_shiawase_na_kekkon_133993",
+   "name": "花",
+   "source": "我的幸福婚约",
+   "work_id": "watashi_no_shiawase_na_kekkon",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "婚约",
+     "value": 60
+    },
+    {
+     "label": "家族",
+     "value": 37
+    },
+    {
+     "label": "异能",
+     "value": 74
+    },
+    {
+     "label": "治愈",
+     "value": 35
+    },
+    {
+     "label": "感知",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 47
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "ze_tian_ji_199529",
+   "name": "陈长生",
+   "source": "择天记",
+   "work_id": "ze_tian_ji",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "命星",
+     "value": 37
+    },
+    {
+     "label": "天道",
+     "value": 67
+    },
+    {
+     "label": "剑术",
+     "value": 89
+    },
+    {
+     "label": "手法",
+     "value": 48
+    },
+    {
+     "label": "节奏",
+     "value": 84
+    },
+    {
+     "label": "手艺",
+     "value": 39
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "lord_of_the_rings_70075",
+   "name": "甘道夫",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 50
+    },
+    {
+     "label": "王位",
+     "value": 98
+    },
+    {
+     "label": "魔戒",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "抗压",
+     "value": 47
+    },
+    {
+     "label": "沉稳",
+     "value": 31
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "lord_of_the_rings_95621",
+   "name": "佛罗多·巴金斯",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "精灵",
+     "value": 79
+    },
+    {
+     "label": "远征",
+     "value": 92
+    },
+    {
+     "label": "弓术",
+     "value": 91
+    },
+    {
+     "label": "预兆",
+     "value": 79
+    },
+    {
+     "label": "灵觉",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 76
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "lord_of_the_rings_104569",
+   "name": "阿拉贡",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "远征",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "精灵",
+     "value": 98
+    },
+    {
+     "label": "魔戒",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 67
+    },
+    {
+     "label": "手法",
+     "value": 53
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "lord_of_the_rings_69979",
+   "name": "咕噜",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "远征",
+     "value": 39
+    },
+    {
+     "label": "弓术",
+     "value": 59
+    },
+    {
+     "label": "精灵",
+     "value": 65
+    },
+    {
+     "label": "执念",
+     "value": 51
+    },
+    {
+     "label": "抗压",
+     "value": 89
+    },
+    {
+     "label": "静观",
+     "value": 35
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_70117",
+   "name": "萨鲁曼",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "远征",
+     "value": 65
+    },
+    {
+     "label": "精灵",
+     "value": 55
+    },
+    {
+     "label": "弓术",
+     "value": 47
+    },
+    {
+     "label": "应变",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 97
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_95418",
+   "name": "比尔博·巴金斯",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "远征",
+     "value": 51
+    },
+    {
+     "label": "弓术",
+     "value": 73
+    },
+    {
+     "label": "精灵",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "爆发力",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 91
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_95547",
+   "name": "金雳",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "弓术",
+     "value": 89
+    },
+    {
+     "label": "远征",
+     "value": 49
+    },
+    {
+     "label": "精灵",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 34
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 53
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_95554",
+   "name": "莱戈拉斯",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "弓术",
+     "value": 75
+    },
+    {
+     "label": "远征",
+     "value": 74
+    },
+    {
+     "label": "精灵",
+     "value": 61
+    },
+    {
+     "label": "压迫感",
+     "value": 89
+    },
+    {
+     "label": "耐力",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 58
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_95557",
+   "name": "埃尔隆德",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王位",
+     "value": 39
+    },
+    {
+     "label": "剑术",
+     "value": 70
+    },
+    {
+     "label": "魔戒",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 37
+    },
+    {
+     "label": "平衡",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 91
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_99389",
+   "name": "德内梭尔二世",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "远征",
+     "value": 45
+    },
+    {
+     "label": "精灵",
+     "value": 28
+    },
+    {
+     "label": "弓术",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 42
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_103562",
+   "name": "伊欧墨",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 89
+    },
+    {
+     "label": "精灵",
+     "value": 76
+    },
+    {
+     "label": "魔戒",
+     "value": 75
+    },
+    {
+     "label": "弓术",
+     "value": 52
+    },
+    {
+     "label": "压迫感",
+     "value": 52
+    },
+    {
+     "label": "直觉",
+     "value": 53
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_114984",
+   "name": "伊欧温",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "弓术",
+     "value": 27
+    },
+    {
+     "label": "精灵",
+     "value": 85
+    },
+    {
+     "label": "远征",
+     "value": 54
+    },
+    {
+     "label": "分寸",
+     "value": 91
+    },
+    {
+     "label": "察言",
+     "value": 49
+    },
+    {
+     "label": "说服",
+     "value": 43
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 9
+   }
+  },
+  {
+   "id": "lord_of_the_rings_118738",
+   "name": "凯兰崔尔",
+   "source": "指环王",
+   "work_id": "lord_of_the_rings",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔戒",
+     "value": 50
+    },
+    {
+     "label": "弓术",
+     "value": 85
+    },
+    {
+     "label": "王位",
+     "value": 85
+    },
+    {
+     "label": "远征",
+     "value": 39
+    },
+    {
+     "label": "布局",
+     "value": 46
+    },
+    {
+     "label": "计算",
+     "value": 58
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 9
+   }
+  }
+ ]
+}

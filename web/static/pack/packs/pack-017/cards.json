@@ -1,0 +1,3671 @@
+{
+ "pack": "pack-017",
+ "cards": [
+  {
+   "id": "blue_lock_99541",
+   "name": "洁世一",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "射门",
+     "value": 37
+    },
+    {
+     "label": "抢断",
+     "value": 70
+    },
+    {
+     "label": "自我",
+     "value": 60
+    },
+    {
+     "label": "记忆",
+     "value": 86
+    },
+    {
+     "label": "布局",
+     "value": 82
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_99542",
+   "name": "蜂楽回",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "盘带",
+     "value": 69
+    },
+    {
+     "label": "视野",
+     "value": 89
+    },
+    {
+     "label": "进球",
+     "value": 37
+    },
+    {
+     "label": "亲和",
+     "value": 73
+    },
+    {
+     "label": "气场",
+     "value": 91
+    },
+    {
+     "label": "义气",
+     "value": 39
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_99544",
+   "name": "千切豹马",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "自我",
+     "value": 41
+    },
+    {
+     "label": "视野",
+     "value": 32
+    },
+    {
+     "label": "射门",
+     "value": 86
+    },
+    {
+     "label": "进球",
+     "value": 36
+    },
+    {
+     "label": "预兆",
+     "value": 47
+    },
+    {
+     "label": "感知",
+     "value": 83
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_99543",
+   "name": "国神錬介",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盘带",
+     "value": 70
+    },
+    {
+     "label": "抢断",
+     "value": 88
+    },
+    {
+     "label": "进球",
+     "value": 90
+    },
+    {
+     "label": "射门",
+     "value": 39
+    },
+    {
+     "label": "气势",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 25
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110546",
+   "name": "久远渉",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抢断",
+     "value": 89
+    },
+    {
+     "label": "自我",
+     "value": 79
+    },
+    {
+     "label": "射门",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 27
+    },
+    {
+     "label": "静观",
+     "value": 65
+    },
+    {
+     "label": "耐力",
+     "value": 34
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110547",
+   "name": "雷市阵吾",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自我",
+     "value": 95
+    },
+    {
+     "label": "抢断",
+     "value": 66
+    },
+    {
+     "label": "射门",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 32
+    },
+    {
+     "label": "气场",
+     "value": 45
+    },
+    {
+     "label": "说服",
+     "value": 33
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110548",
+   "name": "今村游大",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盘带",
+     "value": 43
+    },
+    {
+     "label": "视野",
+     "value": 31
+    },
+    {
+     "label": "进球",
+     "value": 55
+    },
+    {
+     "label": "手艺",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 86
+    },
+    {
+     "label": "节奏",
+     "value": 62
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110549",
+   "name": "我牙丸吟",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抢断",
+     "value": 66
+    },
+    {
+     "label": "射门",
+     "value": 39
+    },
+    {
+     "label": "自我",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 48
+    },
+    {
+     "label": "精细",
+     "value": 91
+    },
+    {
+     "label": "平衡",
+     "value": 87
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110550",
+   "name": "成早朝日",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盘带",
+     "value": 51
+    },
+    {
+     "label": "抢断",
+     "value": 83
+    },
+    {
+     "label": "进球",
+     "value": 87
+    },
+    {
+     "label": "射门",
+     "value": 28
+    },
+    {
+     "label": "洞察",
+     "value": 64
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110551",
+   "name": "伊右卫门送人",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "进球",
+     "value": 64
+    },
+    {
+     "label": "抢断",
+     "value": 30
+    },
+    {
+     "label": "盘带",
+     "value": 74
+    },
+    {
+     "label": "自我",
+     "value": 83
+    },
+    {
+     "label": "气势",
+     "value": 53
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "blue_lock_110552",
+   "name": "五十岚栗梦",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "射门",
+     "value": 49
+    },
+    {
+     "label": "盘带",
+     "value": 26
+    },
+    {
+     "label": "预兆",
+     "value": 82
+    },
+    {
+     "label": "感知",
+     "value": 49
+    },
+    {
+     "label": "压迫感",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 44
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_lock_110553",
+   "name": "吉良凉介",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "自我",
+     "value": 90
+    },
+    {
+     "label": "视野",
+     "value": 59
+    },
+    {
+     "label": "射门",
+     "value": 89
+    },
+    {
+     "label": "进球",
+     "value": 72
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "说服",
+     "value": 77
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_lock_110554",
+   "name": "绘心甚八",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盘带",
+     "value": 87
+    },
+    {
+     "label": "射门",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 42
+    },
+    {
+     "label": "说服",
+     "value": 71
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    },
+    {
+     "label": "抗压",
+     "value": 97
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_lock_110555",
+   "name": "帝襟杏里",
+   "source": "蓝色监狱",
+   "work_id": "blue_lock",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "视野",
+     "value": 32
+    },
+    {
+     "label": "自我",
+     "value": 49
+    },
+    {
+     "label": "盘带",
+     "value": 97
+    },
+    {
+     "label": "抢断",
+     "value": 34
+    },
+    {
+     "label": "平衡",
+     "value": 40
+    },
+    {
+     "label": "手艺",
+     "value": 38
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_156",
+   "name": "银古",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 94
+    },
+    {
+     "label": "物语",
+     "value": 60
+    },
+    {
+     "label": "旅人",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 76
+    },
+    {
+     "label": "气场",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 45
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_157",
+   "name": "奴伊",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "治愈",
+     "value": 96
+    },
+    {
+     "label": "药理",
+     "value": 33
+    },
+    {
+     "label": "虫运",
+     "value": 64
+    },
+    {
+     "label": "气势",
+     "value": 46
+    },
+    {
+     "label": "爆发力",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 90
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_158",
+   "name": "化野",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "物语",
+     "value": 91
+    },
+    {
+     "label": "治愈",
+     "value": 79
+    },
+    {
+     "label": "观察",
+     "value": 57
+    },
+    {
+     "label": "药理",
+     "value": 33
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    },
+    {
+     "label": "压迫感",
+     "value": 73
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_3150",
+   "name": "莲子",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 55
+    },
+    {
+     "label": "虫运",
+     "value": 62
+    },
+    {
+     "label": "手法",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 83
+    },
+    {
+     "label": "手艺",
+     "value": 39
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_5274",
+   "name": "五百藏新罗",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "药理",
+     "value": 38
+    },
+    {
+     "label": "观察",
+     "value": 85
+    },
+    {
+     "label": "治愈",
+     "value": 39
+    },
+    {
+     "label": "物语",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 76
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_5284",
+   "name": "阿翠",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "物语",
+     "value": 49
+    },
+    {
+     "label": "旅人",
+     "value": 61
+    },
+    {
+     "label": "观察",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 94
+    },
+    {
+     "label": "应变",
+     "value": 25
+    },
+    {
+     "label": "计算",
+     "value": 51
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "mushishi_5285",
+   "name": "比岐",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 90
+    },
+    {
+     "label": "旅人",
+     "value": 46
+    },
+    {
+     "label": "物语",
+     "value": 78
+    },
+    {
+     "label": "专注",
+     "value": 63
+    },
+    {
+     "label": "精细",
+     "value": 62
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5309",
+   "name": "真火",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旅人",
+     "value": 62
+    },
+    {
+     "label": "物语",
+     "value": 54
+    },
+    {
+     "label": "观察",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 54
+    },
+    {
+     "label": "应变",
+     "value": 90
+    },
+    {
+     "label": "记忆",
+     "value": 66
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5310",
+   "name": "白泽",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "物语",
+     "value": 59
+    },
+    {
+     "label": "虫运",
+     "value": 42
+    },
+    {
+     "label": "旅人",
+     "value": 57
+    },
+    {
+     "label": "药理",
+     "value": 94
+    },
+    {
+     "label": "执念",
+     "value": 64
+    },
+    {
+     "label": "恢复",
+     "value": 78
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5314",
+   "name": "阿阵",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "物语",
+     "value": 52
+    },
+    {
+     "label": "虫运",
+     "value": 78
+    },
+    {
+     "label": "旅人",
+     "value": 25
+    },
+    {
+     "label": "药理",
+     "value": 42
+    },
+    {
+     "label": "预兆",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 48
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5316",
+   "name": "伊奥",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "物语",
+     "value": 29
+    },
+    {
+     "label": "虫运",
+     "value": 28
+    },
+    {
+     "label": "旅人",
+     "value": 93
+    },
+    {
+     "label": "药理",
+     "value": 97
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5319",
+   "name": "阿古屋",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "治愈",
+     "value": 67
+    },
+    {
+     "label": "观察",
+     "value": 62
+    },
+    {
+     "label": "药理",
+     "value": 25
+    },
+    {
+     "label": "旅人",
+     "value": 91
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 77
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5320",
+   "name": "阿凪",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 48
+    },
+    {
+     "label": "药理",
+     "value": 85
+    },
+    {
+     "label": "旅人",
+     "value": 26
+    },
+    {
+     "label": "虫运",
+     "value": 95
+    },
+    {
+     "label": "专注",
+     "value": 41
+    },
+    {
+     "label": "精细",
+     "value": 38
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "mushishi_5321",
+   "name": "虹郎",
+   "source": "虫师",
+   "work_id": "mushishi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虫运",
+     "value": 48
+    },
+    {
+     "label": "治愈",
+     "value": 41
+    },
+    {
+     "label": "药理",
+     "value": 96
+    },
+    {
+     "label": "气场",
+     "value": 73
+    },
+    {
+     "label": "说服",
+     "value": 28
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "batman_animated_18645",
+   "name": "蝙蝠侠",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "披风",
+     "value": 43
+    },
+    {
+     "label": "义警",
+     "value": 59
+    },
+    {
+     "label": "智谋",
+     "value": 92
+    },
+    {
+     "label": "蝙蝠",
+     "value": 92
+    },
+    {
+     "label": "手艺",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 55
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "batman_animated_30109",
+   "name": "小丑",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "义警",
+     "value": 31
+    },
+    {
+     "label": "侦探",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 68
+    },
+    {
+     "label": "洞察",
+     "value": 58
+    },
+    {
+     "label": "应变",
+     "value": 79
+    },
+    {
+     "label": "平衡",
+     "value": 50
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "batman_animated_30110",
+   "name": "阿尔弗雷德",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "披风",
+     "value": 31
+    },
+    {
+     "label": "侦探",
+     "value": 92
+    },
+    {
+     "label": "智谋",
+     "value": 66
+    },
+    {
+     "label": "洞察",
+     "value": 43
+    },
+    {
+     "label": "计算",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 91
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30111",
+   "name": "詹姆斯·戈登",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "披风",
+     "value": 48
+    },
+    {
+     "label": "义警",
+     "value": 71
+    },
+    {
+     "label": "智谋",
+     "value": 42
+    },
+    {
+     "label": "蝙蝠",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 40
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30112",
+   "name": "企鹅人",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "义警",
+     "value": 59
+    },
+    {
+     "label": "蝙蝠",
+     "value": 82
+    },
+    {
+     "label": "格斗",
+     "value": 28
+    },
+    {
+     "label": "察言",
+     "value": 40
+    },
+    {
+     "label": "分寸",
+     "value": 94
+    },
+    {
+     "label": "说服",
+     "value": 26
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30113",
+   "name": "双面人",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 67
+    },
+    {
+     "label": "蝙蝠",
+     "value": 50
+    },
+    {
+     "label": "义警",
+     "value": 62
+    },
+    {
+     "label": "隐秘",
+     "value": 32
+    },
+    {
+     "label": "灵觉",
+     "value": 48
+    },
+    {
+     "label": "感知",
+     "value": 93
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30119",
+   "name": "猫女",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "披风",
+     "value": 86
+    },
+    {
+     "label": "格斗",
+     "value": 29
+    },
+    {
+     "label": "侦探",
+     "value": 49
+    },
+    {
+     "label": "蝙蝠",
+     "value": 96
+    },
+    {
+     "label": "亲和",
+     "value": 34
+    },
+    {
+     "label": "说服",
+     "value": 38
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30121",
+   "name": "毒藤女",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "蝙蝠",
+     "value": 79
+    },
+    {
+     "label": "智谋",
+     "value": 49
+    },
+    {
+     "label": "义警",
+     "value": 83
+    },
+    {
+     "label": "披风",
+     "value": 96
+    },
+    {
+     "label": "忍耐",
+     "value": 80
+    },
+    {
+     "label": "沉稳",
+     "value": 52
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_30122",
+   "name": "稻草人",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 62
+    },
+    {
+     "label": "智谋",
+     "value": 25
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    },
+    {
+     "label": "记忆",
+     "value": 70
+    },
+    {
+     "label": "平衡",
+     "value": 92
+    },
+    {
+     "label": "节奏",
+     "value": 76
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_31690",
+   "name": "夜翼",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "义警",
+     "value": 78
+    },
+    {
+     "label": "智谋",
+     "value": 29
+    },
+    {
+     "label": "蝙蝠",
+     "value": 73
+    },
+    {
+     "label": "侦探",
+     "value": 69
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "隐秘",
+     "value": 82
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_35252",
+   "name": "哈莉·奎茵",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智谋",
+     "value": 91
+    },
+    {
+     "label": "蝙蝠",
+     "value": 51
+    },
+    {
+     "label": "侦探",
+     "value": 88
+    },
+    {
+     "label": "格斗",
+     "value": 36
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 41
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_35253",
+   "name": "蝙蝠女",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 89
+    },
+    {
+     "label": "侦探",
+     "value": 69
+    },
+    {
+     "label": "蝙蝠",
+     "value": 44
+    },
+    {
+     "label": "智谋",
+     "value": 76
+    },
+    {
+     "label": "爆发力",
+     "value": 77
+    },
+    {
+     "label": "气势",
+     "value": 38
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "batman_animated_64268",
+   "name": "贝恩",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智谋",
+     "value": 47
+    },
+    {
+     "label": "蝙蝠",
+     "value": 31
+    },
+    {
+     "label": "侦探",
+     "value": 30
+    },
+    {
+     "label": "格斗",
+     "value": 97
+    },
+    {
+     "label": "分寸",
+     "value": 64
+    },
+    {
+     "label": "说服",
+     "value": 85
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "batman_animated_68040",
+   "name": "谜语人",
+   "source": "蝙蝠侠动画系列",
+   "work_id": "batman_animated",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侦探",
+     "value": 85
+    },
+    {
+     "label": "格斗",
+     "value": 64
+    },
+    {
+     "label": "披风",
+     "value": 69
+    },
+    {
+     "label": "义警",
+     "value": 43
+    },
+    {
+     "label": "亲和",
+     "value": 74
+    },
+    {
+     "label": "察言",
+     "value": 91
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284158",
+   "name": "大卫·马丁内斯",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 36
+    },
+    {
+     "label": "亡命",
+     "value": 39
+    },
+    {
+     "label": "义体",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 60
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "专注",
+     "value": 70
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284157",
+   "name": "露西",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "赛博",
+     "value": 46
+    },
+    {
+     "label": "枪械",
+     "value": 87
+    },
+    {
+     "label": "黑客",
+     "value": 31
+    },
+    {
+     "label": "义体",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 59
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284159",
+   "name": "曼恩",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "赛博",
+     "value": 62
+    },
+    {
+     "label": "义体",
+     "value": 67
+    },
+    {
+     "label": "洞察",
+     "value": 33
+    },
+    {
+     "label": "布局",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 90
+    },
+    {
+     "label": "手艺",
+     "value": 94
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284160",
+   "name": "朵莉欧",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 52
+    },
+    {
+     "label": "悲剧",
+     "value": 38
+    },
+    {
+     "label": "手法",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 77
+    },
+    {
+     "label": "察言",
+     "value": 66
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284161",
+   "name": "奇维",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "黑客",
+     "value": 69
+    },
+    {
+     "label": "赛博",
+     "value": 57
+    },
+    {
+     "label": "悲剧",
+     "value": 95
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    },
+    {
+     "label": "爆发力",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284162",
+   "name": "皮拉尔",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 90
+    },
+    {
+     "label": "赛博",
+     "value": 40
+    },
+    {
+     "label": "黑客",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 90
+    },
+    {
+     "label": "静观",
+     "value": 28
+    },
+    {
+     "label": "感知",
+     "value": 45
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284163",
+   "name": "蕾贝卡",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "赛博",
+     "value": 35
+    },
+    {
+     "label": "黑客",
+     "value": 26
+    },
+    {
+     "label": "悲剧",
+     "value": 83
+    },
+    {
+     "label": "耐力",
+     "value": 41
+    },
+    {
+     "label": "直觉",
+     "value": 91
+    },
+    {
+     "label": "压迫感",
+     "value": 26
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284164",
+   "name": "义体医生",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 61
+    },
+    {
+     "label": "义体",
+     "value": 74
+    },
+    {
+     "label": "黑客",
+     "value": 78
+    },
+    {
+     "label": "枪械",
+     "value": 62
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 95
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284165",
+   "name": "法拉第",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 36
+    },
+    {
+     "label": "义体",
+     "value": 77
+    },
+    {
+     "label": "亡命",
+     "value": 52
+    },
+    {
+     "label": "计算",
+     "value": 75
+    },
+    {
+     "label": "应变",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 63
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_284166",
+   "name": "格洛丽亚·马丁内斯",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 41
+    },
+    {
+     "label": "悲剧",
+     "value": 45
+    },
+    {
+     "label": "恢复",
+     "value": 78
+    },
+    {
+     "label": "执念",
+     "value": 64
+    },
+    {
+     "label": "忍耐",
+     "value": 70
+    },
+    {
+     "label": "感知",
+     "value": 93
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_287410",
+   "name": "田中胜夫",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "赛博",
+     "value": 56
+    },
+    {
+     "label": "悲剧",
+     "value": 94
+    },
+    {
+     "label": "黑客",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 26
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "cyberpunk_edgerunners_287420",
+   "name": "法尔科",
+   "source": "赛博朋克 边缘行者",
+   "work_id": "cyberpunk_edgerunners",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "义体",
+     "value": 34
+    },
+    {
+     "label": "枪械",
+     "value": 92
+    },
+    {
+     "label": "亡命",
+     "value": 79
+    },
+    {
+     "label": "预兆",
+     "value": 68
+    },
+    {
+     "label": "灵觉",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 74
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_66899",
+   "name": "四宫辉夜",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 45
+    },
+    {
+     "label": "学生会",
+     "value": 86
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 77
+    },
+    {
+     "label": "会长",
+     "value": 39
+    },
+    {
+     "label": "静观",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 55
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_66900",
+   "name": "白银御行",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 43
+    },
+    {
+     "label": "计谋",
+     "value": 86
+    },
+    {
+     "label": "会长",
+     "value": 55
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 74
+    },
+    {
+     "label": "感知",
+     "value": 92
+    },
+    {
+     "label": "预兆",
+     "value": 67
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_67408",
+   "name": "藤原千花",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恋爱头脑",
+     "value": 46
+    },
+    {
+     "label": "学生会",
+     "value": 97
+    },
+    {
+     "label": "心动",
+     "value": 73
+    },
+    {
+     "label": "整活",
+     "value": 37
+    },
+    {
+     "label": "灵觉",
+     "value": 36
+    },
+    {
+     "label": "预兆",
+     "value": 89
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_67409",
+   "name": "石上优",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "计谋",
+     "value": 51
+    },
+    {
+     "label": "学生会",
+     "value": 87
+    },
+    {
+     "label": "隐秘",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 61
+    },
+    {
+     "label": "胆识",
+     "value": 39
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_67410",
+   "name": "早坂爱",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 38
+    },
+    {
+     "label": "计谋",
+     "value": 38
+    },
+    {
+     "label": "会长",
+     "value": 70
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 59
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_67935",
+   "name": "柏木渚",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计谋",
+     "value": 84
+    },
+    {
+     "label": "会长",
+     "value": 28
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 47
+    },
+    {
+     "label": "学生会",
+     "value": 41
+    },
+    {
+     "label": "义气",
+     "value": 51
+    },
+    {
+     "label": "气场",
+     "value": 36
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "kaguya_sama_67936",
+   "name": "田沼翼",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计谋",
+     "value": 61
+    },
+    {
+     "label": "会长",
+     "value": 44
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 40
+    },
+    {
+     "label": "学生会",
+     "value": 93
+    },
+    {
+     "label": "隐秘",
+     "value": 44
+    },
+    {
+     "label": "预兆",
+     "value": 86
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_67937",
+   "name": "白银圭",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 50
+    },
+    {
+     "label": "会长",
+     "value": 51
+    },
+    {
+     "label": "整活",
+     "value": 74
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "洞察",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 44
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_67938",
+   "name": "白银之父",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计谋",
+     "value": 43
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 43
+    },
+    {
+     "label": "心动",
+     "value": 32
+    },
+    {
+     "label": "亲和",
+     "value": 79
+    },
+    {
+     "label": "气场",
+     "value": 33
+    },
+    {
+     "label": "义气",
+     "value": 82
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_68538",
+   "name": "四条真妃",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "会长",
+     "value": 63
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 37
+    },
+    {
+     "label": "学生会",
+     "value": 88
+    },
+    {
+     "label": "心动",
+     "value": 92
+    },
+    {
+     "label": "专注",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 30
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_68654",
+   "name": "阿道夫·佩斯卡罗洛",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "会长",
+     "value": 70
+    },
+    {
+     "label": "学生会",
+     "value": 98
+    },
+    {
+     "label": "整活",
+     "value": 27
+    },
+    {
+     "label": "气势",
+     "value": 80
+    },
+    {
+     "label": "爆发力",
+     "value": 75
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_68655",
+   "name": "贝尔托瓦兹·贝琪",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计谋",
+     "value": 44
+    },
+    {
+     "label": "学生会",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 91
+    },
+    {
+     "label": "静观",
+     "value": 28
+    },
+    {
+     "label": "直觉",
+     "value": 38
+    },
+    {
+     "label": "压迫感",
+     "value": 74
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_110863",
+   "name": "巨濑艾莉卡",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 90
+    },
+    {
+     "label": "恋爱头脑",
+     "value": 44
+    },
+    {
+     "label": "平衡",
+     "value": 30
+    },
+    {
+     "label": "手法",
+     "value": 35
+    },
+    {
+     "label": "精细",
+     "value": 87
+    },
+    {
+     "label": "义气",
+     "value": 55
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "kaguya_sama_110864",
+   "name": "纪可怜",
+   "source": "辉夜大小姐想让我告白",
+   "work_id": "kaguya_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "会长",
+     "value": 25
+    },
+    {
+     "label": "整活",
+     "value": 33
+    },
+    {
+     "label": "学生会",
+     "value": 38
+    },
+    {
+     "label": "抗压",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 47
+    },
+    {
+     "label": "韧性",
+     "value": 83
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_86",
+   "name": "爱德华·艾尔利克",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 34
+    },
+    {
+     "label": "炼金术",
+     "value": 93
+    },
+    {
+     "label": "贤者之石",
+     "value": 25
+    },
+    {
+     "label": "等价交换",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 25
+    },
+    {
+     "label": "隐秘",
+     "value": 76
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_87",
+   "name": "阿尔冯斯·艾尔利克",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "贤者之石",
+     "value": 57
+    },
+    {
+     "label": "等价交换",
+     "value": 85
+    },
+    {
+     "label": "机械铠",
+     "value": 57
+    },
+    {
+     "label": "兄弟",
+     "value": 41
+    },
+    {
+     "label": "节奏",
+     "value": 32
+    },
+    {
+     "label": "精细",
+     "value": 76
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_88",
+   "name": "温莉·洛克贝尔",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "贤者之石",
+     "value": 82
+    },
+    {
+     "label": "兄弟",
+     "value": 88
+    },
+    {
+     "label": "精细",
+     "value": 70
+    },
+    {
+     "label": "平衡",
+     "value": 78
+    },
+    {
+     "label": "专注",
+     "value": 67
+    },
+    {
+     "label": "察言",
+     "value": 45
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_89",
+   "name": "皮娜可·洛克贝尔",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "贤者之石",
+     "value": 55
+    },
+    {
+     "label": "枪械",
+     "value": 80
+    },
+    {
+     "label": "机械铠",
+     "value": 65
+    },
+    {
+     "label": "通感",
+     "value": 68
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "预兆",
+     "value": 95
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_90",
+   "name": "斯卡",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机械铠",
+     "value": 71
+    },
+    {
+     "label": "枪械",
+     "value": 94
+    },
+    {
+     "label": "贤者之石",
+     "value": 56
+    },
+    {
+     "label": "应变",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 65
+    },
+    {
+     "label": "计算",
+     "value": 86
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_91",
+   "name": "伊兹米·卡迪斯",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机械铠",
+     "value": 70
+    },
+    {
+     "label": "炼金术",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 55
+    },
+    {
+     "label": "灵觉",
+     "value": 93
+    },
+    {
+     "label": "预兆",
+     "value": 57
+    },
+    {
+     "label": "爆发力",
+     "value": 28
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_527",
+   "name": "罗伊·马斯坦古",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金术",
+     "value": 84
+    },
+    {
+     "label": "机械铠",
+     "value": 30
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 73
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 69
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_5675",
+   "name": "格拉特尼",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金术",
+     "value": 67
+    },
+    {
+     "label": "枪械",
+     "value": 92
+    },
+    {
+     "label": "兄弟",
+     "value": 83
+    },
+    {
+     "label": "机械铠",
+     "value": 38
+    },
+    {
+     "label": "执念",
+     "value": 42
+    },
+    {
+     "label": "沉稳",
+     "value": 29
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_5676",
+   "name": "克雷",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "等价交换",
+     "value": 90
+    },
+    {
+     "label": "机械铠",
+     "value": 41
+    },
+    {
+     "label": "兄弟",
+     "value": 62
+    },
+    {
+     "label": "枪械",
+     "value": 43
+    },
+    {
+     "label": "胆识",
+     "value": 32
+    },
+    {
+     "label": "压迫感",
+     "value": 91
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_5677",
+   "name": "科内罗",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机械铠",
+     "value": 71
+    },
+    {
+     "label": "枪械",
+     "value": 89
+    },
+    {
+     "label": "贤者之石",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 84
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 31
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_6086",
+   "name": "莉莎·霍克艾",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金术",
+     "value": 93
+    },
+    {
+     "label": "机械铠",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 64
+    },
+    {
+     "label": "气势",
+     "value": 67
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 41
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_6088",
+   "name": "阿姆斯特朗",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炼金术",
+     "value": 93
+    },
+    {
+     "label": "等价交换",
+     "value": 68
+    },
+    {
+     "label": "兄弟",
+     "value": 68
+    },
+    {
+     "label": "预兆",
+     "value": 32
+    },
+    {
+     "label": "通感",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 68
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_6089",
+   "name": "马斯·休斯",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "等价交换",
+     "value": 62
+    },
+    {
+     "label": "机械铠",
+     "value": 97
+    },
+    {
+     "label": "兄弟",
+     "value": 63
+    },
+    {
+     "label": "枪械",
+     "value": 45
+    },
+    {
+     "label": "气场",
+     "value": 97
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "fullmetal_alchemist_6090",
+   "name": "拉斯特",
+   "source": "钢之炼金术师",
+   "work_id": "fullmetal_alchemist",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "等价交换",
+     "value": 93
+    },
+    {
+     "label": "机械铠",
+     "value": 46
+    },
+    {
+     "label": "兄弟",
+     "value": 60
+    },
+    {
+     "label": "枪械",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 71
+    },
+    {
+     "label": "说服",
+     "value": 36
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_112783",
+   "name": "岩户铃芽",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 35
+    },
+    {
+     "label": "地震",
+     "value": 74
+    },
+    {
+     "label": "常世",
+     "value": 92
+    },
+    {
+     "label": "闭门",
+     "value": 64
+    },
+    {
+     "label": "恢复",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_115922",
+   "name": "宗像草太",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "常世",
+     "value": 95
+    },
+    {
+     "label": "椅子",
+     "value": 57
+    },
+    {
+     "label": "地震",
+     "value": 64
+    },
+    {
+     "label": "闭门",
+     "value": 97
+    },
+    {
+     "label": "专注",
+     "value": 54
+    },
+    {
+     "label": "精细",
+     "value": 76
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_115925",
+   "name": "大臣",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 71
+    },
+    {
+     "label": "地震",
+     "value": 49
+    },
+    {
+     "label": "常世",
+     "value": 84
+    },
+    {
+     "label": "闭门",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    },
+    {
+     "label": "手艺",
+     "value": 71
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_115926",
+   "name": "铃芽的椅子",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "常世",
+     "value": 50
+    },
+    {
+     "label": "地震",
+     "value": 61
+    },
+    {
+     "label": "奔跑",
+     "value": 92
+    },
+    {
+     "label": "椅子",
+     "value": 48
+    },
+    {
+     "label": "气势",
+     "value": 71
+    },
+    {
+     "label": "压迫感",
+     "value": 90
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_117038",
+   "name": "岩户环",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 51
+    },
+    {
+     "label": "闭门",
+     "value": 86
+    },
+    {
+     "label": "地震",
+     "value": 30
+    },
+    {
+     "label": "椅子",
+     "value": 88
+    },
+    {
+     "label": "执念",
+     "value": 42
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_117039",
+   "name": "冈部稔",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 60
+    },
+    {
+     "label": "闭门",
+     "value": 93
+    },
+    {
+     "label": "地震",
+     "value": 69
+    },
+    {
+     "label": "椅子",
+     "value": 59
+    },
+    {
+     "label": "义气",
+     "value": 65
+    },
+    {
+     "label": "气场",
+     "value": 61
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_117040",
+   "name": "二之宫琉美",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闭门",
+     "value": 26
+    },
+    {
+     "label": "常世",
+     "value": 78
+    },
+    {
+     "label": "地震",
+     "value": 94
+    },
+    {
+     "label": "奔跑",
+     "value": 67
+    },
+    {
+     "label": "谈判",
+     "value": 92
+    },
+    {
+     "label": "洞察",
+     "value": 65
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_117041",
+   "name": "海部千果",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "常世",
+     "value": 82
+    },
+    {
+     "label": "奔跑",
+     "value": 54
+    },
+    {
+     "label": "闭门",
+     "value": 61
+    },
+    {
+     "label": "地震",
+     "value": 70
+    },
+    {
+     "label": "察言",
+     "value": 71
+    },
+    {
+     "label": "说服",
+     "value": 76
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "suzume_117042",
+   "name": "岩户椿芽",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "闭门",
+     "value": 80
+    },
+    {
+     "label": "地震",
+     "value": 83
+    },
+    {
+     "label": "椅子",
+     "value": 75
+    },
+    {
+     "label": "常世",
+     "value": 35
+    },
+    {
+     "label": "灵觉",
+     "value": 95
+    },
+    {
+     "label": "预兆",
+     "value": 72
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "suzume_117043",
+   "name": "宗像羊朗",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "常世",
+     "value": 96
+    },
+    {
+     "label": "奔跑",
+     "value": 38
+    },
+    {
+     "label": "闭门",
+     "value": 57
+    },
+    {
+     "label": "地震",
+     "value": 74
+    },
+    {
+     "label": "手法",
+     "value": 25
+    },
+    {
+     "label": "节奏",
+     "value": 91
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "suzume_119011",
+   "name": "芹泽朋也",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 35
+    },
+    {
+     "label": "常世",
+     "value": 43
+    },
+    {
+     "label": "椅子",
+     "value": 53
+    },
+    {
+     "label": "地震",
+     "value": 37
+    },
+    {
+     "label": "义气",
+     "value": 97
+    },
+    {
+     "label": "说服",
+     "value": 37
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "suzume_17529",
+   "name": "路人角色",
+   "source": "铃芽之旅",
+   "work_id": "suzume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "椅子",
+     "value": 97
+    },
+    {
+     "label": "闭门",
+     "value": 87
+    },
+    {
+     "label": "常世",
+     "value": 53
+    },
+    {
+     "label": "地震",
+     "value": 37
+    },
+    {
+     "label": "义气",
+     "value": 60
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  }
+ ]
+}

@@ -1,0 +1,3515 @@
+{
+ "pack": "pack-033",
+ "cards": [
+  {
+   "id": "terra_formars_28075",
+   "name": "膝丸灯",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 92
+    },
+    {
+     "label": "团队",
+     "value": 73
+    },
+    {
+     "label": "拳法",
+     "value": 38
+    },
+    {
+     "label": "杀虫",
+     "value": 57
+    },
+    {
+     "label": "专注",
+     "value": 47
+    },
+    {
+     "label": "手艺",
+     "value": 94
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28076",
+   "name": "米歇尔·K·戴维斯",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "生存",
+     "value": 59
+    },
+    {
+     "label": "格斗",
+     "value": 31
+    },
+    {
+     "label": "团队",
+     "value": 68
+    },
+    {
+     "label": "拳法",
+     "value": 84
+    },
+    {
+     "label": "耐力",
+     "value": 49
+    },
+    {
+     "label": "气势",
+     "value": 93
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28077",
+   "name": "阿道夫·莱因哈德",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火星",
+     "value": 98
+    },
+    {
+     "label": "团队",
+     "value": 72
+    },
+    {
+     "label": "气场",
+     "value": 78
+    },
+    {
+     "label": "说服",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    },
+    {
+     "label": "忍耐",
+     "value": 77
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28078",
+   "name": "小町小吉",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火星",
+     "value": 40
+    },
+    {
+     "label": "团队",
+     "value": 55
+    },
+    {
+     "label": "亲和",
+     "value": 53
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 35
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28079",
+   "name": "马科斯·加西亚",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 56
+    },
+    {
+     "label": "团队",
+     "value": 82
+    },
+    {
+     "label": "拳法",
+     "value": 80
+    },
+    {
+     "label": "杀虫",
+     "value": 42
+    },
+    {
+     "label": "直觉",
+     "value": 57
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28080",
+   "name": "阿历克斯·斯图尔特",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 86
+    },
+    {
+     "label": "生存",
+     "value": 76
+    },
+    {
+     "label": "杀虫",
+     "value": 56
+    },
+    {
+     "label": "察言",
+     "value": 48
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "执念",
+     "value": 34
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28081",
+   "name": "鬼冢庆次",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "杀虫",
+     "value": 53
+    },
+    {
+     "label": "团队",
+     "value": 29
+    },
+    {
+     "label": "生存",
+     "value": 51
+    },
+    {
+     "label": "节奏",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 36
+    },
+    {
+     "label": "手艺",
+     "value": 50
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28082",
+   "name": "西尔维斯特·阿西莫夫",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 32
+    },
+    {
+     "label": "团队",
+     "value": 34
+    },
+    {
+     "label": "拳法",
+     "value": 30
+    },
+    {
+     "label": "杀虫",
+     "value": 68
+    },
+    {
+     "label": "爆发力",
+     "value": 42
+    },
+    {
+     "label": "压迫感",
+     "value": 97
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28083",
+   "name": "刘翊武",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 73
+    },
+    {
+     "label": "生存",
+     "value": 88
+    },
+    {
+     "label": "杀虫",
+     "value": 51
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "气场",
+     "value": 48
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28084",
+   "name": "约瑟夫·G·牛顿",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳法",
+     "value": 76
+    },
+    {
+     "label": "格斗",
+     "value": 92
+    },
+    {
+     "label": "火星",
+     "value": 28
+    },
+    {
+     "label": "感知",
+     "value": 76
+    },
+    {
+     "label": "隐秘",
+     "value": 76
+    },
+    {
+     "label": "静观",
+     "value": 27
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "terra_formars_28120",
+   "name": "蛭间一郎",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "杀虫",
+     "value": 87
+    },
+    {
+     "label": "火星",
+     "value": 58
+    },
+    {
+     "label": "生存",
+     "value": 41
+    },
+    {
+     "label": "格斗",
+     "value": 95
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "洞察",
+     "value": 68
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "terra_formars_33237",
+   "name": "伊娃·弗罗斯特",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "生存",
+     "value": 27
+    },
+    {
+     "label": "拳法",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 49
+    },
+    {
+     "label": "义气",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 90
+    },
+    {
+     "label": "恢复",
+     "value": 39
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "terra_formars_51797",
+   "name": "三条加奈子",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "杀虫",
+     "value": 38
+    },
+    {
+     "label": "火星",
+     "value": 27
+    },
+    {
+     "label": "生存",
+     "value": 74
+    },
+    {
+     "label": "格斗",
+     "value": 75
+    },
+    {
+     "label": "义气",
+     "value": 88
+    },
+    {
+     "label": "气场",
+     "value": 38
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "terra_formars_51798",
+   "name": "柳瀬川八惠子",
+   "source": "火星异种",
+   "work_id": "terra_formars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 82
+    },
+    {
+     "label": "杀虫",
+     "value": 86
+    },
+    {
+     "label": "生存",
+     "value": 54
+    },
+    {
+     "label": "应变",
+     "value": 29
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    },
+    {
+     "label": "专注",
+     "value": 37
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "ling_long_112773",
+   "name": "马克",
+   "source": "灵笼",
+   "work_id": "ling_long",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 86
+    },
+    {
+     "label": "猎荒",
+     "value": 39
+    },
+    {
+     "label": "信仰",
+     "value": 61
+    },
+    {
+     "label": "静观",
+     "value": 52
+    },
+    {
+     "label": "预兆",
+     "value": 43
+    },
+    {
+     "label": "隐秘",
+     "value": 39
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "ling_long_112774",
+   "name": "冉冰",
+   "source": "灵笼",
+   "work_id": "ling_long",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "噬极兽",
+     "value": 92
+    },
+    {
+     "label": "机甲",
+     "value": 63
+    },
+    {
+     "label": "肉搏",
+     "value": 67
+    },
+    {
+     "label": "信仰",
+     "value": 53
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 98
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "ling_long_112775",
+   "name": "白月魁",
+   "source": "灵笼",
+   "work_id": "ling_long",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "肉搏",
+     "value": 69
+    },
+    {
+     "label": "光影",
+     "value": 94
+    },
+    {
+     "label": "噬极兽",
+     "value": 82
+    },
+    {
+     "label": "压迫感",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 60
+    },
+    {
+     "label": "胆识",
+     "value": 68
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "fire_force_68038",
+   "name": "森罗日下部",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "足技",
+     "value": 75
+    },
+    {
+     "label": "火焰",
+     "value": 53
+    },
+    {
+     "label": "消防",
+     "value": 90
+    },
+    {
+     "label": "异能",
+     "value": 31
+    },
+    {
+     "label": "专注",
+     "value": 69
+    },
+    {
+     "label": "精细",
+     "value": 86
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "fire_force_68206",
+   "name": "亚瑟·波义尔",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 74
+    },
+    {
+     "label": "足技",
+     "value": 87
+    },
+    {
+     "label": "消防",
+     "value": 90
+    },
+    {
+     "label": "谈判",
+     "value": 79
+    },
+    {
+     "label": "计算",
+     "value": 32
+    },
+    {
+     "label": "记忆",
+     "value": 70
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "fire_force_68396",
+   "name": "艾莉丝",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 51
+    },
+    {
+     "label": "救人",
+     "value": 70
+    },
+    {
+     "label": "足技",
+     "value": 67
+    },
+    {
+     "label": "火焰",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 49
+    },
+    {
+     "label": "预兆",
+     "value": 91
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "fire_force_68561",
+   "name": "茉希尾瀬",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "救人",
+     "value": 65
+    },
+    {
+     "label": "异能",
+     "value": 70
+    },
+    {
+     "label": "火焰",
+     "value": 34
+    },
+    {
+     "label": "沉稳",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 65
+    },
+    {
+     "label": "抗压",
+     "value": 89
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_68760",
+   "name": "秋樽樱备",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "足技",
+     "value": 77
+    },
+    {
+     "label": "恶魔",
+     "value": 89
+    },
+    {
+     "label": "消防",
+     "value": 49
+    },
+    {
+     "label": "韧性",
+     "value": 63
+    },
+    {
+     "label": "忍耐",
+     "value": 90
+    },
+    {
+     "label": "抗压",
+     "value": 38
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_68761",
+   "name": "武久火縄",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "足技",
+     "value": 82
+    },
+    {
+     "label": "消防",
+     "value": 52
+    },
+    {
+     "label": "恶魔",
+     "value": 66
+    },
+    {
+     "label": "压迫感",
+     "value": 52
+    },
+    {
+     "label": "爆发力",
+     "value": 88
+    },
+    {
+     "label": "布局",
+     "value": 68
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_68992",
+   "name": "环古达",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "异能",
+     "value": 48
+    },
+    {
+     "label": "恶魔",
+     "value": 88
+    },
+    {
+     "label": "救人",
+     "value": 96
+    },
+    {
+     "label": "足技",
+     "value": 43
+    },
+    {
+     "label": "灵觉",
+     "value": 69
+    },
+    {
+     "label": "静观",
+     "value": 74
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_68994",
+   "name": "乔卡",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 39
+    },
+    {
+     "label": "消防",
+     "value": 68
+    },
+    {
+     "label": "足技",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 74
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_68995",
+   "name": "维克多·利希特",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "异能",
+     "value": 89
+    },
+    {
+     "label": "足技",
+     "value": 29
+    },
+    {
+     "label": "气势",
+     "value": 28
+    },
+    {
+     "label": "直觉",
+     "value": 82
+    },
+    {
+     "label": "爆发力",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 25
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_69413",
+   "name": "雷奥纳多·伯恩斯",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 51
+    },
+    {
+     "label": "消防",
+     "value": 45
+    },
+    {
+     "label": "足技",
+     "value": 94
+    },
+    {
+     "label": "手法",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 29
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_69414",
+   "name": "卡林·弗拉姆",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救人",
+     "value": 44
+    },
+    {
+     "label": "足技",
+     "value": 35
+    },
+    {
+     "label": "火焰",
+     "value": 37
+    },
+    {
+     "label": "消防",
+     "value": 80
+    },
+    {
+     "label": "分寸",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 87
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_69415",
+   "name": "烈火星宫",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救人",
+     "value": 26
+    },
+    {
+     "label": "足技",
+     "value": 67
+    },
+    {
+     "label": "火焰",
+     "value": 89
+    },
+    {
+     "label": "消防",
+     "value": 44
+    },
+    {
+     "label": "应变",
+     "value": 28
+    },
+    {
+     "label": "谈判",
+     "value": 59
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_69475",
+   "name": "弗耶恩·李",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "足技",
+     "value": 85
+    },
+    {
+     "label": "恶魔",
+     "value": 95
+    },
+    {
+     "label": "消防",
+     "value": 57
+    },
+    {
+     "label": "气场",
+     "value": 73
+    },
+    {
+     "label": "分寸",
+     "value": 46
+    },
+    {
+     "label": "忍耐",
+     "value": 39
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "fire_force_69676",
+   "name": "武能登",
+   "source": "炎炎消防队",
+   "work_id": "fire_force",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "消防",
+     "value": 62
+    },
+    {
+     "label": "恶魔",
+     "value": 87
+    },
+    {
+     "label": "足技",
+     "value": 78
+    },
+    {
+     "label": "静观",
+     "value": 97
+    },
+    {
+     "label": "通感",
+     "value": 53
+    },
+    {
+     "label": "感知",
+     "value": 63
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10498",
+   "name": "真城最高",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "画技",
+     "value": 49
+    },
+    {
+     "label": "漫画",
+     "value": 87
+    },
+    {
+     "label": "分镜",
+     "value": 44
+    },
+    {
+     "label": "原作",
+     "value": 49
+    },
+    {
+     "label": "耐力",
+     "value": 82
+    },
+    {
+     "label": "气势",
+     "value": 37
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10499",
+   "name": "高木秋人",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "漫画",
+     "value": 28
+    },
+    {
+     "label": "分镜",
+     "value": 97
+    },
+    {
+     "label": "原作",
+     "value": 61
+    },
+    {
+     "label": "连载",
+     "value": 84
+    },
+    {
+     "label": "隐秘",
+     "value": 42
+    },
+    {
+     "label": "预兆",
+     "value": 57
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10502",
+   "name": "亚豆美保",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "漫画",
+     "value": 79
+    },
+    {
+     "label": "原作",
+     "value": 93
+    },
+    {
+     "label": "构思",
+     "value": 98
+    },
+    {
+     "label": "专注",
+     "value": 65
+    },
+    {
+     "label": "精细",
+     "value": 34
+    },
+    {
+     "label": "平衡",
+     "value": 44
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10504",
+   "name": "见吉香耶",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "原作",
+     "value": 39
+    },
+    {
+     "label": "漫画",
+     "value": 53
+    },
+    {
+     "label": "构思",
+     "value": 57
+    },
+    {
+     "label": "义气",
+     "value": 90
+    },
+    {
+     "label": "分寸",
+     "value": 67
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10505",
+   "name": "新妻英二",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连载",
+     "value": 41
+    },
+    {
+     "label": "构思",
+     "value": 45
+    },
+    {
+     "label": "画技",
+     "value": 82
+    },
+    {
+     "label": "漫画",
+     "value": 53
+    },
+    {
+     "label": "义气",
+     "value": 83
+    },
+    {
+     "label": "察言",
+     "value": 64
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10509",
+   "name": "服部哲",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连载",
+     "value": 31
+    },
+    {
+     "label": "分镜",
+     "value": 46
+    },
+    {
+     "label": "画技",
+     "value": 67
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    },
+    {
+     "label": "义气",
+     "value": 37
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_10835",
+   "name": "岩瀬爱子",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "原作",
+     "value": 65
+    },
+    {
+     "label": "连载",
+     "value": 89
+    },
+    {
+     "label": "构思",
+     "value": 98
+    },
+    {
+     "label": "画技",
+     "value": 54
+    },
+    {
+     "label": "灵觉",
+     "value": 48
+    },
+    {
+     "label": "预兆",
+     "value": 52
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_11445",
+   "name": "福田真太",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "分镜",
+     "value": 91
+    },
+    {
+     "label": "连载",
+     "value": 34
+    },
+    {
+     "label": "画技",
+     "value": 42
+    },
+    {
+     "label": "记忆",
+     "value": 86
+    },
+    {
+     "label": "应变",
+     "value": 67
+    },
+    {
+     "label": "布局",
+     "value": 25
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_11446",
+   "name": "中井巧朗",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "分镜",
+     "value": 70
+    },
+    {
+     "label": "画技",
+     "value": 83
+    },
+    {
+     "label": "连载",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 93
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "bakuman_12222",
+   "name": "苍树红",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "分镜",
+     "value": 67
+    },
+    {
+     "label": "漫画",
+     "value": 53
+    },
+    {
+     "label": "画技",
+     "value": 86
+    },
+    {
+     "label": "构思",
+     "value": 97
+    },
+    {
+     "label": "韧性",
+     "value": 73
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "bakuman_15258",
+   "name": "服部雄二郎",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "分镜",
+     "value": 93
+    },
+    {
+     "label": "原作",
+     "value": 25
+    },
+    {
+     "label": "连载",
+     "value": 34
+    },
+    {
+     "label": "构思",
+     "value": 69
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 33
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "bakuman_15259",
+   "name": "瓶子吉久",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连载",
+     "value": 34
+    },
+    {
+     "label": "构思",
+     "value": 85
+    },
+    {
+     "label": "画技",
+     "value": 67
+    },
+    {
+     "label": "漫画",
+     "value": 37
+    },
+    {
+     "label": "灵觉",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 54
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "bakuman_15260",
+   "name": "佐々木尚",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "构思",
+     "value": 40
+    },
+    {
+     "label": "画技",
+     "value": 83
+    },
+    {
+     "label": "漫画",
+     "value": 92
+    },
+    {
+     "label": "分镜",
+     "value": 45
+    },
+    {
+     "label": "气场",
+     "value": 35
+    },
+    {
+     "label": "分寸",
+     "value": 70
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "bakuman_15261",
+   "name": "真城信弘",
+   "source": "爆漫王",
+   "work_id": "bakuman",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连载",
+     "value": 45
+    },
+    {
+     "label": "原作",
+     "value": 89
+    },
+    {
+     "label": "分镜",
+     "value": 66
+    },
+    {
+     "label": "漫画",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 33
+    },
+    {
+     "label": "分寸",
+     "value": 46
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_119943",
+   "name": "马修·班迪德",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 70
+    },
+    {
+     "label": "扫帚",
+     "value": 32
+    },
+    {
+     "label": "无魔力",
+     "value": 40
+    },
+    {
+     "label": "筋肉",
+     "value": 60
+    },
+    {
+     "label": "专注",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_119944",
+   "name": "芬·艾姆斯",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "筋肉",
+     "value": 86
+    },
+    {
+     "label": "怪力",
+     "value": 56
+    },
+    {
+     "label": "铁拳",
+     "value": 67
+    },
+    {
+     "label": "整活",
+     "value": 35
+    },
+    {
+     "label": "预兆",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 83
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_119945",
+   "name": "兰斯·克朗",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "无魔力",
+     "value": 48
+    },
+    {
+     "label": "怪力",
+     "value": 71
+    },
+    {
+     "label": "整活",
+     "value": 73
+    },
+    {
+     "label": "亲和",
+     "value": 73
+    },
+    {
+     "label": "义气",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 87
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_119946",
+   "name": "多特·巴雷特",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 51
+    },
+    {
+     "label": "铁拳",
+     "value": 94
+    },
+    {
+     "label": "筋肉",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 38
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    },
+    {
+     "label": "手法",
+     "value": 52
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_119947",
+   "name": "蕾蒙·亚文",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "无魔力",
+     "value": 25
+    },
+    {
+     "label": "整活",
+     "value": 62
+    },
+    {
+     "label": "怪力",
+     "value": 49
+    },
+    {
+     "label": "胆识",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 73
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "mashle_37651",
+   "name": "迈洛·杰尼亚斯",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 76
+    },
+    {
+     "label": "怪力",
+     "value": 64
+    },
+    {
+     "label": "无魔力",
+     "value": 33
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 39
+    },
+    {
+     "label": "布局",
+     "value": 89
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_126806",
+   "name": "雷恩·艾姆斯",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无魔力",
+     "value": 83
+    },
+    {
+     "label": "筋肉",
+     "value": 82
+    },
+    {
+     "label": "怪力",
+     "value": 63
+    },
+    {
+     "label": "铁拳",
+     "value": 39
+    },
+    {
+     "label": "计算",
+     "value": 69
+    },
+    {
+     "label": "谈判",
+     "value": 36
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_126807",
+   "name": "阿贝尔·沃克",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 92
+    },
+    {
+     "label": "整活",
+     "value": 98
+    },
+    {
+     "label": "铁拳",
+     "value": 57
+    },
+    {
+     "label": "怪力",
+     "value": 56
+    },
+    {
+     "label": "耐力",
+     "value": 32
+    },
+    {
+     "label": "胆识",
+     "value": 68
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_126808",
+   "name": "阿比斯·雷泽",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁拳",
+     "value": 52
+    },
+    {
+     "label": "怪力",
+     "value": 69
+    },
+    {
+     "label": "筋肉",
+     "value": 64
+    },
+    {
+     "label": "无魔力",
+     "value": 83
+    },
+    {
+     "label": "察言",
+     "value": 34
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_127744",
+   "name": "雷格罗·班迪德",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "筋肉",
+     "value": 33
+    },
+    {
+     "label": "怪力",
+     "value": 61
+    },
+    {
+     "label": "铁拳",
+     "value": 65
+    },
+    {
+     "label": "整活",
+     "value": 92
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    },
+    {
+     "label": "平衡",
+     "value": 82
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_127767",
+   "name": "布拉德·科尔曼",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 76
+    },
+    {
+     "label": "无魔力",
+     "value": 94
+    },
+    {
+     "label": "怪力",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 44
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_127929",
+   "name": "沃尔伯格·拜根",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁拳",
+     "value": 79
+    },
+    {
+     "label": "整活",
+     "value": 25
+    },
+    {
+     "label": "扫帚",
+     "value": 78
+    },
+    {
+     "label": "无魔力",
+     "value": 35
+    },
+    {
+     "label": "平衡",
+     "value": 95
+    },
+    {
+     "label": "手法",
+     "value": 92
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_127930",
+   "name": "克劳德·鲁奇",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁拳",
+     "value": 27
+    },
+    {
+     "label": "扫帚",
+     "value": 38
+    },
+    {
+     "label": "筋肉",
+     "value": 71
+    },
+    {
+     "label": "耐力",
+     "value": 54
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "mashle_129223",
+   "name": "汤姆·诺艾尔兹",
+   "source": "物理魔法使马修",
+   "work_id": "mashle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁拳",
+     "value": 89
+    },
+    {
+     "label": "筋肉",
+     "value": 66
+    },
+    {
+     "label": "扫帚",
+     "value": 63
+    },
+    {
+     "label": "执念",
+     "value": 25
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 46
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "monogatari_706",
+   "name": "战场原黑仪",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "体重",
+     "value": 40
+    },
+    {
+     "label": "剪刀",
+     "value": 74
+    },
+    {
+     "label": "口才",
+     "value": 60
+    },
+    {
+     "label": "吸血鬼",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 29
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "monogatari_707",
+   "name": "阿良々木暦",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 94
+    },
+    {
+     "label": "戏言",
+     "value": 55
+    },
+    {
+     "label": "吸血鬼",
+     "value": 68
+    },
+    {
+     "label": "口才",
+     "value": 26
+    },
+    {
+     "label": "隐秘",
+     "value": 44
+    },
+    {
+     "label": "感知",
+     "value": 85
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_708",
+   "name": "八九寺真宵",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 28
+    },
+    {
+     "label": "怪异",
+     "value": 79
+    },
+    {
+     "label": "精细",
+     "value": 54
+    },
+    {
+     "label": "手法",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    },
+    {
+     "label": "察言",
+     "value": 51
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_710",
+   "name": "千石抚子",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 73
+    },
+    {
+     "label": "体重",
+     "value": 31
+    },
+    {
+     "label": "剪刀",
+     "value": 39
+    },
+    {
+     "label": "口才",
+     "value": 94
+    },
+    {
+     "label": "手法",
+     "value": 39
+    },
+    {
+     "label": "精细",
+     "value": 68
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_711",
+   "name": "羽川翼",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 90
+    },
+    {
+     "label": "怪异",
+     "value": 82
+    },
+    {
+     "label": "专注",
+     "value": 30
+    },
+    {
+     "label": "手法",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 57
+    },
+    {
+     "label": "气场",
+     "value": 70
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_1211",
+   "name": "忍野忍",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 88
+    },
+    {
+     "label": "体重",
+     "value": 77
+    },
+    {
+     "label": "剪刀",
+     "value": 40
+    },
+    {
+     "label": "口才",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 45
+    },
+    {
+     "label": "恢复",
+     "value": 84
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_9368",
+   "name": "黑羽川",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 80
+    },
+    {
+     "label": "体重",
+     "value": 25
+    },
+    {
+     "label": "戏言",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 98
+    },
+    {
+     "label": "计算",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 29
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_15143",
+   "name": "贝木泥舟",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 90
+    },
+    {
+     "label": "戏言",
+     "value": 49
+    },
+    {
+     "label": "吸血鬼",
+     "value": 56
+    },
+    {
+     "label": "口才",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 52
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_709",
+   "name": "神原骏河",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体重",
+     "value": 27
+    },
+    {
+     "label": "怪异",
+     "value": 76
+    },
+    {
+     "label": "戏言",
+     "value": 32
+    },
+    {
+     "label": "吸血鬼",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 53
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_14556",
+   "name": "阿良々木火怜",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体重",
+     "value": 42
+    },
+    {
+     "label": "吸血鬼",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_14557",
+   "name": "阿良々木月火",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 51
+    },
+    {
+     "label": "体重",
+     "value": 76
+    },
+    {
+     "label": "剪刀",
+     "value": 52
+    },
+    {
+     "label": "口才",
+     "value": 27
+    },
+    {
+     "label": "专注",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 82
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "monogatari_20532",
+   "name": "影缝余弦",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪异",
+     "value": 25
+    },
+    {
+     "label": "戏言",
+     "value": 58
+    },
+    {
+     "label": "吸血鬼",
+     "value": 87
+    },
+    {
+     "label": "口才",
+     "value": 42
+    },
+    {
+     "label": "说服",
+     "value": 48
+    },
+    {
+     "label": "气场",
+     "value": 32
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "monogatari_20533",
+   "name": "斧乃木余接",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吸血鬼",
+     "value": 85
+    },
+    {
+     "label": "戏言",
+     "value": 76
+    },
+    {
+     "label": "怪异",
+     "value": 62
+    },
+    {
+     "label": "体重",
+     "value": 93
+    },
+    {
+     "label": "胆识",
+     "value": 41
+    },
+    {
+     "label": "气势",
+     "value": 55
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "monogatari_23628",
+   "name": "卧烟伊豆湖",
+   "source": "物语系列",
+   "work_id": "monogatari",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剪刀",
+     "value": 74
+    },
+    {
+     "label": "口才",
+     "value": 83
+    },
+    {
+     "label": "吸血鬼",
+     "value": 88
+    },
+    {
+     "label": "戏言",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 80
+    },
+    {
+     "label": "抗压",
+     "value": 73
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_6533",
+   "name": "犬夜叉",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "四魂之玉",
+     "value": 64
+    },
+    {
+     "label": "犬妖",
+     "value": 93
+    },
+    {
+     "label": "法术",
+     "value": 96
+    },
+    {
+     "label": "弓术",
+     "value": 42
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    },
+    {
+     "label": "气势",
+     "value": 47
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_6534",
+   "name": "日暮戈薇",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "四魂之玉",
+     "value": 35
+    },
+    {
+     "label": "妖力",
+     "value": 42
+    },
+    {
+     "label": "法术",
+     "value": 68
+    },
+    {
+     "label": "压迫感",
+     "value": 77
+    },
+    {
+     "label": "爆发力",
+     "value": 88
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_8821",
+   "name": "桔梗",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 97
+    },
+    {
+     "label": "四魂之玉",
+     "value": 30
+    },
+    {
+     "label": "妖力",
+     "value": 95
+    },
+    {
+     "label": "节奏",
+     "value": 76
+    },
+    {
+     "label": "专注",
+     "value": 74
+    },
+    {
+     "label": "手艺",
+     "value": 79
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_9534",
+   "name": "七宝",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "四魂之玉",
+     "value": 90
+    },
+    {
+     "label": "犬妖",
+     "value": 64
+    },
+    {
+     "label": "法术",
+     "value": 44
+    },
+    {
+     "label": "弓术",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 72
+    },
+    {
+     "label": "平衡",
+     "value": 77
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_9535",
+   "name": "弥勒",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖力",
+     "value": 58
+    },
+    {
+     "label": "犬妖",
+     "value": 62
+    },
+    {
+     "label": "布局",
+     "value": 82
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    },
+    {
+     "label": "节奏",
+     "value": 38
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_9536",
+   "name": "珊瑚",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "四魂之玉",
+     "value": 72
+    },
+    {
+     "label": "铁碎牙",
+     "value": 97
+    },
+    {
+     "label": "妖力",
+     "value": 36
+    },
+    {
+     "label": "弓术",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 44
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_8539",
+   "name": "杀生丸",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "法术",
+     "value": 74
+    },
+    {
+     "label": "弓术",
+     "value": 57
+    },
+    {
+     "label": "妖力",
+     "value": 74
+    },
+    {
+     "label": "铁碎牙",
+     "value": 95
+    },
+    {
+     "label": "亲和",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 77
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "inuyasha_8927",
+   "name": "奈落",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铁碎牙",
+     "value": 69
+    },
+    {
+     "label": "犬妖",
+     "value": 30
+    },
+    {
+     "label": "弓术",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 34
+    },
+    {
+     "label": "隐秘",
+     "value": 31
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9537",
+   "name": "邪见",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖力",
+     "value": 63
+    },
+    {
+     "label": "法术",
+     "value": 50
+    },
+    {
+     "label": "四魂之玉",
+     "value": 97
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "忍耐",
+     "value": 61
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9538",
+   "name": "铃",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "犬妖",
+     "value": 94
+    },
+    {
+     "label": "妖力",
+     "value": 41
+    },
+    {
+     "label": "应变",
+     "value": 53
+    },
+    {
+     "label": "洞察",
+     "value": 89
+    },
+    {
+     "label": "计算",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 27
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9539",
+   "name": "冥加",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "四魂之玉",
+     "value": 40
+    },
+    {
+     "label": "铁碎牙",
+     "value": 33
+    },
+    {
+     "label": "妖力",
+     "value": 96
+    },
+    {
+     "label": "弓术",
+     "value": 75
+    },
+    {
+     "label": "手艺",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9540",
+   "name": "琥珀",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "犬妖",
+     "value": 27
+    },
+    {
+     "label": "四魂之玉",
+     "value": 87
+    },
+    {
+     "label": "铁碎牙",
+     "value": 66
+    },
+    {
+     "label": "妖力",
+     "value": 52
+    },
+    {
+     "label": "压迫感",
+     "value": 50
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9541",
+   "name": "神楽",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "犬妖",
+     "value": 46
+    },
+    {
+     "label": "四魂之玉",
+     "value": 76
+    },
+    {
+     "label": "铁碎牙",
+     "value": 77
+    },
+    {
+     "label": "妖力",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 85
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "inuyasha_9542",
+   "name": "神无",
+   "source": "犬夜叉",
+   "work_id": "inuyasha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "弓术",
+     "value": 39
+    },
+    {
+     "label": "法术",
+     "value": 65
+    },
+    {
+     "label": "犬妖",
+     "value": 77
+    },
+    {
+     "label": "四魂之玉",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 40
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "zhu_zhu_xia_116831",
+   "name": "猪猪侠",
+   "source": "猪猪侠",
+   "work_id": "zhu_zhu_xia",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 27
+    },
+    {
+     "label": "拳脚",
+     "value": 98
+    },
+    {
+     "label": "侠义",
+     "value": 82
+    },
+    {
+     "label": "变身",
+     "value": 68
+    },
+    {
+     "label": "手法",
+     "value": 36
+    },
+    {
+     "label": "手艺",
+     "value": 56
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "zhu_zhu_xia_116832",
+   "name": "菲菲",
+   "source": "猪猪侠",
+   "work_id": "zhu_zhu_xia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 71
+    },
+    {
+     "label": "伙伴",
+     "value": 57
+    },
+    {
+     "label": "变身",
+     "value": 88
+    },
+    {
+     "label": "侠义",
+     "value": 31
+    },
+    {
+     "label": "忍耐",
+     "value": 36
+    },
+    {
+     "label": "韧性",
+     "value": 46
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "zhu_zhu_xia_201399",
+   "name": "超人强",
+   "source": "猪猪侠",
+   "work_id": "zhu_zhu_xia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侠义",
+     "value": 95
+    },
+    {
+     "label": "机智",
+     "value": 70
+    },
+    {
+     "label": "伙伴",
+     "value": 91
+    },
+    {
+     "label": "义气",
+     "value": 69
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  }
+ ]
+}

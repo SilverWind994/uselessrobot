@@ -7,6 +7,18 @@ const loginForm = document.getElementById('login-form');
 const loginMsg = document.getElementById('login-msg');
 const btnLogin = document.getElementById('btn-login');
 
+// 游客模式：不用 QQ 号，存档只放在本机浏览器（不能参与猫眼石相关的玩法）
+const GUEST_FLAG = 'lineCatGuest';
+let isGuest = false;
+
+function setNavTabs(allowed) {
+  // 「管理」页单独由管理员身份控制，这里不改
+  document.querySelectorAll('#main-nav .nav-tab').forEach((b) => {
+    if (b.dataset.tab === 'admin') return;
+    b.classList.toggle('hidden', !allowed.includes(b.dataset.tab));
+  });
+}
+
 async function api(path, options) {
   const resp = await fetch(path, options);
   const data = await resp.json().catch(() => ({}));
@@ -19,10 +31,12 @@ function setMsg(text, ok) {
 }
 
 function showLogin(notice) {
+  isGuest = false;
   pwdPanel.classList.add('hidden');
   loginPanel.classList.remove('hidden');
   homePanel.classList.add('hidden');
   document.getElementById('main-nav').classList.add('hidden');
+  document.getElementById('btn-logout').textContent = '登出';
   if (notice) setMsg(notice, false);
 }
 
@@ -54,10 +68,43 @@ function showHome(player) {
   // 「管理」导航页只有管理员可见；普通玩家即使上次停在管理页也要退回远征页
   document.getElementById('nav-admin').classList.toggle('hidden', !player.is_admin);
   if (!player.is_admin && currentTab === 'admin') currentTab = 'expedition';
+  isGuest = false;
+  localStorage.removeItem(GUEST_FLAG);
+  document.getElementById('btn-logout').textContent = '登出';
+  document.getElementById('btn-change-pwd').classList.remove('hidden');
+  document.getElementById('player-stats').classList.remove('hidden');
+  setNavTabs(['expedition', 'games', 'cardgame', 'stock', 'feedback',
+    'tournament', 'ucml', 'profile']);
+  if (window.CardGame) CardGame.setOwner('qq' + player.qq);
+  afterShowHome();
+}
+
+function showGuestHome() {
+  // 游客：卡牌数据存本机，只能玩卡牌，小游戏需要登录
+  isGuest = true;
+  pwdPanel.classList.add('hidden');
+  loginPanel.classList.add('hidden');
+  homePanel.classList.remove('hidden');
+  document.getElementById('player-name').textContent = '游客';
+  document.getElementById('player-qq').textContent = '存档在本机浏览器 · 只开放卡牌玩法';
+  document.getElementById('player-avatar-wrap').innerHTML = '<span class="avatar avatar-fallback avatar-lg">客</span>';
+  document.getElementById('player-stats').classList.add('hidden');
+  document.getElementById('btn-change-pwd').classList.add('hidden');
+  document.getElementById('btn-logout').textContent = '退出游客';
+  document.getElementById('nav-admin').classList.add('hidden');
+  setNavTabs(['games', 'cardgame']);
+  currentTab = 'cardgame';
+  if (window.CardGame) CardGame.setOwner('guest');
   afterShowHome();
 }
 
 async function refresh() {
+  // 先让脚本整体跑完，避免 currentTab 等后面才声明的变量还处在 TDZ
+  await Promise.resolve();
+  if (localStorage.getItem(GUEST_FLAG) === '1') {
+    showGuestHome();
+    return;
+  }
   const { status, data } = await api('/api/me');
   if (status === 200 && data.ok) {
     if (data.player.must_change_pwd) showPwd(true);
@@ -91,10 +138,34 @@ loginForm.addEventListener('submit', async (event) => {
 });
 
 document.getElementById('btn-logout').addEventListener('click', async () => {
+  if (isGuest) {
+    localStorage.removeItem(GUEST_FLAG);
+    document.getElementById('input-pwd').value = '';
+    showLogin('已退出游客模式喵');
+    return;
+  }
   await api('/api/logout', { method: 'POST' });
   document.getElementById('input-pwd').value = '';
   showLogin('已登出喵');
 });
+
+document.getElementById('btn-guest').addEventListener('click', () => {
+  localStorage.setItem(GUEST_FLAG, '1');
+  setMsg('');
+  showGuestHome();
+});
+
+// 游客点小游戏入口时给出提示（捕获阶段拦下，不触发各游戏自己的进入逻辑）
+document.getElementById('tab-games').addEventListener('click', (event) => {
+  if (!isGuest) return;
+  const btn = event.target.closest('.game-card .btn');
+  if (!btn) return;
+  event.preventDefault();
+  event.stopPropagation();
+  const msg = document.getElementById('games-msg');
+  msg.classList.remove('ok');
+  msg.textContent = '游客模式只能玩卡牌喵，想联机对战请先登录';
+}, true);
 
 document.getElementById('btn-change-pwd').addEventListener('click', () => showPwd(false));
 document.getElementById('btn-pwd-back').addEventListener('click', () => refresh());
@@ -3909,7 +3980,7 @@ document.getElementById('btn-bs-bot').addEventListener('click', () => createBsRo
 // ==================== 顶部导航（喵喵远征队 / 小游戏 / 个人 / 管理） ====================
 
 const mainNav = document.getElementById('main-nav');
-const TAB_NAMES = ['expedition', 'games', 'stock', 'feedback',
+const TAB_NAMES = ['expedition', 'games', 'cardgame', 'stock', 'feedback',
   'tournament', 'ucml', 'profile', 'admin'];
 let currentTab = 'expedition';
 
@@ -3960,6 +4031,7 @@ function switchTab(name) {
   else stopTournamentPolling();
   if (name === 'expedition') switchSub(currentSub);
   if (name === 'stock') loadStock();
+  if (name === 'cardgame' && window.CardGame) CardGame.show();
   if (name === 'feedback') loadFeedback();
   if (name === 'ucml') loadUcml();
   if (name === 'profile') loadProfile();
@@ -5147,7 +5219,7 @@ tourList.addEventListener('click', async (event) => {
 
 // 不在锦标赛页时也低频检查一下自己有没有待进的对局，给导航加红点
 setInterval(async () => {
-  if (tourTimer || homePanel.classList.contains('hidden')) return;
+  if (isGuest || tourTimer || homePanel.classList.contains('hidden')) return;
   const { status, data } = await api('/api/tournament/state');
   if (status === 200 && data.ok) updateTournamentNotice(data);
 }, 6000);

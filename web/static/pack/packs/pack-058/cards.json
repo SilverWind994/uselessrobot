@@ -1,0 +1,3398 @@
+{
+ "pack": "pack-058",
+ "cards": [
+  {
+   "id": "redline_22144",
+   "name": "索诺西·麦克拉伦",
+   "source": "超时空甩尾",
+   "work_id": "redline",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 53
+    },
+    {
+     "label": "宇宙",
+     "value": 39
+    },
+    {
+     "label": "赛车",
+     "value": 94
+    },
+    {
+     "label": "节奏",
+     "value": 56
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    },
+    {
+     "label": "手法",
+     "value": 71
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "redline_26621",
+   "name": "JP",
+   "source": "超时空甩尾",
+   "work_id": "redline",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "改装",
+     "value": 82
+    },
+    {
+     "label": "赛车",
+     "value": 79
+    },
+    {
+     "label": "机械",
+     "value": 55
+    },
+    {
+     "label": "速度",
+     "value": 89
+    },
+    {
+     "label": "计算",
+     "value": 31
+    },
+    {
+     "label": "布局",
+     "value": 32
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "redline_8374",
+   "name": "特拉瓦",
+   "source": "超时空甩尾",
+   "work_id": "redline",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赛车",
+     "value": 96
+    },
+    {
+     "label": "机械",
+     "value": 36
+    },
+    {
+     "label": "速度",
+     "value": 28
+    },
+    {
+     "label": "赌注",
+     "value": 54
+    },
+    {
+     "label": "抗压",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_6654",
+   "name": "林明美",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "乐团",
+     "value": 84
+    },
+    {
+     "label": "歌姬",
+     "value": 37
+    },
+    {
+     "label": "战机",
+     "value": 66
+    },
+    {
+     "label": "三角",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 40
+    },
+    {
+     "label": "通感",
+     "value": 28
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_6801",
+   "name": "早瀬未沙",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "变形",
+     "value": 69
+    },
+    {
+     "label": "三角",
+     "value": 84
+    },
+    {
+     "label": "歌姬",
+     "value": 44
+    },
+    {
+     "label": "说服",
+     "value": 72
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    },
+    {
+     "label": "分寸",
+     "value": 82
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_6803",
+   "name": "一条辉",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变形",
+     "value": 46
+    },
+    {
+     "label": "三角",
+     "value": 42
+    },
+    {
+     "label": "歌姬",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "抗压",
+     "value": 41
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_8554",
+   "name": "马克西米利安·吉纳斯",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "三角",
+     "value": 40
+    },
+    {
+     "label": "歌姬",
+     "value": 33
+    },
+    {
+     "label": "变形",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 97
+    },
+    {
+     "label": "布局",
+     "value": 92
+    },
+    {
+     "label": "手艺",
+     "value": 34
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_8555",
+   "name": "柿崎速雄",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "三角",
+     "value": 41
+    },
+    {
+     "label": "战机",
+     "value": 56
+    },
+    {
+     "label": "歌姬",
+     "value": 62
+    },
+    {
+     "label": "乐团",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "应变",
+     "value": 65
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_8556",
+   "name": "瓦妮莎·雷亚德",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变形",
+     "value": 27
+    },
+    {
+     "label": "乐团",
+     "value": 65
+    },
+    {
+     "label": "歌姬",
+     "value": 75
+    },
+    {
+     "label": "战机",
+     "value": 95
+    },
+    {
+     "label": "手法",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 66
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_8557",
+   "name": "夏米·米利奥姆",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐团",
+     "value": 91
+    },
+    {
+     "label": "变形",
+     "value": 43
+    },
+    {
+     "label": "导弹",
+     "value": 95
+    },
+    {
+     "label": "三角",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 45
+    },
+    {
+     "label": "专注",
+     "value": 49
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "macross_frontier_8558",
+   "name": "布里泰·克里达尼克",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌姬",
+     "value": 96
+    },
+    {
+     "label": "变形",
+     "value": 56
+    },
+    {
+     "label": "三角",
+     "value": 53
+    },
+    {
+     "label": "察言",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 66
+    },
+    {
+     "label": "说服",
+     "value": 46
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8559",
+   "name": "卡姆金·克拉夫谢拉",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变形",
+     "value": 62
+    },
+    {
+     "label": "导弹",
+     "value": 58
+    },
+    {
+     "label": "三角",
+     "value": 40
+    },
+    {
+     "label": "战机",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 84
+    },
+    {
+     "label": "恢复",
+     "value": 96
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8560",
+   "name": "帕纳普",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌姬",
+     "value": 64
+    },
+    {
+     "label": "变形",
+     "value": 28
+    },
+    {
+     "label": "三角",
+     "value": 93
+    },
+    {
+     "label": "执念",
+     "value": 44
+    },
+    {
+     "label": "恢复",
+     "value": 34
+    },
+    {
+     "label": "忍耐",
+     "value": 97
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8561",
+   "name": "梅",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐团",
+     "value": 44
+    },
+    {
+     "label": "战机",
+     "value": 82
+    },
+    {
+     "label": "导弹",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 58
+    },
+    {
+     "label": "气势",
+     "value": 27
+    },
+    {
+     "label": "爆发力",
+     "value": 64
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8562",
+   "name": "迈斯特罗夫",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐团",
+     "value": 52
+    },
+    {
+     "label": "三角",
+     "value": 28
+    },
+    {
+     "label": "谈判",
+     "value": 60
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 29
+    },
+    {
+     "label": "专注",
+     "value": 66
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8563",
+   "name": "早瀬隆司",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "三角",
+     "value": 98
+    },
+    {
+     "label": "战机",
+     "value": 65
+    },
+    {
+     "label": "歌姬",
+     "value": 88
+    },
+    {
+     "label": "乐团",
+     "value": 60
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "macross_frontier_8571",
+   "name": "拉普拉米兹",
+   "source": "超时空要塞F",
+   "work_id": "macross_frontier",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变形",
+     "value": 87
+    },
+    {
+     "label": "战机",
+     "value": 77
+    },
+    {
+     "label": "恢复",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    },
+    {
+     "label": "执念",
+     "value": 58
+    },
+    {
+     "label": "隐秘",
+     "value": 87
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "hundred_girlfriends_126610",
+   "name": "爱城恋太郎",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "女友",
+     "value": 92
+    },
+    {
+     "label": "告白",
+     "value": 72
+    },
+    {
+     "label": "羁绊",
+     "value": 39
+    },
+    {
+     "label": "搞笑",
+     "value": 70
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 31
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "hundred_girlfriends_126611",
+   "name": "院田唐音",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "女友",
+     "value": 97
+    },
+    {
+     "label": "羁绊",
+     "value": 37
+    },
+    {
+     "label": "恋爱",
+     "value": 73
+    },
+    {
+     "label": "忍耐",
+     "value": 63
+    },
+    {
+     "label": "执念",
+     "value": 58
+    },
+    {
+     "label": "恢复",
+     "value": 30
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "hundred_girlfriends_126612",
+   "name": "花园羽香里",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 92
+    },
+    {
+     "label": "羁绊",
+     "value": 68
+    },
+    {
+     "label": "告白",
+     "value": 56
+    },
+    {
+     "label": "女友",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 66
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "hundred_girlfriends_132521",
+   "name": "好本静",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 83
+    },
+    {
+     "label": "羁绊",
+     "value": 79
+    },
+    {
+     "label": "压迫感",
+     "value": 77
+    },
+    {
+     "label": "爆发力",
+     "value": 91
+    },
+    {
+     "label": "洞察",
+     "value": 37
+    },
+    {
+     "label": "谈判",
+     "value": 79
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_132525",
+   "name": "栄逢凪乃",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "女友",
+     "value": 72
+    },
+    {
+     "label": "羁绊",
+     "value": 83
+    },
+    {
+     "label": "恋爱",
+     "value": 41
+    },
+    {
+     "label": "静观",
+     "value": 80
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 79
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_132529",
+   "name": "薬膳楠莉",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 49
+    },
+    {
+     "label": "搞笑",
+     "value": 46
+    },
+    {
+     "label": "奇迹",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 74
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_143424",
+   "name": "花园羽々里",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "女友",
+     "value": 49
+    },
+    {
+     "label": "搞笑",
+     "value": 87
+    },
+    {
+     "label": "亲和",
+     "value": 32
+    },
+    {
+     "label": "义气",
+     "value": 29
+    },
+    {
+     "label": "气场",
+     "value": 26
+    },
+    {
+     "label": "忍耐",
+     "value": 38
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_132531",
+   "name": "神様",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 70
+    },
+    {
+     "label": "奇迹",
+     "value": 27
+    },
+    {
+     "label": "告白",
+     "value": 95
+    },
+    {
+     "label": "气场",
+     "value": 49
+    },
+    {
+     "label": "说服",
+     "value": 82
+    },
+    {
+     "label": "亲和",
+     "value": 35
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_143429",
+   "name": "铭户芽衣",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 83
+    },
+    {
+     "label": "羁绊",
+     "value": 58
+    },
+    {
+     "label": "女友",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 27
+    },
+    {
+     "label": "恢复",
+     "value": 26
+    },
+    {
+     "label": "忍耐",
+     "value": 27
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_149146",
+   "name": "羽香里之父",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女友",
+     "value": 88
+    },
+    {
+     "label": "搞笑",
+     "value": 64
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    },
+    {
+     "label": "手法",
+     "value": 41
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_152089",
+   "name": "浅川",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 85
+    },
+    {
+     "label": "女友",
+     "value": 44
+    },
+    {
+     "label": "羁绊",
+     "value": 37
+    },
+    {
+     "label": "爆发力",
+     "value": 75
+    },
+    {
+     "label": "气势",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 44
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_152090",
+   "name": "友人甲",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 47
+    },
+    {
+     "label": "女友",
+     "value": 38
+    },
+    {
+     "label": "奇迹",
+     "value": 88
+    },
+    {
+     "label": "恋爱",
+     "value": 51
+    },
+    {
+     "label": "静观",
+     "value": 93
+    },
+    {
+     "label": "通感",
+     "value": 79
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_152091",
+   "name": "阿坦",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 55
+    },
+    {
+     "label": "搞笑",
+     "value": 58
+    },
+    {
+     "label": "奇迹",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 75
+    },
+    {
+     "label": "爆发力",
+     "value": 31
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "hundred_girlfriends_152092",
+   "name": "马场杏",
+   "source": "超超超超超喜欢你的100个女朋友",
+   "work_id": "hundred_girlfriends",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 83
+    },
+    {
+     "label": "女友",
+     "value": 65
+    },
+    {
+     "label": "奇迹",
+     "value": 53
+    },
+    {
+     "label": "恋爱",
+     "value": 85
+    },
+    {
+     "label": "感知",
+     "value": 49
+    },
+    {
+     "label": "预兆",
+     "value": 29
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_108781",
+   "name": "师匠",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "同伴",
+     "value": 49
+    },
+    {
+     "label": "飞行",
+     "value": 43
+    },
+    {
+     "label": "精细",
+     "value": 97
+    },
+    {
+     "label": "节奏",
+     "value": 69
+    },
+    {
+     "label": "专注",
+     "value": 96
+    },
+    {
+     "label": "亲和",
+     "value": 62
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_108782",
+   "name": "芙兰",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "吸收",
+     "value": 94
+    },
+    {
+     "label": "飞行",
+     "value": 39
+    },
+    {
+     "label": "剑术",
+     "value": 90
+    },
+    {
+     "label": "意志",
+     "value": 56
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "气场",
+     "value": 26
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_114683",
+   "name": "阿曼达",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 63
+    },
+    {
+     "label": "技能",
+     "value": 57
+    },
+    {
+     "label": "飞行",
+     "value": 82
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "直觉",
+     "value": 71
+    },
+    {
+     "label": "应变",
+     "value": 75
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_114684",
+   "name": "克里姆特",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 70
+    },
+    {
+     "label": "飞行",
+     "value": 98
+    },
+    {
+     "label": "意志",
+     "value": 26
+    },
+    {
+     "label": "静观",
+     "value": 68
+    },
+    {
+     "label": "通感",
+     "value": 35
+    },
+    {
+     "label": "感知",
+     "value": 29
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_118716",
+   "name": "多纳多隆德",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吸收",
+     "value": 54
+    },
+    {
+     "label": "飞行",
+     "value": 25
+    },
+    {
+     "label": "剑术",
+     "value": 87
+    },
+    {
+     "label": "意志",
+     "value": 50
+    },
+    {
+     "label": "气势",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 79
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_118717",
+   "name": "涅尔",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 92
+    },
+    {
+     "label": "同伴",
+     "value": 40
+    },
+    {
+     "label": "技能",
+     "value": 73
+    },
+    {
+     "label": "吸收",
+     "value": 66
+    },
+    {
+     "label": "察言",
+     "value": 40
+    },
+    {
+     "label": "说服",
+     "value": 89
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_118718",
+   "name": "加尔斯",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "同伴",
+     "value": 55
+    },
+    {
+     "label": "技能",
+     "value": 91
+    },
+    {
+     "label": "吸收",
+     "value": 93
+    },
+    {
+     "label": "飞行",
+     "value": 66
+    },
+    {
+     "label": "分寸",
+     "value": 73
+    },
+    {
+     "label": "义气",
+     "value": 67
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_120369",
+   "name": "奥古斯特·阿尔桑德",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "同伴",
+     "value": 55
+    },
+    {
+     "label": "意志",
+     "value": 58
+    },
+    {
+     "label": "剑术",
+     "value": 98
+    },
+    {
+     "label": "飞行",
+     "value": 32
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 32
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_120370",
+   "name": "吉兰",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "同伴",
+     "value": 83
+    },
+    {
+     "label": "意志",
+     "value": 78
+    },
+    {
+     "label": "剑术",
+     "value": 65
+    },
+    {
+     "label": "飞行",
+     "value": 74
+    },
+    {
+     "label": "沉稳",
+     "value": 69
+    },
+    {
+     "label": "执念",
+     "value": 90
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "reincarnated_sword_121625",
+   "name": "乌尔希",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 34
+    },
+    {
+     "label": "意志",
+     "value": 68
+    },
+    {
+     "label": "飞行",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    },
+    {
+     "label": "忍耐",
+     "value": 79
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "reincarnated_sword_122484",
+   "name": "巴尔茨",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吸收",
+     "value": 53
+    },
+    {
+     "label": "意志",
+     "value": 94
+    },
+    {
+     "label": "预兆",
+     "value": 69
+    },
+    {
+     "label": "静观",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 36
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "reincarnated_sword_122485",
+   "name": "克鲁斯·留泽尔",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞行",
+     "value": 82
+    },
+    {
+     "label": "技能",
+     "value": 37
+    },
+    {
+     "label": "意志",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 37
+    },
+    {
+     "label": "专注",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "reincarnated_sword_122486",
+   "name": "杜波",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 53
+    },
+    {
+     "label": "飞行",
+     "value": 55
+    },
+    {
+     "label": "技能",
+     "value": 89
+    },
+    {
+     "label": "灵觉",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 66
+    },
+    {
+     "label": "通感",
+     "value": 91
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "reincarnated_sword_122487",
+   "name": "艾泽尔",
+   "source": "转生成为剑",
+   "work_id": "reincarnated_sword",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吸收",
+     "value": 85
+    },
+    {
+     "label": "剑术",
+     "value": 46
+    },
+    {
+     "label": "同伴",
+     "value": 64
+    },
+    {
+     "label": "忍耐",
+     "value": 67
+    },
+    {
+     "label": "恢复",
+     "value": 60
+    },
+    {
+     "label": "执念",
+     "value": 58
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_72349",
+   "name": "卡塔莉娜·克拉艾斯",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 54
+    },
+    {
+     "label": "避灭",
+     "value": 34
+    },
+    {
+     "label": "园艺",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    },
+    {
+     "label": "布局",
+     "value": 69
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_72350",
+   "name": "乔鲁德·斯图亚特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恶役",
+     "value": 89
+    },
+    {
+     "label": "攻略",
+     "value": 48
+    },
+    {
+     "label": "魔法",
+     "value": 93
+    },
+    {
+     "label": "察言",
+     "value": 40
+    },
+    {
+     "label": "义气",
+     "value": 51
+    },
+    {
+     "label": "分寸",
+     "value": 59
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_72351",
+   "name": "亚兰·斯图亚特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "攻略",
+     "value": 72
+    },
+    {
+     "label": "恶役",
+     "value": 86
+    },
+    {
+     "label": "魔法",
+     "value": 77
+    },
+    {
+     "label": "气势",
+     "value": 75
+    },
+    {
+     "label": "压迫感",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 84
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_72352",
+   "name": "基斯·克拉艾斯",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 39
+    },
+    {
+     "label": "魔法",
+     "value": 59
+    },
+    {
+     "label": "园艺",
+     "value": 69
+    },
+    {
+     "label": "攻略",
+     "value": 74
+    },
+    {
+     "label": "洞察",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 89
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_72353",
+   "name": "尼可尔·阿斯卡尔特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "避灭",
+     "value": 72
+    },
+    {
+     "label": "魔法",
+     "value": 34
+    },
+    {
+     "label": "手艺",
+     "value": 55
+    },
+    {
+     "label": "精细",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 48
+    },
+    {
+     "label": "察言",
+     "value": 25
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "hamefura_75402",
+   "name": "玛丽·杭特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "避灭",
+     "value": 93
+    },
+    {
+     "label": "恶役",
+     "value": 72
+    },
+    {
+     "label": "转生",
+     "value": 57
+    },
+    {
+     "label": "魔法",
+     "value": 98
+    },
+    {
+     "label": "隐秘",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 73
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_75403",
+   "name": "索菲亚·阿斯卡尔特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "避灭",
+     "value": 42
+    },
+    {
+     "label": "魔法",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 73
+    },
+    {
+     "label": "感知",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_75404",
+   "name": "玛利亚·坎贝尔",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "攻略",
+     "value": 85
+    },
+    {
+     "label": "避灭",
+     "value": 26
+    },
+    {
+     "label": "恶役",
+     "value": 42
+    },
+    {
+     "label": "转生",
+     "value": 45
+    },
+    {
+     "label": "布局",
+     "value": 65
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_76186",
+   "name": "拉斐尔·沃特",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 65
+    },
+    {
+     "label": "转生",
+     "value": 46
+    },
+    {
+     "label": "恶役",
+     "value": 32
+    },
+    {
+     "label": "避灭",
+     "value": 43
+    },
+    {
+     "label": "专注",
+     "value": 83
+    },
+    {
+     "label": "节奏",
+     "value": 86
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_76187",
+   "name": "安·雪莉",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恶役",
+     "value": 26
+    },
+    {
+     "label": "攻略",
+     "value": 83
+    },
+    {
+     "label": "魔法",
+     "value": 57
+    },
+    {
+     "label": "说服",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 69
+    },
+    {
+     "label": "察言",
+     "value": 41
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_156687",
+   "name": "路易吉·克拉艾斯",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 71
+    },
+    {
+     "label": "恶役",
+     "value": 33
+    },
+    {
+     "label": "避灭",
+     "value": 60
+    },
+    {
+     "label": "攻略",
+     "value": 43
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 84
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_156688",
+   "name": "米莉迪安娜·克拉艾斯",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "避灭",
+     "value": 29
+    },
+    {
+     "label": "攻略",
+     "value": 54
+    },
+    {
+     "label": "园艺",
+     "value": 47
+    },
+    {
+     "label": "魔法",
+     "value": 55
+    },
+    {
+     "label": "亲和",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 86
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_156689",
+   "name": "杭特家长女",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 82
+    },
+    {
+     "label": "园艺",
+     "value": 59
+    },
+    {
+     "label": "避灭",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 28
+    },
+    {
+     "label": "感知",
+     "value": 47
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "hamefura_156690",
+   "name": "杭特家次女",
+   "source": "转生成恶役大小姐",
+   "work_id": "hamefura",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "避灭",
+     "value": 36
+    },
+    {
+     "label": "攻略",
+     "value": 93
+    },
+    {
+     "label": "园艺",
+     "value": 75
+    },
+    {
+     "label": "魔法",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 27
+    },
+    {
+     "label": "胆识",
+     "value": 35
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "vending_machine_isekai_126408",
+   "name": "哈康",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "迷宫",
+     "value": 41
+    },
+    {
+     "label": "货币",
+     "value": 29
+    },
+    {
+     "label": "守护",
+     "value": 62
+    },
+    {
+     "label": "隐秘",
+     "value": 43
+    },
+    {
+     "label": "感知",
+     "value": 96
+    },
+    {
+     "label": "静观",
+     "value": 35
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "vending_machine_isekai_126409",
+   "name": "拉米斯",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "迷宫",
+     "value": 27
+    },
+    {
+     "label": "支援",
+     "value": 41
+    },
+    {
+     "label": "货币",
+     "value": 37
+    },
+    {
+     "label": "贩卖机",
+     "value": 54
+    },
+    {
+     "label": "手法",
+     "value": 83
+    },
+    {
+     "label": "手艺",
+     "value": 42
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131484",
+   "name": "修尔米",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "贩卖机",
+     "value": 30
+    },
+    {
+     "label": "守护",
+     "value": 85
+    },
+    {
+     "label": "补给",
+     "value": 94
+    },
+    {
+     "label": "迷宫",
+     "value": 34
+    },
+    {
+     "label": "洞察",
+     "value": 67
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131486",
+   "name": "修伊",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 44
+    },
+    {
+     "label": "迷宫",
+     "value": 63
+    },
+    {
+     "label": "补给",
+     "value": 26
+    },
+    {
+     "label": "守护",
+     "value": 38
+    },
+    {
+     "label": "沉稳",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 94
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131487",
+   "name": "凯利奥尔",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 92
+    },
+    {
+     "label": "补给",
+     "value": 65
+    },
+    {
+     "label": "贩卖机",
+     "value": 54
+    },
+    {
+     "label": "压迫感",
+     "value": 43
+    },
+    {
+     "label": "气势",
+     "value": 30
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131488",
+   "name": "菲尔米娜",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 63
+    },
+    {
+     "label": "补给",
+     "value": 41
+    },
+    {
+     "label": "贩卖机",
+     "value": 78
+    },
+    {
+     "label": "精细",
+     "value": 98
+    },
+    {
+     "label": "手法",
+     "value": 78
+    },
+    {
+     "label": "平衡",
+     "value": 89
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131489",
+   "name": "熊会长",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "补给",
+     "value": 90
+    },
+    {
+     "label": "货币",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 32
+    },
+    {
+     "label": "沉稳",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 37
+    },
+    {
+     "label": "灵觉",
+     "value": 38
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131490",
+   "name": "赤",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 25
+    },
+    {
+     "label": "迷宫",
+     "value": 67
+    },
+    {
+     "label": "补给",
+     "value": 93
+    },
+    {
+     "label": "守护",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 75
+    },
+    {
+     "label": "通感",
+     "value": 69
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131491",
+   "name": "白",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 48
+    },
+    {
+     "label": "补给",
+     "value": 62
+    },
+    {
+     "label": "迷宫",
+     "value": 77
+    },
+    {
+     "label": "支援",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 73
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_131492",
+   "name": "米修尔",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 98
+    },
+    {
+     "label": "贩卖机",
+     "value": 51
+    },
+    {
+     "label": "补给",
+     "value": 90
+    },
+    {
+     "label": "韧性",
+     "value": 40
+    },
+    {
+     "label": "执念",
+     "value": 25
+    },
+    {
+     "label": "沉稳",
+     "value": 25
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_134961",
+   "name": "卡里奥斯",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "货币",
+     "value": 40
+    },
+    {
+     "label": "守护",
+     "value": 61
+    },
+    {
+     "label": "迷宫",
+     "value": 27
+    },
+    {
+     "label": "直觉",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 35
+    },
+    {
+     "label": "气势",
+     "value": 96
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "vending_machine_isekai_134962",
+   "name": "戈尔斯",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 34
+    },
+    {
+     "label": "贩卖机",
+     "value": 98
+    },
+    {
+     "label": "补给",
+     "value": 95
+    },
+    {
+     "label": "预兆",
+     "value": 60
+    },
+    {
+     "label": "感知",
+     "value": 36
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "vending_machine_isekai_135581",
+   "name": "米凯内",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "支援",
+     "value": 26
+    },
+    {
+     "label": "贩卖机",
+     "value": 90
+    },
+    {
+     "label": "补给",
+     "value": 74
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 28
+    },
+    {
+     "label": "计算",
+     "value": 52
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "vending_machine_isekai_135582",
+   "name": "斯科",
+   "source": "转生成自动贩卖机",
+   "work_id": "vending_machine_isekai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 88
+    },
+    {
+     "label": "补给",
+     "value": 33
+    },
+    {
+     "label": "迷宫",
+     "value": 41
+    },
+    {
+     "label": "支援",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 32
+    },
+    {
+     "label": "计算",
+     "value": 65
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_99737",
+   "name": "安妮丝菲亚",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "王位",
+     "value": 43
+    },
+    {
+     "label": "剑术",
+     "value": 39
+    },
+    {
+     "label": "王女",
+     "value": 95
+    },
+    {
+     "label": "感知",
+     "value": 88
+    },
+    {
+     "label": "隐秘",
+     "value": 59
+    },
+    {
+     "label": "静观",
+     "value": 69
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_99738",
+   "name": "尤菲莉亚·玛赞塔",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "王女",
+     "value": 95
+    },
+    {
+     "label": "魔法",
+     "value": 57
+    },
+    {
+     "label": "王位",
+     "value": 73
+    },
+    {
+     "label": "契约",
+     "value": 29
+    },
+    {
+     "label": "节奏",
+     "value": 72
+    },
+    {
+     "label": "平衡",
+     "value": 87
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_99739",
+   "name": "蕾妮·希安",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 40
+    },
+    {
+     "label": "契约",
+     "value": 91
+    },
+    {
+     "label": "百合",
+     "value": 89
+    },
+    {
+     "label": "气势",
+     "value": 36
+    },
+    {
+     "label": "压迫感",
+     "value": 60
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_99740",
+   "name": "伊莉亚·柯拉尔",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 95
+    },
+    {
+     "label": "百合",
+     "value": 47
+    },
+    {
+     "label": "王女",
+     "value": 56
+    },
+    {
+     "label": "魔法",
+     "value": 68
+    },
+    {
+     "label": "沉稳",
+     "value": 35
+    },
+    {
+     "label": "韧性",
+     "value": 79
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_117607",
+   "name": "阿尔加尔德",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 28
+    },
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "百合",
+     "value": 79
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 39
+    },
+    {
+     "label": "韧性",
+     "value": 48
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_117608",
+   "name": "缇尔蒂·克拉雷特",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 45
+    },
+    {
+     "label": "剑术",
+     "value": 82
+    },
+    {
+     "label": "灵觉",
+     "value": 69
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    },
+    {
+     "label": "通感",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 93
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_121791",
+   "name": "奥尔凡斯",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王位",
+     "value": 92
+    },
+    {
+     "label": "剑术",
+     "value": 36
+    },
+    {
+     "label": "王女",
+     "value": 77
+    },
+    {
+     "label": "预兆",
+     "value": 69
+    },
+    {
+     "label": "灵觉",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 72
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "tensei_oujo_121792",
+   "name": "格兰兹·玛赞塔",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 84
+    },
+    {
+     "label": "百合",
+     "value": 42
+    },
+    {
+     "label": "王女",
+     "value": 78
+    },
+    {
+     "label": "魔法",
+     "value": 86
+    },
+    {
+     "label": "专注",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 33
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_121793",
+   "name": "夏尔图鲁兹伯爵",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王女",
+     "value": 41
+    },
+    {
+     "label": "契约",
+     "value": 30
+    },
+    {
+     "label": "压迫感",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 72
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_121794",
+   "name": "莫里茨·夏尔图鲁兹",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王位",
+     "value": 73
+    },
+    {
+     "label": "王女",
+     "value": 94
+    },
+    {
+     "label": "剑术",
+     "value": 80
+    },
+    {
+     "label": "精细",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 80
+    },
+    {
+     "label": "义气",
+     "value": 29
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_121795",
+   "name": "纳维尔·斯普劳特",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 88
+    },
+    {
+     "label": "剑术",
+     "value": 38
+    },
+    {
+     "label": "百合",
+     "value": 80
+    },
+    {
+     "label": "王女",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 45
+    },
+    {
+     "label": "抗压",
+     "value": 70
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_121796",
+   "name": "萨兰·梅基",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "百合",
+     "value": 72
+    },
+    {
+     "label": "魔法",
+     "value": 38
+    },
+    {
+     "label": "契约",
+     "value": 94
+    },
+    {
+     "label": "气势",
+     "value": 57
+    },
+    {
+     "label": "直觉",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 97
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_123687",
+   "name": "希尔菲娜",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "百合",
+     "value": 71
+    },
+    {
+     "label": "魔法",
+     "value": 62
+    },
+    {
+     "label": "契约",
+     "value": 79
+    },
+    {
+     "label": "谈判",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 83
+    },
+    {
+     "label": "手法",
+     "value": 96
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "tensei_oujo_126560",
+   "name": "露米艾尔",
+   "source": "转生王女与天才千金",
+   "work_id": "tensei_oujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "百合",
+     "value": 68
+    },
+    {
+     "label": "王女",
+     "value": 70
+    },
+    {
+     "label": "魔法",
+     "value": 88
+    },
+    {
+     "label": "王位",
+     "value": 48
+    },
+    {
+     "label": "专注",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 93
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  }
+ ]
+}

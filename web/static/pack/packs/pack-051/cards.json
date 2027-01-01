@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-051",
+ "cards": [
+  {
+   "id": "koisuru_asteroid_72648",
+   "name": "木之幡米拉",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "望远镜",
+     "value": 95
+    },
+    {
+     "label": "天文",
+     "value": 82
+    },
+    {
+     "label": "地学",
+     "value": 67
+    },
+    {
+     "label": "星座",
+     "value": 54
+    },
+    {
+     "label": "手艺",
+     "value": 61
+    },
+    {
+     "label": "专注",
+     "value": 32
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_72649",
+   "name": "真中苍",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 44
+    },
+    {
+     "label": "望远镜",
+     "value": 82
+    },
+    {
+     "label": "天文",
+     "value": 45
+    },
+    {
+     "label": "地学",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 37
+    },
+    {
+     "label": "计算",
+     "value": 76
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_72650",
+   "name": "猪瀬舞",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 42
+    },
+    {
+     "label": "天文",
+     "value": 68
+    },
+    {
+     "label": "亲和",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 28
+    },
+    {
+     "label": "执念",
+     "value": 86
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_72651",
+   "name": "樱井美景",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "天文",
+     "value": 92
+    },
+    {
+     "label": "友情",
+     "value": 77
+    },
+    {
+     "label": "星座",
+     "value": 68
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    },
+    {
+     "label": "抗压",
+     "value": 47
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_72652",
+   "name": "森野真理",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 31
+    },
+    {
+     "label": "地学",
+     "value": 79
+    },
+    {
+     "label": "手艺",
+     "value": 57
+    },
+    {
+     "label": "精细",
+     "value": 98
+    },
+    {
+     "label": "分寸",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 36
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_74521",
+   "name": "木之幡米莎",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 69
+    },
+    {
+     "label": "探索",
+     "value": 26
+    },
+    {
+     "label": "星座",
+     "value": 98
+    },
+    {
+     "label": "地学",
+     "value": 31
+    },
+    {
+     "label": "布局",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_74522",
+   "name": "铃矢萌",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 86
+    },
+    {
+     "label": "天文",
+     "value": 97
+    },
+    {
+     "label": "手法",
+     "value": 57
+    },
+    {
+     "label": "节奏",
+     "value": 78
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "说服",
+     "value": 46
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_74523",
+   "name": "远藤幸",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 75
+    },
+    {
+     "label": "天文",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 34
+    },
+    {
+     "label": "专注",
+     "value": 30
+    },
+    {
+     "label": "精细",
+     "value": 95
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75202",
+   "name": "七海悠",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 56
+    },
+    {
+     "label": "星座",
+     "value": 95
+    },
+    {
+     "label": "地学",
+     "value": 84
+    },
+    {
+     "label": "天文",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 51
+    },
+    {
+     "label": "察言",
+     "value": 49
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75203",
+   "name": "樱井千景",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 57
+    },
+    {
+     "label": "望远镜",
+     "value": 25
+    },
+    {
+     "label": "地学",
+     "value": 83
+    },
+    {
+     "label": "说服",
+     "value": 54
+    },
+    {
+     "label": "察言",
+     "value": 53
+    },
+    {
+     "label": "分寸",
+     "value": 96
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75207",
+   "name": "伊部小百合",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 57
+    },
+    {
+     "label": "天文",
+     "value": 70
+    },
+    {
+     "label": "星座",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 77
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75208",
+   "name": "宇佐美绫乃",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "望远镜",
+     "value": 51
+    },
+    {
+     "label": "探索",
+     "value": 50
+    },
+    {
+     "label": "地学",
+     "value": 43
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    },
+    {
+     "label": "计算",
+     "value": 43
+    },
+    {
+     "label": "谈判",
+     "value": 33
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75209",
+   "name": "新屋硝子",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "星座",
+     "value": 71
+    },
+    {
+     "label": "地学",
+     "value": 35
+    },
+    {
+     "label": "天文",
+     "value": 67
+    },
+    {
+     "label": "望远镜",
+     "value": 86
+    },
+    {
+     "label": "察言",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "koisuru_asteroid_75210",
+   "name": "木之幡夕子",
+   "source": "恋爱小行星",
+   "work_id": "koisuru_asteroid",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "地学",
+     "value": 67
+    },
+    {
+     "label": "星座",
+     "value": 27
+    },
+    {
+     "label": "探索",
+     "value": 76
+    },
+    {
+     "label": "友情",
+     "value": 27
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "tekkonkinkreet_26567",
+   "name": "白",
+   "source": "恶童",
+   "work_id": "tekkonkinkreet",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "打架",
+     "value": 69
+    },
+    {
+     "label": "漫画",
+     "value": 88
+    },
+    {
+     "label": "灵觉",
+     "value": 48
+    },
+    {
+     "label": "通感",
+     "value": 39
+    },
+    {
+     "label": "预兆",
+     "value": 75
+    },
+    {
+     "label": "压迫感",
+     "value": 82
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "tekkonkinkreet_26568",
+   "name": "黑",
+   "source": "恶童",
+   "work_id": "tekkonkinkreet",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "街区",
+     "value": 98
+    },
+    {
+     "label": "拳头",
+     "value": 62
+    },
+    {
+     "label": "漫画",
+     "value": 39
+    },
+    {
+     "label": "梦境",
+     "value": 25
+    },
+    {
+     "label": "气势",
+     "value": 98
+    },
+    {
+     "label": "压迫感",
+     "value": 40
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "devilman_crybaby_6824",
+   "name": "不动明",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 31
+    },
+    {
+     "label": "合体",
+     "value": 39
+    },
+    {
+     "label": "人类",
+     "value": 62
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 36
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "devilman_crybaby_37475",
+   "name": "飞鸟了",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 85
+    },
+    {
+     "label": "眼泪",
+     "value": 69
+    },
+    {
+     "label": "合体",
+     "value": 79
+    },
+    {
+     "label": "恶魔",
+     "value": 51
+    },
+    {
+     "label": "节奏",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "devilman_crybaby_37476",
+   "name": "牧村美树",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 96
+    },
+    {
+     "label": "人类",
+     "value": 60
+    },
+    {
+     "label": "合体",
+     "value": 46
+    },
+    {
+     "label": "说服",
+     "value": 30
+    },
+    {
+     "label": "察言",
+     "value": 85
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "devilman_crybaby_59950",
+   "name": "牧村美树",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 77
+    },
+    {
+     "label": "爱意",
+     "value": 97
+    },
+    {
+     "label": "眼泪",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 52
+    },
+    {
+     "label": "精细",
+     "value": 48
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "devilman_crybaby_59951",
+   "name": "希莲",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爱意",
+     "value": 86
+    },
+    {
+     "label": "恶魔",
+     "value": 35
+    },
+    {
+     "label": "眼泪",
+     "value": 70
+    },
+    {
+     "label": "气势",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    },
+    {
+     "label": "爆发力",
+     "value": 59
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_59952",
+   "name": "凯姆",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 52
+    },
+    {
+     "label": "爱意",
+     "value": 72
+    },
+    {
+     "label": "记忆",
+     "value": 62
+    },
+    {
+     "label": "洞察",
+     "value": 63
+    },
+    {
+     "label": "专注",
+     "value": 98
+    },
+    {
+     "label": "节奏",
+     "value": 55
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_59953",
+   "name": "泽农",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恶魔",
+     "value": 78
+    },
+    {
+     "label": "合体",
+     "value": 80
+    },
+    {
+     "label": "眼泪",
+     "value": 52
+    },
+    {
+     "label": "暴力",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_59954",
+   "name": "长崎光司",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爱意",
+     "value": 93
+    },
+    {
+     "label": "暴力",
+     "value": 55
+    },
+    {
+     "label": "眼泪",
+     "value": 90
+    },
+    {
+     "label": "合体",
+     "value": 30
+    },
+    {
+     "label": "隐秘",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 67
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68659",
+   "name": "牧村太郎",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爱意",
+     "value": 31
+    },
+    {
+     "label": "人类",
+     "value": 93
+    },
+    {
+     "label": "恶魔",
+     "value": 98
+    },
+    {
+     "label": "合体",
+     "value": 79
+    },
+    {
+     "label": "义气",
+     "value": 33
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68668",
+   "name": "牧村诺艾尔",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 64
+    },
+    {
+     "label": "眼泪",
+     "value": 65
+    },
+    {
+     "label": "暴力",
+     "value": 61
+    },
+    {
+     "label": "爱意",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 88
+    },
+    {
+     "label": "手艺",
+     "value": 66
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68670",
+   "name": "牧村亚树子",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爱意",
+     "value": 65
+    },
+    {
+     "label": "眼泪",
+     "value": 46
+    },
+    {
+     "label": "恶魔",
+     "value": 57
+    },
+    {
+     "label": "胆识",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 93
+    },
+    {
+     "label": "压迫感",
+     "value": 41
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68824",
+   "name": "不动礼次郎",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 34
+    },
+    {
+     "label": "恶魔",
+     "value": 25
+    },
+    {
+     "label": "爱意",
+     "value": 27
+    },
+    {
+     "label": "感知",
+     "value": 87
+    },
+    {
+     "label": "灵觉",
+     "value": 53
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68825",
+   "name": "不动香织",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 71
+    },
+    {
+     "label": "爱意",
+     "value": 82
+    },
+    {
+     "label": "人类",
+     "value": 46
+    },
+    {
+     "label": "恶魔",
+     "value": 47
+    },
+    {
+     "label": "胆识",
+     "value": 52
+    },
+    {
+     "label": "爆发力",
+     "value": 92
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "devilman_crybaby_68826",
+   "name": "幸田燃寛",
+   "source": "恶魔人 哭泣之子",
+   "work_id": "devilman_crybaby",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "人类",
+     "value": 82
+    },
+    {
+     "label": "暴力",
+     "value": 46
+    },
+    {
+     "label": "合体",
+     "value": 41
+    },
+    {
+     "label": "布局",
+     "value": 55
+    },
+    {
+     "label": "应变",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 70
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "me_and_roboco_120148",
+   "name": "平机器子",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "女仆",
+     "value": 26
+    },
+    {
+     "label": "日常",
+     "value": 34
+    },
+    {
+     "label": "家务",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 32
+    },
+    {
+     "label": "执念",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 88
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120149",
+   "name": "平凡人",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 89
+    },
+    {
+     "label": "家务",
+     "value": 90
+    },
+    {
+     "label": "气势",
+     "value": 74
+    },
+    {
+     "label": "胆识",
+     "value": 48
+    },
+    {
+     "label": "爆发力",
+     "value": 69
+    },
+    {
+     "label": "计算",
+     "value": 75
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120150",
+   "name": "我知猩猩",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 50
+    },
+    {
+     "label": "家务",
+     "value": 93
+    },
+    {
+     "label": "女仆",
+     "value": 63
+    },
+    {
+     "label": "沉稳",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 77
+    },
+    {
+     "label": "隐秘",
+     "value": 94
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120151",
+   "name": "金尾茂夫",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪力",
+     "value": 97
+    },
+    {
+     "label": "家务",
+     "value": 37
+    },
+    {
+     "label": "机器人",
+     "value": 65
+    },
+    {
+     "label": "女仆",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 77
+    },
+    {
+     "label": "手法",
+     "value": 68
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120152",
+   "name": "圆啾娃",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女仆",
+     "value": 91
+    },
+    {
+     "label": "家务",
+     "value": 40
+    },
+    {
+     "label": "日常",
+     "value": 46
+    },
+    {
+     "label": "平衡",
+     "value": 80
+    },
+    {
+     "label": "精细",
+     "value": 33
+    },
+    {
+     "label": "专注",
+     "value": 95
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120153",
+   "name": "妮咏塔",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家务",
+     "value": 34
+    },
+    {
+     "label": "怪力",
+     "value": 94
+    },
+    {
+     "label": "日常",
+     "value": 77
+    },
+    {
+     "label": "搞笑",
+     "value": 76
+    },
+    {
+     "label": "说服",
+     "value": 77
+    },
+    {
+     "label": "亲和",
+     "value": 82
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120154",
+   "name": "芽衣子",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪力",
+     "value": 30
+    },
+    {
+     "label": "家务",
+     "value": 61
+    },
+    {
+     "label": "机器人",
+     "value": 85
+    },
+    {
+     "label": "女仆",
+     "value": 40
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "执念",
+     "value": 27
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120157",
+   "name": "邦德妈妈",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 77
+    },
+    {
+     "label": "女仆",
+     "value": 84
+    },
+    {
+     "label": "机器人",
+     "value": 97
+    },
+    {
+     "label": "家务",
+     "value": 27
+    },
+    {
+     "label": "忍耐",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 44
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_120158",
+   "name": "我知琉璃",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "女仆",
+     "value": 31
+    },
+    {
+     "label": "怪力",
+     "value": 32
+    },
+    {
+     "label": "谈判",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 91
+    },
+    {
+     "label": "布局",
+     "value": 60
+    },
+    {
+     "label": "平衡",
+     "value": 68
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_124789",
+   "name": "我知猩吉",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家务",
+     "value": 88
+    },
+    {
+     "label": "怪力",
+     "value": 31
+    },
+    {
+     "label": "日常",
+     "value": 84
+    },
+    {
+     "label": "搞笑",
+     "value": 36
+    },
+    {
+     "label": "灵觉",
+     "value": 42
+    },
+    {
+     "label": "感知",
+     "value": 70
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "me_and_roboco_124790",
+   "name": "我知琉美",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家务",
+     "value": 32
+    },
+    {
+     "label": "机器人",
+     "value": 85
+    },
+    {
+     "label": "女仆",
+     "value": 58
+    },
+    {
+     "label": "搞笑",
+     "value": 74
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    },
+    {
+     "label": "沉稳",
+     "value": 40
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "me_and_roboco_124791",
+   "name": "我知猩助",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 73
+    },
+    {
+     "label": "女仆",
+     "value": 40
+    },
+    {
+     "label": "家务",
+     "value": 73
+    },
+    {
+     "label": "感知",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 31
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "me_and_roboco_124792",
+   "name": "我知琉子",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪力",
+     "value": 98
+    },
+    {
+     "label": "日常",
+     "value": 79
+    },
+    {
+     "label": "搞笑",
+     "value": 51
+    },
+    {
+     "label": "女仆",
+     "value": 60
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "平衡",
+     "value": 96
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "me_and_roboco_126371",
+   "name": "莫克斯博士",
+   "source": "我与机器子",
+   "work_id": "me_and_roboco",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 63
+    },
+    {
+     "label": "家务",
+     "value": 39
+    },
+    {
+     "label": "女仆",
+     "value": 66
+    },
+    {
+     "label": "平衡",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 28
+    },
+    {
+     "label": "精细",
+     "value": 98
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58904",
+   "name": "绪方理珠",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "家教",
+     "value": 48
+    },
+    {
+     "label": "恋爱",
+     "value": 88
+    },
+    {
+     "label": "理科",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 91
+    },
+    {
+     "label": "执念",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 60
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58905",
+   "name": "古桥文乃",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "家教",
+     "value": 98
+    },
+    {
+     "label": "学习",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 64
+    },
+    {
+     "label": "谈判",
+     "value": 61
+    },
+    {
+     "label": "手艺",
+     "value": 43
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58906",
+   "name": "唯我成幸",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "学习",
+     "value": 32
+    },
+    {
+     "label": "偏科",
+     "value": 79
+    },
+    {
+     "label": "文科",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 64
+    },
+    {
+     "label": "耐力",
+     "value": 52
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58913",
+   "name": "武元润香",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "学习",
+     "value": 78
+    },
+    {
+     "label": "家教",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 45
+    },
+    {
+     "label": "恢复",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 61
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58916",
+   "name": "桐须真冬",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "文科",
+     "value": 54
+    },
+    {
+     "label": "学习",
+     "value": 46
+    },
+    {
+     "label": "偏科",
+     "value": 68
+    },
+    {
+     "label": "义气",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 26
+    },
+    {
+     "label": "恢复",
+     "value": 90
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_59518",
+   "name": "小美浪明日美",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "偏科",
+     "value": 37
+    },
+    {
+     "label": "文科",
+     "value": 86
+    },
+    {
+     "label": "学习",
+     "value": 78
+    },
+    {
+     "label": "布局",
+     "value": 38
+    },
+    {
+     "label": "谈判",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 78
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "bokuben_58907",
+   "name": "学园长",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "文科",
+     "value": 48
+    },
+    {
+     "label": "学习",
+     "value": 60
+    },
+    {
+     "label": "偏科",
+     "value": 64
+    },
+    {
+     "label": "爆发力",
+     "value": 33
+    },
+    {
+     "label": "气势",
+     "value": 95
+    },
+    {
+     "label": "直觉",
+     "value": 91
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58908",
+   "name": "唯我叶月",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "理科",
+     "value": 91
+    },
+    {
+     "label": "家教",
+     "value": 69
+    },
+    {
+     "label": "恋爱",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 87
+    },
+    {
+     "label": "气场",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 33
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58909",
+   "name": "唯我和树",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偏科",
+     "value": 74
+    },
+    {
+     "label": "恋爱",
+     "value": 75
+    },
+    {
+     "label": "学习",
+     "value": 41
+    },
+    {
+     "label": "理科",
+     "value": 64
+    },
+    {
+     "label": "直觉",
+     "value": 50
+    },
+    {
+     "label": "耐力",
+     "value": 82
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58910",
+   "name": "唯我水希",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 27
+    },
+    {
+     "label": "文科",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 71
+    },
+    {
+     "label": "谈判",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 29
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58911",
+   "name": "唯我花枝",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "理科",
+     "value": 44
+    },
+    {
+     "label": "偏科",
+     "value": 87
+    },
+    {
+     "label": "抗压",
+     "value": 60
+    },
+    {
+     "label": "恢复",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 94
+    },
+    {
+     "label": "隐秘",
+     "value": 27
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58912",
+   "name": "大森奏",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学习",
+     "value": 98
+    },
+    {
+     "label": "家教",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 27
+    },
+    {
+     "label": "分寸",
+     "value": 29
+    },
+    {
+     "label": "韧性",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 70
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58914",
+   "name": "関城纱和子",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偏科",
+     "value": 39
+    },
+    {
+     "label": "文科",
+     "value": 67
+    },
+    {
+     "label": "学习",
+     "value": 86
+    },
+    {
+     "label": "说服",
+     "value": 64
+    },
+    {
+     "label": "察言",
+     "value": 48
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "bokuben_58915",
+   "name": "小林阳真",
+   "source": "我们无法一起学习",
+   "work_id": "bokuben",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偏科",
+     "value": 46
+    },
+    {
+     "label": "理科",
+     "value": 78
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "布局",
+     "value": 29
+    },
+    {
+     "label": "记忆",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 85
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_56788",
+   "name": "山内樱良",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "樱花",
+     "value": 86
+    },
+    {
+     "label": "日记",
+     "value": 78
+    },
+    {
+     "label": "旅行",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 57
+    },
+    {
+     "label": "计算",
+     "value": 43
+    },
+    {
+     "label": "谈判",
+     "value": 66
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_57009",
+   "name": "仆",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "樱花",
+     "value": 45
+    },
+    {
+     "label": "告白",
+     "value": 27
+    },
+    {
+     "label": "旅行",
+     "value": 63
+    },
+    {
+     "label": "纯粹",
+     "value": 56
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    },
+    {
+     "label": "计算",
+     "value": 97
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_63826",
+   "name": "隆弘",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "樱花",
+     "value": 80
+    },
+    {
+     "label": "旅行",
+     "value": 95
+    },
+    {
+     "label": "日记",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 51
+    },
+    {
+     "label": "应变",
+     "value": 66
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_64422",
+   "name": "滝本恭子",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "余命",
+     "value": 95
+    },
+    {
+     "label": "樱花",
+     "value": 93
+    },
+    {
+     "label": "告白",
+     "value": 45
+    },
+    {
+     "label": "旅行",
+     "value": 69
+    },
+    {
+     "label": "直觉",
+     "value": 56
+    },
+    {
+     "label": "胆识",
+     "value": 35
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_64423",
+   "name": "宫田一晴",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旅行",
+     "value": 88
+    },
+    {
+     "label": "告白",
+     "value": 26
+    },
+    {
+     "label": "樱花",
+     "value": 52
+    },
+    {
+     "label": "余命",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 73
+    },
+    {
+     "label": "预兆",
+     "value": 26
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_64424",
+   "name": "我的母亲",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "樱花",
+     "value": 97
+    },
+    {
+     "label": "余命",
+     "value": 48
+    },
+    {
+     "label": "日记",
+     "value": 89
+    },
+    {
+     "label": "纯粹",
+     "value": 76
+    },
+    {
+     "label": "谈判",
+     "value": 50
+    },
+    {
+     "label": "洞察",
+     "value": 39
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_64425",
+   "name": "我的父亲",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 57
+    },
+    {
+     "label": "纯粹",
+     "value": 55
+    },
+    {
+     "label": "余命",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 72
+    },
+    {
+     "label": "平衡",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 96
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas_65975",
+   "name": "樱良之母",
+   "source": "我想吃掉你的胰脏",
+   "work_id": "i_want_to_eat_your_pancreas",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日记",
+     "value": 87
+    },
+    {
+     "label": "樱花",
+     "value": 67
+    },
+    {
+     "label": "旅行",
+     "value": 45
+    },
+    {
+     "label": "通感",
+     "value": 65
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 46
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "wo_shi_jiang_xiao_bai_125454",
+   "name": "江小白",
+   "source": "我是江小白",
+   "work_id": "wo_shi_jiang_xiao_bai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "手艺",
+     "value": 62
+    },
+    {
+     "label": "白酒",
+     "value": 84
+    },
+    {
+     "label": "城市",
+     "value": 60
+    },
+    {
+     "label": "乡愁",
+     "value": 95
+    },
+    {
+     "label": "爆发力",
+     "value": 37
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "wo_shi_jiang_xiao_bai_125455",
+   "name": "佟离",
+   "source": "我是江小白",
+   "work_id": "wo_shi_jiang_xiao_bai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "白酒",
+     "value": 73
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    },
+    {
+     "label": "江边",
+     "value": 83
+    },
+    {
+     "label": "恋爱",
+     "value": 31
+    },
+    {
+     "label": "感知",
+     "value": 65
+    },
+    {
+     "label": "预兆",
+     "value": 33
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "wo_shi_jiang_xiao_bai_125456",
+   "name": "穆夕雨",
+   "source": "我是江小白",
+   "work_id": "wo_shi_jiang_xiao_bai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "手艺",
+     "value": 95
+    },
+    {
+     "label": "江边",
+     "value": 42
+    },
+    {
+     "label": "恋爱",
+     "value": 50
+    },
+    {
+     "label": "乡愁",
+     "value": 42
+    },
+    {
+     "label": "预兆",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 76
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "symphogear_14395",
+   "name": "风鸣翼",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 38
+    },
+    {
+     "label": "战姬",
+     "value": 89
+    },
+    {
+     "label": "圣遗物",
+     "value": 83
+    },
+    {
+     "label": "歌声",
+     "value": 30
+    },
+    {
+     "label": "静观",
+     "value": 55
+    },
+    {
+     "label": "预兆",
+     "value": 27
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "symphogear_14397",
+   "name": "立花响",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 93
+    },
+    {
+     "label": "圣遗物",
+     "value": 54
+    },
+    {
+     "label": "绝唱",
+     "value": 76
+    },
+    {
+     "label": "沉稳",
+     "value": 68
+    },
+    {
+     "label": "忍耐",
+     "value": 47
+    },
+    {
+     "label": "感知",
+     "value": 51
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_20670",
+   "name": "雪音克莉丝",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战姬",
+     "value": 91
+    },
+    {
+     "label": "拳击",
+     "value": 61
+    },
+    {
+     "label": "歌声",
+     "value": 38
+    },
+    {
+     "label": "计算",
+     "value": 80
+    },
+    {
+     "label": "应变",
+     "value": 85
+    },
+    {
+     "label": "洞察",
+     "value": 74
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_14396",
+   "name": "天羽奏",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拳击",
+     "value": 30
+    },
+    {
+     "label": "战姬",
+     "value": 42
+    },
+    {
+     "label": "歌声",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "手法",
+     "value": 98
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_14398",
+   "name": "小日向未来",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绝唱",
+     "value": 45
+    },
+    {
+     "label": "合体",
+     "value": 34
+    },
+    {
+     "label": "圣遗物",
+     "value": 92
+    },
+    {
+     "label": "记忆",
+     "value": 41
+    },
+    {
+     "label": "洞察",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 82
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_33317",
+   "name": "绪川慎次",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 56
+    },
+    {
+     "label": "歌声",
+     "value": 66
+    },
+    {
+     "label": "节奏",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 73
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 85
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_34508",
+   "name": "樱井了子",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战姬",
+     "value": 54
+    },
+    {
+     "label": "拳击",
+     "value": 55
+    },
+    {
+     "label": "歌声",
+     "value": 49
+    },
+    {
+     "label": "节奏",
+     "value": 60
+    },
+    {
+     "label": "手艺",
+     "value": 93
+    },
+    {
+     "label": "手法",
+     "value": 95
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_34509",
+   "name": "风鸣弦十郎",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣遗物",
+     "value": 68
+    },
+    {
+     "label": "歌声",
+     "value": 95
+    },
+    {
+     "label": "绝唱",
+     "value": 71
+    },
+    {
+     "label": "拳击",
+     "value": 71
+    },
+    {
+     "label": "义气",
+     "value": 65
+    },
+    {
+     "label": "说服",
+     "value": 85
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_34512",
+   "name": "板场弓美",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 86
+    },
+    {
+     "label": "歌声",
+     "value": 40
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    },
+    {
+     "label": "平衡",
+     "value": 72
+    },
+    {
+     "label": "手法",
+     "value": 98
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_34513",
+   "name": "寺岛诗织",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绝唱",
+     "value": 72
+    },
+    {
+     "label": "合体",
+     "value": 28
+    },
+    {
+     "label": "圣遗物",
+     "value": 93
+    },
+    {
+     "label": "预兆",
+     "value": 82
+    },
+    {
+     "label": "感知",
+     "value": 57
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_34514",
+   "name": "安藤创世",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 90
+    },
+    {
+     "label": "绝唱",
+     "value": 80
+    },
+    {
+     "label": "拳击",
+     "value": 32
+    },
+    {
+     "label": "合体",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 84
+    },
+    {
+     "label": "压迫感",
+     "value": 53
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "symphogear_54849",
+   "name": "藤尭朔也",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "绝唱",
+     "value": 65
+    },
+    {
+     "label": "拳击",
+     "value": 78
+    },
+    {
+     "label": "合体",
+     "value": 45
+    },
+    {
+     "label": "战姬",
+     "value": 87
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "义气",
+     "value": 77
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "symphogear_54850",
+   "name": "友里碧",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战姬",
+     "value": 93
+    },
+    {
+     "label": "圣遗物",
+     "value": 74
+    },
+    {
+     "label": "歌声",
+     "value": 76
+    },
+    {
+     "label": "绝唱",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "亲和",
+     "value": 60
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "symphogear_15420",
+   "name": "美利坚",
+   "source": "战姬绝唱",
+   "work_id": "symphogear",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "圣遗物",
+     "value": 68
+    },
+    {
+     "label": "合体",
+     "value": 69
+    },
+    {
+     "label": "绝唱",
+     "value": 80
+    },
+    {
+     "label": "爆发力",
+     "value": 40
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "气势",
+     "value": 84
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "shi_yi_chang_an_137899",
+   "name": "李谦",
+   "source": "拾忆长安·明月几时有",
+   "work_id": "shi_yi_chang_an",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑舞",
+     "value": 33
+    },
+    {
+     "label": "胡姬",
+     "value": 88
+    },
+    {
+     "label": "诗词",
+     "value": 54
+    },
+    {
+     "label": "长安",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 94
+    },
+    {
+     "label": "直觉",
+     "value": 32
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "shi_yi_chang_an_137901",
+   "name": "爱麦拉",
+   "source": "拾忆长安·明月几时有",
+   "work_id": "shi_yi_chang_an",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "胡姬",
+     "value": 72
+    },
+    {
+     "label": "诗词",
+     "value": 54
+    },
+    {
+     "label": "长安",
+     "value": 73
+    },
+    {
+     "label": "风月",
+     "value": 64
+    },
+    {
+     "label": "爆发力",
+     "value": 65
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148236",
+   "name": "乌苏拉",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "求生",
+     "value": 55
+    },
+    {
+     "label": "共生",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148237",
+   "name": "萨姆",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "共生",
+     "value": 62
+    },
+    {
+     "label": "生态",
+     "value": 86
+    },
+    {
+     "label": "生物",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 48
+    },
+    {
+     "label": "灵觉",
+     "value": 44
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148238",
+   "name": "阿兹",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "生物",
+     "value": 91
+    },
+    {
+     "label": "共生",
+     "value": 60
+    },
+    {
+     "label": "生态",
+     "value": 52
+    },
+    {
+     "label": "灵觉",
+     "value": 61
+    },
+    {
+     "label": "静观",
+     "value": 94
+    },
+    {
+     "label": "压迫感",
+     "value": 80
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148239",
+   "name": "李维",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 33
+    },
+    {
+     "label": "星球",
+     "value": 61
+    },
+    {
+     "label": "求生",
+     "value": 96
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    },
+    {
+     "label": "执念",
+     "value": 29
+    },
+    {
+     "label": "预兆",
+     "value": 89
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148240",
+   "name": "卡门",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 37
+    },
+    {
+     "label": "共生",
+     "value": 29
+    },
+    {
+     "label": "星球",
+     "value": 73
+    },
+    {
+     "label": "生态",
+     "value": 53
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 96
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "scavengers_reign_148241",
+   "name": "霍洛",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "星球",
+     "value": 71
+    },
+    {
+     "label": "生物",
+     "value": 42
+    },
+    {
+     "label": "说服",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 33
+    },
+    {
+     "label": "执念",
+     "value": 97
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148242",
+   "name": "菲奥娜",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "探索",
+     "value": 62
+    },
+    {
+     "label": "星球",
+     "value": 86
+    },
+    {
+     "label": "求生",
+     "value": 47
+    },
+    {
+     "label": "爆发力",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 61
+    },
+    {
+     "label": "气势",
+     "value": 82
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148243",
+   "name": "查理",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "共生",
+     "value": 94
+    },
+    {
+     "label": "生物",
+     "value": 77
+    },
+    {
+     "label": "生态",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 27
+    },
+    {
+     "label": "计算",
+     "value": 77
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148691",
+   "name": "老妇人",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "星球",
+     "value": 41
+    },
+    {
+     "label": "生物",
+     "value": 83
+    },
+    {
+     "label": "义气",
+     "value": 63
+    },
+    {
+     "label": "亲和",
+     "value": 67
+    },
+    {
+     "label": "气场",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 80
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148692",
+   "name": "克里斯",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "求生",
+     "value": 91
+    },
+    {
+     "label": "生态",
+     "value": 72
+    },
+    {
+     "label": "星球",
+     "value": 53
+    },
+    {
+     "label": "共生",
+     "value": 56
+    },
+    {
+     "label": "节奏",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 25
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148693",
+   "name": "特伦斯",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "求生",
+     "value": 94
+    },
+    {
+     "label": "共生",
+     "value": 78
+    },
+    {
+     "label": "隐秘",
+     "value": 25
+    },
+    {
+     "label": "预兆",
+     "value": 75
+    },
+    {
+     "label": "静观",
+     "value": 43
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "scavengers_reign_148694",
+   "name": "巴里",
+   "source": "拾荒者统治",
+   "work_id": "scavengers_reign",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "生物",
+     "value": 59
+    },
+    {
+     "label": "生态",
+     "value": 54
+    },
+    {
+     "label": "共生",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 60
+    },
+    {
+     "label": "压迫感",
+     "value": 29
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

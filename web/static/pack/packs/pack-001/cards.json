@@ -1,0 +1,3632 @@
+{
+ "pack": "pack-001",
+ "cards": [
+  {
+   "id": "jojo_878",
+   "name": "空条承太郎",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 77
+    },
+    {
+     "label": "吸血鬼",
+     "value": 94
+    },
+    {
+     "label": "觉悟",
+     "value": 44
+    },
+    {
+     "label": "名台词",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 42
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3106",
+   "name": "花京院典明",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "气功",
+     "value": 31
+    },
+    {
+     "label": "格斗",
+     "value": 62
+    },
+    {
+     "label": "名台词",
+     "value": 95
+    },
+    {
+     "label": "吸血鬼",
+     "value": 98
+    },
+    {
+     "label": "忍耐",
+     "value": 44
+    },
+    {
+     "label": "执念",
+     "value": 36
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_17601",
+   "name": "迪奥·布兰度",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 63
+    },
+    {
+     "label": "吸血鬼",
+     "value": 41
+    },
+    {
+     "label": "觉悟",
+     "value": 86
+    },
+    {
+     "label": "名台词",
+     "value": 89
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "分寸",
+     "value": 57
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_18570",
+   "name": "让·皮埃尔·波鲁纳雷夫",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "箭矢",
+     "value": 35
+    },
+    {
+     "label": "格斗",
+     "value": 28
+    },
+    {
+     "label": "替身",
+     "value": 64
+    },
+    {
+     "label": "名台词",
+     "value": 62
+    },
+    {
+     "label": "预兆",
+     "value": 89
+    },
+    {
+     "label": "感知",
+     "value": 92
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_879",
+   "name": "乔瑟夫·乔斯达",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 41
+    },
+    {
+     "label": "替身",
+     "value": 36
+    },
+    {
+     "label": "隐秘",
+     "value": 87
+    },
+    {
+     "label": "静观",
+     "value": 76
+    },
+    {
+     "label": "感知",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3100",
+   "name": "穆罕默德·阿布德尔",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "替身",
+     "value": 33
+    },
+    {
+     "label": "格斗",
+     "value": 57
+    },
+    {
+     "label": "箭矢",
+     "value": 82
+    },
+    {
+     "label": "气功",
+     "value": 91
+    },
+    {
+     "label": "静观",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 75
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3109",
+   "name": "绿之法皇",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格斗",
+     "value": 57
+    },
+    {
+     "label": "吸血鬼",
+     "value": 29
+    },
+    {
+     "label": "义气",
+     "value": 49
+    },
+    {
+     "label": "察言",
+     "value": 55
+    },
+    {
+     "label": "气场",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 95
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3110",
+   "name": "伊奇",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "觉悟",
+     "value": 83
+    },
+    {
+     "label": "格斗",
+     "value": 49
+    },
+    {
+     "label": "智斗",
+     "value": 46
+    },
+    {
+     "label": "名台词",
+     "value": 66
+    },
+    {
+     "label": "应变",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 62
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3113",
+   "name": "亚空瘴气",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "替身",
+     "value": 65
+    },
+    {
+     "label": "智斗",
+     "value": 55
+    },
+    {
+     "label": "气场",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 52
+    },
+    {
+     "label": "忍耐",
+     "value": 63
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3114",
+   "name": "丹尼尔·达比",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吸血鬼",
+     "value": 70
+    },
+    {
+     "label": "替身",
+     "value": 88
+    },
+    {
+     "label": "气功",
+     "value": 36
+    },
+    {
+     "label": "觉悟",
+     "value": 68
+    },
+    {
+     "label": "应变",
+     "value": 86
+    },
+    {
+     "label": "计算",
+     "value": 52
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "jojo_3145",
+   "name": "吊人",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "智斗",
+     "value": 36
+    },
+    {
+     "label": "箭矢",
+     "value": 68
+    },
+    {
+     "label": "替身",
+     "value": 82
+    },
+    {
+     "label": "觉悟",
+     "value": 69
+    },
+    {
+     "label": "韧性",
+     "value": 39
+    },
+    {
+     "label": "沉稳",
+     "value": 61
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "jojo_3146",
+   "name": "正义",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "觉悟",
+     "value": 49
+    },
+    {
+     "label": "气功",
+     "value": 87
+    },
+    {
+     "label": "替身",
+     "value": 96
+    },
+    {
+     "label": "吸血鬼",
+     "value": 71
+    },
+    {
+     "label": "感知",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 71
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "jojo_18571",
+   "name": "荷尔·荷斯",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "箭矢",
+     "value": 64
+    },
+    {
+     "label": "吸血鬼",
+     "value": 63
+    },
+    {
+     "label": "替身",
+     "value": 52
+    },
+    {
+     "label": "气功",
+     "value": 93
+    },
+    {
+     "label": "精细",
+     "value": 27
+    },
+    {
+     "label": "专注",
+     "value": 96
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "jojo_19031",
+   "name": "丝吉Q",
+   "source": "jojo的奇妙冒险",
+   "work_id": "jojo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气功",
+     "value": 32
+    },
+    {
+     "label": "替身",
+     "value": 27
+    },
+    {
+     "label": "吸血鬼",
+     "value": 39
+    },
+    {
+     "label": "箭矢",
+     "value": 82
+    },
+    {
+     "label": "手艺",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 57
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_214640",
+   "name": "兔八哥",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搞怪",
+     "value": 56
+    },
+    {
+     "label": "道具",
+     "value": 68
+    },
+    {
+     "label": "弹跳",
+     "value": 56
+    },
+    {
+     "label": "大锤",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 53
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_214642",
+   "name": "达菲鸭",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "反转",
+     "value": 51
+    },
+    {
+     "label": "弹跳",
+     "value": 92
+    },
+    {
+     "label": "搞怪",
+     "value": 64
+    },
+    {
+     "label": "逃命",
+     "value": 27
+    },
+    {
+     "label": "灵觉",
+     "value": 97
+    },
+    {
+     "label": "通感",
+     "value": 80
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_214643",
+   "name": "猪小弟",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "反转",
+     "value": 57
+    },
+    {
+     "label": "逃命",
+     "value": 83
+    },
+    {
+     "label": "整活",
+     "value": 60
+    },
+    {
+     "label": "搞怪",
+     "value": 83
+    },
+    {
+     "label": "布局",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 51
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_214644",
+   "name": "埃尔默·福德",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 72
+    },
+    {
+     "label": "逃命",
+     "value": 95
+    },
+    {
+     "label": "反转",
+     "value": 42
+    },
+    {
+     "label": "大锤",
+     "value": 82
+    },
+    {
+     "label": "预兆",
+     "value": 65
+    },
+    {
+     "label": "感知",
+     "value": 56
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_216051",
+   "name": "火星人马文",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "道具",
+     "value": 84
+    },
+    {
+     "label": "逃命",
+     "value": 76
+    },
+    {
+     "label": "弹跳",
+     "value": 94
+    },
+    {
+     "label": "整活",
+     "value": 44
+    },
+    {
+     "label": "直觉",
+     "value": 72
+    },
+    {
+     "label": "压迫感",
+     "value": 68
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_216054",
+   "name": "西尔维斯特",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反转",
+     "value": 97
+    },
+    {
+     "label": "弹跳",
+     "value": 60
+    },
+    {
+     "label": "搞怪",
+     "value": 39
+    },
+    {
+     "label": "逃命",
+     "value": 84
+    },
+    {
+     "label": "抗压",
+     "value": 79
+    },
+    {
+     "label": "沉稳",
+     "value": 67
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "looney_tunes_216055",
+   "name": "约塞米蒂·萨姆",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "大锤",
+     "value": 46
+    },
+    {
+     "label": "逃命",
+     "value": 97
+    },
+    {
+     "label": "搞怪",
+     "value": 31
+    },
+    {
+     "label": "弹跳",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 77
+    },
+    {
+     "label": "精细",
+     "value": 65
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "looney_tunes_216056",
+   "name": "崔弟",
+   "source": "乐一通",
+   "work_id": "looney_tunes",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "大锤",
+     "value": 46
+    },
+    {
+     "label": "道具",
+     "value": 60
+    },
+    {
+     "label": "整活",
+     "value": 91
+    },
+    {
+     "label": "反转",
+     "value": 55
+    },
+    {
+     "label": "谈判",
+     "value": 50
+    },
+    {
+     "label": "应变",
+     "value": 86
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_37241",
+   "name": "立花泷",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "璀璨",
+   "stats": [
+    {
+     "label": "登山",
+     "value": 61
+    },
+    {
+     "label": "换身体",
+     "value": 42
+    },
+    {
+     "label": "结绳",
+     "value": 32
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "通感",
+     "value": 49
+    },
+    {
+     "label": "灵觉",
+     "value": 38
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_37242",
+   "name": "宫水三叶",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "换身体",
+     "value": 98
+    },
+    {
+     "label": "登山",
+     "value": 70
+    },
+    {
+     "label": "奔跑",
+     "value": 52
+    },
+    {
+     "label": "口嚼酒",
+     "value": 32
+    },
+    {
+     "label": "恢复",
+     "value": 38
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42332",
+   "name": "奥寺美纪",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "结绳",
+     "value": 47
+    },
+    {
+     "label": "口嚼酒",
+     "value": 27
+    },
+    {
+     "label": "换身体",
+     "value": 83
+    },
+    {
+     "label": "彗星",
+     "value": 87
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 44
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42333",
+   "name": "宫水一叶",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "彗星",
+     "value": 80
+    },
+    {
+     "label": "口嚼酒",
+     "value": 61
+    },
+    {
+     "label": "奔跑",
+     "value": 97
+    },
+    {
+     "label": "登山",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 90
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42334",
+   "name": "敕使河原克彦",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "口嚼酒",
+     "value": 66
+    },
+    {
+     "label": "结绳",
+     "value": 94
+    },
+    {
+     "label": "奔跑",
+     "value": 71
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "执念",
+     "value": 26
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42335",
+   "name": "名取早耶香",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 49
+    },
+    {
+     "label": "彗星",
+     "value": 64
+    },
+    {
+     "label": "口嚼酒",
+     "value": 91
+    },
+    {
+     "label": "奔跑",
+     "value": 57
+    },
+    {
+     "label": "平衡",
+     "value": 76
+    },
+    {
+     "label": "手法",
+     "value": 80
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42336",
+   "name": "藤井司",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "换身体",
+     "value": 80
+    },
+    {
+     "label": "登山",
+     "value": 26
+    },
+    {
+     "label": "奔跑",
+     "value": 96
+    },
+    {
+     "label": "口嚼酒",
+     "value": 93
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    },
+    {
+     "label": "压迫感",
+     "value": 40
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42337",
+   "name": "高木真太",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "换身体",
+     "value": 27
+    },
+    {
+     "label": "口嚼酒",
+     "value": 83
+    },
+    {
+     "label": "结绳",
+     "value": 75
+    },
+    {
+     "label": "奔跑",
+     "value": 26
+    },
+    {
+     "label": "分寸",
+     "value": 90
+    },
+    {
+     "label": "义气",
+     "value": 53
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_name_42338",
+   "name": "宫水四叶",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "结绳",
+     "value": 54
+    },
+    {
+     "label": "奔跑",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 73
+    },
+    {
+     "label": "登山",
+     "value": 79
+    },
+    {
+     "label": "爆发力",
+     "value": 37
+    },
+    {
+     "label": "耐力",
+     "value": 98
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "your_name_122268",
+   "name": "宫水俊树",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "奔跑",
+     "value": 77
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    },
+    {
+     "label": "登山",
+     "value": 64
+    },
+    {
+     "label": "彗星",
+     "value": 93
+    },
+    {
+     "label": "静观",
+     "value": 62
+    },
+    {
+     "label": "通感",
+     "value": 59
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "your_name_17529",
+   "name": "路人角色",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "换身体",
+     "value": 71
+    },
+    {
+     "label": "登山",
+     "value": 46
+    },
+    {
+     "label": "奔跑",
+     "value": 95
+    },
+    {
+     "label": "口嚼酒",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 97
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "your_name_19081",
+   "name": "雪野百香里",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 39
+    },
+    {
+     "label": "口嚼酒",
+     "value": 91
+    },
+    {
+     "label": "登山",
+     "value": 92
+    },
+    {
+     "label": "结绳",
+     "value": 69
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    },
+    {
+     "label": "执念",
+     "value": 52
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "your_name_122269",
+   "name": "泷的父亲",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "登山",
+     "value": 74
+    },
+    {
+     "label": "奔跑",
+     "value": 53
+    },
+    {
+     "label": "口嚼酒",
+     "value": 94
+    },
+    {
+     "label": "彗星",
+     "value": 90
+    },
+    {
+     "label": "察言",
+     "value": 60
+    },
+    {
+     "label": "气场",
+     "value": 41
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "your_name_122270",
+   "name": "敕使河原的父亲",
+   "source": "你的名字",
+   "work_id": "your_name",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "换身体",
+     "value": 47
+    },
+    {
+     "label": "口嚼酒",
+     "value": 50
+    },
+    {
+     "label": "结绳",
+     "value": 84
+    },
+    {
+     "label": "奔跑",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 60
+    },
+    {
+     "label": "精细",
+     "value": 51
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "sword_art_online_16489",
+   "name": "桐人",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "璀璨",
+   "stats": [
+    {
+     "label": "攻略",
+     "value": 67
+    },
+    {
+     "label": "指挥",
+     "value": 43
+    },
+    {
+     "label": "单挑",
+     "value": 96
+    },
+    {
+     "label": "血盟",
+     "value": 98
+    },
+    {
+     "label": "说服",
+     "value": 56
+    },
+    {
+     "label": "气场",
+     "value": 35
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "sword_art_online_16490",
+   "name": "亚丝娜",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "血盟",
+     "value": 84
+    },
+    {
+     "label": "单挑",
+     "value": 89
+    },
+    {
+     "label": "指挥",
+     "value": 73
+    },
+    {
+     "label": "攻略",
+     "value": 59
+    },
+    {
+     "label": "义气",
+     "value": 41
+    },
+    {
+     "label": "亲和",
+     "value": 30
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "sword_art_online_17646",
+   "name": "莉法",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "双刀",
+     "value": 60
+    },
+    {
+     "label": "剑技",
+     "value": 98
+    },
+    {
+     "label": "血盟",
+     "value": 73
+    },
+    {
+     "label": "单挑",
+     "value": 76
+    },
+    {
+     "label": "感知",
+     "value": 63
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "sword_art_online_17647",
+   "name": "结衣",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "攻略",
+     "value": 35
+    },
+    {
+     "label": "剑技",
+     "value": 50
+    },
+    {
+     "label": "指挥",
+     "value": 57
+    },
+    {
+     "label": "双刀",
+     "value": 36
+    },
+    {
+     "label": "察言",
+     "value": 86
+    },
+    {
+     "label": "分寸",
+     "value": 93
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "sword_art_online_16491",
+   "name": "克莱因",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑技",
+     "value": 67
+    },
+    {
+     "label": "血盟",
+     "value": 25
+    },
+    {
+     "label": "单挑",
+     "value": 90
+    },
+    {
+     "label": "指挥",
+     "value": 70
+    },
+    {
+     "label": "压迫感",
+     "value": 39
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_16492",
+   "name": "幸",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑技",
+     "value": 78
+    },
+    {
+     "label": "潜行",
+     "value": 36
+    },
+    {
+     "label": "指挥",
+     "value": 84
+    },
+    {
+     "label": "血盟",
+     "value": 48
+    },
+    {
+     "label": "说服",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 95
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_16493",
+   "name": "艾基尔",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "双刀",
+     "value": 56
+    },
+    {
+     "label": "剑技",
+     "value": 35
+    },
+    {
+     "label": "血盟",
+     "value": 57
+    },
+    {
+     "label": "单挑",
+     "value": 85
+    },
+    {
+     "label": "手法",
+     "value": 90
+    },
+    {
+     "label": "节奏",
+     "value": 52
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_16494",
+   "name": "莉兹贝特",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "单挑",
+     "value": 45
+    },
+    {
+     "label": "攻略",
+     "value": 98
+    },
+    {
+     "label": "双刀",
+     "value": 49
+    },
+    {
+     "label": "血盟",
+     "value": 44
+    },
+    {
+     "label": "手艺",
+     "value": 96
+    },
+    {
+     "label": "节奏",
+     "value": 59
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_16495",
+   "name": "茅场晶彦",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "指挥",
+     "value": 92
+    },
+    {
+     "label": "单挑",
+     "value": 83
+    },
+    {
+     "label": "血盟",
+     "value": 43
+    },
+    {
+     "label": "剑技",
+     "value": 51
+    },
+    {
+     "label": "义气",
+     "value": 25
+    },
+    {
+     "label": "亲和",
+     "value": 32
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_16496",
+   "name": "西莉卡",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 96
+    },
+    {
+     "label": "指挥",
+     "value": 29
+    },
+    {
+     "label": "血盟",
+     "value": 77
+    },
+    {
+     "label": "双刀",
+     "value": 66
+    },
+    {
+     "label": "忍耐",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 70
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_17649",
+   "name": "奥伯龙",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "双刀",
+     "value": 27
+    },
+    {
+     "label": "剑技",
+     "value": 68
+    },
+    {
+     "label": "血盟",
+     "value": 76
+    },
+    {
+     "label": "单挑",
+     "value": 41
+    },
+    {
+     "label": "亲和",
+     "value": 89
+    },
+    {
+     "label": "说服",
+     "value": 28
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_17669",
+   "name": "希兹克利夫",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "攻略",
+     "value": 38
+    },
+    {
+     "label": "指挥",
+     "value": 84
+    },
+    {
+     "label": "单挑",
+     "value": 29
+    },
+    {
+     "label": "血盟",
+     "value": 37
+    },
+    {
+     "label": "直觉",
+     "value": 72
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_34396",
+   "name": "尤金",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "血盟",
+     "value": 84
+    },
+    {
+     "label": "指挥",
+     "value": 47
+    },
+    {
+     "label": "潜行",
+     "value": 58
+    },
+    {
+     "label": "剑技",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 55
+    },
+    {
+     "label": "谈判",
+     "value": 82
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "sword_art_online_45789",
+   "name": "斯特尔本",
+   "source": "刀剑神域",
+   "work_id": "sword_art_online",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "双刀",
+     "value": 98
+    },
+    {
+     "label": "攻略",
+     "value": 79
+    },
+    {
+     "label": "单挑",
+     "value": 76
+    },
+    {
+     "label": "剑技",
+     "value": 35
+    },
+    {
+     "label": "平衡",
+     "value": 30
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "kung_fu_panda_66690",
+   "name": "悍娇虎",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "功夫",
+     "value": 84
+    },
+    {
+     "label": "面条",
+     "value": 92
+    },
+    {
+     "label": "点穴",
+     "value": 35
+    },
+    {
+     "label": "无极",
+     "value": 52
+    },
+    {
+     "label": "沉稳",
+     "value": 53
+    },
+    {
+     "label": "韧性",
+     "value": 43
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_66691",
+   "name": "阿宝",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "面条",
+     "value": 38
+    },
+    {
+     "label": "功夫",
+     "value": 34
+    },
+    {
+     "label": "翻滚",
+     "value": 84
+    },
+    {
+     "label": "气功",
+     "value": 54
+    },
+    {
+     "label": "执念",
+     "value": 94
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89034",
+   "name": "灵蛇",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 31
+    },
+    {
+     "label": "翻滚",
+     "value": 85
+    },
+    {
+     "label": "无极",
+     "value": 66
+    },
+    {
+     "label": "功夫",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 92
+    },
+    {
+     "label": "韧性",
+     "value": 54
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89135",
+   "name": "金猴",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "翻滚",
+     "value": 48
+    },
+    {
+     "label": "气功",
+     "value": 57
+    },
+    {
+     "label": "吃货",
+     "value": 89
+    },
+    {
+     "label": "无极",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 57
+    },
+    {
+     "label": "压迫感",
+     "value": 98
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89186",
+   "name": "螳螂",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "功夫",
+     "value": 55
+    },
+    {
+     "label": "面条",
+     "value": 58
+    },
+    {
+     "label": "点穴",
+     "value": 93
+    },
+    {
+     "label": "无极",
+     "value": 73
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 40
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89187",
+   "name": "师父",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "吃货",
+     "value": 73
+    },
+    {
+     "label": "翻滚",
+     "value": 44
+    },
+    {
+     "label": "面条",
+     "value": 51
+    },
+    {
+     "label": "无极",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 26
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89188",
+   "name": "仙鹤",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 33
+    },
+    {
+     "label": "面条",
+     "value": 25
+    },
+    {
+     "label": "功夫",
+     "value": 79
+    },
+    {
+     "label": "翻滚",
+     "value": 77
+    },
+    {
+     "label": "恢复",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 83
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_89189",
+   "name": "乌龟大师",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "面条",
+     "value": 91
+    },
+    {
+     "label": "点穴",
+     "value": 93
+    },
+    {
+     "label": "无极",
+     "value": 45
+    },
+    {
+     "label": "吃货",
+     "value": 80
+    },
+    {
+     "label": "节奏",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 78
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_95481",
+   "name": "平先生",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 84
+    },
+    {
+     "label": "面条",
+     "value": 59
+    },
+    {
+     "label": "功夫",
+     "value": 40
+    },
+    {
+     "label": "翻滚",
+     "value": 67
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_106788",
+   "name": "大龙",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 80
+    },
+    {
+     "label": "无极",
+     "value": 26
+    },
+    {
+     "label": "吃货",
+     "value": 84
+    },
+    {
+     "label": "气功",
+     "value": 45
+    },
+    {
+     "label": "谈判",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 34
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "kung_fu_panda_17529",
+   "name": "路人角色",
+   "source": "功夫熊猫",
+   "work_id": "kung_fu_panda",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "功夫",
+     "value": 25
+    },
+    {
+     "label": "面条",
+     "value": 36
+    },
+    {
+     "label": "点穴",
+     "value": 73
+    },
+    {
+     "label": "无极",
+     "value": 87
+    },
+    {
+     "label": "说服",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 75
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_8258",
+   "name": "白龙",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "璀璨",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 44
+    },
+    {
+     "label": "名字",
+     "value": 50
+    },
+    {
+     "label": "变身",
+     "value": 53
+    },
+    {
+     "label": "契约",
+     "value": 60
+    },
+    {
+     "label": "节奏",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 52
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_13299",
+   "name": "荻野千寻",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "汤屋",
+     "value": 27
+    },
+    {
+     "label": "守财",
+     "value": 77
+    },
+    {
+     "label": "变身",
+     "value": 78
+    },
+    {
+     "label": "勇气",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 64
+    },
+    {
+     "label": "义气",
+     "value": 85
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_8259",
+   "name": "釜爷",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "神隐",
+     "value": 66
+    },
+    {
+     "label": "变身",
+     "value": 75
+    },
+    {
+     "label": "汤屋",
+     "value": 95
+    },
+    {
+     "label": "契约",
+     "value": 75
+    },
+    {
+     "label": "平衡",
+     "value": 69
+    },
+    {
+     "label": "精细",
+     "value": 86
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_8260",
+   "name": "小玲",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "汤屋",
+     "value": 49
+    },
+    {
+     "label": "守财",
+     "value": 92
+    },
+    {
+     "label": "变身",
+     "value": 54
+    },
+    {
+     "label": "勇气",
+     "value": 92
+    },
+    {
+     "label": "沉稳",
+     "value": 43
+    },
+    {
+     "label": "韧性",
+     "value": 27
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_8261",
+   "name": "煤灰精灵",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 44
+    },
+    {
+     "label": "名字",
+     "value": 50
+    },
+    {
+     "label": "变身",
+     "value": 64
+    },
+    {
+     "label": "契约",
+     "value": 39
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 89
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_42557",
+   "name": "荻野悠子",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "汤屋",
+     "value": 80
+    },
+    {
+     "label": "变身",
+     "value": 52
+    },
+    {
+     "label": "神隐",
+     "value": 61
+    },
+    {
+     "label": "名字",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 39
+    },
+    {
+     "label": "平衡",
+     "value": 53
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_70724",
+   "name": "坊",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "神隐",
+     "value": 64
+    },
+    {
+     "label": "名字",
+     "value": 38
+    },
+    {
+     "label": "守财",
+     "value": 83
+    },
+    {
+     "label": "勇气",
+     "value": 83
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 36
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_110488",
+   "name": "无脸男",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 91
+    },
+    {
+     "label": "守财",
+     "value": 78
+    },
+    {
+     "label": "名字",
+     "value": 26
+    },
+    {
+     "label": "神隐",
+     "value": 64
+    },
+    {
+     "label": "察言",
+     "value": 70
+    },
+    {
+     "label": "气场",
+     "value": 84
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_110489",
+   "name": "钱婆",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "契约",
+     "value": 63
+    },
+    {
+     "label": "勇气",
+     "value": 58
+    },
+    {
+     "label": "守财",
+     "value": 68
+    },
+    {
+     "label": "名字",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 36
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "spirited_away_110490",
+   "name": "汤婆婆",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "汤屋",
+     "value": 38
+    },
+    {
+     "label": "变身",
+     "value": 94
+    },
+    {
+     "label": "神隐",
+     "value": 39
+    },
+    {
+     "label": "名字",
+     "value": 76
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "忍耐",
+     "value": 58
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "spirited_away_116096",
+   "name": "荻野明夫",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 92
+    },
+    {
+     "label": "守财",
+     "value": 91
+    },
+    {
+     "label": "名字",
+     "value": 76
+    },
+    {
+     "label": "神隐",
+     "value": 27
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 64
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "spirited_away_133409",
+   "name": "番台蛙",
+   "source": "千与千寻",
+   "work_id": "spirited_away",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "名字",
+     "value": 92
+    },
+    {
+     "label": "勇气",
+     "value": 36
+    },
+    {
+     "label": "汤屋",
+     "value": 72
+    },
+    {
+     "label": "神隐",
+     "value": 74
+    },
+    {
+     "label": "恢复",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 41
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_1988",
+   "name": "凯尔·布拉夫斯基",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "计划通",
+     "value": 95
+    },
+    {
+     "label": "唱功",
+     "value": 95
+    },
+    {
+     "label": "作死",
+     "value": 74
+    },
+    {
+     "label": "沉稳",
+     "value": 57
+    },
+    {
+     "label": "执念",
+     "value": 39
+    },
+    {
+     "label": "韧性",
+     "value": 40
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_28036",
+   "name": "斯坦·马什",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "唱功",
+     "value": 51
+    },
+    {
+     "label": "整蛊",
+     "value": 54
+    },
+    {
+     "label": "作死",
+     "value": 50
+    },
+    {
+     "label": "嘴炮",
+     "value": 89
+    },
+    {
+     "label": "说服",
+     "value": 69
+    },
+    {
+     "label": "义气",
+     "value": 86
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_29350",
+   "name": "肯尼·麦克米克",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "计划通",
+     "value": 30
+    },
+    {
+     "label": "作死",
+     "value": 82
+    },
+    {
+     "label": "唱功",
+     "value": 97
+    },
+    {
+     "label": "爆发力",
+     "value": 80
+    },
+    {
+     "label": "直觉",
+     "value": 28
+    },
+    {
+     "label": "气势",
+     "value": 67
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_30262",
+   "name": "埃里克·卡特曼",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "计划通",
+     "value": 37
+    },
+    {
+     "label": "作死",
+     "value": 97
+    },
+    {
+     "label": "唱功",
+     "value": 87
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "耐力",
+     "value": 30
+    },
+    {
+     "label": "压迫感",
+     "value": 75
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_1996",
+   "name": "兰迪·马什",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计划通",
+     "value": 56
+    },
+    {
+     "label": "整蛊",
+     "value": 56
+    },
+    {
+     "label": "谈判",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 97
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "south_park_30812",
+   "name": "希拉·布拉夫斯基",
+   "source": "南方公园",
+   "work_id": "south_park",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "计划通",
+     "value": 78
+    },
+    {
+     "label": "作死",
+     "value": 35
+    },
+    {
+     "label": "唱功",
+     "value": 89
+    },
+    {
+     "label": "感知",
+     "value": 34
+    },
+    {
+     "label": "隐秘",
+     "value": 76
+    },
+    {
+     "label": "静观",
+     "value": 37
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "detective_conan_3453",
+   "name": "江户川柯南",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "麻醉针",
+     "value": 47
+    },
+    {
+     "label": "推理",
+     "value": 92
+    },
+    {
+     "label": "博士发明",
+     "value": 43
+    },
+    {
+     "label": "追踪",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 36
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "detective_conan_3455",
+   "name": "工藤新一",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "博士发明",
+     "value": 90
+    },
+    {
+     "label": "将棋",
+     "value": 42
+    },
+    {
+     "label": "麻醉针",
+     "value": 95
+    },
+    {
+     "label": "追踪",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 70
+    },
+    {
+     "label": "专注",
+     "value": 39
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_3499",
+   "name": "毛利兰",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "将棋",
+     "value": 31
+    },
+    {
+     "label": "黑衣",
+     "value": 92
+    },
+    {
+     "label": "追踪",
+     "value": 28
+    },
+    {
+     "label": "博士发明",
+     "value": 56
+    },
+    {
+     "label": "说服",
+     "value": 80
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7041",
+   "name": "毛利小五郎",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 25
+    },
+    {
+     "label": "麻醉针",
+     "value": 93
+    },
+    {
+     "label": "变声",
+     "value": 46
+    },
+    {
+     "label": "鉴识",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 29
+    },
+    {
+     "label": "气势",
+     "value": 44
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7043",
+   "name": "灰原哀",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "博士发明",
+     "value": 50
+    },
+    {
+     "label": "黑衣",
+     "value": 72
+    },
+    {
+     "label": "鉴识",
+     "value": 71
+    },
+    {
+     "label": "麻醉针",
+     "value": 96
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7045",
+   "name": "吉田步美",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "博士发明",
+     "value": 25
+    },
+    {
+     "label": "推理",
+     "value": 63
+    },
+    {
+     "label": "麻醉针",
+     "value": 90
+    },
+    {
+     "label": "变声",
+     "value": 61
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7046",
+   "name": "円谷光彦",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "鉴识",
+     "value": 98
+    },
+    {
+     "label": "麻醉针",
+     "value": 61
+    },
+    {
+     "label": "博士发明",
+     "value": 62
+    },
+    {
+     "label": "黑衣",
+     "value": 73
+    },
+    {
+     "label": "预兆",
+     "value": 73
+    },
+    {
+     "label": "灵觉",
+     "value": 78
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7047",
+   "name": "小嶋元太",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 96
+    },
+    {
+     "label": "博士发明",
+     "value": 65
+    },
+    {
+     "label": "推理",
+     "value": 47
+    },
+    {
+     "label": "麻醉针",
+     "value": 50
+    },
+    {
+     "label": "分寸",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 60
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7048",
+   "name": "铃木园子",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "黑衣",
+     "value": 93
+    },
+    {
+     "label": "鉴识",
+     "value": 35
+    },
+    {
+     "label": "麻醉针",
+     "value": 88
+    },
+    {
+     "label": "博士发明",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 53
+    },
+    {
+     "label": "计算",
+     "value": 64
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7049",
+   "name": "本堂瑛祐",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变声",
+     "value": 40
+    },
+    {
+     "label": "追踪",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 83
+    },
+    {
+     "label": "爆发力",
+     "value": 35
+    },
+    {
+     "label": "直觉",
+     "value": 50
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7050",
+   "name": "妃英理",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 85
+    },
+    {
+     "label": "麻醉针",
+     "value": 65
+    },
+    {
+     "label": "变声",
+     "value": 67
+    },
+    {
+     "label": "鉴识",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 30
+    },
+    {
+     "label": "应变",
+     "value": 92
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "detective_conan_7051",
+   "name": "远山和叶",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "麻醉针",
+     "value": 28
+    },
+    {
+     "label": "博士发明",
+     "value": 74
+    },
+    {
+     "label": "黑衣",
+     "value": 63
+    },
+    {
+     "label": "鉴识",
+     "value": 25
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 54
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "detective_conan_7053",
+   "name": "工藤优作",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "黑衣",
+     "value": 30
+    },
+    {
+     "label": "鉴识",
+     "value": 38
+    },
+    {
+     "label": "麻醉针",
+     "value": 63
+    },
+    {
+     "label": "博士发明",
+     "value": 77
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 82
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "detective_conan_7056",
+   "name": "服部平次",
+   "source": "名侦探柯南",
+   "work_id": "detective_conan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "追踪",
+     "value": 49
+    },
+    {
+     "label": "黑衣",
+     "value": 56
+    },
+    {
+     "label": "将棋",
+     "value": 79
+    },
+    {
+     "label": "鉴识",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 64
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  }
+ ]
+}

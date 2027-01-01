@@ -1,0 +1,3437 @@
+{
+ "pack": "pack-022",
+ "cards": [
+  {
+   "id": "eyeshield_21_1649",
+   "name": "小早川瀬那",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 45
+    },
+    {
+     "label": "跑位",
+     "value": 61
+    },
+    {
+     "label": "速度",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    },
+    {
+     "label": "精细",
+     "value": 40
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_1650",
+   "name": "蛭魔妖一",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 40
+    },
+    {
+     "label": "跑位",
+     "value": 91
+    },
+    {
+     "label": "爆发力",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 58
+    },
+    {
+     "label": "气势",
+     "value": 98
+    },
+    {
+     "label": "布局",
+     "value": 40
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_1651",
+   "name": "雷门太郎",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 80
+    },
+    {
+     "label": "战术",
+     "value": 37
+    },
+    {
+     "label": "速度",
+     "value": 98
+    },
+    {
+     "label": "护架",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 43
+    },
+    {
+     "label": "精细",
+     "value": 68
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_6525",
+   "name": "栗田良寛",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "护架",
+     "value": 43
+    },
+    {
+     "label": "跑位",
+     "value": 96
+    },
+    {
+     "label": "美式足球",
+     "value": 97
+    },
+    {
+     "label": "意志",
+     "value": 73
+    },
+    {
+     "label": "灵觉",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 44
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_6557",
+   "name": "姊崎真守",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "护架",
+     "value": 71
+    },
+    {
+     "label": "战术",
+     "value": 41
+    },
+    {
+     "label": "美式足球",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_9127",
+   "name": "赤羽隼人",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "美式足球",
+     "value": 85
+    },
+    {
+     "label": "跑位",
+     "value": 98
+    },
+    {
+     "label": "护架",
+     "value": 34
+    },
+    {
+     "label": "速度",
+     "value": 58
+    },
+    {
+     "label": "洞察",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 48
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_9415",
+   "name": "佐佐木功太郎",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "美式足球",
+     "value": 51
+    },
+    {
+     "label": "速度",
+     "value": 60
+    },
+    {
+     "label": "感知",
+     "value": 45
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_10100",
+   "name": "黑木浩二",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "护架",
+     "value": 41
+    },
+    {
+     "label": "速度",
+     "value": 39
+    },
+    {
+     "label": "战术",
+     "value": 90
+    },
+    {
+     "label": "意志",
+     "value": 66
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    },
+    {
+     "label": "专注",
+     "value": 84
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_21485",
+   "name": "进清十郎",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "护架",
+     "value": 56
+    },
+    {
+     "label": "意志",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 67
+    },
+    {
+     "label": "洞察",
+     "value": 40
+    },
+    {
+     "label": "应变",
+     "value": 65
+    },
+    {
+     "label": "节奏",
+     "value": 78
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_21486",
+   "name": "樱庭春人",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "意志",
+     "value": 25
+    },
+    {
+     "label": "护架",
+     "value": 58
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "手法",
+     "value": 60
+    },
+    {
+     "label": "节奏",
+     "value": 97
+    },
+    {
+     "label": "察言",
+     "value": 43
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "eyeshield_21_38252",
+   "name": "笕骏",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "护架",
+     "value": 27
+    },
+    {
+     "label": "速度",
+     "value": 26
+    },
+    {
+     "label": "战术",
+     "value": 84
+    },
+    {
+     "label": "意志",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 25
+    },
+    {
+     "label": "恢复",
+     "value": 54
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "eyeshield_21_38254",
+   "name": "泷铃音",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 95
+    },
+    {
+     "label": "战术",
+     "value": 35
+    },
+    {
+     "label": "意志",
+     "value": 89
+    },
+    {
+     "label": "美式足球",
+     "value": 69
+    },
+    {
+     "label": "气势",
+     "value": 77
+    },
+    {
+     "label": "压迫感",
+     "value": 69
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "eyeshield_21_58839",
+   "name": "小结大吉",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 52
+    },
+    {
+     "label": "意志",
+     "value": 45
+    },
+    {
+     "label": "跑位",
+     "value": 90
+    },
+    {
+     "label": "说服",
+     "value": 74
+    },
+    {
+     "label": "亲和",
+     "value": 96
+    },
+    {
+     "label": "分寸",
+     "value": 51
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "eyeshield_21_126725",
+   "name": "武蔵厳",
+   "source": "光速蒙面侠21",
+   "work_id": "eyeshield_21",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "速度",
+     "value": 39
+    },
+    {
+     "label": "护架",
+     "value": 55
+    },
+    {
+     "label": "跑位",
+     "value": 92
+    },
+    {
+     "label": "美式足球",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 28
+    },
+    {
+     "label": "分寸",
+     "value": 61
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "quan_zhi_fa_shi_228686",
+   "name": "莫凡",
+   "source": "全职法师",
+   "work_id": "quan_zhi_fa_shi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 74
+    },
+    {
+     "label": "修炼",
+     "value": 54
+    },
+    {
+     "label": "元素",
+     "value": 93
+    },
+    {
+     "label": "义气",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    },
+    {
+     "label": "气场",
+     "value": 46
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "quan_zhi_fa_shi_228687",
+   "name": "穆宁雪",
+   "source": "全职法师",
+   "work_id": "quan_zhi_fa_shi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 80
+    },
+    {
+     "label": "学院",
+     "value": 57
+    },
+    {
+     "label": "修炼",
+     "value": 66
+    },
+    {
+     "label": "召唤",
+     "value": 29
+    },
+    {
+     "label": "洞察",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 37
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "quan_zhi_fa_shi_228688",
+   "name": "叶心夏",
+   "source": "全职法师",
+   "work_id": "quan_zhi_fa_shi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 87
+    },
+    {
+     "label": "元素",
+     "value": 33
+    },
+    {
+     "label": "魔法",
+     "value": 42
+    },
+    {
+     "label": "战斗",
+     "value": 80
+    },
+    {
+     "label": "分寸",
+     "value": 53
+    },
+    {
+     "label": "察言",
+     "value": 43
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "quan_zhi_fa_shi_228689",
+   "name": "张小侯",
+   "source": "全职法师",
+   "work_id": "quan_zhi_fa_shi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 25
+    },
+    {
+     "label": "召唤",
+     "value": 43
+    },
+    {
+     "label": "通感",
+     "value": 39
+    },
+    {
+     "label": "静观",
+     "value": 88
+    },
+    {
+     "label": "预兆",
+     "value": 27
+    },
+    {
+     "label": "耐力",
+     "value": 76
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_76270",
+   "name": "椎名真昼",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "考试",
+     "value": 55
+    },
+    {
+     "label": "温柔",
+     "value": 89
+    },
+    {
+     "label": "家务",
+     "value": 59
+    },
+    {
+     "label": "忍耐",
+     "value": 75
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 75
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_108640",
+   "name": "藤宫周",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 94
+    },
+    {
+     "label": "家务",
+     "value": 84
+    },
+    {
+     "label": "考试",
+     "value": 59
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "抗压",
+     "value": 80
+    },
+    {
+     "label": "忍耐",
+     "value": 27
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_108641",
+   "name": "赤泽树",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 69
+    },
+    {
+     "label": "日常",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 43
+    },
+    {
+     "label": "节奏",
+     "value": 85
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_108642",
+   "name": "白河千歳",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 80
+    },
+    {
+     "label": "日常",
+     "value": 35
+    },
+    {
+     "label": "手法",
+     "value": 47
+    },
+    {
+     "label": "手艺",
+     "value": 72
+    },
+    {
+     "label": "节奏",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_125886",
+   "name": "椎名小夜",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 89
+    },
+    {
+     "label": "家务",
+     "value": 78
+    },
+    {
+     "label": "考试",
+     "value": 86
+    },
+    {
+     "label": "执念",
+     "value": 66
+    },
+    {
+     "label": "抗压",
+     "value": 80
+    },
+    {
+     "label": "预兆",
+     "value": 72
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_126045",
+   "name": "门胁优太",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "考试",
+     "value": 95
+    },
+    {
+     "label": "家务",
+     "value": 51
+    },
+    {
+     "label": "温柔",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    },
+    {
+     "label": "抗压",
+     "value": 58
+    },
+    {
+     "label": "恢复",
+     "value": 52
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_127809",
+   "name": "藤宫志保子",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家务",
+     "value": 84
+    },
+    {
+     "label": "日常",
+     "value": 41
+    },
+    {
+     "label": "考试",
+     "value": 84
+    },
+    {
+     "label": "心动",
+     "value": 57
+    },
+    {
+     "label": "亲和",
+     "value": 27
+    },
+    {
+     "label": "义气",
+     "value": 28
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_127810",
+   "name": "藤宫修斗",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 68
+    },
+    {
+     "label": "考试",
+     "value": 84
+    },
+    {
+     "label": "家务",
+     "value": 39
+    },
+    {
+     "label": "应变",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 33
+    },
+    {
+     "label": "计算",
+     "value": 92
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "otonari_no_tenshi_sama_127834",
+   "name": "东城",
+   "source": "关于邻家的天使大人",
+   "work_id": "otonari_no_tenshi_sama",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "考试",
+     "value": 56
+    },
+    {
+     "label": "便当",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 97
+    },
+    {
+     "label": "胆识",
+     "value": 51
+    },
+    {
+     "label": "爆发力",
+     "value": 68
+    },
+    {
+     "label": "计算",
+     "value": 36
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "haruhi_47",
+   "name": "阿虚",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 29
+    },
+    {
+     "label": "凉宫",
+     "value": 43
+    },
+    {
+     "label": "整活",
+     "value": 91
+    },
+    {
+     "label": "执念",
+     "value": 72
+    },
+    {
+     "label": "沉稳",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "haruhi_48",
+   "name": "凉宫春日",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 49
+    },
+    {
+     "label": "凉宫",
+     "value": 59
+    },
+    {
+     "label": "超自然",
+     "value": 97
+    },
+    {
+     "label": "义气",
+     "value": 91
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    },
+    {
+     "label": "亲和",
+     "value": 72
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "haruhi_49",
+   "name": "长门有希",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 92
+    },
+    {
+     "label": "整活",
+     "value": 27
+    },
+    {
+     "label": "凉宫",
+     "value": 93
+    },
+    {
+     "label": "沉稳",
+     "value": 54
+    },
+    {
+     "label": "韧性",
+     "value": 77
+    },
+    {
+     "label": "抗压",
+     "value": 62
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "haruhi_50",
+   "name": "朝比奈实玖瑠",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 80
+    },
+    {
+     "label": "整活",
+     "value": 64
+    },
+    {
+     "label": "凉宫",
+     "value": 34
+    },
+    {
+     "label": "义气",
+     "value": 63
+    },
+    {
+     "label": "分寸",
+     "value": 85
+    },
+    {
+     "label": "亲和",
+     "value": 96
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_51",
+   "name": "古泉一树",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 95
+    },
+    {
+     "label": "社团",
+     "value": 50
+    },
+    {
+     "label": "宇宙",
+     "value": 53
+    },
+    {
+     "label": "沉稳",
+     "value": 47
+    },
+    {
+     "label": "恢复",
+     "value": 77
+    },
+    {
+     "label": "抗压",
+     "value": 91
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_6492",
+   "name": "凉宫春日团",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 90
+    },
+    {
+     "label": "宇宙",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 95
+    },
+    {
+     "label": "耐力",
+     "value": 78
+    },
+    {
+     "label": "应变",
+     "value": 30
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2204",
+   "name": "鹤屋",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 87
+    },
+    {
+     "label": "凉宫",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 50
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    },
+    {
+     "label": "平衡",
+     "value": 26
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2264",
+   "name": "朝仓凉子",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 47
+    },
+    {
+     "label": "社团",
+     "value": 70
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "记忆",
+     "value": 37
+    },
+    {
+     "label": "布局",
+     "value": 59
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2274",
+   "name": "国木田",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凉宫",
+     "value": 71
+    },
+    {
+     "label": "吐槽",
+     "value": 49
+    },
+    {
+     "label": "忍耐",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 25
+    },
+    {
+     "label": "执念",
+     "value": 72
+    },
+    {
+     "label": "静观",
+     "value": 91
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2279",
+   "name": "谷口",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "社团",
+     "value": 42
+    },
+    {
+     "label": "宇宙",
+     "value": 92
+    },
+    {
+     "label": "吐槽",
+     "value": 66
+    },
+    {
+     "label": "隐秘",
+     "value": 42
+    },
+    {
+     "label": "灵觉",
+     "value": 52
+    },
+    {
+     "label": "感知",
+     "value": 29
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2305",
+   "name": "喜绿江美里",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 46
+    },
+    {
+     "label": "吐槽",
+     "value": 51
+    },
+    {
+     "label": "整活",
+     "value": 75
+    },
+    {
+     "label": "宇宙",
+     "value": 94
+    },
+    {
+     "label": "手法",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 55
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2307",
+   "name": "阿虚的妹妹",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "社团",
+     "value": 52
+    },
+    {
+     "label": "整活",
+     "value": 46
+    },
+    {
+     "label": "执念",
+     "value": 78
+    },
+    {
+     "label": "恢复",
+     "value": 40
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    },
+    {
+     "label": "隐秘",
+     "value": 82
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2309",
+   "name": "电脑研究社社长",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 75
+    },
+    {
+     "label": "超自然",
+     "value": 87
+    },
+    {
+     "label": "凉宫",
+     "value": 48
+    },
+    {
+     "label": "耐力",
+     "value": 69
+    },
+    {
+     "label": "直觉",
+     "value": 59
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "haruhi_2636",
+   "name": "榎本美夕纪",
+   "source": "凉宫春日的忧郁",
+   "work_id": "haruhi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "超自然",
+     "value": 62
+    },
+    {
+     "label": "凉宫",
+     "value": 74
+    },
+    {
+     "label": "整活",
+     "value": 86
+    },
+    {
+     "label": "布局",
+     "value": 74
+    },
+    {
+     "label": "计算",
+     "value": 30
+    },
+    {
+     "label": "精细",
+     "value": 91
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "tu_bian_ying_xiong_59853",
+   "name": "伢叔",
+   "source": "凸变英雄",
+   "work_id": "tu_bian_ying_xiong",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "热血",
+     "value": 86
+    },
+    {
+     "label": "变身",
+     "value": 71
+    },
+    {
+     "label": "成长",
+     "value": 70
+    },
+    {
+     "label": "抗压",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 41
+    },
+    {
+     "label": "韧性",
+     "value": 27
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "tu_bian_ying_xiong_59854",
+   "name": "姜辰敏",
+   "source": "凸变英雄",
+   "work_id": "tu_bian_ying_xiong",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 89
+    },
+    {
+     "label": "科幻",
+     "value": 89
+    },
+    {
+     "label": "英雄",
+     "value": 57
+    },
+    {
+     "label": "谈判",
+     "value": 35
+    },
+    {
+     "label": "洞察",
+     "value": 62
+    },
+    {
+     "label": "布局",
+     "value": 44
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "tu_bian_ying_xiong_47151",
+   "name": "美少女",
+   "source": "凸变英雄",
+   "work_id": "tu_bian_ying_xiong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "英雄",
+     "value": 47
+    },
+    {
+     "label": "变身",
+     "value": 70
+    },
+    {
+     "label": "搞笑",
+     "value": 90
+    },
+    {
+     "label": "成长",
+     "value": 73
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    },
+    {
+     "label": "恢复",
+     "value": 36
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "tu_bian_ying_xiong_59855",
+   "name": "王子",
+   "source": "凸变英雄",
+   "work_id": "tu_bian_ying_xiong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 67
+    },
+    {
+     "label": "成长",
+     "value": 86
+    },
+    {
+     "label": "科幻",
+     "value": 79
+    },
+    {
+     "label": "热血",
+     "value": 69
+    },
+    {
+     "label": "节奏",
+     "value": 48
+    },
+    {
+     "label": "手法",
+     "value": 58
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "tu_bian_ying_xiong_62017",
+   "name": "老王",
+   "source": "凸变英雄",
+   "work_id": "tu_bian_ying_xiong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 33
+    },
+    {
+     "label": "英雄",
+     "value": 51
+    },
+    {
+     "label": "洞察",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 31
+    },
+    {
+     "label": "精细",
+     "value": 83
+    },
+    {
+     "label": "手法",
+     "value": 38
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_48621",
+   "name": "金",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 85
+    },
+    {
+     "label": "元力",
+     "value": 67
+    },
+    {
+     "label": "少年",
+     "value": 30
+    },
+    {
+     "label": "韧性",
+     "value": 47
+    },
+    {
+     "label": "执念",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 66
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_48625",
+   "name": "格瑞",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "凹凸",
+     "value": 42
+    },
+    {
+     "label": "少年",
+     "value": 91
+    },
+    {
+     "label": "沉稳",
+     "value": 33
+    },
+    {
+     "label": "韧性",
+     "value": 95
+    },
+    {
+     "label": "抗压",
+     "value": 71
+    },
+    {
+     "label": "通感",
+     "value": 50
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_48635",
+   "name": "紫堂幻",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "凹凸",
+     "value": 56
+    },
+    {
+     "label": "少年",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    },
+    {
+     "label": "气势",
+     "value": 82
+    },
+    {
+     "label": "计算",
+     "value": 71
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_48636",
+   "name": "凯莉",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 39
+    },
+    {
+     "label": "少年",
+     "value": 87
+    },
+    {
+     "label": "元力",
+     "value": 45
+    },
+    {
+     "label": "义气",
+     "value": 39
+    },
+    {
+     "label": "察言",
+     "value": 42
+    },
+    {
+     "label": "气场",
+     "value": 90
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_51589",
+   "name": "丹尼尔",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 82
+    },
+    {
+     "label": "参赛",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    },
+    {
+     "label": "谈判",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 68
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58844",
+   "name": "鬼狐天冲",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凹凸",
+     "value": 34
+    },
+    {
+     "label": "参赛",
+     "value": 65
+    },
+    {
+     "label": "伙伴",
+     "value": 26
+    },
+    {
+     "label": "计算",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 60
+    },
+    {
+     "label": "精细",
+     "value": 47
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58845",
+   "name": "嘉德罗斯",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "参赛",
+     "value": 56
+    },
+    {
+     "label": "少年",
+     "value": 84
+    },
+    {
+     "label": "伙伴",
+     "value": 89
+    },
+    {
+     "label": "战斗",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 28
+    },
+    {
+     "label": "耐力",
+     "value": 44
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58846",
+   "name": "雷狮",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "元力",
+     "value": 69
+    },
+    {
+     "label": "战斗",
+     "value": 95
+    },
+    {
+     "label": "少年",
+     "value": 87
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    },
+    {
+     "label": "压迫感",
+     "value": 51
+    },
+    {
+     "label": "耐力",
+     "value": 33
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58847",
+   "name": "黑洞",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "伙伴",
+     "value": 28
+    },
+    {
+     "label": "少年",
+     "value": 54
+    },
+    {
+     "label": "参赛",
+     "value": 73
+    },
+    {
+     "label": "元力",
+     "value": 26
+    },
+    {
+     "label": "恢复",
+     "value": 70
+    },
+    {
+     "label": "执念",
+     "value": 96
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58848",
+   "name": "卡米尔",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "凹凸",
+     "value": 62
+    },
+    {
+     "label": "伙伴",
+     "value": 48
+    },
+    {
+     "label": "参赛",
+     "value": 94
+    },
+    {
+     "label": "爆发力",
+     "value": 58
+    },
+    {
+     "label": "直觉",
+     "value": 65
+    },
+    {
+     "label": "气势",
+     "value": 67
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_58849",
+   "name": "佩利",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 28
+    },
+    {
+     "label": "凹凸",
+     "value": 44
+    },
+    {
+     "label": "元力",
+     "value": 68
+    },
+    {
+     "label": "参赛",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 41
+    },
+    {
+     "label": "计算",
+     "value": 87
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_68765",
+   "name": "艾比",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少年",
+     "value": 86
+    },
+    {
+     "label": "元力",
+     "value": 59
+    },
+    {
+     "label": "战斗",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 72
+    },
+    {
+     "label": "察言",
+     "value": 60
+    },
+    {
+     "label": "说服",
+     "value": 60
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_68766",
+   "name": "埃米",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "参赛",
+     "value": 80
+    },
+    {
+     "label": "战斗",
+     "value": 98
+    },
+    {
+     "label": "恢复",
+     "value": 93
+    },
+    {
+     "label": "沉稳",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 46
+    },
+    {
+     "label": "静观",
+     "value": 69
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "ao_tu_shi_jie_68768",
+   "name": "帕洛斯",
+   "source": "凹凸世界",
+   "work_id": "ao_tu_shi_jie",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "参赛",
+     "value": 52
+    },
+    {
+     "label": "凹凸",
+     "value": 44
+    },
+    {
+     "label": "伙伴",
+     "value": 35
+    },
+    {
+     "label": "灵觉",
+     "value": 60
+    },
+    {
+     "label": "感知",
+     "value": 93
+    },
+    {
+     "label": "通感",
+     "value": 93
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "jian_lai_168727",
+   "name": "陈平安",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "机缘",
+     "value": 66
+    },
+    {
+     "label": "道理",
+     "value": 44
+    },
+    {
+     "label": "远游",
+     "value": 65
+    },
+    {
+     "label": "剑术",
+     "value": 89
+    },
+    {
+     "label": "通感",
+     "value": 87
+    },
+    {
+     "label": "感知",
+     "value": 62
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_168728",
+   "name": "宁姚",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "机缘",
+     "value": 95
+    },
+    {
+     "label": "剑术",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 70
+    },
+    {
+     "label": "手法",
+     "value": 57
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "亲和",
+     "value": 33
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_168729",
+   "name": "齐静春",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "远游",
+     "value": 52
+    },
+    {
+     "label": "机缘",
+     "value": 95
+    },
+    {
+     "label": "剑道",
+     "value": 69
+    },
+    {
+     "label": "抗压",
+     "value": 43
+    },
+    {
+     "label": "执念",
+     "value": 82
+    },
+    {
+     "label": "感知",
+     "value": 63
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172992",
+   "name": "刘羡阳",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气运",
+     "value": 79
+    },
+    {
+     "label": "剑术",
+     "value": 45
+    },
+    {
+     "label": "道理",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 27
+    },
+    {
+     "label": "通感",
+     "value": 52
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172993",
+   "name": "顾璨",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气运",
+     "value": 55
+    },
+    {
+     "label": "剑术",
+     "value": 79
+    },
+    {
+     "label": "道理",
+     "value": 61
+    },
+    {
+     "label": "洞察",
+     "value": 88
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 36
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172994",
+   "name": "阮秀",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气运",
+     "value": 75
+    },
+    {
+     "label": "剑术",
+     "value": 79
+    },
+    {
+     "label": "道理",
+     "value": 32
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    },
+    {
+     "label": "气势",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172995",
+   "name": "李宝瓶",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气运",
+     "value": 41
+    },
+    {
+     "label": "剑道",
+     "value": 53
+    },
+    {
+     "label": "剑术",
+     "value": 47
+    },
+    {
+     "label": "远游",
+     "value": 78
+    },
+    {
+     "label": "静观",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 86
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172996",
+   "name": "王朱",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 71
+    },
+    {
+     "label": "剑道",
+     "value": 90
+    },
+    {
+     "label": "气运",
+     "value": 63
+    },
+    {
+     "label": "机缘",
+     "value": 26
+    },
+    {
+     "label": "计算",
+     "value": 95
+    },
+    {
+     "label": "记忆",
+     "value": 48
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172997",
+   "name": "宋集薪",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气运",
+     "value": 62
+    },
+    {
+     "label": "道理",
+     "value": 32
+    },
+    {
+     "label": "剑术",
+     "value": 95
+    },
+    {
+     "label": "预兆",
+     "value": 98
+    },
+    {
+     "label": "灵觉",
+     "value": 38
+    },
+    {
+     "label": "通感",
+     "value": 40
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172998",
+   "name": "崔瀺",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "道理",
+     "value": 93
+    },
+    {
+     "label": "气运",
+     "value": 50
+    },
+    {
+     "label": "剑术",
+     "value": 46
+    },
+    {
+     "label": "平衡",
+     "value": 30
+    },
+    {
+     "label": "精细",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 65
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "jian_lai_172999",
+   "name": "马苦玄",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 95
+    },
+    {
+     "label": "远游",
+     "value": 78
+    },
+    {
+     "label": "道理",
+     "value": 68
+    },
+    {
+     "label": "机缘",
+     "value": 43
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 60
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "jian_lai_173000",
+   "name": "剑灵",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 97
+    },
+    {
+     "label": "道理",
+     "value": 32
+    },
+    {
+     "label": "气运",
+     "value": 44
+    },
+    {
+     "label": "专注",
+     "value": 54
+    },
+    {
+     "label": "节奏",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 56
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "jian_lai_195911",
+   "name": "宋长镜",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机缘",
+     "value": 47
+    },
+    {
+     "label": "气运",
+     "value": 90
+    },
+    {
+     "label": "剑道",
+     "value": 69
+    },
+    {
+     "label": "剑术",
+     "value": 85
+    },
+    {
+     "label": "静观",
+     "value": 62
+    },
+    {
+     "label": "灵觉",
+     "value": 25
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "jian_lai_195912",
+   "name": "陆沉",
+   "source": "剑来",
+   "work_id": "jian_lai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑道",
+     "value": 78
+    },
+    {
+     "label": "远游",
+     "value": 46
+    },
+    {
+     "label": "机缘",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 60
+    },
+    {
+     "label": "手法",
+     "value": 38
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87725",
+   "name": "沈剑心",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "轻功",
+     "value": 76
+    },
+    {
+     "label": "江湖",
+     "value": 86
+    },
+    {
+     "label": "搞笑",
+     "value": 83
+    },
+    {
+     "label": "镖局",
+     "value": 25
+    },
+    {
+     "label": "爆发力",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 50
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_86951",
+   "name": "裴元",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "镖局",
+     "value": 88
+    },
+    {
+     "label": "搞笑",
+     "value": 91
+    },
+    {
+     "label": "江湖",
+     "value": 80
+    },
+    {
+     "label": "轻功",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 68
+    },
+    {
+     "label": "义气",
+     "value": 66
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87082",
+   "name": "李复",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "轻功",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 97
+    },
+    {
+     "label": "侠义",
+     "value": 78
+    },
+    {
+     "label": "镖局",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 25
+    },
+    {
+     "label": "感知",
+     "value": 79
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87726",
+   "name": "叶英",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 63
+    },
+    {
+     "label": "轻功",
+     "value": 31
+    },
+    {
+     "label": "侠义",
+     "value": 58
+    },
+    {
+     "label": "静观",
+     "value": 27
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 92
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87727",
+   "name": "祁进",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 88
+    },
+    {
+     "label": "轻功",
+     "value": 92
+    },
+    {
+     "label": "江湖",
+     "value": 63
+    },
+    {
+     "label": "搞笑",
+     "value": 79
+    },
+    {
+     "label": "记忆",
+     "value": 47
+    },
+    {
+     "label": "计算",
+     "value": 58
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87728",
+   "name": "谷之岚",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 79
+    },
+    {
+     "label": "侠义",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 32
+    },
+    {
+     "label": "说服",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 94
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "shen_jian_xin_87729",
+   "name": "李忘生",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侠义",
+     "value": 26
+    },
+    {
+     "label": "搞笑",
+     "value": 90
+    },
+    {
+     "label": "轻功",
+     "value": 41
+    },
+    {
+     "label": "气势",
+     "value": 42
+    },
+    {
+     "label": "胆识",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 92
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87730",
+   "name": "唐简",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侠义",
+     "value": 70
+    },
+    {
+     "label": "镖局",
+     "value": 48
+    },
+    {
+     "label": "搞笑",
+     "value": 65
+    },
+    {
+     "label": "江湖",
+     "value": 85
+    },
+    {
+     "label": "手法",
+     "value": 26
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87731",
+   "name": "于睿",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侠义",
+     "value": 58
+    },
+    {
+     "label": "搞笑",
+     "value": 70
+    },
+    {
+     "label": "轻功",
+     "value": 45
+    },
+    {
+     "label": "义气",
+     "value": 77
+    },
+    {
+     "label": "亲和",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 77
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87732",
+   "name": "姬别情",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 59
+    },
+    {
+     "label": "搞笑",
+     "value": 50
+    },
+    {
+     "label": "镖局",
+     "value": 58
+    },
+    {
+     "label": "侠义",
+     "value": 97
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 52
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87733",
+   "name": "东方宇轩",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 95
+    },
+    {
+     "label": "镖局",
+     "value": 28
+    },
+    {
+     "label": "剑术",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 44
+    },
+    {
+     "label": "忍耐",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 58
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87735",
+   "name": "叶炜",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "轻功",
+     "value": 30
+    },
+    {
+     "label": "搞笑",
+     "value": 60
+    },
+    {
+     "label": "侠义",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 98
+    },
+    {
+     "label": "恢复",
+     "value": 89
+    },
+    {
+     "label": "抗压",
+     "value": 77
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_87736",
+   "name": "叶芷青",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "侠义",
+     "value": 43
+    },
+    {
+     "label": "搞笑",
+     "value": 96
+    },
+    {
+     "label": "轻功",
+     "value": 45
+    },
+    {
+     "label": "感知",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 39
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "shen_jian_xin_114459",
+   "name": "阿萨辛",
+   "source": "剑网3·侠肝义胆沈剑心",
+   "work_id": "shen_jian_xin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 57
+    },
+    {
+     "label": "轻功",
+     "value": 93
+    },
+    {
+     "label": "剑术",
+     "value": 95
+    },
+    {
+     "label": "侠义",
+     "value": 54
+    },
+    {
+     "label": "说服",
+     "value": 61
+    },
+    {
+     "label": "分寸",
+     "value": 66
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  }
+ ]
+}

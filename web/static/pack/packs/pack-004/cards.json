@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-004",
+ "cards": [
+  {
+   "id": "naruto_2162",
+   "name": "漩涡鸣人",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "分身术",
+     "value": 96
+    },
+    {
+     "label": "火之意志",
+     "value": 57
+    },
+    {
+     "label": "瞳术",
+     "value": 45
+    },
+    {
+     "label": "忍术",
+     "value": 76
+    },
+    {
+     "label": "节奏",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 60
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6500",
+   "name": "宇智波佐助",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 38
+    },
+    {
+     "label": "火之意志",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 74
+    },
+    {
+     "label": "手法",
+     "value": 97
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 59
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6536",
+   "name": "旗木卡卡西",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "忍术",
+     "value": 27
+    },
+    {
+     "label": "火之意志",
+     "value": 94
+    },
+    {
+     "label": "查克拉量",
+     "value": 43
+    },
+    {
+     "label": "体术",
+     "value": 71
+    },
+    {
+     "label": "节奏",
+     "value": 93
+    },
+    {
+     "label": "手法",
+     "value": 67
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6827",
+   "name": "春野樱",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "查克拉",
+     "value": 88
+    },
+    {
+     "label": "分身术",
+     "value": 61
+    },
+    {
+     "label": "瞳术",
+     "value": 53
+    },
+    {
+     "label": "羁绊",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 33
+    },
+    {
+     "label": "察言",
+     "value": 71
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6309",
+   "name": "手鞠",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "瞳术",
+     "value": 70
+    },
+    {
+     "label": "羁绊",
+     "value": 90
+    },
+    {
+     "label": "查克拉",
+     "value": 41
+    },
+    {
+     "label": "分身术",
+     "value": 93
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    },
+    {
+     "label": "手艺",
+     "value": 72
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6511",
+   "name": "自来也",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "忍术",
+     "value": 75
+    },
+    {
+     "label": "分身术",
+     "value": 97
+    },
+    {
+     "label": "体术",
+     "value": 28
+    },
+    {
+     "label": "瞳术",
+     "value": 55
+    },
+    {
+     "label": "压迫感",
+     "value": 88
+    },
+    {
+     "label": "直觉",
+     "value": 68
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6540",
+   "name": "日向雏田",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 29
+    },
+    {
+     "label": "查克拉量",
+     "value": 91
+    },
+    {
+     "label": "瞳术",
+     "value": 34
+    },
+    {
+     "label": "体术",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 60
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6543",
+   "name": "我爱罗",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "忍术",
+     "value": 86
+    },
+    {
+     "label": "瞳术",
+     "value": 32
+    },
+    {
+     "label": "火之意志",
+     "value": 26
+    },
+    {
+     "label": "分身术",
+     "value": 57
+    },
+    {
+     "label": "灵觉",
+     "value": 89
+    },
+    {
+     "label": "静观",
+     "value": 54
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6833",
+   "name": "油女志乃",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "忍术",
+     "value": 74
+    },
+    {
+     "label": "火之意志",
+     "value": 95
+    },
+    {
+     "label": "查克拉量",
+     "value": 26
+    },
+    {
+     "label": "体术",
+     "value": 45
+    },
+    {
+     "label": "亲和",
+     "value": 60
+    },
+    {
+     "label": "察言",
+     "value": 93
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6854",
+   "name": "猿飞阿斯玛",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "分身术",
+     "value": 90
+    },
+    {
+     "label": "瞳术",
+     "value": 97
+    },
+    {
+     "label": "羁绊",
+     "value": 58
+    },
+    {
+     "label": "查克拉",
+     "value": 52
+    },
+    {
+     "label": "压迫感",
+     "value": 49
+    },
+    {
+     "label": "爆发力",
+     "value": 47
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "naruto_6911",
+   "name": "宇智波鼬",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "瞳术",
+     "value": 87
+    },
+    {
+     "label": "体术",
+     "value": 41
+    },
+    {
+     "label": "分身术",
+     "value": 92
+    },
+    {
+     "label": "忍术",
+     "value": 61
+    },
+    {
+     "label": "义气",
+     "value": 28
+    },
+    {
+     "label": "察言",
+     "value": 35
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "naruto_7351",
+   "name": "干柿鬼鲛",
+   "source": "火影忍者",
+   "work_id": "naruto",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 84
+    },
+    {
+     "label": "火之意志",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 93
+    },
+    {
+     "label": "恢复",
+     "value": 31
+    },
+    {
+     "label": "忍耐",
+     "value": 50
+    },
+    {
+     "label": "通感",
+     "value": 34
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "xiong_chu_mo_78379",
+   "name": "光头强",
+   "source": "熊出没",
+   "work_id": "xiong_chu_mo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "发明",
+     "value": 91
+    },
+    {
+     "label": "光头强",
+     "value": 85
+    },
+    {
+     "label": "熊掌",
+     "value": 64
+    },
+    {
+     "label": "计算",
+     "value": 47
+    },
+    {
+     "label": "布局",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 64
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "xiong_chu_mo_78380",
+   "name": "熊大",
+   "source": "熊出没",
+   "work_id": "xiong_chu_mo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 95
+    },
+    {
+     "label": "熊掌",
+     "value": 89
+    },
+    {
+     "label": "静观",
+     "value": 79
+    },
+    {
+     "label": "感知",
+     "value": 35
+    },
+    {
+     "label": "隐秘",
+     "value": 25
+    },
+    {
+     "label": "直觉",
+     "value": 65
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "xiong_chu_mo_78381",
+   "name": "熊二",
+   "source": "熊出没",
+   "work_id": "xiong_chu_mo",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 71
+    },
+    {
+     "label": "熊掌",
+     "value": 52
+    },
+    {
+     "label": "节奏",
+     "value": 63
+    },
+    {
+     "label": "手艺",
+     "value": 68
+    },
+    {
+     "label": "手法",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 55
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "xiong_chu_mo_78382",
+   "name": "蹦蹦",
+   "source": "熊出没",
+   "work_id": "xiong_chu_mo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光头强",
+     "value": 44
+    },
+    {
+     "label": "伐木",
+     "value": 25
+    },
+    {
+     "label": "熊掌",
+     "value": 82
+    },
+    {
+     "label": "森林",
+     "value": 71
+    },
+    {
+     "label": "静观",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 27
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "xiong_chu_mo_78385",
+   "name": "吉吉",
+   "source": "熊出没",
+   "work_id": "xiong_chu_mo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "森林",
+     "value": 47
+    },
+    {
+     "label": "逃命",
+     "value": 96
+    },
+    {
+     "label": "伐木",
+     "value": 87
+    },
+    {
+     "label": "灵觉",
+     "value": 64
+    },
+    {
+     "label": "通感",
+     "value": 31
+    },
+    {
+     "label": "预兆",
+     "value": 68
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "tom_and_jerry_14401",
+   "name": "汤姆",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "陷阱",
+     "value": 26
+    },
+    {
+     "label": "奶酪",
+     "value": 59
+    },
+    {
+     "label": "弹跳",
+     "value": 49
+    },
+    {
+     "label": "整蛊",
+     "value": 42
+    },
+    {
+     "label": "直觉",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 90
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "tom_and_jerry_14402",
+   "name": "杰瑞",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "惨叫",
+     "value": 83
+    },
+    {
+     "label": "陷阱",
+     "value": 30
+    },
+    {
+     "label": "弹跳",
+     "value": 47
+    },
+    {
+     "label": "谈判",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 47
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "tom_and_jerry_127389",
+   "name": "德鲁比",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "陷阱",
+     "value": 46
+    },
+    {
+     "label": "整蛊",
+     "value": 88
+    },
+    {
+     "label": "手艺",
+     "value": 39
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 67
+    },
+    {
+     "label": "义气",
+     "value": 69
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "tom_and_jerry_215755",
+   "name": "巴尼熊",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "追逐",
+     "value": 36
+    },
+    {
+     "label": "整蛊",
+     "value": 73
+    },
+    {
+     "label": "奶酪",
+     "value": 83
+    },
+    {
+     "label": "忍耐",
+     "value": 32
+    },
+    {
+     "label": "沉稳",
+     "value": 32
+    },
+    {
+     "label": "预兆",
+     "value": 93
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_24335",
+   "name": "斯派克",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "惨叫",
+     "value": 82
+    },
+    {
+     "label": "追逐",
+     "value": 88
+    },
+    {
+     "label": "陷阱",
+     "value": 55
+    },
+    {
+     "label": "奶酪",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 31
+    },
+    {
+     "label": "专注",
+     "value": 37
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_111735",
+   "name": "泰克",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "陷阱",
+     "value": 61
+    },
+    {
+     "label": "追逐",
+     "value": 54
+    },
+    {
+     "label": "惨叫",
+     "value": 84
+    },
+    {
+     "label": "整蛊",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 45
+    },
+    {
+     "label": "专注",
+     "value": 98
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_115800",
+   "name": "泰菲",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "惨叫",
+     "value": 66
+    },
+    {
+     "label": "陷阱",
+     "value": 69
+    },
+    {
+     "label": "弹跳",
+     "value": 87
+    },
+    {
+     "label": "通感",
+     "value": 25
+    },
+    {
+     "label": "感知",
+     "value": 79
+    },
+    {
+     "label": "灵觉",
+     "value": 60
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127382",
+   "name": "乔治",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "惨叫",
+     "value": 55
+    },
+    {
+     "label": "陷阱",
+     "value": 42
+    },
+    {
+     "label": "弹跳",
+     "value": 45
+    },
+    {
+     "label": "手法",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127383",
+   "name": "两只鞋太太",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整蛊",
+     "value": 87
+    },
+    {
+     "label": "追逐",
+     "value": 76
+    },
+    {
+     "label": "奶酪",
+     "value": 59
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "布局",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 32
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127384",
+   "name": "布奇",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整蛊",
+     "value": 56
+    },
+    {
+     "label": "追逐",
+     "value": 63
+    },
+    {
+     "label": "奶酪",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 82
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    },
+    {
+     "label": "恢复",
+     "value": 63
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127385",
+   "name": "图多尔斯",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "追逐",
+     "value": 62
+    },
+    {
+     "label": "整蛊",
+     "value": 41
+    },
+    {
+     "label": "奶酪",
+     "value": 93
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 96
+    },
+    {
+     "label": "气场",
+     "value": 70
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127386",
+   "name": "闪电",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "弹跳",
+     "value": 97
+    },
+    {
+     "label": "陷阱",
+     "value": 62
+    },
+    {
+     "label": "惨叫",
+     "value": 86
+    },
+    {
+     "label": "直觉",
+     "value": 51
+    },
+    {
+     "label": "耐力",
+     "value": 38
+    },
+    {
+     "label": "爆发力",
+     "value": 33
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127387",
+   "name": "托普西",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "惨叫",
+     "value": 87
+    },
+    {
+     "label": "弹跳",
+     "value": 75
+    },
+    {
+     "label": "陷阱",
+     "value": 75
+    },
+    {
+     "label": "节奏",
+     "value": 75
+    },
+    {
+     "label": "手艺",
+     "value": 88
+    },
+    {
+     "label": "手法",
+     "value": 35
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "tom_and_jerry_127388",
+   "name": "夸克鸭",
+   "source": "猫和老鼠",
+   "work_id": "tom_and_jerry",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "追逐",
+     "value": 79
+    },
+    {
+     "label": "弹跳",
+     "value": 66
+    },
+    {
+     "label": "布局",
+     "value": 74
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    },
+    {
+     "label": "记忆",
+     "value": 82
+    },
+    {
+     "label": "专注",
+     "value": 63
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_18866",
+   "name": "胡迪",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "主人",
+     "value": 28
+    },
+    {
+     "label": "胡迪",
+     "value": 59
+    },
+    {
+     "label": "计算",
+     "value": 30
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "应变",
+     "value": 86
+    },
+    {
+     "label": "平衡",
+     "value": 74
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_91436",
+   "name": "巴斯光年",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "太空",
+     "value": 72
+    },
+    {
+     "label": "冒险",
+     "value": 40
+    },
+    {
+     "label": "胡迪",
+     "value": 66
+    },
+    {
+     "label": "爆发力",
+     "value": 34
+    },
+    {
+     "label": "气势",
+     "value": 93
+    },
+    {
+     "label": "直觉",
+     "value": 29
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_91435",
+   "name": "战斗卡尔",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "玩具",
+     "value": 57
+    },
+    {
+     "label": "主人",
+     "value": 96
+    },
+    {
+     "label": "牛仔",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 43
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 84
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_215804",
+   "name": "火腿",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "太空",
+     "value": 27
+    },
+    {
+     "label": "冒险",
+     "value": 26
+    },
+    {
+     "label": "胡迪",
+     "value": 48
+    },
+    {
+     "label": "恢复",
+     "value": 73
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    },
+    {
+     "label": "预兆",
+     "value": 82
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_215805",
+   "name": "抱抱龙",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太空",
+     "value": 95
+    },
+    {
+     "label": "胡迪",
+     "value": 68
+    },
+    {
+     "label": "冒险",
+     "value": 38
+    },
+    {
+     "label": "通感",
+     "value": 97
+    },
+    {
+     "label": "静观",
+     "value": 26
+    },
+    {
+     "label": "预兆",
+     "value": 46
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_215806",
+   "name": "弹簧狗",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太空",
+     "value": 80
+    },
+    {
+     "label": "胡迪",
+     "value": 78
+    },
+    {
+     "label": "冒险",
+     "value": 76
+    },
+    {
+     "label": "灵觉",
+     "value": 71
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 97
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_215807",
+   "name": "蛋头先生",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "冒险",
+     "value": 71
+    },
+    {
+     "label": "玩具",
+     "value": 96
+    },
+    {
+     "label": "胡迪",
+     "value": 45
+    },
+    {
+     "label": "牛仔",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 94
+    },
+    {
+     "label": "手艺",
+     "value": 71
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "toy_story_215808",
+   "name": "牧羊女",
+   "source": "玩具总动员",
+   "work_id": "toy_story",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "主人",
+     "value": 87
+    },
+    {
+     "label": "牛仔",
+     "value": 47
+    },
+    {
+     "label": "玩具",
+     "value": 76
+    },
+    {
+     "label": "感知",
+     "value": 32
+    },
+    {
+     "label": "隐秘",
+     "value": 78
+    },
+    {
+     "label": "静观",
+     "value": 77
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "rick_and_morty_51183",
+   "name": "瑞克·桑切斯",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "酒量",
+     "value": 80
+    },
+    {
+     "label": "乱来",
+     "value": 47
+    },
+    {
+     "label": "科学",
+     "value": 94
+    },
+    {
+     "label": "精细",
+     "value": 37
+    },
+    {
+     "label": "专注",
+     "value": 93
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "rick_and_morty_51192",
+   "name": "莫蒂·史密斯",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 74
+    },
+    {
+     "label": "酒量",
+     "value": 58
+    },
+    {
+     "label": "嘴炮",
+     "value": 91
+    },
+    {
+     "label": "乱来",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 25
+    },
+    {
+     "label": "说服",
+     "value": 70
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_54488",
+   "name": "贝丝·史密斯",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "科学",
+     "value": 26
+    },
+    {
+     "label": "传送门",
+     "value": 75
+    },
+    {
+     "label": "乱来",
+     "value": 91
+    },
+    {
+     "label": "嘴炮",
+     "value": 87
+    },
+    {
+     "label": "执念",
+     "value": 46
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_54489",
+   "name": "杰瑞·史密斯",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "嘴炮",
+     "value": 54
+    },
+    {
+     "label": "科学",
+     "value": 90
+    },
+    {
+     "label": "亲和",
+     "value": 37
+    },
+    {
+     "label": "义气",
+     "value": 43
+    },
+    {
+     "label": "气场",
+     "value": 62
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_54490",
+   "name": "萨默·史密斯",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乱来",
+     "value": 54
+    },
+    {
+     "label": "酒量",
+     "value": 59
+    },
+    {
+     "label": "科学",
+     "value": 69
+    },
+    {
+     "label": "洞察",
+     "value": 92
+    },
+    {
+     "label": "记忆",
+     "value": 62
+    },
+    {
+     "label": "节奏",
+     "value": 87
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109407",
+   "name": "杰西卡",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "科学",
+     "value": 47
+    },
+    {
+     "label": "嘴炮",
+     "value": 45
+    },
+    {
+     "label": "胆识",
+     "value": 70
+    },
+    {
+     "label": "直觉",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 54
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109408",
+   "name": "弗兰克·帕利基",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 79
+    },
+    {
+     "label": "乱来",
+     "value": 59
+    },
+    {
+     "label": "胆识",
+     "value": 52
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109409",
+   "name": "布拉德",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "嘴炮",
+     "value": 38
+    },
+    {
+     "label": "传送门",
+     "value": 91
+    },
+    {
+     "label": "平行宇宙",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 66
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109410",
+   "name": "嗅嗅",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 87
+    },
+    {
+     "label": "传送门",
+     "value": 54
+    },
+    {
+     "label": "嘴炮",
+     "value": 32
+    },
+    {
+     "label": "抗压",
+     "value": 32
+    },
+    {
+     "label": "执念",
+     "value": 91
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109411",
+   "name": "小莫蒂",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "科学",
+     "value": 74
+    },
+    {
+     "label": "乱来",
+     "value": 73
+    },
+    {
+     "label": "酒量",
+     "value": 55
+    },
+    {
+     "label": "灵觉",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 61
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109412",
+   "name": "尼德福先生",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "酒量",
+     "value": 39
+    },
+    {
+     "label": "科学",
+     "value": 65
+    },
+    {
+     "label": "乱来",
+     "value": 98
+    },
+    {
+     "label": "平衡",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 51
+    },
+    {
+     "label": "专注",
+     "value": 38
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "rick_and_morty_109413",
+   "name": "泰特",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 49
+    },
+    {
+     "label": "乱来",
+     "value": 76
+    },
+    {
+     "label": "感知",
+     "value": 67
+    },
+    {
+     "label": "灵觉",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 69
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "rick_and_morty_109414",
+   "name": "塔米",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乱来",
+     "value": 68
+    },
+    {
+     "label": "酒量",
+     "value": 64
+    },
+    {
+     "label": "科学",
+     "value": 94
+    },
+    {
+     "label": "直觉",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    },
+    {
+     "label": "谈判",
+     "value": 42
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "rick_and_morty_109415",
+   "name": "斯克罗皮",
+   "source": "瑞克和莫蒂",
+   "work_id": "rick_and_morty",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "酒量",
+     "value": 96
+    },
+    {
+     "label": "传送门",
+     "value": 51
+    },
+    {
+     "label": "隐秘",
+     "value": 69
+    },
+    {
+     "label": "感知",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 43
+    },
+    {
+     "label": "气势",
+     "value": 75
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_39501",
+   "name": "尼克·王尔德",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "兔耳朵",
+     "value": 79
+    },
+    {
+     "label": "城市",
+     "value": 29
+    },
+    {
+     "label": "狡黠",
+     "value": 80
+    },
+    {
+     "label": "气场",
+     "value": 83
+    },
+    {
+     "label": "察言",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 41
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_39502",
+   "name": "朱迪·霍普斯",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 88
+    },
+    {
+     "label": "兔耳朵",
+     "value": 37
+    },
+    {
+     "label": "狡黠",
+     "value": 61
+    },
+    {
+     "label": "洞察",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_39500",
+   "name": "闪电",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "查案",
+     "value": 43
+    },
+    {
+     "label": "城市",
+     "value": 90
+    },
+    {
+     "label": "说服",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    },
+    {
+     "label": "分寸",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_95749",
+   "name": "威索顿公爵",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 77
+    },
+    {
+     "label": "兔耳朵",
+     "value": 84
+    },
+    {
+     "label": "狡黠",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 93
+    },
+    {
+     "label": "节奏",
+     "value": 28
+    },
+    {
+     "label": "精细",
+     "value": 42
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_102209",
+   "name": "大先生",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "兔耳朵",
+     "value": 37
+    },
+    {
+     "label": "警徽",
+     "value": 86
+    },
+    {
+     "label": "察言",
+     "value": 78
+    },
+    {
+     "label": "义气",
+     "value": 52
+    },
+    {
+     "label": "分寸",
+     "value": 56
+    },
+    {
+     "label": "执念",
+     "value": 83
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_121531",
+   "name": "普莉希拉",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 40
+    },
+    {
+     "label": "查案",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "应变",
+     "value": 61
+    },
+    {
+     "label": "布局",
+     "value": 54
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_134273",
+   "name": "牛局长",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "兔耳朵",
+     "value": 77
+    },
+    {
+     "label": "狡黠",
+     "value": 47
+    },
+    {
+     "label": "城市",
+     "value": 56
+    },
+    {
+     "label": "专注",
+     "value": 47
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    },
+    {
+     "label": "精细",
+     "value": 95
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "zootopia_135061",
+   "name": "杰里·让博",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "兔耳朵",
+     "value": 44
+    },
+    {
+     "label": "城市",
+     "value": 34
+    },
+    {
+     "label": "狡黠",
+     "value": 97
+    },
+    {
+     "label": "谈判",
+     "value": 26
+    },
+    {
+     "label": "计算",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "zootopia_138238",
+   "name": "狮市长",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 96
+    },
+    {
+     "label": "城市",
+     "value": 80
+    },
+    {
+     "label": "警徽",
+     "value": 70
+    },
+    {
+     "label": "狡黠",
+     "value": 59
+    },
+    {
+     "label": "布局",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 92
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "zootopia_139424",
+   "name": "羊副市长",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 35
+    },
+    {
+     "label": "口才",
+     "value": 41
+    },
+    {
+     "label": "兔耳朵",
+     "value": 57
+    },
+    {
+     "label": "查案",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 94
+    },
+    {
+     "label": "爆发力",
+     "value": 44
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "zootopia_162987",
+   "name": "豹警官",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "警徽",
+     "value": 36
+    },
+    {
+     "label": "城市",
+     "value": 57
+    },
+    {
+     "label": "口才",
+     "value": 95
+    },
+    {
+     "label": "兔耳朵",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 30
+    },
+    {
+     "label": "洞察",
+     "value": 80
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "zootopia_135060",
+   "name": "夏奇羊",
+   "source": "疯狂动物城",
+   "work_id": "zootopia",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 84
+    },
+    {
+     "label": "警徽",
+     "value": 62
+    },
+    {
+     "label": "狡黠",
+     "value": 41
+    },
+    {
+     "label": "查案",
+     "value": 51
+    },
+    {
+     "label": "执念",
+     "value": 74
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_30942",
+   "name": "火娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "救兄",
+     "value": 86
+    },
+    {
+     "label": "七兄弟",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 35
+    },
+    {
+     "label": "耐力",
+     "value": 54
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    },
+    {
+     "label": "记忆",
+     "value": 86
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80895",
+   "name": "大娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "爷爷",
+     "value": 84
+    },
+    {
+     "label": "喷火",
+     "value": 86
+    },
+    {
+     "label": "七兄弟",
+     "value": 53
+    },
+    {
+     "label": "感知",
+     "value": 56
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 27
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80896",
+   "name": "二娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "七兄弟",
+     "value": 43
+    },
+    {
+     "label": "喷火",
+     "value": 72
+    },
+    {
+     "label": "爷爷",
+     "value": 50
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 78
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80897",
+   "name": "三娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "葫芦",
+     "value": 42
+    },
+    {
+     "label": "救兄",
+     "value": 74
+    },
+    {
+     "label": "妖术",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    },
+    {
+     "label": "执念",
+     "value": 39
+    },
+    {
+     "label": "通感",
+     "value": 84
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80912",
+   "name": "水娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "妖术",
+     "value": 69
+    },
+    {
+     "label": "爷爷",
+     "value": 31
+    },
+    {
+     "label": "救兄",
+     "value": 49
+    },
+    {
+     "label": "喷火",
+     "value": 84
+    },
+    {
+     "label": "说服",
+     "value": 97
+    },
+    {
+     "label": "亲和",
+     "value": 44
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80936",
+   "name": "六娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "喷火",
+     "value": 61
+    },
+    {
+     "label": "七兄弟",
+     "value": 60
+    },
+    {
+     "label": "爷爷",
+     "value": 43
+    },
+    {
+     "label": "节奏",
+     "value": 78
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    },
+    {
+     "label": "察言",
+     "value": 95
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80946",
+   "name": "七娃",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "喷火",
+     "value": 57
+    },
+    {
+     "label": "七兄弟",
+     "value": 82
+    },
+    {
+     "label": "爷爷",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 84
+    },
+    {
+     "label": "恢复",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 31
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80954",
+   "name": "老汉",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "喷火",
+     "value": 68
+    },
+    {
+     "label": "救兄",
+     "value": 59
+    },
+    {
+     "label": "爷爷",
+     "value": 96
+    },
+    {
+     "label": "妖术",
+     "value": 58
+    },
+    {
+     "label": "计算",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 87
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80960",
+   "name": "穿山甲",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爷爷",
+     "value": 36
+    },
+    {
+     "label": "七兄弟",
+     "value": 70
+    },
+    {
+     "label": "喷火",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "胆识",
+     "value": 36
+    },
+    {
+     "label": "气势",
+     "value": 71
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80966",
+   "name": "蝎子精",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爷爷",
+     "value": 87
+    },
+    {
+     "label": "喷火",
+     "value": 31
+    },
+    {
+     "label": "七兄弟",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "沉稳",
+     "value": 29
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_80971",
+   "name": "金蛇精",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖术",
+     "value": 46
+    },
+    {
+     "label": "葫芦",
+     "value": 87
+    },
+    {
+     "label": "救兄",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 83
+    },
+    {
+     "label": "感知",
+     "value": 41
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "hu_lu_xiong_di_218442",
+   "name": "独眼蛤蟆",
+   "source": "葫芦兄弟",
+   "work_id": "hu_lu_xiong_di",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救兄",
+     "value": 69
+    },
+    {
+     "label": "葫芦",
+     "value": 90
+    },
+    {
+     "label": "妖术",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 69
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 88
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "frieren_86246",
+   "name": "芙莉莲",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "璀璨",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 39
+    },
+    {
+     "label": "魔力",
+     "value": 90
+    },
+    {
+     "label": "千年",
+     "value": 67
+    },
+    {
+     "label": "魔法",
+     "value": 87
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "frieren_86247",
+   "name": "菲伦",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "收藏",
+     "value": 52
+    },
+    {
+     "label": "魔力",
+     "value": 75
+    },
+    {
+     "label": "说服",
+     "value": 28
+    },
+    {
+     "label": "气场",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 84
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "frieren_88208",
+   "name": "辛美尔",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "收藏",
+     "value": 50
+    },
+    {
+     "label": "千年",
+     "value": 66
+    },
+    {
+     "label": "咒文",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 85
+    },
+    {
+     "label": "静观",
+     "value": 55
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "frieren_89182",
+   "name": "修塔尔克",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔力",
+     "value": 88
+    },
+    {
+     "label": "旅途",
+     "value": 61
+    },
+    {
+     "label": "魔法",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    },
+    {
+     "label": "忍耐",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 69
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_89183",
+   "name": "海塔",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 53
+    },
+    {
+     "label": "收藏",
+     "value": 95
+    },
+    {
+     "label": "千年",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 62
+    },
+    {
+     "label": "义气",
+     "value": 82
+    },
+    {
+     "label": "察言",
+     "value": 79
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_89184",
+   "name": "艾泽",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "收藏",
+     "value": 47
+    },
+    {
+     "label": "千年",
+     "value": 56
+    },
+    {
+     "label": "咒文",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 59
+    },
+    {
+     "label": "节奏",
+     "value": 94
+    },
+    {
+     "label": "手艺",
+     "value": 46
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_89180",
+   "name": "弗拉梅",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "千年",
+     "value": 74
+    },
+    {
+     "label": "魔力",
+     "value": 89
+    },
+    {
+     "label": "咒文",
+     "value": 51
+    },
+    {
+     "label": "旅途",
+     "value": 76
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    },
+    {
+     "label": "静观",
+     "value": 60
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_89181",
+   "name": "奥拉",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "旅途",
+     "value": 91
+    },
+    {
+     "label": "魔法",
+     "value": 62
+    },
+    {
+     "label": "魔力",
+     "value": 59
+    },
+    {
+     "label": "手法",
+     "value": 90
+    },
+    {
+     "label": "专注",
+     "value": 35
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_89185",
+   "name": "赞因",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "千年",
+     "value": 82
+    },
+    {
+     "label": "魔法",
+     "value": 41
+    },
+    {
+     "label": "收藏",
+     "value": 68
+    },
+    {
+     "label": "旅途",
+     "value": 69
+    },
+    {
+     "label": "压迫感",
+     "value": 78
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_137326",
+   "name": "格拉纳特伯爵",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 45
+    },
+    {
+     "label": "魔力",
+     "value": 32
+    },
+    {
+     "label": "旅途",
+     "value": 54
+    },
+    {
+     "label": "通感",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 92
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_137327",
+   "name": "琉古纳",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咒文",
+     "value": 25
+    },
+    {
+     "label": "千年",
+     "value": 61
+    },
+    {
+     "label": "收藏",
+     "value": 30
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    },
+    {
+     "label": "隐秘",
+     "value": 93
+    },
+    {
+     "label": "灵觉",
+     "value": 38
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "frieren_137328",
+   "name": "莉涅",
+   "source": "葬送的芙莉莲",
+   "work_id": "frieren",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "旅途",
+     "value": 27
+    },
+    {
+     "label": "魔力",
+     "value": 94
+    },
+    {
+     "label": "魔法",
+     "value": 25
+    },
+    {
+     "label": "分寸",
+     "value": 70
+    },
+    {
+     "label": "气场",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 46
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "spider_verse_130973",
+   "name": "迈尔斯·莫拉莱斯",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "蛛丝",
+     "value": 42
+    },
+    {
+     "label": "平行宇宙",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "说服",
+     "value": 31
+    },
+    {
+     "label": "沉稳",
+     "value": 74
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "spider_verse_130974",
+   "name": "蜘蛛女侠格温",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "面具",
+     "value": 89
+    },
+    {
+     "label": "涂鸦",
+     "value": 41
+    },
+    {
+     "label": "蛛丝",
+     "value": 76
+    },
+    {
+     "label": "蜘蛛感应",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 77
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_209261",
+   "name": "彼得·B·帕克",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "蜘蛛感应",
+     "value": 94
+    },
+    {
+     "label": "平行宇宙",
+     "value": 56
+    },
+    {
+     "label": "涂鸦",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    },
+    {
+     "label": "气场",
+     "value": 38
+    },
+    {
+     "label": "义气",
+     "value": 50
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_75800",
+   "name": "佩妮·帕克",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 67
+    },
+    {
+     "label": "跳跃",
+     "value": 31
+    },
+    {
+     "label": "蜘蛛感应",
+     "value": 83
+    },
+    {
+     "label": "蛛丝",
+     "value": 70
+    },
+    {
+     "label": "计算",
+     "value": 98
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_134303",
+   "name": "亚伦·戴维斯",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "面具",
+     "value": 97
+    },
+    {
+     "label": "平行宇宙",
+     "value": 27
+    },
+    {
+     "label": "跳跃",
+     "value": 43
+    },
+    {
+     "label": "蜘蛛感应",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 61
+    },
+    {
+     "label": "压迫感",
+     "value": 26
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_164054",
+   "name": "杰弗逊·戴维斯",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "蛛丝",
+     "value": 76
+    },
+    {
+     "label": "跳跃",
+     "value": 82
+    },
+    {
+     "label": "面具",
+     "value": 40
+    },
+    {
+     "label": "亲和",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 85
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_190541",
+   "name": "彼得·帕克",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "平行宇宙",
+     "value": 98
+    },
+    {
+     "label": "蜘蛛感应",
+     "value": 45
+    },
+    {
+     "label": "涂鸦",
+     "value": 49
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 54
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "spider_verse_133240",
+   "name": "米格尔·奥哈拉",
+   "source": "蜘蛛侠：平行宇宙",
+   "work_id": "spider_verse",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "面具",
+     "value": 85
+    },
+    {
+     "label": "蜘蛛感应",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "察言",
+     "value": 60
+    },
+    {
+     "label": "分寸",
+     "value": 82
+    },
+    {
+     "label": "忍耐",
+     "value": 70
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

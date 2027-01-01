@@ -1,0 +1,3827 @@
+{
+ "pack": "pack-002",
+ "cards": [
+  {
+   "id": "jujutsu_kaisen_73336",
+   "name": "虎杖悠仁",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "咒具",
+     "value": 73
+    },
+    {
+     "label": "领域",
+     "value": 55
+    },
+    {
+     "label": "宿傩",
+     "value": 93
+    },
+    {
+     "label": "反转术式",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 76
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_73337",
+   "name": "伏黑惠",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 63
+    },
+    {
+     "label": "咒术",
+     "value": 49
+    },
+    {
+     "label": "领域",
+     "value": 45
+    },
+    {
+     "label": "体术",
+     "value": 55
+    },
+    {
+     "label": "隐秘",
+     "value": 97
+    },
+    {
+     "label": "通感",
+     "value": 93
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_73338",
+   "name": "钉崎野蔷薇",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 89
+    },
+    {
+     "label": "宿傩",
+     "value": 28
+    },
+    {
+     "label": "说服",
+     "value": 55
+    },
+    {
+     "label": "分寸",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 89
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_74243",
+   "name": "五条悟",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 75
+    },
+    {
+     "label": "反转术式",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    },
+    {
+     "label": "谈判",
+     "value": 84
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_78164",
+   "name": "両面宿傩",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咒具",
+     "value": 25
+    },
+    {
+     "label": "领域",
+     "value": 94
+    },
+    {
+     "label": "宿傩",
+     "value": 77
+    },
+    {
+     "label": "反转术式",
+     "value": 25
+    },
+    {
+     "label": "预兆",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 38
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_78165",
+   "name": "禅院真希",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 47
+    },
+    {
+     "label": "咒术",
+     "value": 97
+    },
+    {
+     "label": "宿傩",
+     "value": 97
+    },
+    {
+     "label": "咒具",
+     "value": 26
+    },
+    {
+     "label": "应变",
+     "value": 64
+    },
+    {
+     "label": "谈判",
+     "value": 70
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_78166",
+   "name": "狗巻棘",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "宿傩",
+     "value": 55
+    },
+    {
+     "label": "咒力",
+     "value": 75
+    },
+    {
+     "label": "咒术",
+     "value": 94
+    },
+    {
+     "label": "领域",
+     "value": 59
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    },
+    {
+     "label": "沉稳",
+     "value": 47
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_78167",
+   "name": "熊猫",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "领域",
+     "value": 45
+    },
+    {
+     "label": "反转术式",
+     "value": 82
+    },
+    {
+     "label": "式神",
+     "value": 87
+    },
+    {
+     "label": "咒力",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 66
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85935",
+   "name": "七海建人",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 80
+    },
+    {
+     "label": "咒术",
+     "value": 49
+    },
+    {
+     "label": "宿傩",
+     "value": 43
+    },
+    {
+     "label": "咒具",
+     "value": 85
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 73
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85955",
+   "name": "伊地知洁高",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "宿傩",
+     "value": 34
+    },
+    {
+     "label": "体术",
+     "value": 75
+    },
+    {
+     "label": "感知",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 55
+    },
+    {
+     "label": "静观",
+     "value": 38
+    },
+    {
+     "label": "爆发力",
+     "value": 91
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85956",
+   "name": "家入硝子",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "反转术式",
+     "value": 57
+    },
+    {
+     "label": "咒术",
+     "value": 31
+    },
+    {
+     "label": "式神",
+     "value": 57
+    },
+    {
+     "label": "体术",
+     "value": 52
+    },
+    {
+     "label": "沉稳",
+     "value": 92
+    },
+    {
+     "label": "执念",
+     "value": 96
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85957",
+   "name": "夜蛾正道",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "宿傩",
+     "value": 43
+    },
+    {
+     "label": "领域",
+     "value": 46
+    },
+    {
+     "label": "咒具",
+     "value": 35
+    },
+    {
+     "label": "咒力",
+     "value": 88
+    },
+    {
+     "label": "忍耐",
+     "value": 66
+    },
+    {
+     "label": "执念",
+     "value": 83
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85958",
+   "name": "东堂葵",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咒术",
+     "value": 26
+    },
+    {
+     "label": "领域",
+     "value": 73
+    },
+    {
+     "label": "体术",
+     "value": 84
+    },
+    {
+     "label": "反转术式",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 29
+    },
+    {
+     "label": "平衡",
+     "value": 27
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "jujutsu_kaisen_85959",
+   "name": "禅院真依",
+   "source": "咒术回战",
+   "work_id": "jujutsu_kaisen",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 43
+    },
+    {
+     "label": "体术",
+     "value": 74
+    },
+    {
+     "label": "式神",
+     "value": 89
+    },
+    {
+     "label": "咒术",
+     "value": 43
+    },
+    {
+     "label": "恢复",
+     "value": 72
+    },
+    {
+     "label": "执念",
+     "value": 66
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_7251",
+   "name": "哆啦A梦",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "四次元袋",
+     "value": 74
+    },
+    {
+     "label": "任意门",
+     "value": 80
+    },
+    {
+     "label": "道具",
+     "value": 95
+    },
+    {
+     "label": "胆小",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_7259",
+   "name": "野比大雄",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "胆小",
+     "value": 83
+    },
+    {
+     "label": "友情",
+     "value": 51
+    },
+    {
+     "label": "四次元袋",
+     "value": 52
+    },
+    {
+     "label": "道具",
+     "value": 57
+    },
+    {
+     "label": "专注",
+     "value": 86
+    },
+    {
+     "label": "精细",
+     "value": 79
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_7260",
+   "name": "源静香",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "任意门",
+     "value": 55
+    },
+    {
+     "label": "四次元袋",
+     "value": 53
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 84
+    },
+    {
+     "label": "友情",
+     "value": 61
+    },
+    {
+     "label": "节奏",
+     "value": 67
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_7312",
+   "name": "刚田武",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "四次元袋",
+     "value": 39
+    },
+    {
+     "label": "胆小",
+     "value": 82
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 43
+    },
+    {
+     "label": "道具",
+     "value": 96
+    },
+    {
+     "label": "静观",
+     "value": 51
+    },
+    {
+     "label": "通感",
+     "value": 73
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_7316",
+   "name": "骨川小夫",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "铜锣烧",
+     "value": 98
+    },
+    {
+     "label": "任意门",
+     "value": 61
+    },
+    {
+     "label": "友情",
+     "value": 58
+    },
+    {
+     "label": "道具",
+     "value": 79
+    },
+    {
+     "label": "洞察",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 82
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_9670",
+   "name": "哆啦美",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "道具",
+     "value": 37
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 82
+    },
+    {
+     "label": "胆小",
+     "value": 88
+    },
+    {
+     "label": "四次元袋",
+     "value": 27
+    },
+    {
+     "label": "忍耐",
+     "value": 78
+    },
+    {
+     "label": "执念",
+     "value": 59
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "doraemon_26616",
+   "name": "野比伸助",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "任意门",
+     "value": 97
+    },
+    {
+     "label": "胆小",
+     "value": 25
+    },
+    {
+     "label": "友情",
+     "value": 31
+    },
+    {
+     "label": "四次元袋",
+     "value": 27
+    },
+    {
+     "label": "韧性",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 82
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_26617",
+   "name": "野比玉子",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "四次元袋",
+     "value": 50
+    },
+    {
+     "label": "胆小",
+     "value": 78
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 44
+    },
+    {
+     "label": "道具",
+     "value": 62
+    },
+    {
+     "label": "说服",
+     "value": 86
+    },
+    {
+     "label": "义气",
+     "value": 39
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_29741",
+   "name": "出木杉英才",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "四次元袋",
+     "value": 75
+    },
+    {
+     "label": "铜锣烧",
+     "value": 39
+    },
+    {
+     "label": "任意门",
+     "value": 55
+    },
+    {
+     "label": "友情",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_37452",
+   "name": "露莉",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "竹蜻蜓",
+     "value": 86
+    },
+    {
+     "label": "友情",
+     "value": 67
+    },
+    {
+     "label": "铜锣烧",
+     "value": 41
+    },
+    {
+     "label": "胆小",
+     "value": 61
+    },
+    {
+     "label": "洞察",
+     "value": 45
+    },
+    {
+     "label": "记忆",
+     "value": 48
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_147920",
+   "name": "胖虎妈妈",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "胆小",
+     "value": 96
+    },
+    {
+     "label": "四次元袋",
+     "value": 30
+    },
+    {
+     "label": "铜锣烧",
+     "value": 65
+    },
+    {
+     "label": "任意门",
+     "value": 41
+    },
+    {
+     "label": "气场",
+     "value": 49
+    },
+    {
+     "label": "义气",
+     "value": 95
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_147921",
+   "name": "小夫妈妈",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "竹蜻蜓",
+     "value": 69
+    },
+    {
+     "label": "铜锣烧",
+     "value": 91
+    },
+    {
+     "label": "道具",
+     "value": 48
+    },
+    {
+     "label": "四次元袋",
+     "value": 37
+    },
+    {
+     "label": "沉稳",
+     "value": 55
+    },
+    {
+     "label": "恢复",
+     "value": 96
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_147922",
+   "name": "神成",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "铜锣烧",
+     "value": 95
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 89
+    },
+    {
+     "label": "任意门",
+     "value": 58
+    },
+    {
+     "label": "胆小",
+     "value": 37
+    },
+    {
+     "label": "布局",
+     "value": 52
+    },
+    {
+     "label": "应变",
+     "value": 66
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "doraemon_221511",
+   "name": "野比信雄",
+   "source": "哆啦A梦",
+   "work_id": "doraemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 85
+    },
+    {
+     "label": "竹蜻蜓",
+     "value": 48
+    },
+    {
+     "label": "四次元袋",
+     "value": 95
+    },
+    {
+     "label": "任意门",
+     "value": 51
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_170357",
+   "name": "哪咤",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 60
+    },
+    {
+     "label": "逆天",
+     "value": 34
+    },
+    {
+     "label": "魔丸",
+     "value": 95
+    },
+    {
+     "label": "乾坤圈",
+     "value": 53
+    },
+    {
+     "label": "直觉",
+     "value": 71
+    },
+    {
+     "label": "胆识",
+     "value": 33
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_170358",
+   "name": "敖丙",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "风火轮",
+     "value": 91
+    },
+    {
+     "label": "魔丸",
+     "value": 85
+    },
+    {
+     "label": "三昧真火",
+     "value": 29
+    },
+    {
+     "label": "乾坤圈",
+     "value": 58
+    },
+    {
+     "label": "感知",
+     "value": 43
+    },
+    {
+     "label": "隐秘",
+     "value": 33
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171396",
+   "name": "殷夫人",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "三昧真火",
+     "value": 40
+    },
+    {
+     "label": "风火轮",
+     "value": 60
+    },
+    {
+     "label": "莲花身",
+     "value": 94
+    },
+    {
+     "label": "乾坤圈",
+     "value": 98
+    },
+    {
+     "label": "谈判",
+     "value": 74
+    },
+    {
+     "label": "记忆",
+     "value": 52
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171397",
+   "name": "李靖",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 96
+    },
+    {
+     "label": "魔丸",
+     "value": 35
+    },
+    {
+     "label": "莲花身",
+     "value": 34
+    },
+    {
+     "label": "三昧真火",
+     "value": 51
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171398",
+   "name": "太乙真人",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 49
+    },
+    {
+     "label": "三昧真火",
+     "value": 70
+    },
+    {
+     "label": "风火轮",
+     "value": 82
+    },
+    {
+     "label": "莲花身",
+     "value": 48
+    },
+    {
+     "label": "沉稳",
+     "value": 45
+    },
+    {
+     "label": "忍耐",
+     "value": 96
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171399",
+   "name": "申公豹",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逆天",
+     "value": 91
+    },
+    {
+     "label": "混天绫",
+     "value": 50
+    },
+    {
+     "label": "三昧真火",
+     "value": 31
+    },
+    {
+     "label": "风火轮",
+     "value": 44
+    },
+    {
+     "label": "沉稳",
+     "value": 69
+    },
+    {
+     "label": "执念",
+     "value": 61
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171400",
+   "name": "敖光",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "莲花身",
+     "value": 85
+    },
+    {
+     "label": "混天绫",
+     "value": 29
+    },
+    {
+     "label": "乾坤圈",
+     "value": 40
+    },
+    {
+     "label": "三昧真火",
+     "value": 80
+    },
+    {
+     "label": "压迫感",
+     "value": 90
+    },
+    {
+     "label": "耐力",
+     "value": 36
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171401",
+   "name": "敖闰",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "风火轮",
+     "value": 69
+    },
+    {
+     "label": "乾坤圈",
+     "value": 44
+    },
+    {
+     "label": "逆天",
+     "value": 53
+    },
+    {
+     "label": "三昧真火",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 89
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_171402",
+   "name": "申小豹",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乾坤圈",
+     "value": 51
+    },
+    {
+     "label": "混天绫",
+     "value": 93
+    },
+    {
+     "label": "莲花身",
+     "value": 37
+    },
+    {
+     "label": "逆天",
+     "value": 94
+    },
+    {
+     "label": "耐力",
+     "value": 43
+    },
+    {
+     "label": "爆发力",
+     "value": 70
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_172011",
+   "name": "结界兽",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔丸",
+     "value": 46
+    },
+    {
+     "label": "逆天",
+     "value": 76
+    },
+    {
+     "label": "混天绫",
+     "value": 28
+    },
+    {
+     "label": "三昧真火",
+     "value": 90
+    },
+    {
+     "label": "韧性",
+     "value": 77
+    },
+    {
+     "label": "执念",
+     "value": 92
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_172151",
+   "name": "无量仙翁",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乾坤圈",
+     "value": 54
+    },
+    {
+     "label": "混天绫",
+     "value": 34
+    },
+    {
+     "label": "莲花身",
+     "value": 46
+    },
+    {
+     "label": "逆天",
+     "value": 83
+    },
+    {
+     "label": "感知",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 79
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_172152",
+   "name": "鹿童",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "莲花身",
+     "value": 94
+    },
+    {
+     "label": "风火轮",
+     "value": 76
+    },
+    {
+     "label": "三昧真火",
+     "value": 52
+    },
+    {
+     "label": "混天绫",
+     "value": 77
+    },
+    {
+     "label": "亲和",
+     "value": 35
+    },
+    {
+     "label": "说服",
+     "value": 31
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_172153",
+   "name": "鹤童",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "三昧真火",
+     "value": 42
+    },
+    {
+     "label": "风火轮",
+     "value": 45
+    },
+    {
+     "label": "莲花身",
+     "value": 96
+    },
+    {
+     "label": "乾坤圈",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 89
+    },
+    {
+     "label": "耐力",
+     "value": 55
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "ne_zha_mo_tong_nao_hai_172154",
+   "name": "敖钦",
+   "source": "哪吒之魔童闹海",
+   "work_id": "ne_zha_mo_tong_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔丸",
+     "value": 91
+    },
+    {
+     "label": "风火轮",
+     "value": 70
+    },
+    {
+     "label": "逆天",
+     "value": 75
+    },
+    {
+     "label": "莲花身",
+     "value": 68
+    },
+    {
+     "label": "气势",
+     "value": 86
+    },
+    {
+     "label": "胆识",
+     "value": 56
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_170357",
+   "name": "哪咤",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "乾坤圈",
+     "value": 96
+    },
+    {
+     "label": "魔丸",
+     "value": 67
+    },
+    {
+     "label": "混天绫",
+     "value": 30
+    },
+    {
+     "label": "火尖枪",
+     "value": 79
+    },
+    {
+     "label": "洞察",
+     "value": 38
+    },
+    {
+     "label": "布局",
+     "value": 83
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_170358",
+   "name": "敖丙",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 84
+    },
+    {
+     "label": "逆天",
+     "value": 48
+    },
+    {
+     "label": "乾坤圈",
+     "value": 38
+    },
+    {
+     "label": "恢复",
+     "value": 31
+    },
+    {
+     "label": "抗压",
+     "value": 60
+    },
+    {
+     "label": "忍耐",
+     "value": 59
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_171396",
+   "name": "殷夫人",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 74
+    },
+    {
+     "label": "魔丸",
+     "value": 76
+    },
+    {
+     "label": "乾坤圈",
+     "value": 84
+    },
+    {
+     "label": "暴脾气",
+     "value": 56
+    },
+    {
+     "label": "直觉",
+     "value": 84
+    },
+    {
+     "label": "爆发力",
+     "value": 54
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_171397",
+   "name": "李靖",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "暴脾气",
+     "value": 79
+    },
+    {
+     "label": "乾坤圈",
+     "value": 47
+    },
+    {
+     "label": "魔丸",
+     "value": 27
+    },
+    {
+     "label": "混天绫",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "察言",
+     "value": 33
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_171398",
+   "name": "太乙真人",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔丸",
+     "value": 89
+    },
+    {
+     "label": "暴脾气",
+     "value": 71
+    },
+    {
+     "label": "火尖枪",
+     "value": 28
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 35
+    },
+    {
+     "label": "压迫感",
+     "value": 25
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_171399",
+   "name": "申公豹",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乾坤圈",
+     "value": 72
+    },
+    {
+     "label": "魔丸",
+     "value": 49
+    },
+    {
+     "label": "混天绫",
+     "value": 54
+    },
+    {
+     "label": "火尖枪",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 36
+    },
+    {
+     "label": "韧性",
+     "value": 96
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_172011",
+   "name": "结界兽",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 87
+    },
+    {
+     "label": "魔丸",
+     "value": 30
+    },
+    {
+     "label": "乾坤圈",
+     "value": 89
+    },
+    {
+     "label": "暴脾气",
+     "value": 31
+    },
+    {
+     "label": "隐秘",
+     "value": 26
+    },
+    {
+     "label": "感知",
+     "value": 43
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "nezha_203254",
+   "name": "阿丑",
+   "source": "哪吒之魔童降世",
+   "work_id": "nezha",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 33
+    },
+    {
+     "label": "暴脾气",
+     "value": 34
+    },
+    {
+     "label": "分寸",
+     "value": 78
+    },
+    {
+     "label": "气场",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "恢复",
+     "value": 60
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "xi_yang_yang_22642",
+   "name": "喜羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 88
+    },
+    {
+     "label": "灰太狼",
+     "value": 86
+    },
+    {
+     "label": "羊村",
+     "value": 51
+    },
+    {
+     "label": "手法",
+     "value": 27
+    },
+    {
+     "label": "节奏",
+     "value": 49
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68643",
+   "name": "灰太狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 65
+    },
+    {
+     "label": "平底锅",
+     "value": 53
+    },
+    {
+     "label": "手法",
+     "value": 45
+    },
+    {
+     "label": "精细",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 84
+    },
+    {
+     "label": "说服",
+     "value": 67
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68635",
+   "name": "美羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平底锅",
+     "value": 42
+    },
+    {
+     "label": "逃命",
+     "value": 45
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "布局",
+     "value": 25
+    },
+    {
+     "label": "应变",
+     "value": 43
+    },
+    {
+     "label": "平衡",
+     "value": 97
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68636",
+   "name": "懒羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 91
+    },
+    {
+     "label": "灰太狼",
+     "value": 69
+    },
+    {
+     "label": "羊村",
+     "value": 84
+    },
+    {
+     "label": "洞察",
+     "value": 61
+    },
+    {
+     "label": "布局",
+     "value": 60
+    },
+    {
+     "label": "应变",
+     "value": 35
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68637",
+   "name": "沸羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 57
+    },
+    {
+     "label": "机智",
+     "value": 88
+    },
+    {
+     "label": "羊村",
+     "value": 69
+    },
+    {
+     "label": "平底锅",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 72
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68638",
+   "name": "暖羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平底锅",
+     "value": 37
+    },
+    {
+     "label": "发明",
+     "value": 74
+    },
+    {
+     "label": "机智",
+     "value": 87
+    },
+    {
+     "label": "抗压",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 31
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68639",
+   "name": "慢羊羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灰太狼",
+     "value": 70
+    },
+    {
+     "label": "发明",
+     "value": 93
+    },
+    {
+     "label": "逃命",
+     "value": 93
+    },
+    {
+     "label": "机智",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 57
+    },
+    {
+     "label": "平衡",
+     "value": 65
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68640",
+   "name": "西域刀羊",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平底锅",
+     "value": 97
+    },
+    {
+     "label": "逃命",
+     "value": 36
+    },
+    {
+     "label": "专注",
+     "value": 40
+    },
+    {
+     "label": "手艺",
+     "value": 53
+    },
+    {
+     "label": "平衡",
+     "value": 70
+    },
+    {
+     "label": "气场",
+     "value": 82
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68644",
+   "name": "红太狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "平底锅",
+     "value": 94
+    },
+    {
+     "label": "灰太狼",
+     "value": 43
+    },
+    {
+     "label": "发明",
+     "value": 37
+    },
+    {
+     "label": "逃命",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 29
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68645",
+   "name": "小灰灰",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 59
+    },
+    {
+     "label": "平底锅",
+     "value": 26
+    },
+    {
+     "label": "发明",
+     "value": 71
+    },
+    {
+     "label": "手法",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 40
+    },
+    {
+     "label": "节奏",
+     "value": 89
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "xi_yang_yang_68647",
+   "name": "灰二太太狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "发明",
+     "value": 71
+    },
+    {
+     "label": "灰太狼",
+     "value": 55
+    },
+    {
+     "label": "平底锅",
+     "value": 90
+    },
+    {
+     "label": "羊村",
+     "value": 82
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    },
+    {
+     "label": "韧性",
+     "value": 54
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "xi_yang_yang_68648",
+   "name": "拳击狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 53
+    },
+    {
+     "label": "平底锅",
+     "value": 98
+    },
+    {
+     "label": "发明",
+     "value": 36
+    },
+    {
+     "label": "专注",
+     "value": 85
+    },
+    {
+     "label": "手法",
+     "value": 55
+    },
+    {
+     "label": "说服",
+     "value": 25
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "xi_yang_yang_68649",
+   "name": "白眼狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "逃命",
+     "value": 98
+    },
+    {
+     "label": "机智",
+     "value": 75
+    },
+    {
+     "label": "羊村",
+     "value": 90
+    },
+    {
+     "label": "平底锅",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 29
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "xi_yang_yang_68650",
+   "name": "双刀狼",
+   "source": "喜羊羊与灰太狼",
+   "work_id": "xi_yang_yang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 89
+    },
+    {
+     "label": "发明",
+     "value": 40
+    },
+    {
+     "label": "平底锅",
+     "value": 74
+    },
+    {
+     "label": "精细",
+     "value": 54
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "说服",
+     "value": 35
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_11864",
+   "name": "孙悟空",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "七十二变",
+     "value": 82
+    },
+    {
+     "label": "大闹",
+     "value": 86
+    },
+    {
+     "label": "炼丹",
+     "value": 33
+    },
+    {
+     "label": "镇压",
+     "value": 64
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    },
+    {
+     "label": "专注",
+     "value": 73
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_39517",
+   "name": "二郎神",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "炼丹",
+     "value": 70
+    },
+    {
+     "label": "七十二变",
+     "value": 84
+    },
+    {
+     "label": "金箍棒",
+     "value": 54
+    },
+    {
+     "label": "感知",
+     "value": 25
+    },
+    {
+     "label": "隐秘",
+     "value": 56
+    },
+    {
+     "label": "静观",
+     "value": 91
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_39410",
+   "name": "东海龙王",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "筋斗云",
+     "value": 93
+    },
+    {
+     "label": "镇压",
+     "value": 32
+    },
+    {
+     "label": "大闹",
+     "value": 85
+    },
+    {
+     "label": "精细",
+     "value": 56
+    },
+    {
+     "label": "节奏",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 34
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_39411",
+   "name": "玉皇大帝",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "七十二变",
+     "value": 63
+    },
+    {
+     "label": "金箍棒",
+     "value": 32
+    },
+    {
+     "label": "炼丹",
+     "value": 28
+    },
+    {
+     "label": "布局",
+     "value": 31
+    },
+    {
+     "label": "洞察",
+     "value": 59
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_39412",
+   "name": "太白金星",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "大闹",
+     "value": 95
+    },
+    {
+     "label": "七十二变",
+     "value": 57
+    },
+    {
+     "label": "筋斗云",
+     "value": 69
+    },
+    {
+     "label": "金箍棒",
+     "value": 63
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 76
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "da_nao_tian_gong_80874",
+   "name": "托塔李天王",
+   "source": "大闹天宫",
+   "work_id": "da_nao_tian_gong",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "大闹",
+     "value": 33
+    },
+    {
+     "label": "炼丹",
+     "value": 36
+    },
+    {
+     "label": "镇压",
+     "value": 93
+    },
+    {
+     "label": "金箍棒",
+     "value": 68
+    },
+    {
+     "label": "胆识",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 36
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "inside_out_230581",
+   "name": "怕怕",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "厌恶",
+     "value": 95
+    },
+    {
+     "label": "喜悦",
+     "value": 30
+    },
+    {
+     "label": "恐惧",
+     "value": 70
+    },
+    {
+     "label": "梦境",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 35
+    },
+    {
+     "label": "恢复",
+     "value": 39
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230582",
+   "name": "乐乐",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 78
+    },
+    {
+     "label": "喜悦",
+     "value": 77
+    },
+    {
+     "label": "悲伤",
+     "value": 96
+    },
+    {
+     "label": "愤怒",
+     "value": 29
+    },
+    {
+     "label": "应变",
+     "value": 40
+    },
+    {
+     "label": "洞察",
+     "value": 83
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230583",
+   "name": "忧忧",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "愤怒",
+     "value": 40
+    },
+    {
+     "label": "记忆球",
+     "value": 37
+    },
+    {
+     "label": "悲伤",
+     "value": 89
+    },
+    {
+     "label": "厌恶",
+     "value": 48
+    },
+    {
+     "label": "洞察",
+     "value": 59
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230584",
+   "name": "怒怒",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "记忆球",
+     "value": 33
+    },
+    {
+     "label": "厌恶",
+     "value": 69
+    },
+    {
+     "label": "恐惧",
+     "value": 85
+    },
+    {
+     "label": "愤怒",
+     "value": 87
+    },
+    {
+     "label": "韧性",
+     "value": 27
+    },
+    {
+     "label": "抗压",
+     "value": 34
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230585",
+   "name": "厌厌",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "愤怒",
+     "value": 96
+    },
+    {
+     "label": "厌恶",
+     "value": 44
+    },
+    {
+     "label": "梦境",
+     "value": 72
+    },
+    {
+     "label": "悲伤",
+     "value": 86
+    },
+    {
+     "label": "通感",
+     "value": 43
+    },
+    {
+     "label": "隐秘",
+     "value": 28
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230586",
+   "name": "莱莉·安德森",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "喜悦",
+     "value": 75
+    },
+    {
+     "label": "厌恶",
+     "value": 87
+    },
+    {
+     "label": "悲伤",
+     "value": 92
+    },
+    {
+     "label": "记忆球",
+     "value": 54
+    },
+    {
+     "label": "手法",
+     "value": 79
+    },
+    {
+     "label": "手艺",
+     "value": 65
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230587",
+   "name": "冰棒",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆球",
+     "value": 96
+    },
+    {
+     "label": "喜悦",
+     "value": 42
+    },
+    {
+     "label": "愤怒",
+     "value": 94
+    },
+    {
+     "label": "厌恶",
+     "value": 28
+    },
+    {
+     "label": "手艺",
+     "value": 46
+    },
+    {
+     "label": "手法",
+     "value": 64
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230588",
+   "name": "比尔·安德森",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恐惧",
+     "value": 92
+    },
+    {
+     "label": "喜悦",
+     "value": 73
+    },
+    {
+     "label": "厌恶",
+     "value": 74
+    },
+    {
+     "label": "悲伤",
+     "value": 93
+    },
+    {
+     "label": "灵觉",
+     "value": 36
+    },
+    {
+     "label": "预兆",
+     "value": 48
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "inside_out_230589",
+   "name": "吉尔·安德森",
+   "source": "头脑特工队",
+   "work_id": "inside_out",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恐惧",
+     "value": 90
+    },
+    {
+     "label": "悲伤",
+     "value": 80
+    },
+    {
+     "label": "梦境",
+     "value": 44
+    },
+    {
+     "label": "厌恶",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 74
+    },
+    {
+     "label": "压迫感",
+     "value": 87
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "pokemon_2010",
+   "name": "小智的皮卡丘",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "十万伏特",
+     "value": 25
+    },
+    {
+     "label": "图鉴",
+     "value": 40
+    },
+    {
+     "label": "进化",
+     "value": 94
+    },
+    {
+     "label": "精灵球",
+     "value": 60
+    },
+    {
+     "label": "灵觉",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 26
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "pokemon_2155",
+   "name": "喵喵",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "补给",
+     "value": 87
+    },
+    {
+     "label": "十万伏特",
+     "value": 35
+    },
+    {
+     "label": "精灵球",
+     "value": 58
+    },
+    {
+     "label": "羁绊",
+     "value": 88
+    },
+    {
+     "label": "平衡",
+     "value": 79
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_3230",
+   "name": "武藏",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "十万伏特",
+     "value": 72
+    },
+    {
+     "label": "羁绊",
+     "value": 45
+    },
+    {
+     "label": "道馆",
+     "value": 52
+    },
+    {
+     "label": "补给",
+     "value": 77
+    },
+    {
+     "label": "隐秘",
+     "value": 88
+    },
+    {
+     "label": "预兆",
+     "value": 73
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_3658",
+   "name": "小次郎",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "进化",
+     "value": 62
+    },
+    {
+     "label": "十万伏特",
+     "value": 75
+    },
+    {
+     "label": "道馆",
+     "value": 27
+    },
+    {
+     "label": "精灵球",
+     "value": 26
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_6154",
+   "name": "小智",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "图鉴",
+     "value": 26
+    },
+    {
+     "label": "十万伏特",
+     "value": 82
+    },
+    {
+     "label": "羁绊",
+     "value": 42
+    },
+    {
+     "label": "道馆",
+     "value": 46
+    },
+    {
+     "label": "精细",
+     "value": 86
+    },
+    {
+     "label": "平衡",
+     "value": 25
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_12814",
+   "name": "小霞",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "道馆",
+     "value": 89
+    },
+    {
+     "label": "图鉴",
+     "value": 74
+    },
+    {
+     "label": "补给",
+     "value": 44
+    },
+    {
+     "label": "十万伏特",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 66
+    },
+    {
+     "label": "计算",
+     "value": 88
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_14547",
+   "name": "小刚",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "十万伏特",
+     "value": 71
+    },
+    {
+     "label": "精灵球",
+     "value": 29
+    },
+    {
+     "label": "羁绊",
+     "value": 62
+    },
+    {
+     "label": "进化",
+     "value": 71
+    },
+    {
+     "label": "感知",
+     "value": 97
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_14548",
+   "name": "小建",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "进化",
+     "value": 98
+    },
+    {
+     "label": "补给",
+     "value": 72
+    },
+    {
+     "label": "羁绊",
+     "value": 37
+    },
+    {
+     "label": "图鉴",
+     "value": 31
+    },
+    {
+     "label": "亲和",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 44
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_75817",
+   "name": "小茜",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "精灵球",
+     "value": 89
+    },
+    {
+     "label": "羁绊",
+     "value": 45
+    },
+    {
+     "label": "进化",
+     "value": 51
+    },
+    {
+     "label": "道馆",
+     "value": 47
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    },
+    {
+     "label": "感知",
+     "value": 46
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_1967",
+   "name": "妙蛙种子",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "补给",
+     "value": 76
+    },
+    {
+     "label": "进化",
+     "value": 43
+    },
+    {
+     "label": "十万伏特",
+     "value": 87
+    },
+    {
+     "label": "道馆",
+     "value": 65
+    },
+    {
+     "label": "义气",
+     "value": 66
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_1987",
+   "name": "小火龙",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "图鉴",
+     "value": 88
+    },
+    {
+     "label": "进化",
+     "value": 59
+    },
+    {
+     "label": "精灵球",
+     "value": 33
+    },
+    {
+     "label": "补给",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 33
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "pokemon_1990",
+   "name": "杰尼龟",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "图鉴",
+     "value": 38
+    },
+    {
+     "label": "道馆",
+     "value": 35
+    },
+    {
+     "label": "进化",
+     "value": 79
+    },
+    {
+     "label": "羁绊",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 60
+    },
+    {
+     "label": "布局",
+     "value": 94
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "pokemon_1999",
+   "name": "波波",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "十万伏特",
+     "value": 85
+    },
+    {
+     "label": "羁绊",
+     "value": 95
+    },
+    {
+     "label": "道馆",
+     "value": 36
+    },
+    {
+     "label": "补给",
+     "value": 26
+    },
+    {
+     "label": "耐力",
+     "value": 50
+    },
+    {
+     "label": "爆发力",
+     "value": 80
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "pokemon_2003",
+   "name": "小拉达",
+   "source": "宝可梦",
+   "work_id": "pokemon",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "精灵球",
+     "value": 79
+    },
+    {
+     "label": "图鉴",
+     "value": 25
+    },
+    {
+     "label": "羁绊",
+     "value": 77
+    },
+    {
+     "label": "补给",
+     "value": 51
+    },
+    {
+     "label": "预兆",
+     "value": 75
+    },
+    {
+     "label": "通感",
+     "value": 94
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "coco_59515",
+   "name": "米格·里维拉",
+   "source": "寻梦环游记",
+   "work_id": "coco",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "亡灵节",
+     "value": 62
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "万寿菊",
+     "value": 92
+    },
+    {
+     "label": "歌声",
+     "value": 78
+    },
+    {
+     "label": "布局",
+     "value": 65
+    },
+    {
+     "label": "洞察",
+     "value": 30
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "peppa_pig_396788",
+   "name": "佩奇",
+   "source": "小猪佩奇",
+   "work_id": "peppa_pig",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "跳泥坑",
+     "value": 95
+    },
+    {
+     "label": "一家人",
+     "value": 53
+    },
+    {
+     "label": "连衣裙",
+     "value": 63
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "peppa_pig_396842",
+   "name": "乔治",
+   "source": "小猪佩奇",
+   "work_id": "peppa_pig",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "乔治",
+     "value": 47
+    },
+    {
+     "label": "一家人",
+     "value": 26
+    },
+    {
+     "label": "猪叫",
+     "value": 48
+    },
+    {
+     "label": "跳泥坑",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 91
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "peppa_pig_396843",
+   "name": "猪妈妈",
+   "source": "小猪佩奇",
+   "work_id": "peppa_pig",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "一家人",
+     "value": 62
+    },
+    {
+     "label": "跳泥坑",
+     "value": 36
+    },
+    {
+     "label": "连衣裙",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 70
+    },
+    {
+     "label": "专注",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 62
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  },
+  {
+   "id": "peppa_pig_396844",
+   "name": "猪爸爸",
+   "source": "小猪佩奇",
+   "work_id": "peppa_pig",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "猪叫",
+     "value": 73
+    },
+    {
+     "label": "乔治",
+     "value": 80
+    },
+    {
+     "label": "广播",
+     "value": 25
+    },
+    {
+     "label": "谈判",
+     "value": 73
+    },
+    {
+     "label": "布局",
+     "value": 67
+    },
+    {
+     "label": "记忆",
+     "value": 82
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 9
+   }
+  }
+ ]
+}

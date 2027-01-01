@@ -1,0 +1,3710 @@
+{
+ "pack": "pack-007",
+ "cards": [
+  {
+   "id": "tokyo_ghoul_23732",
+   "name": "金木研",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "面具",
+     "value": 37
+    },
+    {
+     "label": "刀术",
+     "value": 75
+    },
+    {
+     "label": "喰种",
+     "value": 75
+    },
+    {
+     "label": "半喰",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 75
+    },
+    {
+     "label": "气势",
+     "value": 84
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25201",
+   "name": "雾嶋董香",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "痛楚",
+     "value": 53
+    },
+    {
+     "label": "赫子",
+     "value": 41
+    },
+    {
+     "label": "喰种",
+     "value": 40
+    },
+    {
+     "label": "面具",
+     "value": 59
+    },
+    {
+     "label": "通感",
+     "value": 92
+    },
+    {
+     "label": "静观",
+     "value": 52
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25666",
+   "name": "永近英良",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "半喰",
+     "value": 96
+    },
+    {
+     "label": "赫子",
+     "value": 59
+    },
+    {
+     "label": "咖啡",
+     "value": 29
+    },
+    {
+     "label": "痛楚",
+     "value": 41
+    },
+    {
+     "label": "手法",
+     "value": 63
+    },
+    {
+     "label": "手艺",
+     "value": 64
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25745",
+   "name": "神代利世",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "咖啡",
+     "value": 89
+    },
+    {
+     "label": "刀术",
+     "value": 46
+    },
+    {
+     "label": "赫子",
+     "value": 86
+    },
+    {
+     "label": "面具",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 69
+    },
+    {
+     "label": "手法",
+     "value": 51
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25746",
+   "name": "西尾锦",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赫子",
+     "value": 97
+    },
+    {
+     "label": "半喰",
+     "value": 84
+    },
+    {
+     "label": "喰种",
+     "value": 39
+    },
+    {
+     "label": "刀术",
+     "value": 54
+    },
+    {
+     "label": "应变",
+     "value": 56
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25747",
+   "name": "芳村功善",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 53
+    },
+    {
+     "label": "咖啡",
+     "value": 45
+    },
+    {
+     "label": "喰种",
+     "value": 32
+    },
+    {
+     "label": "痛楚",
+     "value": 90
+    },
+    {
+     "label": "沉稳",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 29
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_25748",
+   "name": "亚门钢太朗",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "面具",
+     "value": 93
+    },
+    {
+     "label": "刀术",
+     "value": 53
+    },
+    {
+     "label": "喰种",
+     "value": 69
+    },
+    {
+     "label": "半喰",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 53
+    },
+    {
+     "label": "精细",
+     "value": 82
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_26109",
+   "name": "月山习",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "半喰",
+     "value": 52
+    },
+    {
+     "label": "面具",
+     "value": 58
+    },
+    {
+     "label": "赫子",
+     "value": 72
+    },
+    {
+     "label": "刀术",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 57
+    },
+    {
+     "label": "谈判",
+     "value": 78
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_26115",
+   "name": "呗",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "半喰",
+     "value": 33
+    },
+    {
+     "label": "痛楚",
+     "value": 84
+    },
+    {
+     "label": "喰种",
+     "value": 85
+    },
+    {
+     "label": "咖啡",
+     "value": 57
+    },
+    {
+     "label": "沉稳",
+     "value": 77
+    },
+    {
+     "label": "忍耐",
+     "value": 71
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_26116",
+   "name": "四方莲示",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 64
+    },
+    {
+     "label": "面具",
+     "value": 80
+    },
+    {
+     "label": "痛楚",
+     "value": 51
+    },
+    {
+     "label": "咖啡",
+     "value": 93
+    },
+    {
+     "label": "隐秘",
+     "value": 45
+    },
+    {
+     "label": "灵觉",
+     "value": 57
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "tokyo_ghoul_26125",
+   "name": "笛口雏实",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "半喰",
+     "value": 98
+    },
+    {
+     "label": "赫子",
+     "value": 97
+    },
+    {
+     "label": "咖啡",
+     "value": 25
+    },
+    {
+     "label": "痛楚",
+     "value": 77
+    },
+    {
+     "label": "节奏",
+     "value": 56
+    },
+    {
+     "label": "手法",
+     "value": 66
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_ghoul_27053",
+   "name": "有马贵将",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "喰种",
+     "value": 85
+    },
+    {
+     "label": "赫子",
+     "value": 74
+    },
+    {
+     "label": "痛楚",
+     "value": 64
+    },
+    {
+     "label": "刀术",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 73
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_ghoul_27054",
+   "name": "雾嶋绚都",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赫子",
+     "value": 87
+    },
+    {
+     "label": "面具",
+     "value": 63
+    },
+    {
+     "label": "半喰",
+     "value": 95
+    },
+    {
+     "label": "痛楚",
+     "value": 68
+    },
+    {
+     "label": "胆识",
+     "value": 31
+    },
+    {
+     "label": "爆发力",
+     "value": 38
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_ghoul_27055",
+   "name": "铃屋什造",
+   "source": "东京喰种",
+   "work_id": "tokyo_ghoul",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "赫子",
+     "value": 63
+    },
+    {
+     "label": "咖啡",
+     "value": 70
+    },
+    {
+     "label": "痛楚",
+     "value": 63
+    },
+    {
+     "label": "面具",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 61
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86042",
+   "name": "花垣武道",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "兄弟",
+     "value": 45
+    },
+    {
+     "label": "穿越",
+     "value": 87
+    },
+    {
+     "label": "摩托车",
+     "value": 70
+    },
+    {
+     "label": "洞察",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 60
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86043",
+   "name": "橘直人",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "摩托车",
+     "value": 65
+    },
+    {
+     "label": "不良",
+     "value": 98
+    },
+    {
+     "label": "穿越",
+     "value": 68
+    },
+    {
+     "label": "打架",
+     "value": 68
+    },
+    {
+     "label": "韧性",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86044",
+   "name": "橘日向",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托车",
+     "value": 39
+    },
+    {
+     "label": "时间线",
+     "value": 44
+    },
+    {
+     "label": "兄弟",
+     "value": 95
+    },
+    {
+     "label": "打架",
+     "value": 91
+    },
+    {
+     "label": "静观",
+     "value": 51
+    },
+    {
+     "label": "灵觉",
+     "value": 51
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86045",
+   "name": "佐野万次郎",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间线",
+     "value": 59
+    },
+    {
+     "label": "兄弟",
+     "value": 69
+    },
+    {
+     "label": "打架",
+     "value": 96
+    },
+    {
+     "label": "穿越",
+     "value": 29
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "忍耐",
+     "value": 90
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86046",
+   "name": "龙宫寺坚",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间线",
+     "value": 41
+    },
+    {
+     "label": "兄弟",
+     "value": 75
+    },
+    {
+     "label": "打架",
+     "value": 87
+    },
+    {
+     "label": "穿越",
+     "value": 36
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "气场",
+     "value": 90
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86047",
+   "name": "稀咲铁太",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "不良",
+     "value": 92
+    },
+    {
+     "label": "时间线",
+     "value": 83
+    },
+    {
+     "label": "打架",
+     "value": 52
+    },
+    {
+     "label": "应变",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 28
+    },
+    {
+     "label": "洞察",
+     "value": 25
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "tokyo_revengers_86048",
+   "name": "场地圭介",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打架",
+     "value": 98
+    },
+    {
+     "label": "穿越",
+     "value": 56
+    },
+    {
+     "label": "不良",
+     "value": 62
+    },
+    {
+     "label": "摩托车",
+     "value": 57
+    },
+    {
+     "label": "亲和",
+     "value": 83
+    },
+    {
+     "label": "义气",
+     "value": 54
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86051",
+   "name": "羽宫一虎",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托车",
+     "value": 26
+    },
+    {
+     "label": "时间线",
+     "value": 83
+    },
+    {
+     "label": "兄弟",
+     "value": 49
+    },
+    {
+     "label": "打架",
+     "value": 52
+    },
+    {
+     "label": "恢复",
+     "value": 97
+    },
+    {
+     "label": "忍耐",
+     "value": 79
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86052",
+   "name": "松野千冬",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打架",
+     "value": 61
+    },
+    {
+     "label": "兄弟",
+     "value": 94
+    },
+    {
+     "label": "时间线",
+     "value": 88
+    },
+    {
+     "label": "摩托车",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 61
+    },
+    {
+     "label": "通感",
+     "value": 61
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86053",
+   "name": "三谷隆",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "穿越",
+     "value": 27
+    },
+    {
+     "label": "不良",
+     "value": 30
+    },
+    {
+     "label": "摩托车",
+     "value": 59
+    },
+    {
+     "label": "时间线",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 77
+    },
+    {
+     "label": "说服",
+     "value": 84
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86054",
+   "name": "林田春树",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托车",
+     "value": 37
+    },
+    {
+     "label": "兄弟",
+     "value": 55
+    },
+    {
+     "label": "穿越",
+     "value": 96
+    },
+    {
+     "label": "通感",
+     "value": 42
+    },
+    {
+     "label": "感知",
+     "value": 79
+    },
+    {
+     "label": "灵觉",
+     "value": 98
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86055",
+   "name": "半间修二",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托车",
+     "value": 31
+    },
+    {
+     "label": "打架",
+     "value": 55
+    },
+    {
+     "label": "耐力",
+     "value": 89
+    },
+    {
+     "label": "压迫感",
+     "value": 87
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    },
+    {
+     "label": "应变",
+     "value": 70
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86056",
+   "name": "佐野艾玛",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "打架",
+     "value": 35
+    },
+    {
+     "label": "穿越",
+     "value": 94
+    },
+    {
+     "label": "不良",
+     "value": 78
+    },
+    {
+     "label": "摩托车",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 82
+    },
+    {
+     "label": "亲和",
+     "value": 27
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "tokyo_revengers_86057",
+   "name": "林良平",
+   "source": "东京复仇者",
+   "work_id": "tokyo_revengers",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄弟",
+     "value": 95
+    },
+    {
+     "label": "不良",
+     "value": 66
+    },
+    {
+     "label": "亲和",
+     "value": 29
+    },
+    {
+     "label": "分寸",
+     "value": 57
+    },
+    {
+     "label": "义气",
+     "value": 27
+    },
+    {
+     "label": "韧性",
+     "value": 62
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "konosuba_35675",
+   "name": "佐藤和真",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "爆裂魔法",
+     "value": 43
+    },
+    {
+     "label": "盗贼",
+     "value": 88
+    },
+    {
+     "label": "归宅",
+     "value": 65
+    },
+    {
+     "label": "幸运",
+     "value": 25
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "感知",
+     "value": 69
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "konosuba_35678",
+   "name": "阿库娅",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "归宅",
+     "value": 49
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 56
+    },
+    {
+     "label": "废柴",
+     "value": 36
+    },
+    {
+     "label": "幸运",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    },
+    {
+     "label": "执念",
+     "value": 97
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "konosuba_35681",
+   "name": "惠惠",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "盗贼",
+     "value": 25
+    },
+    {
+     "label": "祭司",
+     "value": 93
+    },
+    {
+     "label": "整活",
+     "value": 39
+    },
+    {
+     "label": "归宅",
+     "value": 78
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    },
+    {
+     "label": "直觉",
+     "value": 76
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_35683",
+   "name": "达克妮斯",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "盗贼",
+     "value": 29
+    },
+    {
+     "label": "幸运",
+     "value": 91
+    },
+    {
+     "label": "废柴",
+     "value": 27
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 33
+    },
+    {
+     "label": "气场",
+     "value": 51
+    },
+    {
+     "label": "察言",
+     "value": 91
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_35684",
+   "name": "克里斯",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 78
+    },
+    {
+     "label": "废柴",
+     "value": 90
+    },
+    {
+     "label": "祭司",
+     "value": 72
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 38
+    },
+    {
+     "label": "忍耐",
+     "value": 85
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_35685",
+   "name": "艾莉丝",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爆裂魔法",
+     "value": 39
+    },
+    {
+     "label": "归宅",
+     "value": 91
+    },
+    {
+     "label": "整活",
+     "value": 56
+    },
+    {
+     "label": "祭司",
+     "value": 72
+    },
+    {
+     "label": "灵觉",
+     "value": 37
+    },
+    {
+     "label": "预兆",
+     "value": 97
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_35686",
+   "name": "维兹",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 57
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 39
+    },
+    {
+     "label": "幸运",
+     "value": 86
+    },
+    {
+     "label": "祭司",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 82
+    },
+    {
+     "label": "气场",
+     "value": 30
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_36486",
+   "name": "露娜",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废柴",
+     "value": 42
+    },
+    {
+     "label": "归宅",
+     "value": 95
+    },
+    {
+     "label": "祭司",
+     "value": 68
+    },
+    {
+     "label": "幸运",
+     "value": 39
+    },
+    {
+     "label": "通感",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 72
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_36487",
+   "name": "粗暴者",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幸运",
+     "value": 97
+    },
+    {
+     "label": "盗贼",
+     "value": 70
+    },
+    {
+     "label": "祭司",
+     "value": 27
+    },
+    {
+     "label": "整活",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 39
+    },
+    {
+     "label": "气场",
+     "value": 38
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_38490",
+   "name": "御剑响夜",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废柴",
+     "value": 31
+    },
+    {
+     "label": "整活",
+     "value": 74
+    },
+    {
+     "label": "幸运",
+     "value": 80
+    },
+    {
+     "label": "归宅",
+     "value": 75
+    },
+    {
+     "label": "义气",
+     "value": 51
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_39431",
+   "name": "贝尔迪亚",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盗贼",
+     "value": 41
+    },
+    {
+     "label": "幸运",
+     "value": 96
+    },
+    {
+     "label": "废柴",
+     "value": 66
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 95
+    },
+    {
+     "label": "静观",
+     "value": 26
+    },
+    {
+     "label": "感知",
+     "value": 57
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_49994",
+   "name": "塞娜",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 98
+    },
+    {
+     "label": "废柴",
+     "value": 96
+    },
+    {
+     "label": "祭司",
+     "value": 57
+    },
+    {
+     "label": "爆裂魔法",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 73
+    },
+    {
+     "label": "胆识",
+     "value": 60
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "konosuba_50659",
+   "name": "达斯特",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爆裂魔法",
+     "value": 64
+    },
+    {
+     "label": "归宅",
+     "value": 90
+    },
+    {
+     "label": "整活",
+     "value": 67
+    },
+    {
+     "label": "祭司",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 27
+    },
+    {
+     "label": "感知",
+     "value": 44
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "konosuba_39354",
+   "name": "新人魅魔",
+   "source": "为美好的世界献上祝福",
+   "work_id": "konosuba",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "盗贼",
+     "value": 84
+    },
+    {
+     "label": "归宅",
+     "value": 33
+    },
+    {
+     "label": "幸运",
+     "value": 55
+    },
+    {
+     "label": "整活",
+     "value": 39
+    },
+    {
+     "label": "忍耐",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 33
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61403",
+   "name": "上杉风太郎",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 92
+    },
+    {
+     "label": "学力",
+     "value": 71
+    },
+    {
+     "label": "五胞胎",
+     "value": 70
+    },
+    {
+     "label": "姐妹",
+     "value": 26
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 46
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61404",
+   "name": "中野一花",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "学力",
+     "value": 72
+    },
+    {
+     "label": "告白",
+     "value": 44
+    },
+    {
+     "label": "伪装",
+     "value": 98
+    },
+    {
+     "label": "家教",
+     "value": 79
+    },
+    {
+     "label": "记忆",
+     "value": 96
+    },
+    {
+     "label": "布局",
+     "value": 80
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61405",
+   "name": "中野二乃",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "姐妹",
+     "value": 97
+    },
+    {
+     "label": "伪装",
+     "value": 79
+    },
+    {
+     "label": "五胞胎",
+     "value": 51
+    },
+    {
+     "label": "家教",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 55
+    },
+    {
+     "label": "布局",
+     "value": 43
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61406",
+   "name": "中野三玖",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "学力",
+     "value": 46
+    },
+    {
+     "label": "姐妹",
+     "value": 78
+    },
+    {
+     "label": "家教",
+     "value": 92
+    },
+    {
+     "label": "告白",
+     "value": 37
+    },
+    {
+     "label": "手艺",
+     "value": 71
+    },
+    {
+     "label": "平衡",
+     "value": 83
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61407",
+   "name": "中野四叶",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "家教",
+     "value": 26
+    },
+    {
+     "label": "五胞胎",
+     "value": 91
+    },
+    {
+     "label": "伪装",
+     "value": 78
+    },
+    {
+     "label": "姐妹",
+     "value": 41
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 90
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_61408",
+   "name": "中野五月",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "五胞胎",
+     "value": 49
+    },
+    {
+     "label": "家教",
+     "value": 70
+    },
+    {
+     "label": "学力",
+     "value": 91
+    },
+    {
+     "label": "料理",
+     "value": 58
+    },
+    {
+     "label": "察言",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 46
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_68009",
+   "name": "上杉濑叶",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家教",
+     "value": 53
+    },
+    {
+     "label": "料理",
+     "value": 66
+    },
+    {
+     "label": "姐妹",
+     "value": 71
+    },
+    {
+     "label": "五胞胎",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 71
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_68011",
+   "name": "上杉勇也",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 77
+    },
+    {
+     "label": "学力",
+     "value": 93
+    },
+    {
+     "label": "五胞胎",
+     "value": 67
+    },
+    {
+     "label": "姐妹",
+     "value": 90
+    },
+    {
+     "label": "耐力",
+     "value": 53
+    },
+    {
+     "label": "气势",
+     "value": 34
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "gotoubun_69047",
+   "name": "中野丸尾",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "五胞胎",
+     "value": 52
+    },
+    {
+     "label": "姐妹",
+     "value": 36
+    },
+    {
+     "label": "料理",
+     "value": 88
+    },
+    {
+     "label": "家教",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 79
+    },
+    {
+     "label": "精细",
+     "value": 66
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "gotoubun_73937",
+   "name": "前田",
+   "source": "五等分的新娘",
+   "work_id": "gotoubun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学力",
+     "value": 64
+    },
+    {
+     "label": "姐妹",
+     "value": 51
+    },
+    {
+     "label": "家教",
+     "value": 25
+    },
+    {
+     "label": "告白",
+     "value": 97
+    },
+    {
+     "label": "洞察",
+     "value": 90
+    },
+    {
+     "label": "计算",
+     "value": 30
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65980",
+   "name": "巽幸太郎",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 42
+    },
+    {
+     "label": "化妆",
+     "value": 94
+    },
+    {
+     "label": "传说",
+     "value": 67
+    },
+    {
+     "label": "电音",
+     "value": 76
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "胆识",
+     "value": 29
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65981",
+   "name": "源樱",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "电音",
+     "value": 45
+    },
+    {
+     "label": "偶像",
+     "value": 25
+    },
+    {
+     "label": "僵尸",
+     "value": 87
+    },
+    {
+     "label": "舞台",
+     "value": 48
+    },
+    {
+     "label": "说服",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65982",
+   "name": "二阶堂咲",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "电音",
+     "value": 95
+    },
+    {
+     "label": "偶像",
+     "value": 93
+    },
+    {
+     "label": "僵尸",
+     "value": 48
+    },
+    {
+     "label": "舞台",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 66
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65985",
+   "name": "水野爱",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "偶像",
+     "value": 92
+    },
+    {
+     "label": "化妆",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 66
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65986",
+   "name": "绀野纯子",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "传说",
+     "value": 96
+    },
+    {
+     "label": "僵尸",
+     "value": 29
+    },
+    {
+     "label": "感知",
+     "value": 82
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    },
+    {
+     "label": "耐力",
+     "value": 55
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65987",
+   "name": "夕雾",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 45
+    },
+    {
+     "label": "化妆",
+     "value": 52
+    },
+    {
+     "label": "传说",
+     "value": 65
+    },
+    {
+     "label": "电音",
+     "value": 53
+    },
+    {
+     "label": "布局",
+     "value": 89
+    },
+    {
+     "label": "洞察",
+     "value": 78
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65988",
+   "name": "星川莉莉",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "化妆",
+     "value": 61
+    },
+    {
+     "label": "偶像",
+     "value": 71
+    },
+    {
+     "label": "应变",
+     "value": 70
+    },
+    {
+     "label": "计算",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    },
+    {
+     "label": "专注",
+     "value": 49
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65989",
+   "name": "山田多惠",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 75
+    },
+    {
+     "label": "偶像",
+     "value": 92
+    },
+    {
+     "label": "传说",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 74
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "zombieland_saga_65990",
+   "name": "警察A",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 28
+    },
+    {
+     "label": "僵尸",
+     "value": 36
+    },
+    {
+     "label": "偶像",
+     "value": 28
+    },
+    {
+     "label": "电音",
+     "value": 83
+    },
+    {
+     "label": "精细",
+     "value": 84
+    },
+    {
+     "label": "专注",
+     "value": 32
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "zombieland_saga_65991",
+   "name": "罗梅罗",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偶像",
+     "value": 36
+    },
+    {
+     "label": "舞台",
+     "value": 58
+    },
+    {
+     "label": "传说",
+     "value": 95
+    },
+    {
+     "label": "平衡",
+     "value": 26
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    },
+    {
+     "label": "专注",
+     "value": 88
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "zombieland_saga_67026",
+   "name": "鸟社长",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "传说",
+     "value": 80
+    },
+    {
+     "label": "僵尸",
+     "value": 77
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 35
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "zombieland_saga_67027",
+   "name": "大古场新太",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偶像",
+     "value": 47
+    },
+    {
+     "label": "传说",
+     "value": 77
+    },
+    {
+     "label": "舞台",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    },
+    {
+     "label": "专注",
+     "value": 34
+    },
+    {
+     "label": "节奏",
+     "value": 39
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "zombieland_saga_67028",
+   "name": "犬走步",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "传说",
+     "value": 39
+    },
+    {
+     "label": "舞台",
+     "value": 38
+    },
+    {
+     "label": "偶像",
+     "value": 52
+    },
+    {
+     "label": "平衡",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 92
+    },
+    {
+     "label": "专注",
+     "value": 28
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "zombieland_saga_67215",
+   "name": "死亡大叔A",
+   "source": "佐贺偶像是传奇",
+   "work_id": "zombieland_saga",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "化妆",
+     "value": 53
+    },
+    {
+     "label": "电音",
+     "value": 51
+    },
+    {
+     "label": "僵尸",
+     "value": 50
+    },
+    {
+     "label": "韧性",
+     "value": 82
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    },
+    {
+     "label": "沉稳",
+     "value": 94
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135622",
+   "name": "牧真人",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "母亲",
+     "value": 28
+    },
+    {
+     "label": "继承",
+     "value": 62
+    },
+    {
+     "label": "苍鹭",
+     "value": 46
+    },
+    {
+     "label": "梦境",
+     "value": 68
+    },
+    {
+     "label": "抗压",
+     "value": 84
+    },
+    {
+     "label": "忍耐",
+     "value": 53
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135623",
+   "name": "苍鹭",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 63
+    },
+    {
+     "label": "母亲",
+     "value": 95
+    },
+    {
+     "label": "隐秘",
+     "value": 39
+    },
+    {
+     "label": "预兆",
+     "value": 59
+    },
+    {
+     "label": "静观",
+     "value": 74
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135624",
+   "name": "雾子",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 93
+    },
+    {
+     "label": "火焰",
+     "value": 88
+    },
+    {
+     "label": "继承",
+     "value": 60
+    },
+    {
+     "label": "韧性",
+     "value": 61
+    },
+    {
+     "label": "恢复",
+     "value": 73
+    },
+    {
+     "label": "感知",
+     "value": 33
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135625",
+   "name": "火美",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "继承",
+     "value": 35
+    },
+    {
+     "label": "塔楼",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 93
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135626",
+   "name": "夏子",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "塔楼",
+     "value": 25
+    },
+    {
+     "label": "继承",
+     "value": 47
+    },
+    {
+     "label": "忍耐",
+     "value": 57
+    },
+    {
+     "label": "执念",
+     "value": 72
+    },
+    {
+     "label": "恢复",
+     "value": 93
+    },
+    {
+     "label": "通感",
+     "value": 85
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135627",
+   "name": "胜一",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 35
+    },
+    {
+     "label": "火焰",
+     "value": 25
+    },
+    {
+     "label": "继承",
+     "value": 91
+    },
+    {
+     "label": "耐力",
+     "value": 50
+    },
+    {
+     "label": "爆发力",
+     "value": 79
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135628",
+   "name": "老奶奶们",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "塔楼",
+     "value": 57
+    },
+    {
+     "label": "苍鹭",
+     "value": 92
+    },
+    {
+     "label": "母亲",
+     "value": 54
+    },
+    {
+     "label": "预兆",
+     "value": 38
+    },
+    {
+     "label": "感知",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 85
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135629",
+   "name": "哇啦哇啦",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 43
+    },
+    {
+     "label": "梦境",
+     "value": 57
+    },
+    {
+     "label": "继承",
+     "value": 97
+    },
+    {
+     "label": "义气",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 79
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135630",
+   "name": "鹦鹉大王",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 26
+    },
+    {
+     "label": "继承",
+     "value": 82
+    },
+    {
+     "label": "梦境",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 75
+    },
+    {
+     "label": "洞察",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 76
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135631",
+   "name": "老鹈鹕",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "母亲",
+     "value": 97
+    },
+    {
+     "label": "苍鹭",
+     "value": 83
+    },
+    {
+     "label": "塔楼",
+     "value": 41
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    },
+    {
+     "label": "直觉",
+     "value": 77
+    },
+    {
+     "label": "耐力",
+     "value": 63
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_boy_and_the_heron_135632",
+   "name": "大伯父",
+   "source": "你想活出怎样的人生",
+   "work_id": "the_boy_and_the_heron",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "梦境",
+     "value": 82
+    },
+    {
+     "label": "塔楼",
+     "value": 33
+    },
+    {
+     "label": "火焰",
+     "value": 30
+    },
+    {
+     "label": "母亲",
+     "value": 29
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "爆发力",
+     "value": 27
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "whisper_of_the_heart_9313",
+   "name": "月岛雫",
+   "source": "侧耳倾听",
+   "work_id": "whisper_of_the_heart",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 26
+    },
+    {
+     "label": "升学",
+     "value": 83
+    },
+    {
+     "label": "街景",
+     "value": 26
+    },
+    {
+     "label": "作词",
+     "value": 48
+    },
+    {
+     "label": "分寸",
+     "value": 68
+    },
+    {
+     "label": "亲和",
+     "value": 92
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "whisper_of_the_heart_18248",
+   "name": "天泽圣司",
+   "source": "侧耳倾听",
+   "work_id": "whisper_of_the_heart",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "街景",
+     "value": 68
+    },
+    {
+     "label": "作词",
+     "value": 86
+    },
+    {
+     "label": "钟表",
+     "value": 49
+    },
+    {
+     "label": "图书馆",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 67
+    },
+    {
+     "label": "洞察",
+     "value": 52
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "whisper_of_the_heart_75910",
+   "name": "巴隆",
+   "source": "侧耳倾听",
+   "work_id": "whisper_of_the_heart",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "图书馆",
+     "value": 59
+    },
+    {
+     "label": "街景",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 95
+    },
+    {
+     "label": "分寸",
+     "value": 71
+    },
+    {
+     "label": "韧性",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 74
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "whisper_of_the_heart_75911",
+   "name": "姆达",
+   "source": "侧耳倾听",
+   "work_id": "whisper_of_the_heart",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "图书馆",
+     "value": 69
+    },
+    {
+     "label": "告白",
+     "value": 25
+    },
+    {
+     "label": "升学",
+     "value": 84
+    },
+    {
+     "label": "街景",
+     "value": 95
+    },
+    {
+     "label": "通感",
+     "value": 75
+    },
+    {
+     "label": "预兆",
+     "value": 70
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_18125",
+   "name": "美墨渚",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "连击",
+     "value": 36
+    },
+    {
+     "label": "友情",
+     "value": 32
+    },
+    {
+     "label": "手法",
+     "value": 37
+    },
+    {
+     "label": "精细",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 56
+    },
+    {
+     "label": "分寸",
+     "value": 60
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_18126",
+   "name": "雪城穗乃香",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 30
+    },
+    {
+     "label": "友情",
+     "value": 58
+    },
+    {
+     "label": "粉色",
+     "value": 36
+    },
+    {
+     "label": "妖精",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 52
+    },
+    {
+     "label": "记忆",
+     "value": 57
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_18288",
+   "name": "梅普鲁",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 45
+    },
+    {
+     "label": "变身",
+     "value": 58
+    },
+    {
+     "label": "妖精",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 42
+    },
+    {
+     "label": "义气",
+     "value": 98
+    },
+    {
+     "label": "察言",
+     "value": 80
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_18289",
+   "name": "米普鲁",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "连击",
+     "value": 67
+    },
+    {
+     "label": "变身",
+     "value": 41
+    },
+    {
+     "label": "净化",
+     "value": 47
+    },
+    {
+     "label": "友情",
+     "value": 68
+    },
+    {
+     "label": "隐秘",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 87
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_18290",
+   "name": "波隆",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 64
+    },
+    {
+     "label": "粉色",
+     "value": 70
+    },
+    {
+     "label": "妖精",
+     "value": 62
+    },
+    {
+     "label": "连击",
+     "value": 86
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "气势",
+     "value": 59
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_5916",
+   "name": "高清水莉奈",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 95
+    },
+    {
+     "label": "连击",
+     "value": 71
+    },
+    {
+     "label": "妖精",
+     "value": 69
+    },
+    {
+     "label": "粉色",
+     "value": 88
+    },
+    {
+     "label": "手法",
+     "value": 27
+    },
+    {
+     "label": "平衡",
+     "value": 47
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_5917",
+   "name": "竹野内良美",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖精",
+     "value": 94
+    },
+    {
+     "label": "净化",
+     "value": 55
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "抗压",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 44
+    },
+    {
+     "label": "隐秘",
+     "value": 85
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_5929",
+   "name": "木俣",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 31
+    },
+    {
+     "label": "友情",
+     "value": 74
+    },
+    {
+     "label": "粉色",
+     "value": 33
+    },
+    {
+     "label": "妖精",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 59
+    },
+    {
+     "label": "洞察",
+     "value": 50
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_5930",
+   "name": "中川弓子",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连击",
+     "value": 66
+    },
+    {
+     "label": "净化",
+     "value": 93
+    },
+    {
+     "label": "粉色",
+     "value": 79
+    },
+    {
+     "label": "感知",
+     "value": 62
+    },
+    {
+     "label": "预兆",
+     "value": 51
+    },
+    {
+     "label": "气势",
+     "value": 93
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "precure_5931",
+   "name": "米槻教头",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 45
+    },
+    {
+     "label": "连击",
+     "value": 83
+    },
+    {
+     "label": "妖精",
+     "value": 75
+    },
+    {
+     "label": "粉色",
+     "value": 29
+    },
+    {
+     "label": "抗压",
+     "value": 57
+    },
+    {
+     "label": "执念",
+     "value": 59
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "precure_5932",
+   "name": "激多拉格",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 89
+    },
+    {
+     "label": "连击",
+     "value": 32
+    },
+    {
+     "label": "妖精",
+     "value": 76
+    },
+    {
+     "label": "粉色",
+     "value": 67
+    },
+    {
+     "label": "通感",
+     "value": 97
+    },
+    {
+     "label": "隐秘",
+     "value": 26
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "precure_5933",
+   "name": "基利亚",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖精",
+     "value": 49
+    },
+    {
+     "label": "连击",
+     "value": 37
+    },
+    {
+     "label": "变身",
+     "value": 53
+    },
+    {
+     "label": "净化",
+     "value": 29
+    },
+    {
+     "label": "应变",
+     "value": 95
+    },
+    {
+     "label": "记忆",
+     "value": 98
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "precure_18291",
+   "name": "长老",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖精",
+     "value": 37
+    },
+    {
+     "label": "友情",
+     "value": 79
+    },
+    {
+     "label": "变身",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 35
+    },
+    {
+     "label": "谈判",
+     "value": 43
+    },
+    {
+     "label": "平衡",
+     "value": 94
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "precure_18292",
+   "name": "石之守卫",
+   "source": "光之美少女",
+   "work_id": "precure",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 92
+    },
+    {
+     "label": "粉色",
+     "value": 70
+    },
+    {
+     "label": "连击",
+     "value": 86
+    },
+    {
+     "label": "手艺",
+     "value": 49
+    },
+    {
+     "label": "专注",
+     "value": 65
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  }
+ ]
+}

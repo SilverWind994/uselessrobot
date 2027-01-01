@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-082",
+ "cards": [
+  {
+   "id": "jiang_ye_209090",
+   "name": "宁缺",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "修行",
+     "value": 26
+    },
+    {
+     "label": "命格",
+     "value": 38
+    },
+    {
+     "label": "夫子",
+     "value": 83
+    },
+    {
+     "label": "书院",
+     "value": 69
+    },
+    {
+     "label": "谈判",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 28
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209091",
+   "name": "桑桑",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "夫子",
+     "value": 92
+    },
+    {
+     "label": "命格",
+     "value": 83
+    },
+    {
+     "label": "修行",
+     "value": 70
+    },
+    {
+     "label": "剑术",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 52
+    },
+    {
+     "label": "灵觉",
+     "value": 68
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209092",
+   "name": "朝小树",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 27
+    },
+    {
+     "label": "浩然",
+     "value": 85
+    },
+    {
+     "label": "书院",
+     "value": 42
+    },
+    {
+     "label": "夫子",
+     "value": 61
+    },
+    {
+     "label": "感知",
+     "value": 90
+    },
+    {
+     "label": "静观",
+     "value": 61
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209303",
+   "name": "李仲易",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夫子",
+     "value": 45
+    },
+    {
+     "label": "命格",
+     "value": 88
+    },
+    {
+     "label": "修行",
+     "value": 58
+    },
+    {
+     "label": "剑术",
+     "value": 82
+    },
+    {
+     "label": "平衡",
+     "value": 38
+    },
+    {
+     "label": "专注",
+     "value": 77
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209304",
+   "name": "李渔",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "书院",
+     "value": 79
+    },
+    {
+     "label": "剑术",
+     "value": 98
+    },
+    {
+     "label": "命格",
+     "value": 40
+    },
+    {
+     "label": "记忆",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 36
+    },
+    {
+     "label": "布局",
+     "value": 85
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209305",
+   "name": "卓尔",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夫子",
+     "value": 33
+    },
+    {
+     "label": "书院",
+     "value": 64
+    },
+    {
+     "label": "浩然",
+     "value": 27
+    },
+    {
+     "label": "剑术",
+     "value": 93
+    },
+    {
+     "label": "执念",
+     "value": 82
+    },
+    {
+     "label": "沉稳",
+     "value": 45
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209306",
+   "name": "夫子",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "夫子",
+     "value": 88
+    },
+    {
+     "label": "剑术",
+     "value": 63
+    },
+    {
+     "label": "察言",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 62
+    },
+    {
+     "label": "说服",
+     "value": 27
+    },
+    {
+     "label": "韧性",
+     "value": 53
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209308",
+   "name": "李慢慢",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "浩然",
+     "value": 83
+    },
+    {
+     "label": "修行",
+     "value": 59
+    },
+    {
+     "label": "夫子",
+     "value": 31
+    },
+    {
+     "label": "沉稳",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 44
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "jiang_ye_209310",
+   "name": "颜瑟",
+   "source": "将夜",
+   "work_id": "jiang_ye",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 25
+    },
+    {
+     "label": "修行",
+     "value": 26
+    },
+    {
+     "label": "命格",
+     "value": 98
+    },
+    {
+     "label": "夫子",
+     "value": 33
+    },
+    {
+     "label": "手法",
+     "value": 73
+    },
+    {
+     "label": "精细",
+     "value": 91
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "youjo_senki_38492",
+   "name": "谭雅·德古雷查夫",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 65
+    },
+    {
+     "label": "炮兵",
+     "value": 82
+    },
+    {
+     "label": "战术",
+     "value": 72
+    },
+    {
+     "label": "谋略",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    },
+    {
+     "label": "直觉",
+     "value": 28
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "youjo_senki_38493",
+   "name": "维夏",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 36
+    },
+    {
+     "label": "魔法",
+     "value": 45
+    },
+    {
+     "label": "军规",
+     "value": 97
+    },
+    {
+     "label": "韧性",
+     "value": 98
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "沉稳",
+     "value": 65
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_48469",
+   "name": "汉斯·冯·泽图亚",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "军规",
+     "value": 94
+    },
+    {
+     "label": "谋略",
+     "value": 96
+    },
+    {
+     "label": "战术",
+     "value": 57
+    },
+    {
+     "label": "炮兵",
+     "value": 55
+    },
+    {
+     "label": "压迫感",
+     "value": 43
+    },
+    {
+     "label": "爆发力",
+     "value": 61
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_71625",
+   "name": "罗莉亚",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 92
+    },
+    {
+     "label": "军规",
+     "value": 25
+    },
+    {
+     "label": "指挥",
+     "value": 62
+    },
+    {
+     "label": "魔法",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_71626",
+   "name": "约瑟夫·朱加什维利",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "军规",
+     "value": 79
+    },
+    {
+     "label": "指挥",
+     "value": 57
+    },
+    {
+     "label": "魔法",
+     "value": 27
+    },
+    {
+     "label": "炮兵",
+     "value": 82
+    },
+    {
+     "label": "气场",
+     "value": 40
+    },
+    {
+     "label": "分寸",
+     "value": 30
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153182",
+   "name": "帝国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "指挥",
+     "value": 25
+    },
+    {
+     "label": "战术",
+     "value": 52
+    },
+    {
+     "label": "谈判",
+     "value": 87
+    },
+    {
+     "label": "洞察",
+     "value": 59
+    },
+    {
+     "label": "布局",
+     "value": 95
+    },
+    {
+     "label": "手法",
+     "value": 43
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153196",
+   "name": "卢西联邦",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "指挥",
+     "value": 96
+    },
+    {
+     "label": "战术",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 44
+    },
+    {
+     "label": "灵觉",
+     "value": 79
+    },
+    {
+     "label": "压迫感",
+     "value": 34
+    },
+    {
+     "label": "胆识",
+     "value": 55
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153198",
+   "name": "雷加多尼亚",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 45
+    },
+    {
+     "label": "军规",
+     "value": 55
+    },
+    {
+     "label": "指挥",
+     "value": 66
+    },
+    {
+     "label": "魔法",
+     "value": 95
+    },
+    {
+     "label": "耐力",
+     "value": 95
+    },
+    {
+     "label": "压迫感",
+     "value": 78
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153201",
+   "name": "法兰索瓦共和国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "军规",
+     "value": 98
+    },
+    {
+     "label": "谋略",
+     "value": 31
+    },
+    {
+     "label": "战术",
+     "value": 44
+    },
+    {
+     "label": "炮兵",
+     "value": 64
+    },
+    {
+     "label": "气势",
+     "value": 36
+    },
+    {
+     "label": "耐力",
+     "value": 82
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153206",
+   "name": "阿尔比恩联合王国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "炮兵",
+     "value": 71
+    },
+    {
+     "label": "军规",
+     "value": 41
+    },
+    {
+     "label": "耐力",
+     "value": 68
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 67
+    },
+    {
+     "label": "洞察",
+     "value": 90
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153209",
+   "name": "达基亚大公国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "指挥",
+     "value": 26
+    },
+    {
+     "label": "军规",
+     "value": 93
+    },
+    {
+     "label": "谋略",
+     "value": 89
+    },
+    {
+     "label": "战术",
+     "value": 30
+    },
+    {
+     "label": "察言",
+     "value": 31
+    },
+    {
+     "label": "亲和",
+     "value": 30
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "youjo_senki_153276",
+   "name": "合州国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 30
+    },
+    {
+     "label": "谋略",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 84
+    },
+    {
+     "label": "预兆",
+     "value": 38
+    },
+    {
+     "label": "隐秘",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 31
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "youjo_senki_224682",
+   "name": "伊尔多亚王国",
+   "source": "幼女战记",
+   "work_id": "youjo_senki",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 50
+    },
+    {
+     "label": "指挥",
+     "value": 70
+    },
+    {
+     "label": "炮兵",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 39
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_55721",
+   "name": "日南葵",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 64
+    },
+    {
+     "label": "技能",
+     "value": 72
+    },
+    {
+     "label": "社交",
+     "value": 96
+    },
+    {
+     "label": "游戏",
+     "value": 68
+    },
+    {
+     "label": "直觉",
+     "value": 45
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_55722",
+   "name": "七海美奈美",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "社交",
+     "value": 49
+    },
+    {
+     "label": "观察",
+     "value": 89
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 27
+    },
+    {
+     "label": "通感",
+     "value": 78
+    },
+    {
+     "label": "耐力",
+     "value": 74
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_55723",
+   "name": "菊池风香",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 85
+    },
+    {
+     "label": "成长",
+     "value": 60
+    },
+    {
+     "label": "观察",
+     "value": 80
+    },
+    {
+     "label": "努力",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 57
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_55724",
+   "name": "友崎文也",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "游戏",
+     "value": 82
+    },
+    {
+     "label": "社交",
+     "value": 61
+    },
+    {
+     "label": "技能",
+     "value": 35
+    },
+    {
+     "label": "成长",
+     "value": 91
+    },
+    {
+     "label": "察言",
+     "value": 73
+    },
+    {
+     "label": "亲和",
+     "value": 48
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_77969",
+   "name": "夏林花火",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 48
+    },
+    {
+     "label": "努力",
+     "value": 36
+    },
+    {
+     "label": "布局",
+     "value": 27
+    },
+    {
+     "label": "应变",
+     "value": 48
+    },
+    {
+     "label": "记忆",
+     "value": 74
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_77971",
+   "name": "泉优铃",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 33
+    },
+    {
+     "label": "社交",
+     "value": 97
+    },
+    {
+     "label": "努力",
+     "value": 27
+    },
+    {
+     "label": "压迫感",
+     "value": 83
+    },
+    {
+     "label": "耐力",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 79
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_86775",
+   "name": "水泽孝弘",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 63
+    },
+    {
+     "label": "社交",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 41
+    },
+    {
+     "label": "专注",
+     "value": 56
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_86776",
+   "name": "中村修二",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "游戏",
+     "value": 45
+    },
+    {
+     "label": "努力",
+     "value": 87
+    },
+    {
+     "label": "观察",
+     "value": 50
+    },
+    {
+     "label": "成长",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 38
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_86777",
+   "name": "竹井",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 42
+    },
+    {
+     "label": "技能",
+     "value": 26
+    },
+    {
+     "label": "游戏",
+     "value": 85
+    },
+    {
+     "label": "直觉",
+     "value": 30
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 31
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_89651",
+   "name": "友崎之妹",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 82
+    },
+    {
+     "label": "成长",
+     "value": 77
+    },
+    {
+     "label": "技能",
+     "value": 41
+    },
+    {
+     "label": "社交",
+     "value": 91
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "隐秘",
+     "value": 65
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_96635",
+   "name": "蕾娜",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "技能",
+     "value": 93
+    },
+    {
+     "label": "社交",
+     "value": 38
+    },
+    {
+     "label": "游戏",
+     "value": 40
+    },
+    {
+     "label": "努力",
+     "value": 41
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 93
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_138680",
+   "name": "成田鸫",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 31
+    },
+    {
+     "label": "成长",
+     "value": 39
+    },
+    {
+     "label": "社交",
+     "value": 64
+    },
+    {
+     "label": "应变",
+     "value": 61
+    },
+    {
+     "label": "记忆",
+     "value": 95
+    },
+    {
+     "label": "计算",
+     "value": 86
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_149186",
+   "name": "日南遥",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 90
+    },
+    {
+     "label": "游戏",
+     "value": 72
+    },
+    {
+     "label": "社交",
+     "value": 60
+    },
+    {
+     "label": "技能",
+     "value": 75
+    },
+    {
+     "label": "执念",
+     "value": 78
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "jaku_chara_tomozaki_kun_149187",
+   "name": "绀野绘里香",
+   "source": "弱角友崎同学",
+   "work_id": "jaku_chara_tomozaki_kun",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "社交",
+     "value": 37
+    },
+    {
+     "label": "技能",
+     "value": 97
+    },
+    {
+     "label": "成长",
+     "value": 25
+    },
+    {
+     "label": "观察",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 56
+    },
+    {
+     "label": "气势",
+     "value": 54
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "kokoro_connect_16420",
+   "name": "八重㭴太一",
+   "source": "恋爱随意链接",
+   "work_id": "kokoro_connect",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "交换",
+     "value": 95
+    },
+    {
+     "label": "欲望",
+     "value": 25
+    },
+    {
+     "label": "尴尬",
+     "value": 32
+    },
+    {
+     "label": "恋爱",
+     "value": 47
+    },
+    {
+     "label": "预兆",
+     "value": 34
+    },
+    {
+     "label": "静观",
+     "value": 85
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "kokoro_connect_16421",
+   "name": "永瀬伊织",
+   "source": "恋爱随意链接",
+   "work_id": "kokoro_connect",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 64
+    },
+    {
+     "label": "欲望",
+     "value": 85
+    },
+    {
+     "label": "友情",
+     "value": 26
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 70
+    },
+    {
+     "label": "气势",
+     "value": 35
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "kokoro_connect_16422",
+   "name": "稲叶姫子",
+   "source": "恋爱随意链接",
+   "work_id": "kokoro_connect",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "心灵",
+     "value": 47
+    },
+    {
+     "label": "友情",
+     "value": 84
+    },
+    {
+     "label": "交换",
+     "value": 26
+    },
+    {
+     "label": "欲望",
+     "value": 39
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "韧性",
+     "value": 97
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "kokoro_connect_16423",
+   "name": "桐山唯",
+   "source": "恋爱随意链接",
+   "work_id": "kokoro_connect",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 98
+    },
+    {
+     "label": "心灵",
+     "value": 57
+    },
+    {
+     "label": "恋爱",
+     "value": 51
+    },
+    {
+     "label": "尴尬",
+     "value": 35
+    },
+    {
+     "label": "胆识",
+     "value": 35
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "kokoro_connect_16424",
+   "name": "青木义文",
+   "source": "恋爱随意链接",
+   "work_id": "kokoro_connect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "尴尬",
+     "value": 29
+    },
+    {
+     "label": "交换",
+     "value": 59
+    },
+    {
+     "label": "心灵",
+     "value": 94
+    },
+    {
+     "label": "义气",
+     "value": 45
+    },
+    {
+     "label": "分寸",
+     "value": 52
+    },
+    {
+     "label": "亲和",
+     "value": 84
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "wo_shi_xiong_tai_wen_jian_191743",
+   "name": "李长寿",
+   "source": "我师兄实在太稳健了",
+   "work_id": "wo_shi_xiong_tai_wen_jian",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "算计",
+     "value": 85
+    },
+    {
+     "label": "师门",
+     "value": 90
+    },
+    {
+     "label": "借力",
+     "value": 74
+    },
+    {
+     "label": "专注",
+     "value": 41
+    },
+    {
+     "label": "平衡",
+     "value": 69
+    },
+    {
+     "label": "精细",
+     "value": 44
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "boku_wa_tomodachi_ga_sukunai_166226",
+   "name": "邻人部",
+   "source": "我的朋友很少",
+   "work_id": "boku_wa_tomodachi_ga_sukunai",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 26
+    },
+    {
+     "label": "游戏",
+     "value": 61
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 84
+    },
+    {
+     "label": "恢复",
+     "value": 70
+    },
+    {
+     "label": "感知",
+     "value": 88
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "boku_wa_tomodachi_ga_sukunai_166254",
+   "name": "圣克罗尼卡学园",
+   "source": "我的朋友很少",
+   "work_id": "boku_wa_tomodachi_ga_sukunai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 85
+    },
+    {
+     "label": "交友",
+     "value": 57
+    },
+    {
+     "label": "学园",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 70
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1805",
+   "name": "天野远子",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "照顾",
+     "value": 86
+    },
+    {
+     "label": "书痴",
+     "value": 96
+    },
+    {
+     "label": "推理",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 63
+    },
+    {
+     "label": "气势",
+     "value": 78
+    },
+    {
+     "label": "谈判",
+     "value": 30
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1806",
+   "name": "井上心叶",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "文学",
+     "value": 52
+    },
+    {
+     "label": "点心",
+     "value": 89
+    },
+    {
+     "label": "毒舌",
+     "value": 35
+    },
+    {
+     "label": "直觉",
+     "value": 25
+    },
+    {
+     "label": "耐力",
+     "value": 82
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_55676",
+   "name": "日坂菜乃",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "文学",
+     "value": 48
+    },
+    {
+     "label": "书痴",
+     "value": 76
+    },
+    {
+     "label": "点心",
+     "value": 84
+    },
+    {
+     "label": "推理",
+     "value": 37
+    },
+    {
+     "label": "气场",
+     "value": 87
+    },
+    {
+     "label": "分寸",
+     "value": 63
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1807",
+   "name": "琴吹七濑",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "文学",
+     "value": 71
+    },
+    {
+     "label": "照顾",
+     "value": 49
+    },
+    {
+     "label": "毒舌",
+     "value": 93
+    },
+    {
+     "label": "推理",
+     "value": 86
+    },
+    {
+     "label": "静观",
+     "value": 34
+    },
+    {
+     "label": "灵觉",
+     "value": 69
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1808",
+   "name": "姫仓麻贵",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "毒舌",
+     "value": 84
+    },
+    {
+     "label": "点心",
+     "value": 47
+    },
+    {
+     "label": "文学",
+     "value": 38
+    },
+    {
+     "label": "平衡",
+     "value": 71
+    },
+    {
+     "label": "节奏",
+     "value": 50
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1809",
+   "name": "竹田千爱",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "书痴",
+     "value": 34
+    },
+    {
+     "label": "推理",
+     "value": 61
+    },
+    {
+     "label": "照顾",
+     "value": 84
+    },
+    {
+     "label": "亲和",
+     "value": 67
+    },
+    {
+     "label": "察言",
+     "value": 48
+    },
+    {
+     "label": "忍耐",
+     "value": 92
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "bungei_shoujo_1810",
+   "name": "樱井流人",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "文学",
+     "value": 73
+    },
+    {
+     "label": "照顾",
+     "value": 45
+    },
+    {
+     "label": "毒舌",
+     "value": 36
+    },
+    {
+     "label": "推理",
+     "value": 37
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1811",
+   "name": "芥川一诗",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "照顾",
+     "value": 60
+    },
+    {
+     "label": "点心",
+     "value": 86
+    },
+    {
+     "label": "灵觉",
+     "value": 91
+    },
+    {
+     "label": "感知",
+     "value": 52
+    },
+    {
+     "label": "通感",
+     "value": 56
+    },
+    {
+     "label": "爆发力",
+     "value": 80
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1812",
+   "name": "朝仓美羽",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点心",
+     "value": 43
+    },
+    {
+     "label": "毒舌",
+     "value": 35
+    },
+    {
+     "label": "文学",
+     "value": 61
+    },
+    {
+     "label": "沉稳",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    },
+    {
+     "label": "韧性",
+     "value": 61
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1851",
+   "name": "水户夕歌",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "书痴",
+     "value": 61
+    },
+    {
+     "label": "推理",
+     "value": 54
+    },
+    {
+     "label": "照顾",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 53
+    },
+    {
+     "label": "直觉",
+     "value": 26
+    },
+    {
+     "label": "布局",
+     "value": 94
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1852",
+   "name": "臣志朗",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "书痴",
+     "value": 67
+    },
+    {
+     "label": "点心",
+     "value": 31
+    },
+    {
+     "label": "推理",
+     "value": 90
+    },
+    {
+     "label": "毒舌",
+     "value": 29
+    },
+    {
+     "label": "压迫感",
+     "value": 29
+    },
+    {
+     "label": "直觉",
+     "value": 94
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1853",
+   "name": "球谷敬一",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "文学",
+     "value": 89
+    },
+    {
+     "label": "书痴",
+     "value": 75
+    },
+    {
+     "label": "点心",
+     "value": 92
+    },
+    {
+     "label": "推理",
+     "value": 60
+    },
+    {
+     "label": "通感",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 56
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_1854",
+   "name": "镜妆子",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "照顾",
+     "value": 55
+    },
+    {
+     "label": "点心",
+     "value": 82
+    },
+    {
+     "label": "义气",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 79
+    },
+    {
+     "label": "气场",
+     "value": 50
+    },
+    {
+     "label": "忍耐",
+     "value": 45
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "bungei_shoujo_11224",
+   "name": "雨宫萤",
+   "source": "文学少女",
+   "work_id": "bungei_shoujo",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 82
+    },
+    {
+     "label": "书痴",
+     "value": 90
+    },
+    {
+     "label": "照顾",
+     "value": 50
+    },
+    {
+     "label": "胆识",
+     "value": 39
+    },
+    {
+     "label": "爆发力",
+     "value": 75
+    },
+    {
+     "label": "耐力",
+     "value": 74
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "durarara_9530",
+   "name": "赛尔提·史特路尔森",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 97
+    },
+    {
+     "label": "帮派",
+     "value": 37
+    },
+    {
+     "label": "都市传说",
+     "value": 39
+    },
+    {
+     "label": "无头",
+     "value": 54
+    },
+    {
+     "label": "通感",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 78
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "durarara_9531",
+   "name": "纪田正臣",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 87
+    },
+    {
+     "label": "都市传说",
+     "value": 80
+    },
+    {
+     "label": "沉稳",
+     "value": 33
+    },
+    {
+     "label": "韧性",
+     "value": 48
+    },
+    {
+     "label": "抗压",
+     "value": 61
+    },
+    {
+     "label": "灵觉",
+     "value": 93
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "durarara_9532",
+   "name": "岸谷新罗",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀术",
+     "value": 82
+    },
+    {
+     "label": "无头",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 72
+    },
+    {
+     "label": "隐秘",
+     "value": 49
+    },
+    {
+     "label": "气势",
+     "value": 59
+    },
+    {
+     "label": "直觉",
+     "value": 91
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10354",
+   "name": "矢雾波江",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "都市传说",
+     "value": 86
+    },
+    {
+     "label": "街头",
+     "value": 51
+    },
+    {
+     "label": "刀术",
+     "value": 42
+    },
+    {
+     "label": "计算",
+     "value": 58
+    },
+    {
+     "label": "布局",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 50
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10355",
+   "name": "赛门·布雷兹涅夫",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帮派",
+     "value": 78
+    },
+    {
+     "label": "都市传说",
+     "value": 61
+    },
+    {
+     "label": "无头",
+     "value": 43
+    },
+    {
+     "label": "街头",
+     "value": 64
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    },
+    {
+     "label": "气场",
+     "value": 91
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10356",
+   "name": "游马崎沃克",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无头",
+     "value": 77
+    },
+    {
+     "label": "帮派",
+     "value": 39
+    },
+    {
+     "label": "情报",
+     "value": 82
+    },
+    {
+     "label": "抗压",
+     "value": 96
+    },
+    {
+     "label": "韧性",
+     "value": 53
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10630",
+   "name": "折原临也",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无头",
+     "value": 75
+    },
+    {
+     "label": "刀术",
+     "value": 93
+    },
+    {
+     "label": "计算",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 67
+    },
+    {
+     "label": "平衡",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10631",
+   "name": "平和岛静雄",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 29
+    },
+    {
+     "label": "帮派",
+     "value": 63
+    },
+    {
+     "label": "无头",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 63
+    },
+    {
+     "label": "节奏",
+     "value": 41
+    },
+    {
+     "label": "手艺",
+     "value": 88
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10745",
+   "name": "多拉尔斯",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 44
+    },
+    {
+     "label": "刀术",
+     "value": 85
+    },
+    {
+     "label": "帮派",
+     "value": 91
+    },
+    {
+     "label": "都市传说",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 72
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10936",
+   "name": "龙之峰帝人",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 45
+    },
+    {
+     "label": "帮派",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 44
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    },
+    {
+     "label": "谈判",
+     "value": 87
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_10996",
+   "name": "园原杏里",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "情报",
+     "value": 32
+    },
+    {
+     "label": "刀术",
+     "value": 75
+    },
+    {
+     "label": "帮派",
+     "value": 26
+    },
+    {
+     "label": "都市传说",
+     "value": 76
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_11603",
+   "name": "狩泽绘理华",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "无头",
+     "value": 54
+    },
+    {
+     "label": "刀术",
+     "value": 27
+    },
+    {
+     "label": "应变",
+     "value": 77
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 87
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "durarara_24930",
+   "name": "矢雾诚二",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "都市传说",
+     "value": 45
+    },
+    {
+     "label": "刀术",
+     "value": 62
+    },
+    {
+     "label": "街头",
+     "value": 75
+    },
+    {
+     "label": "义气",
+     "value": 33
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "气场",
+     "value": 80
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "durarara_51263",
+   "name": "谷田部浩二",
+   "source": "无头骑士异闻录",
+   "work_id": "durarara",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "都市传说",
+     "value": 89
+    },
+    {
+     "label": "帮派",
+     "value": 64
+    },
+    {
+     "label": "刀术",
+     "value": 98
+    },
+    {
+     "label": "情报",
+     "value": 38
+    },
+    {
+     "label": "静观",
+     "value": 41
+    },
+    {
+     "label": "预兆",
+     "value": 41
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19385",
+   "name": "下鸭矢三郎",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "悠然",
+     "value": 70
+    },
+    {
+     "label": "京都",
+     "value": 44
+    },
+    {
+     "label": "变身",
+     "value": 90
+    },
+    {
+     "label": "家族",
+     "value": 34
+    },
+    {
+     "label": "恢复",
+     "value": 78
+    },
+    {
+     "label": "执念",
+     "value": 84
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19386",
+   "name": "下鸭矢一郎",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "狸猫",
+     "value": 61
+    },
+    {
+     "label": "京都",
+     "value": 28
+    },
+    {
+     "label": "家族",
+     "value": 85
+    },
+    {
+     "label": "韧性",
+     "value": 68
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    },
+    {
+     "label": "通感",
+     "value": 34
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19387",
+   "name": "下鸭矢二郎",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "天狗",
+     "value": 65
+    },
+    {
+     "label": "狸猫",
+     "value": 50
+    },
+    {
+     "label": "悠然",
+     "value": 78
+    },
+    {
+     "label": "京都",
+     "value": 53
+    },
+    {
+     "label": "精细",
+     "value": 26
+    },
+    {
+     "label": "手艺",
+     "value": 90
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19388",
+   "name": "下鸭矢四郎",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悠然",
+     "value": 31
+    },
+    {
+     "label": "狸猫",
+     "value": 84
+    },
+    {
+     "label": "天狗",
+     "value": 50
+    },
+    {
+     "label": "家族",
+     "value": 78
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19389",
+   "name": "下鸭桃仙",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "天狗",
+     "value": 47
+    },
+    {
+     "label": "京都",
+     "value": 66
+    },
+    {
+     "label": "记忆",
+     "value": 49
+    },
+    {
+     "label": "谈判",
+     "value": 82
+    },
+    {
+     "label": "布局",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 54
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19390",
+   "name": "弁天",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "京都",
+     "value": 45
+    },
+    {
+     "label": "变身",
+     "value": 25
+    },
+    {
+     "label": "家族",
+     "value": 96
+    },
+    {
+     "label": "天狗",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "应变",
+     "value": 31
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "uchouten_kazoku_19931",
+   "name": "下鸭総一郎",
+   "source": "有顶天家族",
+   "work_id": "uchouten_kazoku",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 35
+    },
+    {
+     "label": "悠然",
+     "value": 75
+    },
+    {
+     "label": "天狗",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    },
+    {
+     "label": "气势",
+     "value": 35
+    },
+    {
+     "label": "压迫感",
+     "value": 60
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "shinsekai_yori_17235",
+   "name": "渡边早季",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "业火",
+     "value": 97
+    },
+    {
+     "label": "咒力",
+     "value": 48
+    },
+    {
+     "label": "谈判",
+     "value": 30
+    },
+    {
+     "label": "布局",
+     "value": 82
+    },
+    {
+     "label": "记忆",
+     "value": 29
+    },
+    {
+     "label": "精细",
+     "value": 27
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "shinsekai_yori_17236",
+   "name": "朝比奈覚",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "业火",
+     "value": 58
+    },
+    {
+     "label": "伦理",
+     "value": 64
+    },
+    {
+     "label": "村落",
+     "value": 37
+    },
+    {
+     "label": "咒力",
+     "value": 89
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "分寸",
+     "value": 79
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_17237",
+   "name": "青沼瞬",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 97
+    },
+    {
+     "label": "村落",
+     "value": 33
+    },
+    {
+     "label": "伦理",
+     "value": 86
+    },
+    {
+     "label": "业火",
+     "value": 63
+    },
+    {
+     "label": "执念",
+     "value": 56
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_17238",
+   "name": "秋月真理亚",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 58
+    },
+    {
+     "label": "咒力",
+     "value": 37
+    },
+    {
+     "label": "村落",
+     "value": 89
+    },
+    {
+     "label": "伦理",
+     "value": 50
+    },
+    {
+     "label": "爆发力",
+     "value": 72
+    },
+    {
+     "label": "气势",
+     "value": 40
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_17239",
+   "name": "伊东守",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "业火",
+     "value": 43
+    },
+    {
+     "label": "村落",
+     "value": 55
+    },
+    {
+     "label": "推理",
+     "value": 75
+    },
+    {
+     "label": "执念",
+     "value": 65
+    },
+    {
+     "label": "沉稳",
+     "value": 91
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_17242",
+   "name": "天野丽子",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "村落",
+     "value": 79
+    },
+    {
+     "label": "妖鼠",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 76
+    },
+    {
+     "label": "执念",
+     "value": 84
+    },
+    {
+     "label": "沉稳",
+     "value": 27
+    },
+    {
+     "label": "通感",
+     "value": 83
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_17243",
+   "name": "渡边瑞穂",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 61
+    },
+    {
+     "label": "业火",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 54
+    },
+    {
+     "label": "节奏",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 26
+    },
+    {
+     "label": "义气",
+     "value": 61
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "shinsekai_yori_18812",
+   "name": "镝木肆星",
+   "source": "来自新世界",
+   "work_id": "shinsekai_yori",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒力",
+     "value": 51
+    },
+    {
+     "label": "推理",
+     "value": 66
+    },
+    {
+     "label": "妖鼠",
+     "value": 31
+    },
+    {
+     "label": "业火",
+     "value": 52
+    },
+    {
+     "label": "布局",
+     "value": 97
+    },
+    {
+     "label": "计算",
+     "value": 64
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "sakurasou_12105",
+   "name": "神田空太",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "天才",
+     "value": 46
+    },
+    {
+     "label": "恋爱",
+     "value": 85
+    },
+    {
+     "label": "忍耐",
+     "value": 30
+    },
+    {
+     "label": "韧性",
+     "value": 58
+    },
+    {
+     "label": "执念",
+     "value": 56
+    },
+    {
+     "label": "通感",
+     "value": 83
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "sakurasou_12106",
+   "name": "椎名真白",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "动画",
+     "value": 46
+    },
+    {
+     "label": "绘画",
+     "value": 67
+    },
+    {
+     "label": "恋爱",
+     "value": 77
+    },
+    {
+     "label": "宿舍",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 56
+    },
+    {
+     "label": "通感",
+     "value": 43
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "sakurasou_12107",
+   "name": "上井草美咲",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "努力",
+     "value": 41
+    },
+    {
+     "label": "恋爱",
+     "value": 60
+    },
+    {
+     "label": "动画",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 90
+    },
+    {
+     "label": "平衡",
+     "value": 70
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "sakurasou_12108",
+   "name": "三鹰仁",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "天才",
+     "value": 74
+    },
+    {
+     "label": "努力",
+     "value": 72
+    },
+    {
+     "label": "宿舍",
+     "value": 73
+    },
+    {
+     "label": "恋爱",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 66
+    },
+    {
+     "label": "应变",
+     "value": 50
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_12111",
+   "name": "青山七海",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "宿舍",
+     "value": 95
+    },
+    {
+     "label": "天才",
+     "value": 65
+    },
+    {
+     "label": "绘画",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 62
+    },
+    {
+     "label": "手法",
+     "value": 75
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_12109",
+   "name": "千石千寻",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宿舍",
+     "value": 44
+    },
+    {
+     "label": "努力",
+     "value": 46
+    },
+    {
+     "label": "天才",
+     "value": 66
+    },
+    {
+     "label": "动画",
+     "value": 85
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_12110",
+   "name": "赤坂龙之介",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "动画",
+     "value": 78
+    },
+    {
+     "label": "努力",
+     "value": 70
+    },
+    {
+     "label": "恋爱",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 34
+    },
+    {
+     "label": "压迫感",
+     "value": 83
+    },
+    {
+     "label": "谈判",
+     "value": 83
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_12112",
+   "name": "丽塔·爱因兹渥斯",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宿舍",
+     "value": 55
+    },
+    {
+     "label": "天才",
+     "value": 56
+    },
+    {
+     "label": "绘画",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 66
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    },
+    {
+     "label": "抗压",
+     "value": 49
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_167975",
+   "name": "樱花庄",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "宿舍",
+     "value": 53
+    },
+    {
+     "label": "恋爱",
+     "value": 71
+    },
+    {
+     "label": "绘画",
+     "value": 98
+    },
+    {
+     "label": "动画",
+     "value": 76
+    },
+    {
+     "label": "隐秘",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "sakurasou_168080",
+   "name": "水明芸术大学附属高等学校",
+   "source": "樱花庄的宠物女孩",
+   "work_id": "sakurasou",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "绘画",
+     "value": 32
+    },
+    {
+     "label": "天才",
+     "value": 87
+    },
+    {
+     "label": "宿舍",
+     "value": 74
+    },
+    {
+     "label": "气场",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 75
+    },
+    {
+     "label": "亲和",
+     "value": 86
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

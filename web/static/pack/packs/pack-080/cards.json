@@ -1,0 +1,3437 @@
+{
+ "pack": "pack-080",
+ "cards": [
+  {
+   "id": "battle_through_heavens_99637",
+   "name": "萧炎",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "异火",
+     "value": 25
+    },
+    {
+     "label": "斗技",
+     "value": 80
+    },
+    {
+     "label": "家族",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 63
+    },
+    {
+     "label": "忍耐",
+     "value": 25
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99638",
+   "name": "萧薰儿",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "炼药",
+     "value": 50
+    },
+    {
+     "label": "家族",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 74
+    },
+    {
+     "label": "抗压",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 65
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99639",
+   "name": "美杜莎",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "斗气",
+     "value": 50
+    },
+    {
+     "label": "家族",
+     "value": 37
+    },
+    {
+     "label": "吞噬",
+     "value": 98
+    },
+    {
+     "label": "斗技",
+     "value": 47
+    },
+    {
+     "label": "计算",
+     "value": 91
+    },
+    {
+     "label": "洞察",
+     "value": 49
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99636",
+   "name": "云韵",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗技",
+     "value": 88
+    },
+    {
+     "label": "异火",
+     "value": 38
+    },
+    {
+     "label": "家族",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 43
+    },
+    {
+     "label": "平衡",
+     "value": 69
+    },
+    {
+     "label": "手法",
+     "value": 70
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99641",
+   "name": "纳兰嫣然",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗气",
+     "value": 74
+    },
+    {
+     "label": "斗技",
+     "value": 83
+    },
+    {
+     "label": "布局",
+     "value": 89
+    },
+    {
+     "label": "洞察",
+     "value": 65
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "精细",
+     "value": 36
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99642",
+   "name": "药尘",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗气",
+     "value": 73
+    },
+    {
+     "label": "家族",
+     "value": 87
+    },
+    {
+     "label": "吞噬",
+     "value": 93
+    },
+    {
+     "label": "斗技",
+     "value": 54
+    },
+    {
+     "label": "灵觉",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 58
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99652",
+   "name": "小医仙",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗气",
+     "value": 58
+    },
+    {
+     "label": "家族",
+     "value": 46
+    },
+    {
+     "label": "吞噬",
+     "value": 51
+    },
+    {
+     "label": "斗技",
+     "value": 98
+    },
+    {
+     "label": "义气",
+     "value": 58
+    },
+    {
+     "label": "分寸",
+     "value": 88
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_99653",
+   "name": "海波东",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吞噬",
+     "value": 35
+    },
+    {
+     "label": "炼药",
+     "value": 90
+    },
+    {
+     "label": "斗气",
+     "value": 39
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 26
+    },
+    {
+     "label": "压迫感",
+     "value": 64
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "battle_through_heavens_101907",
+   "name": "紫妍",
+   "source": "斗破苍穹",
+   "work_id": "battle_through_heavens",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗气",
+     "value": 49
+    },
+    {
+     "label": "异火",
+     "value": 85
+    },
+    {
+     "label": "炼药",
+     "value": 96
+    },
+    {
+     "label": "斗技",
+     "value": 30
+    },
+    {
+     "label": "计算",
+     "value": 25
+    },
+    {
+     "label": "谈判",
+     "value": 45
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "soul_land_61115",
+   "name": "唐三",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魂环",
+     "value": 74
+    },
+    {
+     "label": "魂师",
+     "value": 78
+    },
+    {
+     "label": "爆发力",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 94
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "soul_land_61116",
+   "name": "小舞",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魂技",
+     "value": 85
+    },
+    {
+     "label": "学院",
+     "value": 63
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "亲和",
+     "value": 72
+    },
+    {
+     "label": "分寸",
+     "value": 56
+    },
+    {
+     "label": "恢复",
+     "value": 57
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "soul_land_61117",
+   "name": "戴沐白",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魂环",
+     "value": 51
+    },
+    {
+     "label": "魂师",
+     "value": 54
+    },
+    {
+     "label": "布局",
+     "value": 27
+    },
+    {
+     "label": "应变",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 89
+    },
+    {
+     "label": "手法",
+     "value": 78
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "soul_land_61118",
+   "name": "奥斯卡",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魂师",
+     "value": 90
+    },
+    {
+     "label": "魂技",
+     "value": 89
+    },
+    {
+     "label": "武魂",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 80
+    },
+    {
+     "label": "气场",
+     "value": 80
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "soul_land_61119",
+   "name": "马红俊",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗铠",
+     "value": 94
+    },
+    {
+     "label": "魂技",
+     "value": 76
+    },
+    {
+     "label": "魂环",
+     "value": 83
+    },
+    {
+     "label": "武魂",
+     "value": 55
+    },
+    {
+     "label": "精细",
+     "value": 67
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "soul_land_61120",
+   "name": "宁荣荣",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "斗铠",
+     "value": 65
+    },
+    {
+     "label": "武魂",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 61
+    },
+    {
+     "label": "洞察",
+     "value": 49
+    },
+    {
+     "label": "计算",
+     "value": 39
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "soul_land_61121",
+   "name": "朱竹清",
+   "source": "斗罗大陆",
+   "work_id": "soul_land",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 71
+    },
+    {
+     "label": "武魂",
+     "value": 93
+    },
+    {
+     "label": "魂环",
+     "value": 32
+    },
+    {
+     "label": "魂技",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 29
+    },
+    {
+     "label": "义气",
+     "value": 80
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53767",
+   "name": "堀北铃音",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "班级",
+     "value": 64
+    },
+    {
+     "label": "体育",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 56
+    },
+    {
+     "label": "洞察",
+     "value": 60
+    },
+    {
+     "label": "平衡",
+     "value": 54
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53768",
+   "name": "绫小路清隆",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "班级",
+     "value": 50
+    },
+    {
+     "label": "学力",
+     "value": 91
+    },
+    {
+     "label": "谋略",
+     "value": 82
+    },
+    {
+     "label": "体育",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 78
+    },
+    {
+     "label": "预兆",
+     "value": 41
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53769",
+   "name": "栉田桔梗",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体育",
+     "value": 89
+    },
+    {
+     "label": "班级",
+     "value": 48
+    },
+    {
+     "label": "直觉",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    },
+    {
+     "label": "爆发力",
+     "value": 75
+    },
+    {
+     "label": "布局",
+     "value": 69
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53770",
+   "name": "一之瀬帆波",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体育",
+     "value": 96
+    },
+    {
+     "label": "考试",
+     "value": 47
+    },
+    {
+     "label": "学力",
+     "value": 87
+    },
+    {
+     "label": "预兆",
+     "value": 46
+    },
+    {
+     "label": "通感",
+     "value": 68
+    },
+    {
+     "label": "灵觉",
+     "value": 56
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53771",
+   "name": "龙园翔",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 58
+    },
+    {
+     "label": "班级",
+     "value": 98
+    },
+    {
+     "label": "观察",
+     "value": 28
+    },
+    {
+     "label": "恢复",
+     "value": 71
+    },
+    {
+     "label": "韧性",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 31
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53772",
+   "name": "神崎隆二",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 72
+    },
+    {
+     "label": "观察",
+     "value": 85
+    },
+    {
+     "label": "班级",
+     "value": 77
+    },
+    {
+     "label": "手法",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 31
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_53773",
+   "name": "伊吹澪",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 54
+    },
+    {
+     "label": "体育",
+     "value": 73
+    },
+    {
+     "label": "谋略",
+     "value": 80
+    },
+    {
+     "label": "学力",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "压迫感",
+     "value": 83
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54030",
+   "name": "佐仓爱里",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "班级",
+     "value": 29
+    },
+    {
+     "label": "学力",
+     "value": 97
+    },
+    {
+     "label": "谋略",
+     "value": 55
+    },
+    {
+     "label": "体育",
+     "value": 43
+    },
+    {
+     "label": "感知",
+     "value": 70
+    },
+    {
+     "label": "通感",
+     "value": 84
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54031",
+   "name": "轻井泽惠",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学力",
+     "value": 33
+    },
+    {
+     "label": "体育",
+     "value": 67
+    },
+    {
+     "label": "考试",
+     "value": 67
+    },
+    {
+     "label": "手法",
+     "value": 79
+    },
+    {
+     "label": "平衡",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 91
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54032",
+   "name": "星之宫知惠",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学力",
+     "value": 25
+    },
+    {
+     "label": "班级",
+     "value": 65
+    },
+    {
+     "label": "考试",
+     "value": 94
+    },
+    {
+     "label": "观察",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 49
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54033",
+   "name": "茶柱佐枝",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "班级",
+     "value": 75
+    },
+    {
+     "label": "考试",
+     "value": 54
+    },
+    {
+     "label": "观察",
+     "value": 85
+    },
+    {
+     "label": "体育",
+     "value": 72
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 93
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54034",
+   "name": "橘茜",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 89
+    },
+    {
+     "label": "体育",
+     "value": 71
+    },
+    {
+     "label": "观察",
+     "value": 75
+    },
+    {
+     "label": "考试",
+     "value": 50
+    },
+    {
+     "label": "胆识",
+     "value": 65
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54035",
+   "name": "坂柳有栖",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "考试",
+     "value": 35
+    },
+    {
+     "label": "体育",
+     "value": 87
+    },
+    {
+     "label": "学力",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 41
+    },
+    {
+     "label": "分寸",
+     "value": 57
+    },
+    {
+     "label": "亲和",
+     "value": 69
+    }
+   ],
+   "total": 130,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "classroom_of_the_elite_54121",
+   "name": "须藤健",
+   "source": "欢迎来到实力至上主义的教室",
+   "work_id": "classroom_of_the_elite",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体育",
+     "value": 34
+    },
+    {
+     "label": "学力",
+     "value": 61
+    },
+    {
+     "label": "考试",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 50
+    },
+    {
+     "label": "通感",
+     "value": 94
+    },
+    {
+     "label": "感知",
+     "value": 69
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "silence_of_the_lambs_134831",
+   "name": "汉尼拔·莱克特",
+   "source": "沉默的羔羊",
+   "work_id": "silence_of_the_lambs",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "沉默",
+     "value": 30
+    },
+    {
+     "label": "侧写",
+     "value": 93
+    },
+    {
+     "label": "心理",
+     "value": 39
+    },
+    {
+     "label": "手法",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 97
+    },
+    {
+     "label": "手艺",
+     "value": 77
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_1976",
+   "name": "赫萝",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "小麦",
+     "value": 92
+    },
+    {
+     "label": "口才",
+     "value": 83
+    },
+    {
+     "label": "旅商",
+     "value": 51
+    },
+    {
+     "label": "洞察",
+     "value": 53
+    },
+    {
+     "label": "计算",
+     "value": 42
+    },
+    {
+     "label": "应变",
+     "value": 43
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_3762",
+   "name": "克拉福·罗伦斯",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谈判",
+     "value": 84
+    },
+    {
+     "label": "经商",
+     "value": 31
+    },
+    {
+     "label": "狼性",
+     "value": 33
+    },
+    {
+     "label": "说服",
+     "value": 83
+    },
+    {
+     "label": "义气",
+     "value": 65
+    },
+    {
+     "label": "抗压",
+     "value": 60
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_9688",
+   "name": "蒂安·鲁本斯",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "小麦",
+     "value": 32
+    },
+    {
+     "label": "旅商",
+     "value": 72
+    },
+    {
+     "label": "口才",
+     "value": 42
+    },
+    {
+     "label": "谈判",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50771",
+   "name": "费尔米·阿玛蒂",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 50
+    },
+    {
+     "label": "旅商",
+     "value": 84
+    },
+    {
+     "label": "小麦",
+     "value": 85
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    },
+    {
+     "label": "布局",
+     "value": 78
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50772",
+   "name": "艾布·博兰",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "口才",
+     "value": 42
+    },
+    {
+     "label": "经商",
+     "value": 28
+    },
+    {
+     "label": "小麦",
+     "value": 84
+    },
+    {
+     "label": "狼性",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 84
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50773",
+   "name": "诺拉·阿伦特",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狼性",
+     "value": 83
+    },
+    {
+     "label": "旅商",
+     "value": 43
+    },
+    {
+     "label": "谈判",
+     "value": 79
+    },
+    {
+     "label": "口才",
+     "value": 49
+    },
+    {
+     "label": "胆识",
+     "value": 28
+    },
+    {
+     "label": "直觉",
+     "value": 48
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50774",
+   "name": "里希腾·马尔海特",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狼性",
+     "value": 83
+    },
+    {
+     "label": "小麦",
+     "value": 53
+    },
+    {
+     "label": "经商",
+     "value": 48
+    },
+    {
+     "label": "口才",
+     "value": 54
+    },
+    {
+     "label": "气势",
+     "value": 82
+    },
+    {
+     "label": "爆发力",
+     "value": 31
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50775",
+   "name": "泽伦",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谈判",
+     "value": 57
+    },
+    {
+     "label": "旅商",
+     "value": 45
+    },
+    {
+     "label": "狼性",
+     "value": 86
+    },
+    {
+     "label": "小麦",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 76
+    },
+    {
+     "label": "隐秘",
+     "value": 51
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_50776",
+   "name": "马克·科尔",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谈判",
+     "value": 65
+    },
+    {
+     "label": "旅商",
+     "value": 34
+    },
+    {
+     "label": "狼性",
+     "value": 68
+    },
+    {
+     "label": "小麦",
+     "value": 70
+    },
+    {
+     "label": "平衡",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 71
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "spice_and_wolf_76551",
+   "name": "托特·科尔",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "旅商",
+     "value": 95
+    },
+    {
+     "label": "狼性",
+     "value": 47
+    },
+    {
+     "label": "小麦",
+     "value": 29
+    },
+    {
+     "label": "沉稳",
+     "value": 29
+    },
+    {
+     "label": "执念",
+     "value": 41
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "spice_and_wolf_87783",
+   "name": "梅尔塔",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经商",
+     "value": 45
+    },
+    {
+     "label": "谈判",
+     "value": 57
+    },
+    {
+     "label": "狼性",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 42
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 35
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "spice_and_wolf_87784",
+   "name": "里戈罗·德德里",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "经商",
+     "value": 76
+    },
+    {
+     "label": "狼性",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 45
+    },
+    {
+     "label": "说服",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 70
+    },
+    {
+     "label": "察言",
+     "value": 46
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "spice_and_wolf_87785",
+   "name": "鲁兹·艾林金",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "旅商",
+     "value": 73
+    },
+    {
+     "label": "经商",
+     "value": 49
+    },
+    {
+     "label": "精细",
+     "value": 62
+    },
+    {
+     "label": "手法",
+     "value": 74
+    },
+    {
+     "label": "平衡",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 89
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "spice_and_wolf_110030",
+   "name": "阿罗尔德·艾克隆德",
+   "source": "狼与香辛料",
+   "work_id": "spice_and_wolf",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "小麦",
+     "value": 85
+    },
+    {
+     "label": "谈判",
+     "value": 77
+    },
+    {
+     "label": "说服",
+     "value": 39
+    },
+    {
+     "label": "气场",
+     "value": 85
+    },
+    {
+     "label": "察言",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 60
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_10454",
+   "name": "张起灵",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "青铜",
+     "value": 30
+    },
+    {
+     "label": "胆量",
+     "value": 86
+    },
+    {
+     "label": "古墓",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 30
+    },
+    {
+     "label": "胆识",
+     "value": 32
+    },
+    {
+     "label": "气势",
+     "value": 87
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_10455",
+   "name": "吴邪",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "青铜",
+     "value": 98
+    },
+    {
+     "label": "机关",
+     "value": 70
+    },
+    {
+     "label": "古墓",
+     "value": 63
+    },
+    {
+     "label": "盗墓",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 37
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_29388",
+   "name": "王胖子",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "机关",
+     "value": 98
+    },
+    {
+     "label": "古墓",
+     "value": 71
+    },
+    {
+     "label": "盗墓",
+     "value": 25
+    },
+    {
+     "label": "胆量",
+     "value": 59
+    },
+    {
+     "label": "应变",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 32
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_10462",
+   "name": "解雨臣",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 43
+    },
+    {
+     "label": "盗墓",
+     "value": 42
+    },
+    {
+     "label": "机关",
+     "value": 59
+    },
+    {
+     "label": "节奏",
+     "value": 64
+    },
+    {
+     "label": "精细",
+     "value": 89
+    },
+    {
+     "label": "手法",
+     "value": 94
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_36614",
+   "name": "潘子",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 83
+    },
+    {
+     "label": "胆量",
+     "value": 27
+    },
+    {
+     "label": "盗墓",
+     "value": 47
+    },
+    {
+     "label": "古墓",
+     "value": 91
+    },
+    {
+     "label": "韧性",
+     "value": 51
+    },
+    {
+     "label": "执念",
+     "value": 73
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "daomu_biji_73087",
+   "name": "吴三省",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "胆量",
+     "value": 85
+    },
+    {
+     "label": "解谜",
+     "value": 67
+    },
+    {
+     "label": "青铜",
+     "value": 89
+    },
+    {
+     "label": "机关",
+     "value": 63
+    },
+    {
+     "label": "气场",
+     "value": 71
+    },
+    {
+     "label": "察言",
+     "value": 75
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "daomu_biji_73088",
+   "name": "阿宁",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古墓",
+     "value": 39
+    },
+    {
+     "label": "青铜",
+     "value": 64
+    },
+    {
+     "label": "胆量",
+     "value": 73
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "说服",
+     "value": 56
+    },
+    {
+     "label": "气场",
+     "value": 94
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "daomu_biji_73089",
+   "name": "霍秀秀",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "胆量",
+     "value": 56
+    },
+    {
+     "label": "解谜",
+     "value": 33
+    },
+    {
+     "label": "青铜",
+     "value": 57
+    },
+    {
+     "label": "机关",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 86
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "daomu_biji_73090",
+   "name": "霍玲",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "古墓",
+     "value": 68
+    },
+    {
+     "label": "机关",
+     "value": 85
+    },
+    {
+     "label": "青铜",
+     "value": 25
+    },
+    {
+     "label": "解谜",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 55
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "daomu_biji_73091",
+   "name": "黑瞎子",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解谜",
+     "value": 25
+    },
+    {
+     "label": "胆量",
+     "value": 88
+    },
+    {
+     "label": "盗墓",
+     "value": 56
+    },
+    {
+     "label": "古墓",
+     "value": 83
+    },
+    {
+     "label": "专注",
+     "value": 41
+    },
+    {
+     "label": "精细",
+     "value": 36
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "daomu_biji_73092",
+   "name": "陈文锦",
+   "source": "盗墓笔记",
+   "work_id": "daomu_biji",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "盗墓",
+     "value": 74
+    },
+    {
+     "label": "胆量",
+     "value": 41
+    },
+    {
+     "label": "解谜",
+     "value": 57
+    },
+    {
+     "label": "青铜",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    },
+    {
+     "label": "精细",
+     "value": 82
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "kusuriya_61330",
+   "name": "猫猫",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "验尸",
+     "value": 91
+    },
+    {
+     "label": "药理",
+     "value": 74
+    },
+    {
+     "label": "试毒",
+     "value": 83
+    },
+    {
+     "label": "推理",
+     "value": 31
+    },
+    {
+     "label": "静观",
+     "value": 38
+    },
+    {
+     "label": "通感",
+     "value": 25
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "kusuriya_61331",
+   "name": "壬氏",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "试毒",
+     "value": 72
+    },
+    {
+     "label": "观察",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 97
+    },
+    {
+     "label": "直觉",
+     "value": 46
+    },
+    {
+     "label": "谈判",
+     "value": 80
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "kusuriya_61332",
+   "name": "玉叶妃",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宫廷",
+     "value": 87
+    },
+    {
+     "label": "观察",
+     "value": 79
+    },
+    {
+     "label": "验尸",
+     "value": 42
+    },
+    {
+     "label": "药理",
+     "value": 25
+    },
+    {
+     "label": "感知",
+     "value": 55
+    },
+    {
+     "label": "隐秘",
+     "value": 88
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "kusuriya_61333",
+   "name": "高顺",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "药理",
+     "value": 78
+    },
+    {
+     "label": "观察",
+     "value": 44
+    },
+    {
+     "label": "推理",
+     "value": 30
+    },
+    {
+     "label": "义气",
+     "value": 86
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    },
+    {
+     "label": "亲和",
+     "value": 79
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "kusuriya_136362",
+   "name": "小兰",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宫廷",
+     "value": 71
+    },
+    {
+     "label": "观察",
+     "value": 27
+    },
+    {
+     "label": "验尸",
+     "value": 58
+    },
+    {
+     "label": "药理",
+     "value": 98
+    },
+    {
+     "label": "察言",
+     "value": 69
+    },
+    {
+     "label": "分寸",
+     "value": 41
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_138910",
+   "name": "梨花妃",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宫廷",
+     "value": 75
+    },
+    {
+     "label": "试毒",
+     "value": 83
+    },
+    {
+     "label": "验尸",
+     "value": 58
+    },
+    {
+     "label": "压迫感",
+     "value": 47
+    },
+    {
+     "label": "气势",
+     "value": 56
+    },
+    {
+     "label": "胆识",
+     "value": 86
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_138911",
+   "name": "里树妃",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "药理",
+     "value": 42
+    },
+    {
+     "label": "试毒",
+     "value": 85
+    },
+    {
+     "label": "推理",
+     "value": 47
+    },
+    {
+     "label": "宫廷",
+     "value": 48
+    },
+    {
+     "label": "节奏",
+     "value": 94
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_138912",
+   "name": "阿多妃",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 89
+    },
+    {
+     "label": "推理",
+     "value": 30
+    },
+    {
+     "label": "药理",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 31
+    },
+    {
+     "label": "气势",
+     "value": 49
+    },
+    {
+     "label": "布局",
+     "value": 94
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_138913",
+   "name": "李白",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宫廷",
+     "value": 53
+    },
+    {
+     "label": "药理",
+     "value": 83
+    },
+    {
+     "label": "静观",
+     "value": 60
+    },
+    {
+     "label": "隐秘",
+     "value": 90
+    },
+    {
+     "label": "感知",
+     "value": 73
+    },
+    {
+     "label": "胆识",
+     "value": 49
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_140190",
+   "name": "梅梅",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "观察",
+     "value": 75
+    },
+    {
+     "label": "宫廷",
+     "value": 72
+    },
+    {
+     "label": "推理",
+     "value": 57
+    },
+    {
+     "label": "试毒",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 66
+    },
+    {
+     "label": "气势",
+     "value": 88
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_140191",
+   "name": "白铃",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "试毒",
+     "value": 78
+    },
+    {
+     "label": "药理",
+     "value": 96
+    },
+    {
+     "label": "验尸",
+     "value": 58
+    },
+    {
+     "label": "观察",
+     "value": 62
+    },
+    {
+     "label": "说服",
+     "value": 49
+    },
+    {
+     "label": "亲和",
+     "value": 83
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_140192",
+   "name": "女华",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "药理",
+     "value": 92
+    },
+    {
+     "label": "宫廷",
+     "value": 54
+    },
+    {
+     "label": "气场",
+     "value": 65
+    },
+    {
+     "label": "说服",
+     "value": 29
+    },
+    {
+     "label": "亲和",
+     "value": 89
+    },
+    {
+     "label": "沉稳",
+     "value": 63
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_140193",
+   "name": "干练婆婆",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "验尸",
+     "value": 57
+    },
+    {
+     "label": "推理",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 75
+    },
+    {
+     "label": "布局",
+     "value": 67
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    },
+    {
+     "label": "节奏",
+     "value": 40
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "kusuriya_140194",
+   "name": "罗门",
+   "source": "药屋少女的呢喃",
+   "work_id": "kusuriya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 96
+    },
+    {
+     "label": "宫廷",
+     "value": 43
+    },
+    {
+     "label": "观察",
+     "value": 29
+    },
+    {
+     "label": "验尸",
+     "value": 92
+    },
+    {
+     "label": "手艺",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 35
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "the_hobbit_70075",
+   "name": "甘道夫",
+   "source": "霍比特人",
+   "work_id": "the_hobbit",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "矮人",
+     "value": 64
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "远征",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 62
+    },
+    {
+     "label": "专注",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 83
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_hobbit_95418",
+   "name": "比尔博·巴金斯",
+   "source": "霍比特人",
+   "work_id": "the_hobbit",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 73
+    },
+    {
+     "label": "矮人",
+     "value": 79
+    },
+    {
+     "label": "洞穴",
+     "value": 36
+    },
+    {
+     "label": "剑术",
+     "value": 73
+    },
+    {
+     "label": "感知",
+     "value": 95
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_hobbit_69979",
+   "name": "咕噜",
+   "source": "霍比特人",
+   "work_id": "the_hobbit",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "洞穴",
+     "value": 40
+    },
+    {
+     "label": "剑术",
+     "value": 71
+    },
+    {
+     "label": "龙威",
+     "value": 80
+    },
+    {
+     "label": "远征",
+     "value": 94
+    },
+    {
+     "label": "气势",
+     "value": 29
+    },
+    {
+     "label": "耐力",
+     "value": 92
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "the_hobbit_95557",
+   "name": "埃尔隆德",
+   "source": "霍比特人",
+   "work_id": "the_hobbit",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 61
+    },
+    {
+     "label": "龙威",
+     "value": 61
+    },
+    {
+     "label": "洞穴",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 25
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "洞察",
+     "value": 80
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_21643",
+   "name": "司波达也",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 49
+    },
+    {
+     "label": "魔法",
+     "value": 43
+    },
+    {
+     "label": "术装",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 46
+    },
+    {
+     "label": "压迫感",
+     "value": 75
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_21646",
+   "name": "司波深雪",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "术装",
+     "value": 65
+    },
+    {
+     "label": "魔法",
+     "value": 95
+    },
+    {
+     "label": "家族",
+     "value": 36
+    },
+    {
+     "label": "平衡",
+     "value": 95
+    },
+    {
+     "label": "手艺",
+     "value": 40
+    },
+    {
+     "label": "专注",
+     "value": 73
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_23790",
+   "name": "千叶艾莉卡",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "术式",
+     "value": 74
+    },
+    {
+     "label": "术装",
+     "value": 28
+    },
+    {
+     "label": "静观",
+     "value": 73
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    },
+    {
+     "label": "感知",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 49
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_23791",
+   "name": "西城雷欧哈特",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 50
+    },
+    {
+     "label": "家族",
+     "value": 85
+    },
+    {
+     "label": "术式",
+     "value": 31
+    },
+    {
+     "label": "魔法",
+     "value": 27
+    },
+    {
+     "label": "沉稳",
+     "value": 73
+    },
+    {
+     "label": "抗压",
+     "value": 82
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_23792",
+   "name": "柴田美月",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 96
+    },
+    {
+     "label": "剑术",
+     "value": 53
+    },
+    {
+     "label": "韧性",
+     "value": 72
+    },
+    {
+     "label": "执念",
+     "value": 59
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    },
+    {
+     "label": "感知",
+     "value": 71
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24128",
+   "name": "吉田干比古",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 37
+    },
+    {
+     "label": "术式",
+     "value": 27
+    },
+    {
+     "label": "魔法",
+     "value": 86
+    },
+    {
+     "label": "拆解",
+     "value": 61
+    },
+    {
+     "label": "执念",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24129",
+   "name": "光井穗香",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拆解",
+     "value": 94
+    },
+    {
+     "label": "家族",
+     "value": 54
+    },
+    {
+     "label": "忍耐",
+     "value": 78
+    },
+    {
+     "label": "沉稳",
+     "value": 40
+    },
+    {
+     "label": "预兆",
+     "value": 72
+    },
+    {
+     "label": "通感",
+     "value": 84
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24130",
+   "name": "北山雫",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 85
+    },
+    {
+     "label": "术式",
+     "value": 55
+    },
+    {
+     "label": "家族",
+     "value": 86
+    },
+    {
+     "label": "剑术",
+     "value": 68
+    },
+    {
+     "label": "预兆",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 66
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24131",
+   "name": "渡边摩利",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 96
+    },
+    {
+     "label": "魔法",
+     "value": 58
+    },
+    {
+     "label": "平衡",
+     "value": 48
+    },
+    {
+     "label": "节奏",
+     "value": 83
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 54
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24132",
+   "name": "服部刑部少丞范蔵",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拆解",
+     "value": 74
+    },
+    {
+     "label": "术装",
+     "value": 87
+    },
+    {
+     "label": "剑术",
+     "value": 47
+    },
+    {
+     "label": "家族",
+     "value": 49
+    },
+    {
+     "label": "谈判",
+     "value": 84
+    },
+    {
+     "label": "洞察",
+     "value": 74
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24133",
+   "name": "十文字克人",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 40
+    },
+    {
+     "label": "剑术",
+     "value": 89
+    },
+    {
+     "label": "通感",
+     "value": 72
+    },
+    {
+     "label": "感知",
+     "value": 51
+    },
+    {
+     "label": "灵觉",
+     "value": 53
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24134",
+   "name": "七草真由美",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 88
+    },
+    {
+     "label": "家族",
+     "value": 74
+    },
+    {
+     "label": "术装",
+     "value": 77
+    },
+    {
+     "label": "抗压",
+     "value": 36
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 83
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24137",
+   "name": "市原铃音",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "术装",
+     "value": 84
+    },
+    {
+     "label": "拆解",
+     "value": 77
+    },
+    {
+     "label": "魔法",
+     "value": 58
+    },
+    {
+     "label": "术式",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 44
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "irregular_at_magic_high_24138",
+   "name": "中条梓",
+   "source": "魔法科高中的劣等生",
+   "work_id": "irregular_at_magic_high",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 54
+    },
+    {
+     "label": "魔法",
+     "value": 54
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    },
+    {
+     "label": "通感",
+     "value": 88
+    },
+    {
+     "label": "直觉",
+     "value": 32
+    },
+    {
+     "label": "胆识",
+     "value": 37
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  }
+ ]
+}

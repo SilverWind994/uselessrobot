@@ -1,0 +1,3437 @@
+{
+ "pack": "pack-023",
+ "cards": [
+  {
+   "id": "berserk_2458",
+   "name": "卡思嘉",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "使徒",
+     "value": 94
+    },
+    {
+     "label": "宿命",
+     "value": 68
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 29
+    },
+    {
+     "label": "节奏",
+     "value": 63
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_18158",
+   "name": "格斯",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "狂战",
+     "value": 41
+    },
+    {
+     "label": "宿命",
+     "value": 65
+    },
+    {
+     "label": "烙印",
+     "value": 54
+    },
+    {
+     "label": "预兆",
+     "value": 98
+    },
+    {
+     "label": "感知",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 96
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_18159",
+   "name": "格里菲斯",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "使徒",
+     "value": 84
+    },
+    {
+     "label": "铠甲",
+     "value": 40
+    },
+    {
+     "label": "大剑",
+     "value": 76
+    },
+    {
+     "label": "记忆",
+     "value": 79
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "布局",
+     "value": 40
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3273",
+   "name": "里基特",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铠甲",
+     "value": 84
+    },
+    {
+     "label": "烙印",
+     "value": 59
+    },
+    {
+     "label": "压迫感",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 51
+    },
+    {
+     "label": "计算",
+     "value": 79
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3274",
+   "name": "皮平",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "使徒",
+     "value": 51
+    },
+    {
+     "label": "铠甲",
+     "value": 98
+    },
+    {
+     "label": "大剑",
+     "value": 43
+    },
+    {
+     "label": "气场",
+     "value": 27
+    },
+    {
+     "label": "察言",
+     "value": 44
+    },
+    {
+     "label": "义气",
+     "value": 70
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3275",
+   "name": "柯莱特",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宿命",
+     "value": 87
+    },
+    {
+     "label": "大剑",
+     "value": 84
+    },
+    {
+     "label": "烙印",
+     "value": 30
+    },
+    {
+     "label": "使徒",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 77
+    },
+    {
+     "label": "压迫感",
+     "value": 46
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3276",
+   "name": "阿顿",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂战",
+     "value": 82
+    },
+    {
+     "label": "铠甲",
+     "value": 29
+    },
+    {
+     "label": "宿命",
+     "value": 29
+    },
+    {
+     "label": "大剑",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 58
+    },
+    {
+     "label": "抗压",
+     "value": 87
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3279",
+   "name": "米特兰王",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂战",
+     "value": 91
+    },
+    {
+     "label": "铠甲",
+     "value": 56
+    },
+    {
+     "label": "宿命",
+     "value": 68
+    },
+    {
+     "label": "大剑",
+     "value": 61
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 77
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3280",
+   "name": "夏洛特",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "使徒",
+     "value": 82
+    },
+    {
+     "label": "宿命",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 35
+    },
+    {
+     "label": "爆发力",
+     "value": 51
+    },
+    {
+     "label": "耐力",
+     "value": 29
+    },
+    {
+     "label": "记忆",
+     "value": 26
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3281",
+   "name": "米特兰女王",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "烙印",
+     "value": 26
+    },
+    {
+     "label": "铠甲",
+     "value": 50
+    },
+    {
+     "label": "预兆",
+     "value": 92
+    },
+    {
+     "label": "隐秘",
+     "value": 39
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    },
+    {
+     "label": "气势",
+     "value": 52
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "berserk_3282",
+   "name": "欧文",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂战",
+     "value": 70
+    },
+    {
+     "label": "烙印",
+     "value": 70
+    },
+    {
+     "label": "宿命",
+     "value": 69
+    },
+    {
+     "label": "气势",
+     "value": 83
+    },
+    {
+     "label": "压迫感",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 49
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "berserk_3284",
+   "name": "波斯科恩",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "铠甲",
+     "value": 64
+    },
+    {
+     "label": "宿命",
+     "value": 43
+    },
+    {
+     "label": "大剑",
+     "value": 84
+    },
+    {
+     "label": "烙印",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 56
+    },
+    {
+     "label": "韧性",
+     "value": 88
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "berserk_3303",
+   "name": "戈多",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "大剑",
+     "value": 53
+    },
+    {
+     "label": "使徒",
+     "value": 59
+    },
+    {
+     "label": "铠甲",
+     "value": 88
+    },
+    {
+     "label": "手艺",
+     "value": 74
+    },
+    {
+     "label": "平衡",
+     "value": 44
+    },
+    {
+     "label": "手法",
+     "value": 92
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "berserk_3304",
+   "name": "加斯顿",
+   "source": "剑风传奇",
+   "work_id": "berserk",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狂战",
+     "value": 56
+    },
+    {
+     "label": "使徒",
+     "value": 95
+    },
+    {
+     "label": "烙印",
+     "value": 44
+    },
+    {
+     "label": "大剑",
+     "value": 80
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 51
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_14651",
+   "name": "有田春雪",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "飞翼",
+     "value": 98
+    },
+    {
+     "label": "加速",
+     "value": 68
+    },
+    {
+     "label": "心念",
+     "value": 71
+    },
+    {
+     "label": "记忆",
+     "value": 40
+    },
+    {
+     "label": "布局",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 43
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_15498",
+   "name": "黑雪姫",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "神经连接",
+     "value": 83
+    },
+    {
+     "label": "加速",
+     "value": 47
+    },
+    {
+     "label": "对战",
+     "value": 67
+    },
+    {
+     "label": "心念",
+     "value": 89
+    },
+    {
+     "label": "应变",
+     "value": 43
+    },
+    {
+     "label": "布局",
+     "value": 72
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_15948",
+   "name": "黛拓武",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 71
+    },
+    {
+     "label": "剑术",
+     "value": 70
+    },
+    {
+     "label": "感知",
+     "value": 84
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 47
+    },
+    {
+     "label": "耐力",
+     "value": 61
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_15949",
+   "name": "仓嶋千百合",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "飞翼",
+     "value": 61
+    },
+    {
+     "label": "心念",
+     "value": 67
+    },
+    {
+     "label": "加速",
+     "value": 66
+    },
+    {
+     "label": "计算",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 88
+    },
+    {
+     "label": "洞察",
+     "value": 97
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_16995",
+   "name": "黑莲",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "对战",
+     "value": 30
+    },
+    {
+     "label": "加速",
+     "value": 46
+    },
+    {
+     "label": "神经连接",
+     "value": 60
+    },
+    {
+     "label": "飞翼",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 72
+    },
+    {
+     "label": "节奏",
+     "value": 86
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_102899",
+   "name": "银鸦",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 79
+    },
+    {
+     "label": "飞翼",
+     "value": 95
+    },
+    {
+     "label": "神经连接",
+     "value": 96
+    },
+    {
+     "label": "加速",
+     "value": 43
+    },
+    {
+     "label": "计算",
+     "value": 42
+    },
+    {
+     "label": "布局",
+     "value": 59
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "accel_world_15950",
+   "name": "若宫惠",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 62
+    },
+    {
+     "label": "飞翼",
+     "value": 84
+    },
+    {
+     "label": "心念",
+     "value": 75
+    },
+    {
+     "label": "忍耐",
+     "value": 37
+    },
+    {
+     "label": "抗压",
+     "value": 78
+    },
+    {
+     "label": "恢复",
+     "value": 83
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_15951",
+   "name": "上月由仁子",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞翼",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 35
+    },
+    {
+     "label": "心念",
+     "value": 28
+    },
+    {
+     "label": "对战",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 72
+    },
+    {
+     "label": "应变",
+     "value": 69
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_15952",
+   "name": "冰见晶",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心念",
+     "value": 41
+    },
+    {
+     "label": "对战",
+     "value": 94
+    },
+    {
+     "label": "加速",
+     "value": 62
+    },
+    {
+     "label": "神经连接",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    },
+    {
+     "label": "耐力",
+     "value": 41
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_15953",
+   "name": "铁皮打火机",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 96
+    },
+    {
+     "label": "飞翼",
+     "value": 73
+    },
+    {
+     "label": "心念",
+     "value": 68
+    },
+    {
+     "label": "精细",
+     "value": 59
+    },
+    {
+     "label": "手艺",
+     "value": 54
+    },
+    {
+     "label": "气场",
+     "value": 62
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_16839",
+   "name": "能美征二",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对战",
+     "value": 34
+    },
+    {
+     "label": "神经连接",
+     "value": 83
+    },
+    {
+     "label": "剑术",
+     "value": 93
+    },
+    {
+     "label": "感知",
+     "value": 66
+    },
+    {
+     "label": "通感",
+     "value": 47
+    },
+    {
+     "label": "静观",
+     "value": 57
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_17177",
+   "name": "仓崎枫子",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神经连接",
+     "value": 48
+    },
+    {
+     "label": "加速",
+     "value": 40
+    },
+    {
+     "label": "对战",
+     "value": 78
+    },
+    {
+     "label": "心念",
+     "value": 31
+    },
+    {
+     "label": "精细",
+     "value": 86
+    },
+    {
+     "label": "专注",
+     "value": 95
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_53737",
+   "name": "挂居美早",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 94
+    },
+    {
+     "label": "对战",
+     "value": 69
+    },
+    {
+     "label": "心念",
+     "value": 39
+    },
+    {
+     "label": "剑术",
+     "value": 98
+    },
+    {
+     "label": "隐秘",
+     "value": 38
+    },
+    {
+     "label": "预兆",
+     "value": 39
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "accel_world_53738",
+   "name": "灰烬滚筒",
+   "source": "加速世界",
+   "work_id": "accel_world",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对战",
+     "value": 34
+    },
+    {
+     "label": "神经连接",
+     "value": 94
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "恢复",
+     "value": 28
+    },
+    {
+     "label": "忍耐",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 86
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6729",
+   "name": "拳四郎",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "拳法",
+     "value": 32
+    },
+    {
+     "label": "点穴",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 58
+    },
+    {
+     "label": "察言",
+     "value": 61
+    },
+    {
+     "label": "沉稳",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 39
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6739",
+   "name": "巴特",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "末世",
+     "value": 60
+    },
+    {
+     "label": "北斗神拳",
+     "value": 50
+    },
+    {
+     "label": "点穴",
+     "value": 43
+    },
+    {
+     "label": "筋络",
+     "value": 38
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    },
+    {
+     "label": "精细",
+     "value": 93
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_20537",
+   "name": "琳",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "筋络",
+     "value": 93
+    },
+    {
+     "label": "末世",
+     "value": 49
+    },
+    {
+     "label": "执念",
+     "value": 45
+    },
+    {
+     "label": "韧性",
+     "value": 68
+    },
+    {
+     "label": "忍耐",
+     "value": 44
+    },
+    {
+     "label": "灵觉",
+     "value": 85
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6732",
+   "name": "拉奥",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奥义",
+     "value": 43
+    },
+    {
+     "label": "点穴",
+     "value": 87
+    },
+    {
+     "label": "末世",
+     "value": 66
+    },
+    {
+     "label": "说服",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 46
+    },
+    {
+     "label": "察言",
+     "value": 91
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6734",
+   "name": "尤莉亚",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "末世",
+     "value": 29
+    },
+    {
+     "label": "奥义",
+     "value": 84
+    },
+    {
+     "label": "点穴",
+     "value": 55
+    },
+    {
+     "label": "恢复",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "执念",
+     "value": 79
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6737",
+   "name": "风多",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "北斗神拳",
+     "value": 58
+    },
+    {
+     "label": "点穴",
+     "value": 85
+    },
+    {
+     "label": "筋络",
+     "value": 53
+    },
+    {
+     "label": "奥义",
+     "value": 60
+    },
+    {
+     "label": "气势",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 43
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6741",
+   "name": "里哈克",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 59
+    },
+    {
+     "label": "奥义",
+     "value": 93
+    },
+    {
+     "label": "末世",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 46
+    },
+    {
+     "label": "计算",
+     "value": 69
+    },
+    {
+     "label": "谈判",
+     "value": 74
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_6742",
+   "name": "修连",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奥义",
+     "value": 62
+    },
+    {
+     "label": "点穴",
+     "value": 68
+    },
+    {
+     "label": "末世",
+     "value": 69
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    },
+    {
+     "label": "节奏",
+     "value": 74
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_8326",
+   "name": "贾基",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 57
+    },
+    {
+     "label": "末世",
+     "value": 25
+    },
+    {
+     "label": "奥义",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 53
+    },
+    {
+     "label": "义气",
+     "value": 63
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_8801",
+   "name": "托乌",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奥义",
+     "value": 93
+    },
+    {
+     "label": "筋络",
+     "value": 88
+    },
+    {
+     "label": "点穴",
+     "value": 44
+    },
+    {
+     "label": "北斗神拳",
+     "value": 54
+    },
+    {
+     "label": "计算",
+     "value": 46
+    },
+    {
+     "label": "布局",
+     "value": 55
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_15208",
+   "name": "托奇",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 58
+    },
+    {
+     "label": "末世",
+     "value": 50
+    },
+    {
+     "label": "奥义",
+     "value": 32
+    },
+    {
+     "label": "平衡",
+     "value": 69
+    },
+    {
+     "label": "手法",
+     "value": 76
+    },
+    {
+     "label": "精细",
+     "value": 93
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_18820",
+   "name": "哈特",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "点穴",
+     "value": 30
+    },
+    {
+     "label": "末世",
+     "value": 94
+    },
+    {
+     "label": "奥义",
+     "value": 70
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "专注",
+     "value": 95
+    },
+    {
+     "label": "平衡",
+     "value": 73
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_19907",
+   "name": "修萨",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "筋络",
+     "value": 44
+    },
+    {
+     "label": "点穴",
+     "value": 75
+    },
+    {
+     "label": "北斗神拳",
+     "value": 75
+    },
+    {
+     "label": "末世",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    },
+    {
+     "label": "专注",
+     "value": 27
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "fist_of_the_north_star_19950",
+   "name": "辛",
+   "source": "北斗神拳",
+   "work_id": "fist_of_the_north_star",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "末世",
+     "value": 33
+    },
+    {
+     "label": "拳法",
+     "value": 83
+    },
+    {
+     "label": "奥义",
+     "value": 32
+    },
+    {
+     "label": "筋络",
+     "value": 79
+    },
+    {
+     "label": "记忆",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 82
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_18562",
+   "name": "李靖",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "无厘头",
+     "value": 72
+    },
+    {
+     "label": "配音",
+     "value": 92
+    },
+    {
+     "label": "造梗",
+     "value": 32
+    },
+    {
+     "label": "脑洞",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 28
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_18563",
+   "name": "哪咤",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 31
+    },
+    {
+     "label": "脑洞",
+     "value": 56
+    },
+    {
+     "label": "配音",
+     "value": 84
+    },
+    {
+     "label": "通感",
+     "value": 93
+    },
+    {
+     "label": "预兆",
+     "value": 57
+    },
+    {
+     "label": "灵觉",
+     "value": 36
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_58749",
+   "name": "福禄小金刚",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "无厘头",
+     "value": 54
+    },
+    {
+     "label": "整活",
+     "value": 53
+    },
+    {
+     "label": "造梗",
+     "value": 45
+    },
+    {
+     "label": "应变",
+     "value": 97
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_103602",
+   "name": "匹诺曹",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "配音",
+     "value": 63
+    },
+    {
+     "label": "脑洞",
+     "value": 86
+    },
+    {
+     "label": "吐槽",
+     "value": 33
+    },
+    {
+     "label": "谈判",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 69
+    },
+    {
+     "label": "记忆",
+     "value": 50
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_103603",
+   "name": "白雪公主",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "无厘头",
+     "value": 50
+    },
+    {
+     "label": "脑洞",
+     "value": 78
+    },
+    {
+     "label": "气势",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 64
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "shi_wan_ge_leng_xiao_hua_103605",
+   "name": "蛇精",
+   "source": "十万个冷笑话",
+   "work_id": "shi_wan_ge_leng_xiao_hua",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "配音",
+     "value": 87
+    },
+    {
+     "label": "脑洞",
+     "value": 65
+    },
+    {
+     "label": "吐槽",
+     "value": 32
+    },
+    {
+     "label": "耐力",
+     "value": 47
+    },
+    {
+     "label": "压迫感",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 63
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "komi_san_62966",
+   "name": "古见硝子",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "纸条",
+     "value": 33
+    },
+    {
+     "label": "心动",
+     "value": 72
+    },
+    {
+     "label": "通感",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 68
+    },
+    {
+     "label": "预兆",
+     "value": 63
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "komi_san_62967",
+   "name": "只野仁人",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "交流",
+     "value": 78
+    },
+    {
+     "label": "猫性",
+     "value": 64
+    },
+    {
+     "label": "纸条",
+     "value": 94
+    },
+    {
+     "label": "沉默",
+     "value": 50
+    },
+    {
+     "label": "灵觉",
+     "value": 60
+    },
+    {
+     "label": "通感",
+     "value": 95
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "komi_san_62968",
+   "name": "长名奈吉美",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "猫性",
+     "value": 86
+    },
+    {
+     "label": "距离",
+     "value": 82
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    },
+    {
+     "label": "手艺",
+     "value": 53
+    },
+    {
+     "label": "专注",
+     "value": 35
+    },
+    {
+     "label": "亲和",
+     "value": 50
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62969",
+   "name": "矢田野真华留",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纸条",
+     "value": 78
+    },
+    {
+     "label": "距离",
+     "value": 94
+    },
+    {
+     "label": "交流",
+     "value": 79
+    },
+    {
+     "label": "谈判",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 49
+    },
+    {
+     "label": "布局",
+     "value": 79
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62971",
+   "name": "上理卑美子",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "距离",
+     "value": 75
+    },
+    {
+     "label": "交流",
+     "value": 95
+    },
+    {
+     "label": "纸条",
+     "value": 37
+    },
+    {
+     "label": "计算",
+     "value": 30
+    },
+    {
+     "label": "应变",
+     "value": 78
+    },
+    {
+     "label": "洞察",
+     "value": 26
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62972",
+   "name": "山井恋",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交流",
+     "value": 40
+    },
+    {
+     "label": "心动",
+     "value": 70
+    },
+    {
+     "label": "距离",
+     "value": 89
+    },
+    {
+     "label": "沉默",
+     "value": 78
+    },
+    {
+     "label": "静观",
+     "value": 56
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62973",
+   "name": "中々思春",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交流",
+     "value": 61
+    },
+    {
+     "label": "纸条",
+     "value": 75
+    },
+    {
+     "label": "距离",
+     "value": 97
+    },
+    {
+     "label": "手艺",
+     "value": 51
+    },
+    {
+     "label": "平衡",
+     "value": 61
+    },
+    {
+     "label": "手法",
+     "value": 89
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62975",
+   "name": "古见结子",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纸条",
+     "value": 59
+    },
+    {
+     "label": "距离",
+     "value": 78
+    },
+    {
+     "label": "交流",
+     "value": 37
+    },
+    {
+     "label": "手法",
+     "value": 80
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62976",
+   "name": "古见定义",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "沉默",
+     "value": 88
+    },
+    {
+     "label": "纸条",
+     "value": 53
+    },
+    {
+     "label": "猫性",
+     "value": 78
+    },
+    {
+     "label": "交流",
+     "value": 28
+    },
+    {
+     "label": "执念",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 90
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62977",
+   "name": "古见良子",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纸条",
+     "value": 82
+    },
+    {
+     "label": "心动",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 66
+    },
+    {
+     "label": "耐力",
+     "value": 60
+    },
+    {
+     "label": "爆发力",
+     "value": 73
+    },
+    {
+     "label": "洞察",
+     "value": 69
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62978",
+   "name": "井中之之子",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "猫性",
+     "value": 57
+    },
+    {
+     "label": "距离",
+     "value": 56
+    },
+    {
+     "label": "压迫感",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 46
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62979",
+   "name": "根津野千佳",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "距离",
+     "value": 35
+    },
+    {
+     "label": "心动",
+     "value": 90
+    },
+    {
+     "label": "交流",
+     "value": 72
+    },
+    {
+     "label": "猫性",
+     "value": 71
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    },
+    {
+     "label": "察言",
+     "value": 70
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "komi_san_62980",
+   "name": "尾根峰宁宁",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 36
+    },
+    {
+     "label": "猫性",
+     "value": 91
+    },
+    {
+     "label": "沉默",
+     "value": 94
+    },
+    {
+     "label": "分寸",
+     "value": 26
+    },
+    {
+     "label": "察言",
+     "value": 49
+    },
+    {
+     "label": "说服",
+     "value": 71
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "komi_san_62983",
+   "name": "尾鶏枫",
+   "source": "古见同学有交流障碍症",
+   "work_id": "komi_san",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纸条",
+     "value": 75
+    },
+    {
+     "label": "交流",
+     "value": 30
+    },
+    {
+     "label": "距离",
+     "value": 34
+    },
+    {
+     "label": "布局",
+     "value": 67
+    },
+    {
+     "label": "谈判",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35666",
+   "name": "藤沼悟",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "童年",
+     "value": 84
+    },
+    {
+     "label": "时间回溯",
+     "value": 36
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    },
+    {
+     "label": "手法",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "气场",
+     "value": 56
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35667",
+   "name": "雏月加代",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 96
+    },
+    {
+     "label": "童年",
+     "value": 27
+    },
+    {
+     "label": "真相",
+     "value": 61
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "节奏",
+     "value": 55
+    },
+    {
+     "label": "手法",
+     "value": 43
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35668",
+   "name": "片桐爱梨",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 98
+    },
+    {
+     "label": "童年",
+     "value": 54
+    },
+    {
+     "label": "母亲",
+     "value": 54
+    },
+    {
+     "label": "真相",
+     "value": 78
+    },
+    {
+     "label": "说服",
+     "value": 35
+    },
+    {
+     "label": "气场",
+     "value": 94
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35669",
+   "name": "藤沼佐知子",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "童年",
+     "value": 67
+    },
+    {
+     "label": "勇气",
+     "value": 44
+    },
+    {
+     "label": "推理",
+     "value": 30
+    },
+    {
+     "label": "时间回溯",
+     "value": 94
+    },
+    {
+     "label": "分寸",
+     "value": 31
+    },
+    {
+     "label": "察言",
+     "value": 89
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35670",
+   "name": "白鸟润",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 78
+    },
+    {
+     "label": "真相",
+     "value": 92
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    },
+    {
+     "label": "爆发力",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 52
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35671",
+   "name": "小林贤也",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 72
+    },
+    {
+     "label": "真相",
+     "value": 75
+    },
+    {
+     "label": "童年",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 97
+    },
+    {
+     "label": "洞察",
+     "value": 78
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35672",
+   "name": "修",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "真相",
+     "value": 36
+    },
+    {
+     "label": "时间回溯",
+     "value": 80
+    },
+    {
+     "label": "推理",
+     "value": 26
+    },
+    {
+     "label": "勇气",
+     "value": 68
+    },
+    {
+     "label": "说服",
+     "value": 87
+    },
+    {
+     "label": "义气",
+     "value": 91
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35673",
+   "name": "卡兹",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间回溯",
+     "value": 64
+    },
+    {
+     "label": "真相",
+     "value": 90
+    },
+    {
+     "label": "母亲",
+     "value": 29
+    },
+    {
+     "label": "童年",
+     "value": 33
+    },
+    {
+     "label": "恢复",
+     "value": 85
+    },
+    {
+     "label": "忍耐",
+     "value": 77
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "erased_35674",
+   "name": "杉田广美",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 94
+    },
+    {
+     "label": "童年",
+     "value": 76
+    },
+    {
+     "label": "真相",
+     "value": 76
+    },
+    {
+     "label": "谈判",
+     "value": 71
+    },
+    {
+     "label": "计算",
+     "value": 87
+    },
+    {
+     "label": "记忆",
+     "value": 25
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "erased_37031",
+   "name": "八代学",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间回溯",
+     "value": 94
+    },
+    {
+     "label": "真相",
+     "value": 62
+    },
+    {
+     "label": "母亲",
+     "value": 98
+    },
+    {
+     "label": "童年",
+     "value": 46
+    },
+    {
+     "label": "察言",
+     "value": 35
+    },
+    {
+     "label": "亲和",
+     "value": 43
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "erased_38308",
+   "name": "高桥店长",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 75
+    },
+    {
+     "label": "童年",
+     "value": 82
+    },
+    {
+     "label": "母亲",
+     "value": 70
+    },
+    {
+     "label": "真相",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 27
+    },
+    {
+     "label": "静观",
+     "value": 84
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "erased_38505",
+   "name": "雏月明美",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "童年",
+     "value": 92
+    },
+    {
+     "label": "推理",
+     "value": 38
+    },
+    {
+     "label": "真相",
+     "value": 94
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "节奏",
+     "value": 48
+    },
+    {
+     "label": "义气",
+     "value": 60
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "erased_38506",
+   "name": "柳原美里",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "童年",
+     "value": 61
+    },
+    {
+     "label": "勇气",
+     "value": 40
+    },
+    {
+     "label": "推理",
+     "value": 89
+    },
+    {
+     "label": "时间回溯",
+     "value": 46
+    },
+    {
+     "label": "平衡",
+     "value": 84
+    },
+    {
+     "label": "精细",
+     "value": 43
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "erased_38885",
+   "name": "泽田真",
+   "source": "只有我不在的城市",
+   "work_id": "erased",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "童年",
+     "value": 95
+    },
+    {
+     "label": "时间回溯",
+     "value": 65
+    },
+    {
+     "label": "义气",
+     "value": 47
+    },
+    {
+     "label": "气场",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 41
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "given_69170",
+   "name": "佐藤真冬",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "作曲",
+     "value": 52
+    },
+    {
+     "label": "初恋",
+     "value": 92
+    },
+    {
+     "label": "演唱",
+     "value": 36
+    },
+    {
+     "label": "温柔",
+     "value": 50
+    },
+    {
+     "label": "平衡",
+     "value": 36
+    },
+    {
+     "label": "手艺",
+     "value": 85
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "given_69171",
+   "name": "上山立夏",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "吉他",
+     "value": 53
+    },
+    {
+     "label": "作曲",
+     "value": 73
+    },
+    {
+     "label": "演唱",
+     "value": 84
+    },
+    {
+     "label": "应变",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 55
+    },
+    {
+     "label": "手艺",
+     "value": 32
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "given_69172",
+   "name": "中山春树",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "乐队",
+     "value": 75
+    },
+    {
+     "label": "初恋",
+     "value": 58
+    },
+    {
+     "label": "温柔",
+     "value": 63
+    },
+    {
+     "label": "布局",
+     "value": 39
+    },
+    {
+     "label": "计算",
+     "value": 42
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "given_69173",
+   "name": "梶秋彦",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 27
+    },
+    {
+     "label": "吉他",
+     "value": 94
+    },
+    {
+     "label": "乐队",
+     "value": 97
+    },
+    {
+     "label": "作曲",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 47
+    },
+    {
+     "label": "说服",
+     "value": 57
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "given_70582",
+   "name": "村田雨月",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "初恋",
+     "value": 35
+    },
+    {
+     "label": "温柔",
+     "value": 80
+    },
+    {
+     "label": "乐队",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    },
+    {
+     "label": "布局",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 92
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_70583",
+   "name": "鹿岛柊",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 87
+    },
+    {
+     "label": "吉他",
+     "value": 51
+    },
+    {
+     "label": "乐队",
+     "value": 29
+    },
+    {
+     "label": "作曲",
+     "value": 54
+    },
+    {
+     "label": "气势",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 39
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_148543",
+   "name": "八木玄纯",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐队",
+     "value": 44
+    },
+    {
+     "label": "作曲",
+     "value": 50
+    },
+    {
+     "label": "初恋",
+     "value": 91
+    },
+    {
+     "label": "演唱",
+     "value": 58
+    },
+    {
+     "label": "谈判",
+     "value": 82
+    },
+    {
+     "label": "布局",
+     "value": 39
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_187887",
+   "name": "板谷翔吾",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "作曲",
+     "value": 78
+    },
+    {
+     "label": "初恋",
+     "value": 47
+    },
+    {
+     "label": "演唱",
+     "value": 84
+    },
+    {
+     "label": "温柔",
+     "value": 85
+    },
+    {
+     "label": "静观",
+     "value": 36
+    },
+    {
+     "label": "预兆",
+     "value": 43
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_187890",
+   "name": "植木凉",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 34
+    },
+    {
+     "label": "乐队",
+     "value": 88
+    },
+    {
+     "label": "初恋",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 87
+    },
+    {
+     "label": "静观",
+     "value": 32
+    },
+    {
+     "label": "隐秘",
+     "value": 71
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_187891",
+   "name": "吉田由纪",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 65
+    },
+    {
+     "label": "初恋",
+     "value": 82
+    },
+    {
+     "label": "乐队",
+     "value": 73
+    },
+    {
+     "label": "压迫感",
+     "value": 50
+    },
+    {
+     "label": "胆识",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 26
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_187895",
+   "name": "上山弥生",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "演唱",
+     "value": 64
+    },
+    {
+     "label": "吉他",
+     "value": 94
+    },
+    {
+     "label": "作曲",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "沉稳",
+     "value": 68
+    },
+    {
+     "label": "执念",
+     "value": 98
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "given_187896",
+   "name": "矢岳光司",
+   "source": "吉缘",
+   "work_id": "given",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "作曲",
+     "value": 87
+    },
+    {
+     "label": "吉他",
+     "value": 95
+    },
+    {
+     "label": "演唱",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 69
+    },
+    {
+     "label": "专注",
+     "value": 26
+    },
+    {
+     "label": "平衡",
+     "value": 59
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  }
+ ]
+}

@@ -1,0 +1,3515 @@
+{
+ "pack": "pack-009",
+ "cards": [
+  {
+   "id": "howls_moving_castle_5087",
+   "name": "哈尔",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 58
+    },
+    {
+     "label": "心脏",
+     "value": 51
+    },
+    {
+     "label": "变身",
+     "value": 71
+    },
+    {
+     "label": "手艺",
+     "value": 85
+    },
+    {
+     "label": "专注",
+     "value": 50
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_8267",
+   "name": "苏菲·哈特",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "心脏",
+     "value": 63
+    },
+    {
+     "label": "移动城",
+     "value": 56
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    },
+    {
+     "label": "布局",
+     "value": 36
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "手法",
+     "value": 80
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156923",
+   "name": "荒野魔女",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "温柔",
+     "value": 98
+    },
+    {
+     "label": "火焰",
+     "value": 72
+    },
+    {
+     "label": "移动城",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 62
+    },
+    {
+     "label": "计算",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 27
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156924",
+   "name": "卡西法",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 56
+    },
+    {
+     "label": "移动城",
+     "value": 77
+    },
+    {
+     "label": "魔法",
+     "value": 40
+    },
+    {
+     "label": "温柔",
+     "value": 38
+    },
+    {
+     "label": "应变",
+     "value": 98
+    },
+    {
+     "label": "计算",
+     "value": 88
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156925",
+   "name": "马鲁克",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心脏",
+     "value": 87
+    },
+    {
+     "label": "温柔",
+     "value": 41
+    },
+    {
+     "label": "魔法",
+     "value": 87
+    },
+    {
+     "label": "移动城",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 55
+    },
+    {
+     "label": "察言",
+     "value": 79
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156928",
+   "name": "小姓",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "移动城",
+     "value": 47
+    },
+    {
+     "label": "魔法",
+     "value": 33
+    },
+    {
+     "label": "温柔",
+     "value": 30
+    },
+    {
+     "label": "心脏",
+     "value": 93
+    },
+    {
+     "label": "洞察",
+     "value": 59
+    },
+    {
+     "label": "计算",
+     "value": 94
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156931",
+   "name": "稻草人卡布",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 84
+    },
+    {
+     "label": "变身",
+     "value": 65
+    },
+    {
+     "label": "心脏",
+     "value": 85
+    },
+    {
+     "label": "恢复",
+     "value": 72
+    },
+    {
+     "label": "沉稳",
+     "value": 46
+    },
+    {
+     "label": "执念",
+     "value": 36
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156932",
+   "name": "国王",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 30
+    },
+    {
+     "label": "温柔",
+     "value": 91
+    },
+    {
+     "label": "移动城",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 74
+    },
+    {
+     "label": "亲和",
+     "value": 86
+    }
+   ],
+   "total": 161,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156933",
+   "name": "因因",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 34
+    },
+    {
+     "label": "温柔",
+     "value": 27
+    },
+    {
+     "label": "心脏",
+     "value": 84
+    },
+    {
+     "label": "火焰",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 31
+    },
+    {
+     "label": "说服",
+     "value": 71
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "howls_moving_castle_156934",
+   "name": "沙莉曼",
+   "source": "哈尔的移动城堡",
+   "work_id": "howls_moving_castle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 49
+    },
+    {
+     "label": "心脏",
+     "value": 91
+    },
+    {
+     "label": "温柔",
+     "value": 78
+    },
+    {
+     "label": "魔法",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 44
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "ne_zha_chuan_qi_20083",
+   "name": "哪咤",
+   "source": "哪吒传奇",
+   "work_id": "ne_zha_chuan_qi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "神通",
+     "value": 70
+    },
+    {
+     "label": "少年",
+     "value": 59
+    },
+    {
+     "label": "混天绫",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 96
+    },
+    {
+     "label": "预兆",
+     "value": 47
+    },
+    {
+     "label": "通感",
+     "value": 52
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "ne_zha_chuan_qi_20084",
+   "name": "小龙女",
+   "source": "哪吒传奇",
+   "work_id": "ne_zha_chuan_qi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "火尖枪",
+     "value": 35
+    },
+    {
+     "label": "龙宫",
+     "value": 31
+    },
+    {
+     "label": "乾坤圈",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 73
+    },
+    {
+     "label": "压迫感",
+     "value": 63
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "ne_zha_nao_hai_11885",
+   "name": "哪咤",
+   "source": "哪吒闹海",
+   "work_id": "ne_zha_nao_hai",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "闹海",
+     "value": 74
+    },
+    {
+     "label": "混天绫",
+     "value": 69
+    },
+    {
+     "label": "龙筋",
+     "value": 49
+    },
+    {
+     "label": "莲藕",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 96
+    },
+    {
+     "label": "察言",
+     "value": 73
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "ne_zha_nao_hai_39410",
+   "name": "东海龙王",
+   "source": "哪吒闹海",
+   "work_id": "ne_zha_nao_hai",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "莲藕",
+     "value": 98
+    },
+    {
+     "label": "龙筋",
+     "value": 27
+    },
+    {
+     "label": "混天绫",
+     "value": 39
+    },
+    {
+     "label": "闹海",
+     "value": 26
+    },
+    {
+     "label": "通感",
+     "value": 80
+    },
+    {
+     "label": "静观",
+     "value": 86
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "ne_zha_nao_hai_39435",
+   "name": "太乙真人",
+   "source": "哪吒闹海",
+   "work_id": "ne_zha_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "莲藕",
+     "value": 34
+    },
+    {
+     "label": "叛逆",
+     "value": 25
+    },
+    {
+     "label": "神通",
+     "value": 84
+    },
+    {
+     "label": "闹海",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 51
+    },
+    {
+     "label": "恢复",
+     "value": 75
+    }
+   ],
+   "total": 158,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "ne_zha_nao_hai_39436",
+   "name": "李靖",
+   "source": "哪吒闹海",
+   "work_id": "ne_zha_nao_hai",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "混天绫",
+     "value": 87
+    },
+    {
+     "label": "叛逆",
+     "value": 43
+    },
+    {
+     "label": "忍耐",
+     "value": 80
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    },
+    {
+     "label": "恢复",
+     "value": 60
+    },
+    {
+     "label": "静观",
+     "value": 90
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "your_lie_in_april_26002",
+   "name": "有马公生",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "小提琴",
+     "value": 57
+    },
+    {
+     "label": "谎言",
+     "value": 33
+    },
+    {
+     "label": "母亲",
+     "value": 54
+    },
+    {
+     "label": "演奏",
+     "value": 75
+    },
+    {
+     "label": "韧性",
+     "value": 47
+    },
+    {
+     "label": "沉稳",
+     "value": 87
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "your_lie_in_april_26003",
+   "name": "宫园薰",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 82
+    },
+    {
+     "label": "钢琴",
+     "value": 50
+    },
+    {
+     "label": "演奏",
+     "value": 34
+    },
+    {
+     "label": "感知",
+     "value": 73
+    },
+    {
+     "label": "隐秘",
+     "value": 76
+    },
+    {
+     "label": "静观",
+     "value": 65
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "your_lie_in_april_26004",
+   "name": "泽部椿",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "钢琴",
+     "value": 51
+    },
+    {
+     "label": "遗书",
+     "value": 40
+    },
+    {
+     "label": "演奏",
+     "value": 30
+    },
+    {
+     "label": "母亲",
+     "value": 44
+    },
+    {
+     "label": "韧性",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 78
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "your_lie_in_april_26005",
+   "name": "渡亮太",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "遗书",
+     "value": 49
+    },
+    {
+     "label": "谎言",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 83
+    },
+    {
+     "label": "布局",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 73
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "your_lie_in_april_26006",
+   "name": "相座武士",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 51
+    },
+    {
+     "label": "遗书",
+     "value": 30
+    },
+    {
+     "label": "耐力",
+     "value": 66
+    },
+    {
+     "label": "胆识",
+     "value": 94
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    },
+    {
+     "label": "谈判",
+     "value": 75
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_26007",
+   "name": "井川绘见",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "小提琴",
+     "value": 84
+    },
+    {
+     "label": "演奏",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 35
+    },
+    {
+     "label": "计算",
+     "value": 32
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "手法",
+     "value": 38
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_28250",
+   "name": "有马早希",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "遗书",
+     "value": 51
+    },
+    {
+     "label": "谎言",
+     "value": 43
+    },
+    {
+     "label": "手法",
+     "value": 57
+    },
+    {
+     "label": "专注",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 87
+    },
+    {
+     "label": "亲和",
+     "value": 32
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_28784",
+   "name": "相座凪",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "钢琴",
+     "value": 54
+    },
+    {
+     "label": "母亲",
+     "value": 95
+    },
+    {
+     "label": "应变",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 71
+    },
+    {
+     "label": "洞察",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 63
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_31403",
+   "name": "瀬户纮子",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "小提琴",
+     "value": 61
+    },
+    {
+     "label": "演奏",
+     "value": 54
+    },
+    {
+     "label": "亲和",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 67
+    },
+    {
+     "label": "义气",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_31404",
+   "name": "三池俊也",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "钢琴",
+     "value": 91
+    },
+    {
+     "label": "演奏",
+     "value": 60
+    },
+    {
+     "label": "谎言",
+     "value": 86
+    },
+    {
+     "label": "分寸",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 33
+    },
+    {
+     "label": "察言",
+     "value": 57
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_33893",
+   "name": "柏木奈绪",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "钢琴",
+     "value": 65
+    },
+    {
+     "label": "小提琴",
+     "value": 64
+    },
+    {
+     "label": "谎言",
+     "value": 45
+    },
+    {
+     "label": "母亲",
+     "value": 84
+    },
+    {
+     "label": "执念",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_17529",
+   "name": "路人角色",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 93
+    },
+    {
+     "label": "演奏",
+     "value": 91
+    },
+    {
+     "label": "钢琴",
+     "value": 56
+    },
+    {
+     "label": "分寸",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 55
+    },
+    {
+     "label": "察言",
+     "value": 27
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_28115",
+   "name": "播音员",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 83
+    },
+    {
+     "label": "遗书",
+     "value": 39
+    },
+    {
+     "label": "计算",
+     "value": 49
+    },
+    {
+     "label": "布局",
+     "value": 34
+    },
+    {
+     "label": "节奏",
+     "value": 53
+    },
+    {
+     "label": "手法",
+     "value": 88
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "your_lie_in_april_35639",
+   "name": "男子生徒",
+   "source": "四月是你的谎言",
+   "work_id": "your_lie_in_april",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "遗书",
+     "value": 25
+    },
+    {
+     "label": "母亲",
+     "value": 78
+    },
+    {
+     "label": "小提琴",
+     "value": 28
+    },
+    {
+     "label": "察言",
+     "value": 82
+    },
+    {
+     "label": "气场",
+     "value": 51
+    },
+    {
+     "label": "说服",
+     "value": 82
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "horimiya_17587",
+   "name": "宫村伊澄",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "耳洞",
+     "value": 85
+    },
+    {
+     "label": "朋友",
+     "value": 61
+    },
+    {
+     "label": "恋爱",
+     "value": 63
+    },
+    {
+     "label": "补习",
+     "value": 91
+    },
+    {
+     "label": "灵觉",
+     "value": 52
+    },
+    {
+     "label": "隐秘",
+     "value": 48
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_17588",
+   "name": "堀京子",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "反差",
+     "value": 69
+    },
+    {
+     "label": "耳洞",
+     "value": 44
+    },
+    {
+     "label": "恋爱",
+     "value": 51
+    },
+    {
+     "label": "预兆",
+     "value": 49
+    },
+    {
+     "label": "静观",
+     "value": 88
+    },
+    {
+     "label": "通感",
+     "value": 42
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_17589",
+   "name": "堀创太",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 66
+    },
+    {
+     "label": "补习",
+     "value": 95
+    },
+    {
+     "label": "反差",
+     "value": 52
+    },
+    {
+     "label": "家务",
+     "value": 39
+    },
+    {
+     "label": "谈判",
+     "value": 68
+    },
+    {
+     "label": "计算",
+     "value": 90
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_17590",
+   "name": "石川透",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "朋友",
+     "value": 96
+    },
+    {
+     "label": "耳洞",
+     "value": 47
+    },
+    {
+     "label": "家务",
+     "value": 65
+    },
+    {
+     "label": "反差",
+     "value": 25
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 36
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_17591",
+   "name": "吉川由纪",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反差",
+     "value": 57
+    },
+    {
+     "label": "补习",
+     "value": 98
+    },
+    {
+     "label": "恋爱",
+     "value": 88
+    },
+    {
+     "label": "朋友",
+     "value": 34
+    },
+    {
+     "label": "记忆",
+     "value": 59
+    },
+    {
+     "label": "布局",
+     "value": 77
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35545",
+   "name": "仙石翔",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 42
+    },
+    {
+     "label": "反差",
+     "value": 85
+    },
+    {
+     "label": "耳洞",
+     "value": 35
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 71
+    },
+    {
+     "label": "感知",
+     "value": 77
+    }
+   ],
+   "total": 107,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35546",
+   "name": "绫崎礼美",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反差",
+     "value": 80
+    },
+    {
+     "label": "家务",
+     "value": 75
+    },
+    {
+     "label": "耳洞",
+     "value": 86
+    },
+    {
+     "label": "朋友",
+     "value": 53
+    },
+    {
+     "label": "洞察",
+     "value": 45
+    },
+    {
+     "label": "计算",
+     "value": 95
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35547",
+   "name": "河野樱",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反差",
+     "value": 43
+    },
+    {
+     "label": "家务",
+     "value": 78
+    },
+    {
+     "label": "耳洞",
+     "value": 87
+    },
+    {
+     "label": "朋友",
+     "value": 94
+    },
+    {
+     "label": "静观",
+     "value": 70
+    },
+    {
+     "label": "通感",
+     "value": 47
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35548",
+   "name": "井浦秀",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "反差",
+     "value": 47
+    },
+    {
+     "label": "补习",
+     "value": 93
+    },
+    {
+     "label": "恋爱",
+     "value": 32
+    },
+    {
+     "label": "朋友",
+     "value": 95
+    },
+    {
+     "label": "专注",
+     "value": 69
+    },
+    {
+     "label": "平衡",
+     "value": 67
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35549",
+   "name": "泽田穗香",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "耳洞",
+     "value": 86
+    },
+    {
+     "label": "朋友",
+     "value": 52
+    },
+    {
+     "label": "恋爱",
+     "value": 30
+    },
+    {
+     "label": "补习",
+     "value": 78
+    },
+    {
+     "label": "灵觉",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 36
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "horimiya_35550",
+   "name": "奥山有菜",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 70
+    },
+    {
+     "label": "朋友",
+     "value": 85
+    },
+    {
+     "label": "耳洞",
+     "value": 90
+    },
+    {
+     "label": "家务",
+     "value": 31
+    },
+    {
+     "label": "预兆",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 26
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "horimiya_35551",
+   "name": "堀百合子",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "耳洞",
+     "value": 85
+    },
+    {
+     "label": "恋爱",
+     "value": 43
+    },
+    {
+     "label": "反差",
+     "value": 59
+    },
+    {
+     "label": "气势",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 79
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "horimiya_35552",
+   "name": "进藤晃一",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "朋友",
+     "value": 62
+    },
+    {
+     "label": "耳洞",
+     "value": 95
+    },
+    {
+     "label": "家务",
+     "value": 40
+    },
+    {
+     "label": "反差",
+     "value": 70
+    },
+    {
+     "label": "灵觉",
+     "value": 25
+    },
+    {
+     "label": "静观",
+     "value": 36
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "horimiya_35553",
+   "name": "安田真",
+   "source": "堀与宫村",
+   "work_id": "horimiya",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "耳洞",
+     "value": 74
+    },
+    {
+     "label": "恋爱",
+     "value": 80
+    },
+    {
+     "label": "反差",
+     "value": 41
+    },
+    {
+     "label": "手法",
+     "value": 95
+    },
+    {
+     "label": "专注",
+     "value": 93
+    },
+    {
+     "label": "气场",
+     "value": 27
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_24760",
+   "name": "西宫硝子",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "听障",
+     "value": 74
+    },
+    {
+     "label": "纸笔",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 36
+    },
+    {
+     "label": "感知",
+     "value": 58
+    },
+    {
+     "label": "静观",
+     "value": 87
+    },
+    {
+     "label": "直觉",
+     "value": 53
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_40176",
+   "name": "石田将也",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "救赎",
+     "value": 80
+    },
+    {
+     "label": "手语",
+     "value": 50
+    },
+    {
+     "label": "通感",
+     "value": 50
+    },
+    {
+     "label": "感知",
+     "value": 31
+    },
+    {
+     "label": "灵觉",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 54
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_40178",
+   "name": "西宫结弦",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "手语",
+     "value": 93
+    },
+    {
+     "label": "声音",
+     "value": 50
+    },
+    {
+     "label": "纸笔",
+     "value": 92
+    },
+    {
+     "label": "救赎",
+     "value": 72
+    },
+    {
+     "label": "记忆",
+     "value": 50
+    },
+    {
+     "label": "谈判",
+     "value": 35
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_40179",
+   "name": "永束友宏",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "听障",
+     "value": 98
+    },
+    {
+     "label": "纸笔",
+     "value": 77
+    },
+    {
+     "label": "韧性",
+     "value": 85
+    },
+    {
+     "label": "沉稳",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 59
+    },
+    {
+     "label": "感知",
+     "value": 53
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_40180",
+   "name": "植野直花",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救赎",
+     "value": 89
+    },
+    {
+     "label": "霸凌",
+     "value": 84
+    },
+    {
+     "label": "听障",
+     "value": 31
+    },
+    {
+     "label": "手语",
+     "value": 52
+    },
+    {
+     "label": "通感",
+     "value": 77
+    },
+    {
+     "label": "灵觉",
+     "value": 40
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_43195",
+   "name": "佐原美代子",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救赎",
+     "value": 66
+    },
+    {
+     "label": "听障",
+     "value": 39
+    },
+    {
+     "label": "声音",
+     "value": 63
+    },
+    {
+     "label": "静观",
+     "value": 48
+    },
+    {
+     "label": "通感",
+     "value": 85
+    },
+    {
+     "label": "感知",
+     "value": 89
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "a_silent_voice_43196",
+   "name": "川井未希",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救赎",
+     "value": 95
+    },
+    {
+     "label": "听障",
+     "value": 57
+    },
+    {
+     "label": "声音",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 59
+    },
+    {
+     "label": "隐秘",
+     "value": 30
+    },
+    {
+     "label": "爆发力",
+     "value": 64
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_43197",
+   "name": "真柴智",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "霸凌",
+     "value": 91
+    },
+    {
+     "label": "纸笔",
+     "value": 49
+    },
+    {
+     "label": "手语",
+     "value": 45
+    },
+    {
+     "label": "说服",
+     "value": 32
+    },
+    {
+     "label": "分寸",
+     "value": 80
+    },
+    {
+     "label": "察言",
+     "value": 86
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_54742",
+   "name": "石田玛利亚",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "霸凌",
+     "value": 28
+    },
+    {
+     "label": "听障",
+     "value": 62
+    },
+    {
+     "label": "手语",
+     "value": 51
+    },
+    {
+     "label": "声音",
+     "value": 82
+    },
+    {
+     "label": "亲和",
+     "value": 41
+    },
+    {
+     "label": "察言",
+     "value": 93
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_54859",
+   "name": "石田美也子",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "手语",
+     "value": 94
+    },
+    {
+     "label": "救赎",
+     "value": 74
+    },
+    {
+     "label": "义气",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 25
+    },
+    {
+     "label": "韧性",
+     "value": 50
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_54861",
+   "name": "西宫八重子",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "霸凌",
+     "value": 83
+    },
+    {
+     "label": "听障",
+     "value": 87
+    },
+    {
+     "label": "手语",
+     "value": 51
+    },
+    {
+     "label": "声音",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 44
+    },
+    {
+     "label": "直觉",
+     "value": 62
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_54854",
+   "name": "岛田一旗",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "手语",
+     "value": 51
+    },
+    {
+     "label": "霸凌",
+     "value": 47
+    },
+    {
+     "label": "纸笔",
+     "value": 30
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 70
+    },
+    {
+     "label": "执念",
+     "value": 85
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "a_silent_voice_54856",
+   "name": "竹内",
+   "source": "声之形",
+   "work_id": "a_silent_voice",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "纸笔",
+     "value": 31
+    },
+    {
+     "label": "手语",
+     "value": 80
+    },
+    {
+     "label": "霸凌",
+     "value": 43
+    },
+    {
+     "label": "恢复",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 76
+    },
+    {
+     "label": "隐秘",
+     "value": 85
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "summer_wars_788",
+   "name": "小矶健二",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "虚拟形象",
+     "value": 69
+    },
+    {
+     "label": "数学",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 42
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "分寸",
+     "value": 87
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "summer_wars_789",
+   "name": "筿原夏希",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 72
+    },
+    {
+     "label": "阵法",
+     "value": 27
+    },
+    {
+     "label": "数学",
+     "value": 91
+    },
+    {
+     "label": "计算",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 92
+    },
+    {
+     "label": "应变",
+     "value": 74
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "summer_wars_6410",
+   "name": "池泽佳主马",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "虚拟世界",
+     "value": 83
+    },
+    {
+     "label": "阵法",
+     "value": 73
+    },
+    {
+     "label": "计算",
+     "value": 40
+    },
+    {
+     "label": "应变",
+     "value": 28
+    },
+    {
+     "label": "洞察",
+     "value": 79
+    },
+    {
+     "label": "精细",
+     "value": 91
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "summer_wars_71750",
+   "name": "阵内栄",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "阵法",
+     "value": 42
+    },
+    {
+     "label": "勇气",
+     "value": 88
+    },
+    {
+     "label": "数学",
+     "value": 98
+    },
+    {
+     "label": "爆发力",
+     "value": 62
+    },
+    {
+     "label": "直觉",
+     "value": 37
+    },
+    {
+     "label": "气势",
+     "value": 35
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_71751",
+   "name": "阵内侘助",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "虚拟形象",
+     "value": 84
+    },
+    {
+     "label": "虚拟世界",
+     "value": 88
+    },
+    {
+     "label": "家族",
+     "value": 58
+    },
+    {
+     "label": "通感",
+     "value": 57
+    },
+    {
+     "label": "预兆",
+     "value": 29
+    },
+    {
+     "label": "灵觉",
+     "value": 72
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9010",
+   "name": "佐久间敬",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虚拟形象",
+     "value": 75
+    },
+    {
+     "label": "勇气",
+     "value": 67
+    },
+    {
+     "label": "虚拟世界",
+     "value": 88
+    },
+    {
+     "label": "数学",
+     "value": 43
+    },
+    {
+     "label": "精细",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 88
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9011",
+   "name": "筿原雪子",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "阵法",
+     "value": 77
+    },
+    {
+     "label": "数学",
+     "value": 83
+    },
+    {
+     "label": "勇气",
+     "value": 83
+    },
+    {
+     "label": "抗压",
+     "value": 73
+    },
+    {
+     "label": "恢复",
+     "value": 59
+    },
+    {
+     "label": "沉稳",
+     "value": 72
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9012",
+   "name": "筿原和雄",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 25
+    },
+    {
+     "label": "虚拟形象",
+     "value": 51
+    },
+    {
+     "label": "虚拟世界",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 52
+    },
+    {
+     "label": "预兆",
+     "value": 83
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9013",
+   "name": "阵内万助",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虚拟形象",
+     "value": 31
+    },
+    {
+     "label": "虚拟世界",
+     "value": 68
+    },
+    {
+     "label": "家族",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 66
+    },
+    {
+     "label": "亲和",
+     "value": 67
+    },
+    {
+     "label": "说服",
+     "value": 86
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9014",
+   "name": "阵内太助",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "虚拟世界",
+     "value": 86
+    },
+    {
+     "label": "勇气",
+     "value": 36
+    },
+    {
+     "label": "虚拟形象",
+     "value": 43
+    },
+    {
+     "label": "阵法",
+     "value": 83
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    },
+    {
+     "label": "直觉",
+     "value": 66
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9015",
+   "name": "阵内翔太",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "数学",
+     "value": 90
+    },
+    {
+     "label": "勇气",
+     "value": 86
+    },
+    {
+     "label": "阵法",
+     "value": 50
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    },
+    {
+     "label": "爆发力",
+     "value": 29
+    },
+    {
+     "label": "气势",
+     "value": 29
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9016",
+   "name": "阵内由美",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 72
+    },
+    {
+     "label": "家族",
+     "value": 31
+    },
+    {
+     "label": "静观",
+     "value": 85
+    },
+    {
+     "label": "通感",
+     "value": 57
+    },
+    {
+     "label": "感知",
+     "value": 89
+    },
+    {
+     "label": "直觉",
+     "value": 29
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9017",
+   "name": "阵内典子",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 51
+    },
+    {
+     "label": "阵法",
+     "value": 41
+    },
+    {
+     "label": "虚拟形象",
+     "value": 83
+    },
+    {
+     "label": "勇气",
+     "value": 64
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 84
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "summer_wars_9018",
+   "name": "阵内奈々",
+   "source": "夏日大作战",
+   "work_id": "summer_wars",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "数学",
+     "value": 66
+    },
+    {
+     "label": "阵法",
+     "value": 90
+    },
+    {
+     "label": "勇气",
+     "value": 27
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    },
+    {
+     "label": "专注",
+     "value": 56
+    },
+    {
+     "label": "手艺",
+     "value": 63
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_91664",
+   "name": "网代慎平",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 36
+    },
+    {
+     "label": "时间循环",
+     "value": 54
+    },
+    {
+     "label": "分寸",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 36
+    },
+    {
+     "label": "执念",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 75
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_91665",
+   "name": "小舟潮",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "潮汐",
+     "value": 39
+    },
+    {
+     "label": "记忆",
+     "value": 77
+    },
+    {
+     "label": "时间循环",
+     "value": 80
+    },
+    {
+     "label": "影子",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 87
+    },
+    {
+     "label": "沉稳",
+     "value": 80
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_102530",
+   "name": "小舟澪",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "时间循环",
+     "value": 86
+    },
+    {
+     "label": "影子",
+     "value": 25
+    },
+    {
+     "label": "岛屿",
+     "value": 41
+    },
+    {
+     "label": "推理",
+     "value": 28
+    },
+    {
+     "label": "察言",
+     "value": 82
+    },
+    {
+     "label": "义气",
+     "value": 76
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_105809",
+   "name": "南方日鹤",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "潮汐",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 86
+    },
+    {
+     "label": "时间循环",
+     "value": 50
+    },
+    {
+     "label": "影子",
+     "value": 63
+    },
+    {
+     "label": "亲和",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 53
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_105810",
+   "name": "根津银次郎",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "影子",
+     "value": 98
+    },
+    {
+     "label": "时间循环",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    },
+    {
+     "label": "潮汐",
+     "value": 79
+    },
+    {
+     "label": "精细",
+     "value": 63
+    },
+    {
+     "label": "平衡",
+     "value": 56
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_105811",
+   "name": "菱形窗",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 34
+    },
+    {
+     "label": "潮汐",
+     "value": 63
+    },
+    {
+     "label": "推理",
+     "value": 83
+    },
+    {
+     "label": "岛屿",
+     "value": 40
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 48
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_105812",
+   "name": "菱形朱鹭子",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "岛屿",
+     "value": 82
+    },
+    {
+     "label": "推理",
+     "value": 28
+    },
+    {
+     "label": "潮汐",
+     "value": 78
+    },
+    {
+     "label": "记忆",
+     "value": 52
+    },
+    {
+     "label": "布局",
+     "value": 66
+    },
+    {
+     "label": "谈判",
+     "value": 92
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_106746",
+   "name": "菱形青铜",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间循环",
+     "value": 51
+    },
+    {
+     "label": "记忆",
+     "value": 38
+    },
+    {
+     "label": "潮汐",
+     "value": 28
+    },
+    {
+     "label": "推理",
+     "value": 64
+    },
+    {
+     "label": "布局",
+     "value": 96
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_106747",
+   "name": "小舟艾伦",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 89
+    },
+    {
+     "label": "影子",
+     "value": 36
+    },
+    {
+     "label": "记忆",
+     "value": 47
+    },
+    {
+     "label": "节奏",
+     "value": 26
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    },
+    {
+     "label": "分寸",
+     "value": 70
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "summertime_render_106748",
+   "name": "凸村哲",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "时间循环",
+     "value": 51
+    },
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "潮汐",
+     "value": 44
+    },
+    {
+     "label": "推理",
+     "value": 75
+    },
+    {
+     "label": "布局",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 40
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "summertime_render_106749",
+   "name": "雁切真砂人",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "推理",
+     "value": 59
+    },
+    {
+     "label": "影子",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 35
+    },
+    {
+     "label": "感知",
+     "value": 96
+    },
+    {
+     "label": "灵觉",
+     "value": 97
+    },
+    {
+     "label": "隐秘",
+     "value": 41
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "summertime_render_110122",
+   "name": "小早川诗织",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "岛屿",
+     "value": 98
+    },
+    {
+     "label": "影子",
+     "value": 80
+    },
+    {
+     "label": "时间循环",
+     "value": 78
+    },
+    {
+     "label": "记忆",
+     "value": 67
+    },
+    {
+     "label": "胆识",
+     "value": 37
+    },
+    {
+     "label": "气势",
+     "value": 72
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "summertime_render_110496",
+   "name": "海涅",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "岛屿",
+     "value": 47
+    },
+    {
+     "label": "时间循环",
+     "value": 68
+    },
+    {
+     "label": "潮汐",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 85
+    },
+    {
+     "label": "专注",
+     "value": 35
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "summertime_render_110896",
+   "name": "小早川朝子",
+   "source": "夏日重现",
+   "work_id": "summertime_render",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 47
+    },
+    {
+     "label": "潮汐",
+     "value": 43
+    },
+    {
+     "label": "推理",
+     "value": 61
+    },
+    {
+     "label": "岛屿",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 36
+    },
+    {
+     "label": "抗压",
+     "value": 86
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "tian_shu_qi_tan_39473",
+   "name": "蛋生",
+   "source": "天书奇谭",
+   "work_id": "tian_shu_qi_tan",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "官府",
+     "value": 48
+    },
+    {
+     "label": "奇谭",
+     "value": 46
+    },
+    {
+     "label": "机智",
+     "value": 42
+    },
+    {
+     "label": "执念",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "tian_shu_qi_tan_39474",
+   "name": "袁公",
+   "source": "天书奇谭",
+   "work_id": "tian_shu_qi_tan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "官府",
+     "value": 71
+    },
+    {
+     "label": "法术",
+     "value": 83
+    },
+    {
+     "label": "察言",
+     "value": 39
+    },
+    {
+     "label": "义气",
+     "value": 56
+    },
+    {
+     "label": "分寸",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "tian_shu_qi_tan_39475",
+   "name": "老狐精",
+   "source": "天书奇谭",
+   "work_id": "tian_shu_qi_tan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "官府",
+     "value": 45
+    },
+    {
+     "label": "法术",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 53
+    },
+    {
+     "label": "感知",
+     "value": 28
+    },
+    {
+     "label": "耐力",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "tian_shu_qi_tan_39478",
+   "name": "美女狐精",
+   "source": "天书奇谭",
+   "work_id": "tian_shu_qi_tan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "官府",
+     "value": 69
+    },
+    {
+     "label": "机智",
+     "value": 34
+    },
+    {
+     "label": "奇谭",
+     "value": 82
+    },
+    {
+     "label": "恢复",
+     "value": 40
+    },
+    {
+     "label": "抗压",
+     "value": 76
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "tian_shu_qi_tan_39479",
+   "name": "独脚狐精",
+   "source": "天书奇谭",
+   "work_id": "tian_shu_qi_tan",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机智",
+     "value": 25
+    },
+    {
+     "label": "狐狸",
+     "value": 94
+    },
+    {
+     "label": "节奏",
+     "value": 55
+    },
+    {
+     "label": "精细",
+     "value": 71
+    },
+    {
+     "label": "手法",
+     "value": 67
+    },
+    {
+     "label": "亲和",
+     "value": 45
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  }
+ ]
+}

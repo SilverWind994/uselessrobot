@@ -1,0 +1,3476 @@
+{
+ "pack": "pack-068",
+ "cards": [
+  {
+   "id": "rdr2_76968",
+   "name": "亚瑟·摩根",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 57
+    },
+    {
+     "label": "狩猎",
+     "value": 86
+    },
+    {
+     "label": "马术",
+     "value": 58
+    },
+    {
+     "label": "平衡",
+     "value": 53
+    },
+    {
+     "label": "精细",
+     "value": 77
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_20126",
+   "name": "约翰·马斯顿",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 83
+    },
+    {
+     "label": "营火",
+     "value": 58
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    },
+    {
+     "label": "气势",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 82
+    },
+    {
+     "label": "谈判",
+     "value": 72
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_76969",
+   "name": "德奇·范德林德",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 67
+    },
+    {
+     "label": "狩猎",
+     "value": 93
+    },
+    {
+     "label": "马术",
+     "value": 80
+    },
+    {
+     "label": "压迫感",
+     "value": 77
+    },
+    {
+     "label": "气势",
+     "value": 28
+    },
+    {
+     "label": "胆识",
+     "value": 91
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231233",
+   "name": "何西阿·马修斯",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 39
+    },
+    {
+     "label": "狩猎",
+     "value": 98
+    },
+    {
+     "label": "马术",
+     "value": 35
+    },
+    {
+     "label": "察言",
+     "value": 68
+    },
+    {
+     "label": "义气",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 73
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231234",
+   "name": "莫莉·奥谢",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 94
+    },
+    {
+     "label": "马术",
+     "value": 75
+    },
+    {
+     "label": "狩猎",
+     "value": 82
+    },
+    {
+     "label": "手法",
+     "value": 65
+    },
+    {
+     "label": "精细",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 51
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231235",
+   "name": "苏珊·格里姆肖",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪战",
+     "value": 25
+    },
+    {
+     "label": "马术",
+     "value": 59
+    },
+    {
+     "label": "营火",
+     "value": 43
+    },
+    {
+     "label": "狩猎",
+     "value": 47
+    },
+    {
+     "label": "义气",
+     "value": 97
+    },
+    {
+     "label": "说服",
+     "value": 35
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231236",
+   "name": "皮尔逊",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狩猎",
+     "value": 71
+    },
+    {
+     "label": "马术",
+     "value": 88
+    },
+    {
+     "label": "牛仔",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 49
+    },
+    {
+     "label": "精细",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231237",
+   "name": "迈卡·贝尔",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狩猎",
+     "value": 95
+    },
+    {
+     "label": "枪战",
+     "value": 89
+    },
+    {
+     "label": "义气",
+     "value": 43
+    },
+    {
+     "label": "气场",
+     "value": 61
+    },
+    {
+     "label": "亲和",
+     "value": 51
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231238",
+   "name": "查尔斯·史密斯",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 55
+    },
+    {
+     "label": "荣誉",
+     "value": 62
+    },
+    {
+     "label": "狩猎",
+     "value": 58
+    },
+    {
+     "label": "营火",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 75
+    },
+    {
+     "label": "分寸",
+     "value": 88
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231239",
+   "name": "比尔·威廉森",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "马术",
+     "value": 40
+    },
+    {
+     "label": "牛仔",
+     "value": 95
+    },
+    {
+     "label": "狩猎",
+     "value": 35
+    },
+    {
+     "label": "节奏",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 89
+    },
+    {
+     "label": "手法",
+     "value": 80
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "rdr2_231240",
+   "name": "利奥波德·施特劳斯",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪战",
+     "value": 74
+    },
+    {
+     "label": "荣誉",
+     "value": 34
+    },
+    {
+     "label": "营火",
+     "value": 56
+    },
+    {
+     "label": "感知",
+     "value": 87
+    },
+    {
+     "label": "预兆",
+     "value": 93
+    },
+    {
+     "label": "爆发力",
+     "value": 79
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "rdr2_231241",
+   "name": "阿比盖尔·罗伯茨",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "荣誉",
+     "value": 59
+    },
+    {
+     "label": "营火",
+     "value": 86
+    },
+    {
+     "label": "枪战",
+     "value": 67
+    },
+    {
+     "label": "手艺",
+     "value": 95
+    },
+    {
+     "label": "精细",
+     "value": 25
+    },
+    {
+     "label": "亲和",
+     "value": 66
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "rdr2_231242",
+   "name": "杰克·马斯顿",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪战",
+     "value": 86
+    },
+    {
+     "label": "牛仔",
+     "value": 83
+    },
+    {
+     "label": "荣誉",
+     "value": 59
+    },
+    {
+     "label": "狩猎",
+     "value": 37
+    },
+    {
+     "label": "忍耐",
+     "value": 56
+    },
+    {
+     "label": "抗压",
+     "value": 27
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "rdr2_231243",
+   "name": "凯伦·琼斯",
+   "source": "荒野大镖客：救赎2",
+   "work_id": "rdr2",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "牛仔",
+     "value": 95
+    },
+    {
+     "label": "营火",
+     "value": 25
+    },
+    {
+     "label": "平衡",
+     "value": 52
+    },
+    {
+     "label": "手法",
+     "value": 97
+    },
+    {
+     "label": "精细",
+     "value": 70
+    },
+    {
+     "label": "说服",
+     "value": 40
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "celeste_77214",
+   "name": "玛德琳",
+   "source": "蔚蓝",
+   "work_id": "celeste",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 39
+    },
+    {
+     "label": "冲刺",
+     "value": 96
+    },
+    {
+     "label": "攀山",
+     "value": 30
+    },
+    {
+     "label": "决心",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 42
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_104651",
+   "name": "阿罗娜",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 59
+    },
+    {
+     "label": "战术",
+     "value": 86
+    },
+    {
+     "label": "老师",
+     "value": 42
+    },
+    {
+     "label": "忍耐",
+     "value": 82
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    },
+    {
+     "label": "执念",
+     "value": 48
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_126786",
+   "name": "普拉娜",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 59
+    },
+    {
+     "label": "学院",
+     "value": 78
+    },
+    {
+     "label": "社团",
+     "value": 36
+    },
+    {
+     "label": "战术",
+     "value": 60
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_141750",
+   "name": "先生",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "社团",
+     "value": 56
+    },
+    {
+     "label": "战术",
+     "value": 38
+    },
+    {
+     "label": "羁绊",
+     "value": 86
+    },
+    {
+     "label": "老师",
+     "value": 69
+    },
+    {
+     "label": "沉稳",
+     "value": 39
+    },
+    {
+     "label": "执念",
+     "value": 90
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_104645",
+   "name": "空崎日奈",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 93
+    },
+    {
+     "label": "羁绊",
+     "value": 25
+    },
+    {
+     "label": "老师",
+     "value": 98
+    },
+    {
+     "label": "枪械",
+     "value": 31
+    },
+    {
+     "label": "节奏",
+     "value": 57
+    },
+    {
+     "label": "平衡",
+     "value": 27
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_104646",
+   "name": "砂狼白子",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 62
+    },
+    {
+     "label": "学院",
+     "value": 63
+    },
+    {
+     "label": "隐秘",
+     "value": 68
+    },
+    {
+     "label": "通感",
+     "value": 98
+    },
+    {
+     "label": "直觉",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "blue_archive_104647",
+   "name": "阿慈谷日富美",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 54
+    },
+    {
+     "label": "老师",
+     "value": 71
+    },
+    {
+     "label": "战术",
+     "value": 45
+    },
+    {
+     "label": "气势",
+     "value": 82
+    },
+    {
+     "label": "爆发力",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 80
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104648",
+   "name": "早濑优香",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 58
+    },
+    {
+     "label": "老师",
+     "value": 41
+    },
+    {
+     "label": "学院",
+     "value": 28
+    },
+    {
+     "label": "应变",
+     "value": 40
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    },
+    {
+     "label": "计算",
+     "value": 90
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104649",
+   "name": "陆八魔阿露",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "社团",
+     "value": 58
+    },
+    {
+     "label": "老师",
+     "value": 96
+    },
+    {
+     "label": "亲和",
+     "value": 66
+    },
+    {
+     "label": "气场",
+     "value": 63
+    },
+    {
+     "label": "义气",
+     "value": 47
+    },
+    {
+     "label": "抗压",
+     "value": 91
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104650",
+   "name": "小鸟游星野",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 45
+    },
+    {
+     "label": "学院",
+     "value": 85
+    },
+    {
+     "label": "老师",
+     "value": 89
+    },
+    {
+     "label": "手艺",
+     "value": 55
+    },
+    {
+     "label": "专注",
+     "value": 75
+    },
+    {
+     "label": "节奏",
+     "value": 46
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104652",
+   "name": "天童爱丽丝",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 55
+    },
+    {
+     "label": "学院",
+     "value": 62
+    },
+    {
+     "label": "社团",
+     "value": 57
+    },
+    {
+     "label": "战术",
+     "value": 27
+    },
+    {
+     "label": "义气",
+     "value": 28
+    },
+    {
+     "label": "察言",
+     "value": 96
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104754",
+   "name": "十六夜野乃美",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "社团",
+     "value": 80
+    },
+    {
+     "label": "战术",
+     "value": 95
+    },
+    {
+     "label": "羁绊",
+     "value": 52
+    },
+    {
+     "label": "老师",
+     "value": 34
+    },
+    {
+     "label": "洞察",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 91
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_104755",
+   "name": "春日椿",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 57
+    },
+    {
+     "label": "老师",
+     "value": 47
+    },
+    {
+     "label": "战术",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 50
+    },
+    {
+     "label": "静观",
+     "value": 79
+    },
+    {
+     "label": "通感",
+     "value": 85
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_106190",
+   "name": "下江小春",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 80
+    },
+    {
+     "label": "老师",
+     "value": 25
+    },
+    {
+     "label": "枪械",
+     "value": 62
+    },
+    {
+     "label": "学院",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 92
+    }
+   ],
+   "total": 184,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "blue_archive_108919",
+   "name": "浅黄睦月",
+   "source": "蔚蓝档案",
+   "work_id": "blue_archive",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 94
+    },
+    {
+     "label": "学院",
+     "value": 52
+    },
+    {
+     "label": "社团",
+     "value": 77
+    },
+    {
+     "label": "战术",
+     "value": 26
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    },
+    {
+     "label": "精细",
+     "value": 28
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "bloodborne_32280",
+   "name": "狩人",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "兽化",
+     "value": 80
+    },
+    {
+     "label": "血疗",
+     "value": 91
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    },
+    {
+     "label": "平衡",
+     "value": 85
+    },
+    {
+     "label": "手法",
+     "value": 51
+    },
+    {
+     "label": "说服",
+     "value": 78
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "bloodborne_32279",
+   "name": "人形",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪反",
+     "value": 71
+    },
+    {
+     "label": "兽化",
+     "value": 52
+    },
+    {
+     "label": "内脏",
+     "value": 78
+    },
+    {
+     "label": "猎杀",
+     "value": 93
+    },
+    {
+     "label": "察言",
+     "value": 92
+    },
+    {
+     "label": "说服",
+     "value": 63
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "bloodborne_38937",
+   "name": "格尔曼",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "猎杀",
+     "value": 36
+    },
+    {
+     "label": "血疗",
+     "value": 86
+    },
+    {
+     "label": "变形武器",
+     "value": 94
+    },
+    {
+     "label": "枪反",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    },
+    {
+     "label": "义气",
+     "value": 66
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "bloodborne_78843",
+   "name": "帕奇",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "兽化",
+     "value": 80
+    },
+    {
+     "label": "内脏",
+     "value": 94
+    },
+    {
+     "label": "猎杀",
+     "value": 78
+    },
+    {
+     "label": "血疗",
+     "value": 91
+    },
+    {
+     "label": "洞察",
+     "value": 46
+    },
+    {
+     "label": "记忆",
+     "value": 44
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "bloodborne_213654",
+   "name": "少女",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兽化",
+     "value": 59
+    },
+    {
+     "label": "血疗",
+     "value": 47
+    },
+    {
+     "label": "预兆",
+     "value": 75
+    },
+    {
+     "label": "灵觉",
+     "value": 86
+    },
+    {
+     "label": "通感",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 76
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "bloodborne_213657",
+   "name": "阿尔弗雷德",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪反",
+     "value": 77
+    },
+    {
+     "label": "内脏",
+     "value": 82
+    },
+    {
+     "label": "血疗",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 73
+    },
+    {
+     "label": "隐秘",
+     "value": 38
+    },
+    {
+     "label": "感知",
+     "value": 27
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "bloodborne_213658",
+   "name": "瓦尔托尔",
+   "source": "血源诅咒",
+   "work_id": "bloodborne",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血疗",
+     "value": 78
+    },
+    {
+     "label": "内脏",
+     "value": 96
+    },
+    {
+     "label": "枪反",
+     "value": 86
+    },
+    {
+     "label": "预兆",
+     "value": 58
+    },
+    {
+     "label": "隐秘",
+     "value": 60
+    },
+    {
+     "label": "灵觉",
+     "value": 64
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "street_fighter_5108",
+   "name": "隆",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "升龙",
+     "value": 41
+    },
+    {
+     "label": "格挡",
+     "value": 39
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "说服",
+     "value": 75
+    },
+    {
+     "label": "韧性",
+     "value": 82
+    },
+    {
+     "label": "忍耐",
+     "value": 74
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "street_fighter_47237",
+   "name": "肯·马斯达斯",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "超必杀",
+     "value": 90
+    },
+    {
+     "label": "连段",
+     "value": 84
+    },
+    {
+     "label": "升龙",
+     "value": 57
+    },
+    {
+     "label": "波动拳",
+     "value": 27
+    },
+    {
+     "label": "韧性",
+     "value": 77
+    },
+    {
+     "label": "抗压",
+     "value": 58
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "street_fighter_59628",
+   "name": "巴迪",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 63
+    },
+    {
+     "label": "投技",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 50
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 79
+    },
+    {
+     "label": "计算",
+     "value": 75
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "street_fighter_59646",
+   "name": "沙加特",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "投技",
+     "value": 42
+    },
+    {
+     "label": "格挡",
+     "value": 96
+    },
+    {
+     "label": "超必杀",
+     "value": 45
+    },
+    {
+     "label": "连段",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 82
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "street_fighter_73935",
+   "name": "阿顿",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "波动拳",
+     "value": 78
+    },
+    {
+     "label": "格挡",
+     "value": 86
+    },
+    {
+     "label": "连段",
+     "value": 96
+    },
+    {
+     "label": "直觉",
+     "value": 72
+    },
+    {
+     "label": "爆发力",
+     "value": 48
+    },
+    {
+     "label": "气势",
+     "value": 40
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_74937",
+   "name": "元",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 55
+    },
+    {
+     "label": "波动拳",
+     "value": 56
+    },
+    {
+     "label": "格挡",
+     "value": 27
+    },
+    {
+     "label": "恢复",
+     "value": 92
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    },
+    {
+     "label": "忍耐",
+     "value": 40
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_74939",
+   "name": "伊格尔",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格挡",
+     "value": 94
+    },
+    {
+     "label": "连段",
+     "value": 50
+    },
+    {
+     "label": "波动拳",
+     "value": 90
+    },
+    {
+     "label": "气场",
+     "value": 51
+    },
+    {
+     "label": "分寸",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 52
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_131341",
+   "name": "烈",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "连段",
+     "value": 64
+    },
+    {
+     "label": "波动拳",
+     "value": 77
+    },
+    {
+     "label": "格挡",
+     "value": 42
+    },
+    {
+     "label": "专注",
+     "value": 92
+    },
+    {
+     "label": "节奏",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 49
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_131342",
+   "name": "激",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "格挡",
+     "value": 83
+    },
+    {
+     "label": "投技",
+     "value": 74
+    },
+    {
+     "label": "波动拳",
+     "value": 43
+    },
+    {
+     "label": "升龙",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 56
+    },
+    {
+     "label": "亲和",
+     "value": 59
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_131343",
+   "name": "乔",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "超必杀",
+     "value": 69
+    },
+    {
+     "label": "投技",
+     "value": 48
+    },
+    {
+     "label": "升龙",
+     "value": 54
+    },
+    {
+     "label": "压迫感",
+     "value": 89
+    },
+    {
+     "label": "直觉",
+     "value": 87
+    },
+    {
+     "label": "耐力",
+     "value": 37
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_131344",
+   "name": "迈克",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "波动拳",
+     "value": 55
+    },
+    {
+     "label": "投技",
+     "value": 49
+    },
+    {
+     "label": "格挡",
+     "value": 38
+    },
+    {
+     "label": "超必杀",
+     "value": 65
+    },
+    {
+     "label": "应变",
+     "value": 92
+    },
+    {
+     "label": "布局",
+     "value": 88
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "street_fighter_131345",
+   "name": "李",
+   "source": "街头霸王",
+   "work_id": "street_fighter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "波动拳",
+     "value": 50
+    },
+    {
+     "label": "超必杀",
+     "value": 47
+    },
+    {
+     "label": "静观",
+     "value": 51
+    },
+    {
+     "label": "通感",
+     "value": 63
+    },
+    {
+     "label": "感知",
+     "value": 75
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "mass_effect_30185",
+   "name": "薛帕德",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "舰队",
+     "value": 41
+    },
+    {
+     "label": "交涉",
+     "value": 43
+    },
+    {
+     "label": "抉择",
+     "value": 95
+    },
+    {
+     "label": "分寸",
+     "value": 76
+    },
+    {
+     "label": "义气",
+     "value": 89
+    },
+    {
+     "label": "察言",
+     "value": 62
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "mass_effect_65332",
+   "name": "雷克斯",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "抉择",
+     "value": 95
+    },
+    {
+     "label": "队友",
+     "value": 26
+    },
+    {
+     "label": "舰队",
+     "value": 25
+    },
+    {
+     "label": "异能",
+     "value": 74
+    },
+    {
+     "label": "察言",
+     "value": 93
+    },
+    {
+     "label": "义气",
+     "value": 55
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "mass_effect_65431",
+   "name": "盖拉斯",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舰队",
+     "value": 48
+    },
+    {
+     "label": "异能",
+     "value": 32
+    },
+    {
+     "label": "交涉",
+     "value": 56
+    },
+    {
+     "label": "枪战",
+     "value": 88
+    },
+    {
+     "label": "亲和",
+     "value": 87
+    },
+    {
+     "label": "察言",
+     "value": 63
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_65432",
+   "name": "莉亚拉",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抉择",
+     "value": 59
+    },
+    {
+     "label": "队友",
+     "value": 58
+    },
+    {
+     "label": "舰队",
+     "value": 86
+    },
+    {
+     "label": "异能",
+     "value": 50
+    },
+    {
+     "label": "执念",
+     "value": 91
+    },
+    {
+     "label": "恢复",
+     "value": 71
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_65433",
+   "name": "塔莉",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 97
+    },
+    {
+     "label": "抉择",
+     "value": 29
+    },
+    {
+     "label": "舰队",
+     "value": 37
+    },
+    {
+     "label": "应变",
+     "value": 79
+    },
+    {
+     "label": "谈判",
+     "value": 97
+    },
+    {
+     "label": "手法",
+     "value": 48
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_65434",
+   "name": "凯登",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "异能",
+     "value": 47
+    },
+    {
+     "label": "舰队",
+     "value": 76
+    },
+    {
+     "label": "队友",
+     "value": 50
+    },
+    {
+     "label": "抉择",
+     "value": 37
+    },
+    {
+     "label": "平衡",
+     "value": 83
+    },
+    {
+     "label": "专注",
+     "value": 44
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_65436",
+   "name": "阿什莉",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 65
+    },
+    {
+     "label": "舰队",
+     "value": 94
+    },
+    {
+     "label": "抉择",
+     "value": 41
+    },
+    {
+     "label": "计算",
+     "value": 34
+    },
+    {
+     "label": "布局",
+     "value": 41
+    },
+    {
+     "label": "手法",
+     "value": 92
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_65437",
+   "name": "杰夫·莫罗",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "舰队",
+     "value": 86
+    },
+    {
+     "label": "异能",
+     "value": 54
+    },
+    {
+     "label": "交涉",
+     "value": 77
+    },
+    {
+     "label": "枪战",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 62
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_73131",
+   "name": "大卫·安德森",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 48
+    },
+    {
+     "label": "异能",
+     "value": 91
+    },
+    {
+     "label": "枪战",
+     "value": 74
+    },
+    {
+     "label": "静观",
+     "value": 64
+    },
+    {
+     "label": "隐秘",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 71
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_89331",
+   "name": "唐纳尔·乌迪纳",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 25
+    },
+    {
+     "label": "异能",
+     "value": 93
+    },
+    {
+     "label": "舰队",
+     "value": 79
+    },
+    {
+     "label": "队友",
+     "value": 93
+    },
+    {
+     "label": "预兆",
+     "value": 31
+    },
+    {
+     "label": "灵觉",
+     "value": 52
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_89333",
+   "name": "卡琳·查克瓦斯",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 25
+    },
+    {
+     "label": "舰队",
+     "value": 73
+    },
+    {
+     "label": "异能",
+     "value": 55
+    },
+    {
+     "label": "交涉",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 92
+    },
+    {
+     "label": "灵觉",
+     "value": 67
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_94191",
+   "name": "萨伦·阿特里乌斯",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "交涉",
+     "value": 76
+    },
+    {
+     "label": "抉择",
+     "value": 86
+    },
+    {
+     "label": "舰队",
+     "value": 58
+    },
+    {
+     "label": "应变",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "计算",
+     "value": 68
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "mass_effect_94192",
+   "name": "巴拉克",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "抉择",
+     "value": 34
+    },
+    {
+     "label": "异能",
+     "value": 30
+    },
+    {
+     "label": "布局",
+     "value": 72
+    },
+    {
+     "label": "洞察",
+     "value": 87
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "精细",
+     "value": 31
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "mass_effect_94193",
+   "name": "贝内琪亚",
+   "source": "质量效应",
+   "work_id": "mass_effect",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "队友",
+     "value": 42
+    },
+    {
+     "label": "抉择",
+     "value": 67
+    },
+    {
+     "label": "枪战",
+     "value": 78
+    },
+    {
+     "label": "交涉",
+     "value": 98
+    },
+    {
+     "label": "说服",
+     "value": 29
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_71087",
+   "name": "强尼·银手",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 35
+    },
+    {
+     "label": "枪械",
+     "value": 35
+    },
+    {
+     "label": "义体",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 28
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_71470",
+   "name": "杰克·威尔斯",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 31
+    },
+    {
+     "label": "义体",
+     "value": 45
+    },
+    {
+     "label": "街头",
+     "value": 89
+    },
+    {
+     "label": "压迫感",
+     "value": 82
+    },
+    {
+     "label": "胆识",
+     "value": 76
+    },
+    {
+     "label": "耐力",
+     "value": 48
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88367",
+   "name": "亚当·重锤",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "潜行",
+     "value": 53
+    },
+    {
+     "label": "植入体",
+     "value": 96
+    },
+    {
+     "label": "黑客",
+     "value": 76
+    },
+    {
+     "label": "通感",
+     "value": 89
+    },
+    {
+     "label": "感知",
+     "value": 75
+    },
+    {
+     "label": "灵觉",
+     "value": 60
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88368",
+   "name": "朱迪·阿尔瓦雷斯",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 33
+    },
+    {
+     "label": "潜行",
+     "value": 39
+    },
+    {
+     "label": "义体",
+     "value": 88
+    },
+    {
+     "label": "植入体",
+     "value": 40
+    },
+    {
+     "label": "说服",
+     "value": 69
+    },
+    {
+     "label": "气场",
+     "value": 94
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88369",
+   "name": "梅瑞德斯·斯托特",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "黑客",
+     "value": 37
+    },
+    {
+     "label": "街头",
+     "value": 91
+    },
+    {
+     "label": "潜行",
+     "value": 40
+    },
+    {
+     "label": "义体",
+     "value": 33
+    },
+    {
+     "label": "隐秘",
+     "value": 25
+    },
+    {
+     "label": "灵觉",
+     "value": 85
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88370",
+   "name": "帕南·帕尔默",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "黑客",
+     "value": 68
+    },
+    {
+     "label": "潜行",
+     "value": 98
+    },
+    {
+     "label": "植入体",
+     "value": 39
+    },
+    {
+     "label": "隐秘",
+     "value": 63
+    },
+    {
+     "label": "预兆",
+     "value": 27
+    },
+    {
+     "label": "静观",
+     "value": 37
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88371",
+   "name": "莉琪·薇琪",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "义体",
+     "value": 30
+    },
+    {
+     "label": "街头",
+     "value": 90
+    },
+    {
+     "label": "枪械",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 87
+    },
+    {
+     "label": "沉稳",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 76
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88372",
+   "name": "德克斯特·德肖恩",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 68
+    },
+    {
+     "label": "植入体",
+     "value": 67
+    },
+    {
+     "label": "义体",
+     "value": 91
+    },
+    {
+     "label": "潜行",
+     "value": 84
+    },
+    {
+     "label": "直觉",
+     "value": 47
+    },
+    {
+     "label": "耐力",
+     "value": 54
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88373",
+   "name": "T-Bug",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 47
+    },
+    {
+     "label": "街头",
+     "value": 40
+    },
+    {
+     "label": "义体",
+     "value": 90
+    },
+    {
+     "label": "谈判",
+     "value": 69
+    },
+    {
+     "label": "计算",
+     "value": 78
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88374",
+   "name": "维克多·维克托",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 68
+    },
+    {
+     "label": "黑客",
+     "value": 28
+    },
+    {
+     "label": "枪械",
+     "value": 92
+    },
+    {
+     "label": "植入体",
+     "value": 98
+    },
+    {
+     "label": "布局",
+     "value": 48
+    },
+    {
+     "label": "记忆",
+     "value": 28
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88375",
+   "name": "荒坂公司",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 67
+    },
+    {
+     "label": "义体",
+     "value": 51
+    },
+    {
+     "label": "枪械",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 91
+    },
+    {
+     "label": "亲和",
+     "value": 69
+    },
+    {
+     "label": "义气",
+     "value": 66
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88753",
+   "name": "竹村五郎",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "街头",
+     "value": 46
+    },
+    {
+     "label": "黑客",
+     "value": 34
+    },
+    {
+     "label": "枪械",
+     "value": 93
+    },
+    {
+     "label": "植入体",
+     "value": 59
+    },
+    {
+     "label": "预兆",
+     "value": 83
+    },
+    {
+     "label": "通感",
+     "value": 74
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "cyberpunk_2077_88754",
+   "name": "荒坂赖宣",
+   "source": "赛博朋克2077",
+   "work_id": "cyberpunk_2077",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "义体",
+     "value": 53
+    },
+    {
+     "label": "枪械",
+     "value": 27
+    },
+    {
+     "label": "街头",
+     "value": 69
+    },
+    {
+     "label": "忍耐",
+     "value": 31
+    },
+    {
+     "label": "韧性",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 94
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_23243",
+   "name": "青云天空",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 87
+    },
+    {
+     "label": "末脚",
+     "value": 69
+    },
+    {
+     "label": "羁绊",
+     "value": 72
+    },
+    {
+     "label": "耐力",
+     "value": 57
+    },
+    {
+     "label": "忍耐",
+     "value": 89
+    },
+    {
+     "label": "韧性",
+     "value": 27
+    }
+   ],
+   "total": 168,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_50576",
+   "name": "特别周",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "末脚",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 75
+    },
+    {
+     "label": "赛道",
+     "value": 84
+    },
+    {
+     "label": "手艺",
+     "value": 56
+    },
+    {
+     "label": "手法",
+     "value": 93
+    },
+    {
+     "label": "节奏",
+     "value": 76
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_50577",
+   "name": "无声铃鹿",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "赛道",
+     "value": 88
+    },
+    {
+     "label": "加速",
+     "value": 61
+    },
+    {
+     "label": "末脚",
+     "value": 93
+    },
+    {
+     "label": "羁绊",
+     "value": 41
+    },
+    {
+     "label": "专注",
+     "value": 72
+    },
+    {
+     "label": "手艺",
+     "value": 60
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_50578",
+   "name": "东海帝王",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "耐力",
+     "value": 48
+    },
+    {
+     "label": "距离",
+     "value": 65
+    },
+    {
+     "label": "赛道",
+     "value": 70
+    },
+    {
+     "label": "加速",
+     "value": 95
+    },
+    {
+     "label": "恢复",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 44
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_50580",
+   "name": "伏特加",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    },
+    {
+     "label": "距离",
+     "value": 83
+    },
+    {
+     "label": "赛道",
+     "value": 28
+    },
+    {
+     "label": "记忆",
+     "value": 71
+    },
+    {
+     "label": "布局",
+     "value": 40
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "umamusume_50584",
+   "name": "气槽",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 78
+    },
+    {
+     "label": "赛道",
+     "value": 48
+    },
+    {
+     "label": "爆发力",
+     "value": 98
+    },
+    {
+     "label": "气势",
+     "value": 65
+    },
+    {
+     "label": "直觉",
+     "value": 70
+    },
+    {
+     "label": "记忆",
+     "value": 46
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50585",
+   "name": "神鹰",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "末脚",
+     "value": 84
+    },
+    {
+     "label": "加速",
+     "value": 58
+    },
+    {
+     "label": "赛道",
+     "value": 52
+    },
+    {
+     "label": "距离",
+     "value": 56
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    },
+    {
+     "label": "执念",
+     "value": 98
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50586",
+   "name": "小栗帽",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "赛道",
+     "value": 31
+    },
+    {
+     "label": "加速",
+     "value": 40
+    },
+    {
+     "label": "末脚",
+     "value": 45
+    },
+    {
+     "label": "羁绊",
+     "value": 82
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    },
+    {
+     "label": "爆发力",
+     "value": 28
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50587",
+   "name": "草上飞",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "羁绊",
+     "value": 77
+    },
+    {
+     "label": "末脚",
+     "value": 98
+    },
+    {
+     "label": "加速",
+     "value": 75
+    },
+    {
+     "label": "赛道",
+     "value": 92
+    },
+    {
+     "label": "义气",
+     "value": 33
+    },
+    {
+     "label": "察言",
+     "value": 50
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50588",
+   "name": "黄金船",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "耐力",
+     "value": 80
+    },
+    {
+     "label": "末脚",
+     "value": 80
+    },
+    {
+     "label": "赛道",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 89
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50592",
+   "name": "鲁道夫象征",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "末脚",
+     "value": 46
+    },
+    {
+     "label": "耐力",
+     "value": 89
+    },
+    {
+     "label": "赛道",
+     "value": 73
+    },
+    {
+     "label": "手艺",
+     "value": 97
+    },
+    {
+     "label": "专注",
+     "value": 71
+    },
+    {
+     "label": "节奏",
+     "value": 77
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50593",
+   "name": "大树快车",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "末脚",
+     "value": 83
+    },
+    {
+     "label": "耐力",
+     "value": 47
+    },
+    {
+     "label": "赛道",
+     "value": 97
+    },
+    {
+     "label": "说服",
+     "value": 36
+    },
+    {
+     "label": "义气",
+     "value": 36
+    },
+    {
+     "label": "恢复",
+     "value": 31
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50594",
+   "name": "大和赤骥",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "距离",
+     "value": 61
+    },
+    {
+     "label": "羁绊",
+     "value": 76
+    },
+    {
+     "label": "加速",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 54
+    },
+    {
+     "label": "压迫感",
+     "value": 80
+    },
+    {
+     "label": "胆识",
+     "value": 66
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "umamusume_50595",
+   "name": "好歌剧",
+   "source": "赛马娘",
+   "work_id": "umamusume",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "加速",
+     "value": 68
+    },
+    {
+     "label": "赛道",
+     "value": 85
+    },
+    {
+     "label": "距离",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 79
+    },
+    {
+     "label": "压迫感",
+     "value": 83
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  }
+ ]
+}

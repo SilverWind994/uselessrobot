@@ -1,0 +1,3593 @@
+{
+ "pack": "pack-078",
+ "cards": [
+  {
+   "id": "viewtiful_joe_214882",
+   "name": "红侠乔伊",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "拳脚",
+     "value": 51
+    },
+    {
+     "label": "电影",
+     "value": 86
+    },
+    {
+     "label": "耐力",
+     "value": 31
+    },
+    {
+     "label": "爆发力",
+     "value": 29
+    },
+    {
+     "label": "胆识",
+     "value": 28
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214883",
+   "name": "西尔维娅",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "电影",
+     "value": 90
+    },
+    {
+     "label": "变速",
+     "value": 44
+    },
+    {
+     "label": "慢动作",
+     "value": 46
+    },
+    {
+     "label": "拳脚",
+     "value": 37
+    },
+    {
+     "label": "气场",
+     "value": 60
+    },
+    {
+     "label": "义气",
+     "value": 90
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214884",
+   "name": "蓝队长",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帅气",
+     "value": 72
+    },
+    {
+     "label": "变速",
+     "value": 95
+    },
+    {
+     "label": "拳脚",
+     "value": 71
+    },
+    {
+     "label": "抗压",
+     "value": 69
+    },
+    {
+     "label": "恢复",
+     "value": 37
+    },
+    {
+     "label": "沉稳",
+     "value": 47
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214885",
+   "name": "电刃魔神阿拉斯托",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变速",
+     "value": 67
+    },
+    {
+     "label": "拳脚",
+     "value": 95
+    },
+    {
+     "label": "帅气",
+     "value": 30
+    },
+    {
+     "label": "抗压",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 55
+    },
+    {
+     "label": "韧性",
+     "value": 68
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214886",
+   "name": "翼翔怪人查理三世",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "电影",
+     "value": 70
+    },
+    {
+     "label": "帅气",
+     "value": 40
+    },
+    {
+     "label": "英雄",
+     "value": 36
+    },
+    {
+     "label": "拳脚",
+     "value": 38
+    },
+    {
+     "label": "静观",
+     "value": 76
+    },
+    {
+     "label": "预兆",
+     "value": 92
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214887",
+   "name": "刚力怪人哈克·戴维森",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "帅气",
+     "value": 83
+    },
+    {
+     "label": "拳脚",
+     "value": 60
+    },
+    {
+     "label": "变速",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 57
+    },
+    {
+     "label": "计算",
+     "value": 75
+    },
+    {
+     "label": "精细",
+     "value": 43
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214888",
+   "name": "颊白怪人格兰·布鲁斯",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "英雄",
+     "value": 53
+    },
+    {
+     "label": "慢动作",
+     "value": 90
+    },
+    {
+     "label": "电影",
+     "value": 57
+    },
+    {
+     "label": "节奏",
+     "value": 89
+    },
+    {
+     "label": "平衡",
+     "value": 54
+    },
+    {
+     "label": "说服",
+     "value": 32
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214889",
+   "name": "灼热王火焰雷欧",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "电影",
+     "value": 76
+    },
+    {
+     "label": "英雄",
+     "value": 94
+    },
+    {
+     "label": "慢动作",
+     "value": 31
+    },
+    {
+     "label": "执念",
+     "value": 66
+    },
+    {
+     "label": "沉稳",
+     "value": 28
+    },
+    {
+     "label": "恢复",
+     "value": 85
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "viewtiful_joe_214890",
+   "name": "比安基",
+   "source": "红侠乔伊",
+   "work_id": "viewtiful_joe",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变速",
+     "value": 52
+    },
+    {
+     "label": "慢动作",
+     "value": 25
+    },
+    {
+     "label": "拳脚",
+     "value": 94
+    },
+    {
+     "label": "英雄",
+     "value": 87
+    },
+    {
+     "label": "精细",
+     "value": 38
+    },
+    {
+     "label": "节奏",
+     "value": 61
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_13043",
+   "name": "樱庭音操",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 45
+    },
+    {
+     "label": "死神",
+     "value": 53
+    },
+    {
+     "label": "徽章",
+     "value": 31
+    },
+    {
+     "label": "感知",
+     "value": 83
+    },
+    {
+     "label": "静观",
+     "value": 39
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_13044",
+   "name": "美咲四季",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 77
+    },
+    {
+     "label": "涩谷",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 51
+    },
+    {
+     "label": "谈判",
+     "value": 96
+    },
+    {
+     "label": "布局",
+     "value": 72
+    },
+    {
+     "label": "节奏",
+     "value": 71
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_13045",
+   "name": "桐生义弥",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "死神",
+     "value": 73
+    },
+    {
+     "label": "扫描",
+     "value": 77
+    },
+    {
+     "label": "忍耐",
+     "value": 98
+    },
+    {
+     "label": "沉稳",
+     "value": 49
+    },
+    {
+     "label": "预兆",
+     "value": 64
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_13046",
+   "name": "尾藤大辅之丞",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 39
+    },
+    {
+     "label": "涩谷",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 98
+    },
+    {
+     "label": "执念",
+     "value": 38
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    },
+    {
+     "label": "感知",
+     "value": 67
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_13047",
+   "name": "尾藤来梦",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 88
+    },
+    {
+     "label": "徽章",
+     "value": 67
+    },
+    {
+     "label": "专注",
+     "value": 46
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "平衡",
+     "value": 50
+    },
+    {
+     "label": "分寸",
+     "value": 49
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88880",
+   "name": "羽狛早苗",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 52
+    },
+    {
+     "label": "死神",
+     "value": 28
+    },
+    {
+     "label": "涩谷",
+     "value": 52
+    },
+    {
+     "label": "徽章",
+     "value": 85
+    },
+    {
+     "label": "精细",
+     "value": 84
+    },
+    {
+     "label": "平衡",
+     "value": 34
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88881",
+   "name": "八代卯月",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 64
+    },
+    {
+     "label": "战斗",
+     "value": 63
+    },
+    {
+     "label": "扫描",
+     "value": 85
+    },
+    {
+     "label": "徽章",
+     "value": 43
+    },
+    {
+     "label": "忍耐",
+     "value": 30
+    },
+    {
+     "label": "抗压",
+     "value": 89
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88883",
+   "name": "狩谷拘辉",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "死神",
+     "value": 49
+    },
+    {
+     "label": "徽章",
+     "value": 94
+    },
+    {
+     "label": "战斗",
+     "value": 45
+    },
+    {
+     "label": "气场",
+     "value": 49
+    },
+    {
+     "label": "察言",
+     "value": 27
+    },
+    {
+     "label": "义气",
+     "value": 98
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88885",
+   "name": "东泽洋大",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "徽章",
+     "value": 46
+    },
+    {
+     "label": "死神",
+     "value": 43
+    },
+    {
+     "label": "战斗",
+     "value": 78
+    },
+    {
+     "label": "精细",
+     "value": 54
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 96
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88886",
+   "name": "南师猩",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 66
+    },
+    {
+     "label": "徽章",
+     "value": 78
+    },
+    {
+     "label": "察言",
+     "value": 60
+    },
+    {
+     "label": "气场",
+     "value": 98
+    },
+    {
+     "label": "说服",
+     "value": 96
+    },
+    {
+     "label": "沉稳",
+     "value": 34
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88888",
+   "name": "北虹宠",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 94
+    },
+    {
+     "label": "死神",
+     "value": 26
+    },
+    {
+     "label": "涩谷",
+     "value": 37
+    },
+    {
+     "label": "徽章",
+     "value": 70
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "察言",
+     "value": 44
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "the_world_ends_with_you_88899",
+   "name": "虚西充妃",
+   "source": "美丽新世界",
+   "work_id": "the_world_ends_with_you",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫描",
+     "value": 39
+    },
+    {
+     "label": "战斗",
+     "value": 84
+    },
+    {
+     "label": "友情",
+     "value": 39
+    },
+    {
+     "label": "死神",
+     "value": 42
+    },
+    {
+     "label": "耐力",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19422",
+   "name": "樱花",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "御魂",
+     "value": 59
+    },
+    {
+     "label": "和风",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 35
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "节奏",
+     "value": 65
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    }
+   ],
+   "total": 132,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19423",
+   "name": "那木",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "太刀",
+     "value": 25
+    },
+    {
+     "label": "御魂",
+     "value": 35
+    },
+    {
+     "label": "净化",
+     "value": 97
+    },
+    {
+     "label": "狩猎",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 40
+    },
+    {
+     "label": "感知",
+     "value": 51
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19424",
+   "name": "富岳",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "和风",
+     "value": 46
+    },
+    {
+     "label": "御魂",
+     "value": 85
+    },
+    {
+     "label": "感知",
+     "value": 77
+    },
+    {
+     "label": "静观",
+     "value": 94
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19425",
+   "name": "初穗",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "鬼力",
+     "value": 42
+    },
+    {
+     "label": "净化",
+     "value": 44
+    },
+    {
+     "label": "韧性",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 39
+    },
+    {
+     "label": "沉稳",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 88
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_20030",
+   "name": "息吹",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "和风",
+     "value": 97
+    },
+    {
+     "label": "狩猎",
+     "value": 40
+    },
+    {
+     "label": "净化",
+     "value": 70
+    },
+    {
+     "label": "御魂",
+     "value": 70
+    },
+    {
+     "label": "说服",
+     "value": 88
+    },
+    {
+     "label": "分寸",
+     "value": 58
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_20031",
+   "name": "速鸟",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太刀",
+     "value": 30
+    },
+    {
+     "label": "御魂",
+     "value": 77
+    },
+    {
+     "label": "净化",
+     "value": 50
+    },
+    {
+     "label": "狩猎",
+     "value": 52
+    },
+    {
+     "label": "应变",
+     "value": 97
+    },
+    {
+     "label": "记忆",
+     "value": 84
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19426",
+   "name": "业炎魔",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "鬼力",
+     "value": 46
+    },
+    {
+     "label": "和风",
+     "value": 75
+    },
+    {
+     "label": "狩猎",
+     "value": 74
+    },
+    {
+     "label": "净化",
+     "value": 25
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 94
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19427",
+   "name": "饿鬼",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "鬼力",
+     "value": 32
+    },
+    {
+     "label": "御魂",
+     "value": 51
+    },
+    {
+     "label": "狩猎",
+     "value": 61
+    },
+    {
+     "label": "忍耐",
+     "value": 43
+    },
+    {
+     "label": "执念",
+     "value": 92
+    },
+    {
+     "label": "恢复",
+     "value": 93
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_19428",
+   "name": "御渊",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 72
+    },
+    {
+     "label": "御魂",
+     "value": 95
+    },
+    {
+     "label": "太刀",
+     "value": 87
+    },
+    {
+     "label": "鬼力",
+     "value": 50
+    },
+    {
+     "label": "手艺",
+     "value": 55
+    },
+    {
+     "label": "手法",
+     "value": 80
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "toukiden_20032",
+   "name": "橘花",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 82
+    },
+    {
+     "label": "和风",
+     "value": 58
+    },
+    {
+     "label": "太刀",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 82
+    },
+    {
+     "label": "记忆",
+     "value": 50
+    },
+    {
+     "label": "布局",
+     "value": 34
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "toukiden_20033",
+   "name": "大和",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "净化",
+     "value": 98
+    },
+    {
+     "label": "御魂",
+     "value": 95
+    },
+    {
+     "label": "太刀",
+     "value": 62
+    },
+    {
+     "label": "鬼力",
+     "value": 76
+    },
+    {
+     "label": "精细",
+     "value": 42
+    },
+    {
+     "label": "专注",
+     "value": 27
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "toukiden_20034",
+   "name": "秋水",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太刀",
+     "value": 64
+    },
+    {
+     "label": "鬼力",
+     "value": 97
+    },
+    {
+     "label": "和风",
+     "value": 71
+    },
+    {
+     "label": "狩猎",
+     "value": 63
+    },
+    {
+     "label": "亲和",
+     "value": 87
+    },
+    {
+     "label": "气场",
+     "value": 29
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "toukiden_20035",
+   "name": "木绵",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "太刀",
+     "value": 28
+    },
+    {
+     "label": "御魂",
+     "value": 97
+    },
+    {
+     "label": "净化",
+     "value": 87
+    },
+    {
+     "label": "狩猎",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 72
+    },
+    {
+     "label": "专注",
+     "value": 58
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "toukiden_20036",
+   "name": "踏鞴",
+   "source": "讨鬼传",
+   "work_id": "toukiden",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "鬼力",
+     "value": 67
+    },
+    {
+     "label": "太刀",
+     "value": 97
+    },
+    {
+     "label": "御魂",
+     "value": 82
+    },
+    {
+     "label": "净化",
+     "value": 49
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 49
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75757",
+   "name": "哈利·波特",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "魔杖",
+     "value": 93
+    },
+    {
+     "label": "咒语",
+     "value": 92
+    },
+    {
+     "label": "守护神",
+     "value": 53
+    },
+    {
+     "label": "魁地奇",
+     "value": 45
+    },
+    {
+     "label": "胆识",
+     "value": 73
+    },
+    {
+     "label": "直觉",
+     "value": 44
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75758",
+   "name": "罗恩·韦斯莱",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 57
+    },
+    {
+     "label": "咒语",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 88
+    },
+    {
+     "label": "平衡",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 77
+    },
+    {
+     "label": "分寸",
+     "value": 47
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75759",
+   "name": "赫敏·格兰杰",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔杖",
+     "value": 41
+    },
+    {
+     "label": "友谊",
+     "value": 91
+    },
+    {
+     "label": "学院",
+     "value": 48
+    },
+    {
+     "label": "魁地奇",
+     "value": 61
+    },
+    {
+     "label": "灵觉",
+     "value": 84
+    },
+    {
+     "label": "通感",
+     "value": 72
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75762",
+   "name": "伏地魔",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "守护神",
+     "value": 83
+    },
+    {
+     "label": "咒语",
+     "value": 90
+    },
+    {
+     "label": "魔杖",
+     "value": 42
+    },
+    {
+     "label": "友谊",
+     "value": 59
+    },
+    {
+     "label": "爆发力",
+     "value": 76
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75763",
+   "name": "阿不思·邓布利多",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 88
+    },
+    {
+     "label": "学院",
+     "value": 79
+    },
+    {
+     "label": "应变",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 35
+    },
+    {
+     "label": "计算",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 88
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "harry_potter_75764",
+   "name": "西弗勒斯·斯内普",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学院",
+     "value": 35
+    },
+    {
+     "label": "友谊",
+     "value": 92
+    },
+    {
+     "label": "魔杖",
+     "value": 40
+    },
+    {
+     "label": "咒语",
+     "value": 86
+    },
+    {
+     "label": "压迫感",
+     "value": 42
+    },
+    {
+     "label": "胆识",
+     "value": 78
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_75765",
+   "name": "金妮·韦斯莱",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 93
+    },
+    {
+     "label": "学院",
+     "value": 96
+    },
+    {
+     "label": "气场",
+     "value": 25
+    },
+    {
+     "label": "亲和",
+     "value": 25
+    },
+    {
+     "label": "义气",
+     "value": 35
+    },
+    {
+     "label": "抗压",
+     "value": 74
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_75766",
+   "name": "德拉科·马尔福",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 79
+    },
+    {
+     "label": "魁地奇",
+     "value": 25
+    },
+    {
+     "label": "友谊",
+     "value": 84
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "压迫感",
+     "value": 56
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_86040",
+   "name": "米勒娃·麦格",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友谊",
+     "value": 84
+    },
+    {
+     "label": "魔杖",
+     "value": 47
+    },
+    {
+     "label": "咒语",
+     "value": 86
+    },
+    {
+     "label": "守护神",
+     "value": 40
+    },
+    {
+     "label": "计算",
+     "value": 76
+    },
+    {
+     "label": "布局",
+     "value": 64
+    }
+   ],
+   "total": 175,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_86162",
+   "name": "奎里纳斯·奇洛",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护神",
+     "value": 45
+    },
+    {
+     "label": "学院",
+     "value": 38
+    },
+    {
+     "label": "魔杖",
+     "value": 86
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    },
+    {
+     "label": "爆发力",
+     "value": 68
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_88078",
+   "name": "卢娜·洛夫古德",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护神",
+     "value": 51
+    },
+    {
+     "label": "魁地奇",
+     "value": 83
+    },
+    {
+     "label": "学院",
+     "value": 42
+    },
+    {
+     "label": "友谊",
+     "value": 79
+    },
+    {
+     "label": "静观",
+     "value": 83
+    },
+    {
+     "label": "预兆",
+     "value": 29
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_184431",
+   "name": "鲁伯·海格",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "咒语",
+     "value": 59
+    },
+    {
+     "label": "魔杖",
+     "value": 98
+    },
+    {
+     "label": "友谊",
+     "value": 49
+    },
+    {
+     "label": "学院",
+     "value": 80
+    },
+    {
+     "label": "手法",
+     "value": 78
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_184567",
+   "name": "小天狼星布莱克",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魁地奇",
+     "value": 64
+    },
+    {
+     "label": "学院",
+     "value": 87
+    },
+    {
+     "label": "友谊",
+     "value": 65
+    },
+    {
+     "label": "魔杖",
+     "value": 36
+    },
+    {
+     "label": "节奏",
+     "value": 82
+    },
+    {
+     "label": "手法",
+     "value": 72
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "harry_potter_184569",
+   "name": "乔治·韦斯莱",
+   "source": "哈利·波特",
+   "work_id": "harry_potter",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔杖",
+     "value": 85
+    },
+    {
+     "label": "魁地奇",
+     "value": 48
+    },
+    {
+     "label": "察言",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "沉稳",
+     "value": 63
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "zhen_huan_zhuan_29352",
+   "name": "甄嬛",
+   "source": "甄嬛传",
+   "work_id": "zhen_huan_zhuan",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "药理",
+     "value": 66
+    },
+    {
+     "label": "宫斗",
+     "value": 84
+    },
+    {
+     "label": "直觉",
+     "value": 74
+    },
+    {
+     "label": "爆发力",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 67
+    },
+    {
+     "label": "应变",
+     "value": 25
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "lord_of_mysteries_73109",
+   "name": "克莱恩·莫雷蒂",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "序列",
+     "value": 49
+    },
+    {
+     "label": "非凡者",
+     "value": 80
+    },
+    {
+     "label": "仪式",
+     "value": 83
+    },
+    {
+     "label": "灵性",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 48
+    },
+    {
+     "label": "胆识",
+     "value": 29
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_73105",
+   "name": "奥黛丽·霍尔",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "灵性",
+     "value": 71
+    },
+    {
+     "label": "非凡者",
+     "value": 90
+    },
+    {
+     "label": "占卜",
+     "value": 88
+    },
+    {
+     "label": "察言",
+     "value": 76
+    },
+    {
+     "label": "亲和",
+     "value": 70
+    },
+    {
+     "label": "恢复",
+     "value": 62
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_104619",
+   "name": "阿尔杰·威尔逊",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "占卜",
+     "value": 77
+    },
+    {
+     "label": "仪式",
+     "value": 86
+    },
+    {
+     "label": "忍耐",
+     "value": 28
+    },
+    {
+     "label": "执念",
+     "value": 37
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_104620",
+   "name": "戴里克·伯格",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "封印物",
+     "value": 47
+    },
+    {
+     "label": "占卜",
+     "value": 87
+    },
+    {
+     "label": "序列",
+     "value": 54
+    },
+    {
+     "label": "非凡者",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 41
+    },
+    {
+     "label": "爆发力",
+     "value": 60
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_104621",
+   "name": "佛尔思·沃尔",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "占卜",
+     "value": 82
+    },
+    {
+     "label": "序列",
+     "value": 39
+    },
+    {
+     "label": "非凡者",
+     "value": 96
+    },
+    {
+     "label": "仪式",
+     "value": 46
+    },
+    {
+     "label": "气势",
+     "value": 40
+    },
+    {
+     "label": "直觉",
+     "value": 27
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_108069",
+   "name": "埃姆林·怀特",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "非凡者",
+     "value": 52
+    },
+    {
+     "label": "封印物",
+     "value": 27
+    },
+    {
+     "label": "应变",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 64
+    },
+    {
+     "label": "计算",
+     "value": 61
+    },
+    {
+     "label": "手法",
+     "value": 93
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_108070",
+   "name": "伦纳德·米切尔",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵性",
+     "value": 83
+    },
+    {
+     "label": "序列",
+     "value": 93
+    },
+    {
+     "label": "专注",
+     "value": 44
+    },
+    {
+     "label": "节奏",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 56
+    },
+    {
+     "label": "亲和",
+     "value": 79
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_108071",
+   "name": "休·迪尔查",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灵性",
+     "value": 93
+    },
+    {
+     "label": "序列",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 67
+    },
+    {
+     "label": "气势",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 72
+    },
+    {
+     "label": "计算",
+     "value": 31
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_173190",
+   "name": "莎伦",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仪式",
+     "value": 63
+    },
+    {
+     "label": "序列",
+     "value": 40
+    },
+    {
+     "label": "封印物",
+     "value": 71
+    },
+    {
+     "label": "静观",
+     "value": 30
+    },
+    {
+     "label": "通感",
+     "value": 53
+    },
+    {
+     "label": "感知",
+     "value": 88
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_178328",
+   "name": "邓恩·史密斯",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仪式",
+     "value": 83
+    },
+    {
+     "label": "灵性",
+     "value": 28
+    },
+    {
+     "label": "封印物",
+     "value": 87
+    },
+    {
+     "label": "占卜",
+     "value": 48
+    },
+    {
+     "label": "手艺",
+     "value": 50
+    },
+    {
+     "label": "手法",
+     "value": 60
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "lord_of_mysteries_178424",
+   "name": "戴莉·西蒙妮",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "序列",
+     "value": 97
+    },
+    {
+     "label": "封印物",
+     "value": 50
+    },
+    {
+     "label": "仪式",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 79
+    },
+    {
+     "label": "沉稳",
+     "value": 65
+    },
+    {
+     "label": "抗压",
+     "value": 65
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "lord_of_mysteries_178425",
+   "name": "梅丽莎·莫雷蒂",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "占卜",
+     "value": 34
+    },
+    {
+     "label": "序列",
+     "value": 58
+    },
+    {
+     "label": "非凡者",
+     "value": 92
+    },
+    {
+     "label": "仪式",
+     "value": 86
+    },
+    {
+     "label": "灵觉",
+     "value": 58
+    },
+    {
+     "label": "感知",
+     "value": 76
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "lord_of_mysteries_178426",
+   "name": "尼尔",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "非凡者",
+     "value": 93
+    },
+    {
+     "label": "封印物",
+     "value": 78
+    },
+    {
+     "label": "压迫感",
+     "value": 84
+    },
+    {
+     "label": "气势",
+     "value": 28
+    },
+    {
+     "label": "胆识",
+     "value": 70
+    },
+    {
+     "label": "布局",
+     "value": 48
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "lord_of_mysteries_178427",
+   "name": "班森·莫雷蒂",
+   "source": "诡秘之主",
+   "work_id": "lord_of_mysteries",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "仪式",
+     "value": 50
+    },
+    {
+     "label": "封印物",
+     "value": 70
+    },
+    {
+     "label": "序列",
+     "value": 59
+    },
+    {
+     "label": "韧性",
+     "value": 29
+    },
+    {
+     "label": "执念",
+     "value": 94
+    },
+    {
+     "label": "沉稳",
+     "value": 55
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33391",
+   "name": "安兹·乌尔·恭",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "据点",
+     "value": 80
+    },
+    {
+     "label": "战术",
+     "value": 92
+    },
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "手艺",
+     "value": 46
+    },
+    {
+     "label": "精细",
+     "value": 53
+    },
+    {
+     "label": "察言",
+     "value": 31
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33392",
+   "name": "雅儿贝德",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "不死者",
+     "value": 40
+    },
+    {
+     "label": "魔法",
+     "value": 46
+    },
+    {
+     "label": "道具",
+     "value": 85
+    },
+    {
+     "label": "战术",
+     "value": 25
+    },
+    {
+     "label": "节奏",
+     "value": 36
+    },
+    {
+     "label": "手法",
+     "value": 72
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33393",
+   "name": "夏提雅·布拉德弗伦",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "不死者",
+     "value": 28
+    },
+    {
+     "label": "魔法",
+     "value": 90
+    },
+    {
+     "label": "道具",
+     "value": 90
+    },
+    {
+     "label": "战术",
+     "value": 61
+    },
+    {
+     "label": "亲和",
+     "value": 41
+    },
+    {
+     "label": "分寸",
+     "value": 55
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33394",
+   "name": "马雷·贝罗·菲欧雷",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 61
+    },
+    {
+     "label": "道具",
+     "value": 62
+    },
+    {
+     "label": "战术",
+     "value": 90
+    },
+    {
+     "label": "支配",
+     "value": 69
+    },
+    {
+     "label": "亲和",
+     "value": 31
+    },
+    {
+     "label": "说服",
+     "value": 93
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33395",
+   "name": "亚乌菈·贝拉·菲欧拉",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "据点",
+     "value": 67
+    },
+    {
+     "label": "道具",
+     "value": 85
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    },
+    {
+     "label": "专注",
+     "value": 25
+    },
+    {
+     "label": "精细",
+     "value": 56
+    },
+    {
+     "label": "亲和",
+     "value": 32
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33396",
+   "name": "迪米乌哥斯",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "据点",
+     "value": 65
+    },
+    {
+     "label": "战术",
+     "value": 41
+    },
+    {
+     "label": "魔法",
+     "value": 85
+    },
+    {
+     "label": "胆识",
+     "value": 49
+    },
+    {
+     "label": "压迫感",
+     "value": 31
+    },
+    {
+     "label": "耐力",
+     "value": 96
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "overlord_33397",
+   "name": "科塞特斯",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 44
+    },
+    {
+     "label": "不死者",
+     "value": 37
+    },
+    {
+     "label": "洞察",
+     "value": 90
+    },
+    {
+     "label": "布局",
+     "value": 54
+    },
+    {
+     "label": "应变",
+     "value": 31
+    },
+    {
+     "label": "手艺",
+     "value": 89
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_33398",
+   "name": "塞巴斯·蒂安",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "道具",
+     "value": 86
+    },
+    {
+     "label": "支配",
+     "value": 29
+    },
+    {
+     "label": "不死者",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 48
+    },
+    {
+     "label": "韧性",
+     "value": 44
+    },
+    {
+     "label": "忍耐",
+     "value": 75
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34010",
+   "name": "由莉·阿尔法",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 30
+    },
+    {
+     "label": "魔法",
+     "value": 79
+    },
+    {
+     "label": "据点",
+     "value": 37
+    },
+    {
+     "label": "洞察",
+     "value": 82
+    },
+    {
+     "label": "应变",
+     "value": 66
+    },
+    {
+     "label": "计算",
+     "value": 87
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34011",
+   "name": "娜贝拉尔·伽玛",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 49
+    },
+    {
+     "label": "不死者",
+     "value": 74
+    },
+    {
+     "label": "平衡",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 70
+    },
+    {
+     "label": "专注",
+     "value": 89
+    },
+    {
+     "label": "说服",
+     "value": 50
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34012",
+   "name": "希兹·德尔塔",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 32
+    },
+    {
+     "label": "支配",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 88
+    },
+    {
+     "label": "分寸",
+     "value": 42
+    },
+    {
+     "label": "察言",
+     "value": 63
+    },
+    {
+     "label": "沉稳",
+     "value": 30
+    }
+   ],
+   "total": 97,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34013",
+   "name": "索留香·艾普西隆",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "道具",
+     "value": 43
+    },
+    {
+     "label": "战术",
+     "value": 46
+    },
+    {
+     "label": "支配",
+     "value": 25
+    },
+    {
+     "label": "据点",
+     "value": 85
+    },
+    {
+     "label": "手艺",
+     "value": 86
+    },
+    {
+     "label": "专注",
+     "value": 36
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34298",
+   "name": "葛杰夫·史托罗诺夫",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 62
+    },
+    {
+     "label": "据点",
+     "value": 52
+    },
+    {
+     "label": "魔法",
+     "value": 38
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "压迫感",
+     "value": 34
+    },
+    {
+     "label": "气势",
+     "value": 34
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "overlord_34625",
+   "name": "恩利·艾莫特",
+   "source": "Overlord",
+   "work_id": "overlord",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "道具",
+     "value": 79
+    },
+    {
+     "label": "战术",
+     "value": 98
+    },
+    {
+     "label": "支配",
+     "value": 29
+    },
+    {
+     "label": "据点",
+     "value": 71
+    },
+    {
+     "label": "胆识",
+     "value": 92
+    },
+    {
+     "label": "耐力",
+     "value": 50
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "roshidere_97301",
+   "name": "久世政近",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 85
+    },
+    {
+     "label": "学生会",
+     "value": 45
+    },
+    {
+     "label": "灵觉",
+     "value": 36
+    },
+    {
+     "label": "通感",
+     "value": 96
+    },
+    {
+     "label": "预兆",
+     "value": 36
+    },
+    {
+     "label": "胆识",
+     "value": 60
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "roshidere_97302",
+   "name": "阿莉莎·米哈伊罗夫娜·九条",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 48
+    },
+    {
+     "label": "心动",
+     "value": 97
+    },
+    {
+     "label": "妹妹",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 26
+    },
+    {
+     "label": "谈判",
+     "value": 80
+    },
+    {
+     "label": "手法",
+     "value": 48
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "roshidere_97303",
+   "name": "周防有希",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 37
+    },
+    {
+     "label": "妹妹",
+     "value": 68
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    },
+    {
+     "label": "计算",
+     "value": 82
+    },
+    {
+     "label": "谈判",
+     "value": 27
+    },
+    {
+     "label": "手艺",
+     "value": 47
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_138655",
+   "name": "玛莉亚·米哈伊罗夫娜·九条",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妹妹",
+     "value": 31
+    },
+    {
+     "label": "整活",
+     "value": 52
+    },
+    {
+     "label": "压迫感",
+     "value": 58
+    },
+    {
+     "label": "胆识",
+     "value": 92
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 74
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_138656",
+   "name": "君嶋绫乃",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 69
+    },
+    {
+     "label": "妹妹",
+     "value": 97
+    },
+    {
+     "label": "傲娇",
+     "value": 76
+    },
+    {
+     "label": "忍耐",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    },
+    {
+     "label": "恢复",
+     "value": 42
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152044",
+   "name": "更科茅咲",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 69
+    },
+    {
+     "label": "整活",
+     "value": 63
+    },
+    {
+     "label": "心动",
+     "value": 98
+    },
+    {
+     "label": "学生会",
+     "value": 82
+    },
+    {
+     "label": "静观",
+     "value": 67
+    },
+    {
+     "label": "感知",
+     "value": 33
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152045",
+   "name": "剑崎统也",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 41
+    },
+    {
+     "label": "妹妹",
+     "value": 96
+    },
+    {
+     "label": "傲娇",
+     "value": 63
+    },
+    {
+     "label": "应变",
+     "value": 97
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "手法",
+     "value": 64
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152046",
+   "name": "谷山沙也加",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 98
+    },
+    {
+     "label": "整活",
+     "value": 28
+    },
+    {
+     "label": "俄语",
+     "value": 52
+    },
+    {
+     "label": "抗压",
+     "value": 40
+    },
+    {
+     "label": "执念",
+     "value": 35
+    },
+    {
+     "label": "隐秘",
+     "value": 25
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152047",
+   "name": "宫前乃々亚",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "俄语",
+     "value": 58
+    },
+    {
+     "label": "妹妹",
+     "value": 59
+    },
+    {
+     "label": "学生会",
+     "value": 70
+    },
+    {
+     "label": "心动",
+     "value": 45
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 91
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152048",
+   "name": "丸山毅",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学生会",
+     "value": 41
+    },
+    {
+     "label": "傲娇",
+     "value": 97
+    },
+    {
+     "label": "应变",
+     "value": 53
+    },
+    {
+     "label": "谈判",
+     "value": 51
+    },
+    {
+     "label": "节奏",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 58
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_152049",
+   "name": "清宫光瑠",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 35
+    },
+    {
+     "label": "整活",
+     "value": 74
+    },
+    {
+     "label": "傲娇",
+     "value": 77
+    },
+    {
+     "label": "俄语",
+     "value": 62
+    },
+    {
+     "label": "说服",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 91
+    }
+   ],
+   "total": 95,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_161915",
+   "name": "棒球部队长",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 56
+    },
+    {
+     "label": "学生会",
+     "value": 69
+    },
+    {
+     "label": "俄语",
+     "value": 91
+    },
+    {
+     "label": "察言",
+     "value": 95
+    },
+    {
+     "label": "义气",
+     "value": 78
+    },
+    {
+     "label": "分寸",
+     "value": 79
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "roshidere_161916",
+   "name": "足球部队长",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妹妹",
+     "value": 92
+    },
+    {
+     "label": "傲娇",
+     "value": 98
+    },
+    {
+     "label": "心动",
+     "value": 45
+    },
+    {
+     "label": "亲和",
+     "value": 35
+    },
+    {
+     "label": "察言",
+     "value": 79
+    },
+    {
+     "label": "抗压",
+     "value": 51
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "roshidere_161917",
+   "name": "首席经纪人",
+   "source": "不时轻声地以俄语遮羞的邻座艾莉同学",
+   "work_id": "roshidere",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "傲娇",
+     "value": 32
+    },
+    {
+     "label": "妹妹",
+     "value": 95
+    },
+    {
+     "label": "心动",
+     "value": 83
+    },
+    {
+     "label": "隐秘",
+     "value": 78
+    },
+    {
+     "label": "感知",
+     "value": 54
+    },
+    {
+     "label": "静观",
+     "value": 75
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "pack": "pack-087",
+ "cards": [
+  {
+   "id": "special_youyi_senpai",
+   "name": "优衣先辈",
+   "source": "",
+   "work_id": "special",
+   "rarity": "璀璨",
+   "stats": [
+    {
+     "label": "牌运",
+     "value": 99
+    },
+    {
+     "label": "读牌",
+     "value": 97
+    },
+    {
+     "label": "雀力",
+     "value": 95
+    },
+    {
+     "label": "手速",
+     "value": 93
+    },
+    {
+     "label": "直播感",
+     "value": 91
+    },
+    {
+     "label": "观众缘",
+     "value": 89
+    }
+   ],
+   "total": 199,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,3710 @@
+{
+ "pack": "pack-012",
+ "cards": [
+  {
+   "id": "kaiju_no_8_126799",
+   "name": "怪兽8号",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "讨伐",
+     "value": 59
+    },
+    {
+     "label": "枪械",
+     "value": 79
+    },
+    {
+     "label": "怪兽",
+     "value": 89
+    },
+    {
+     "label": "变身",
+     "value": 36
+    },
+    {
+     "label": "忍耐",
+     "value": 60
+    },
+    {
+     "label": "恢复",
+     "value": 97
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_126859",
+   "name": "日比野卡夫卡",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "解剖",
+     "value": 91
+    },
+    {
+     "label": "枪械",
+     "value": 78
+    },
+    {
+     "label": "韧性",
+     "value": 78
+    },
+    {
+     "label": "沉稳",
+     "value": 32
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "感知",
+     "value": 90
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_126860",
+   "name": "亚白米娜",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "解剖",
+     "value": 50
+    },
+    {
+     "label": "变身",
+     "value": 60
+    },
+    {
+     "label": "怪兽",
+     "value": 86
+    },
+    {
+     "label": "枪械",
+     "value": 61
+    },
+    {
+     "label": "精细",
+     "value": 56
+    },
+    {
+     "label": "节奏",
+     "value": 96
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_126890",
+   "name": "市川雷诺",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "怪兽",
+     "value": 52
+    },
+    {
+     "label": "解剖",
+     "value": 83
+    },
+    {
+     "label": "讨伐",
+     "value": 38
+    },
+    {
+     "label": "气势",
+     "value": 40
+    },
+    {
+     "label": "爆发力",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 37
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_126892",
+   "name": "四之宫奇可露",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "体能",
+     "value": 88
+    },
+    {
+     "label": "枪械",
+     "value": 40
+    },
+    {
+     "label": "变身",
+     "value": 98
+    },
+    {
+     "label": "气场",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 55
+    },
+    {
+     "label": "义气",
+     "value": 26
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_126977",
+   "name": "保科宗四郎",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "体能",
+     "value": 52
+    },
+    {
+     "label": "枪械",
+     "value": 31
+    },
+    {
+     "label": "变身",
+     "value": 32
+    },
+    {
+     "label": "精细",
+     "value": 93
+    },
+    {
+     "label": "节奏",
+     "value": 89
+    },
+    {
+     "label": "专注",
+     "value": 67
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_150759",
+   "name": "古桥伊春",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解剖",
+     "value": 69
+    },
+    {
+     "label": "枪械",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 26
+    },
+    {
+     "label": "平衡",
+     "value": 51
+    },
+    {
+     "label": "专注",
+     "value": 90
+    },
+    {
+     "label": "气场",
+     "value": 82
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_150760",
+   "name": "出云春一",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "讨伐",
+     "value": 39
+    },
+    {
+     "label": "怪兽",
+     "value": 79
+    },
+    {
+     "label": "解剖",
+     "value": 48
+    },
+    {
+     "label": "说服",
+     "value": 95
+    },
+    {
+     "label": "察言",
+     "value": 59
+    },
+    {
+     "label": "分寸",
+     "value": 79
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_150761",
+   "name": "神楽木葵",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 76
+    },
+    {
+     "label": "怪兽",
+     "value": 27
+    },
+    {
+     "label": "枪械",
+     "value": 88
+    },
+    {
+     "label": "讨伐",
+     "value": 29
+    },
+    {
+     "label": "直觉",
+     "value": 56
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_153324",
+   "name": "小此木木乃美",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "讨伐",
+     "value": 56
+    },
+    {
+     "label": "怪兽",
+     "value": 79
+    },
+    {
+     "label": "解剖",
+     "value": 51
+    },
+    {
+     "label": "义气",
+     "value": 97
+    },
+    {
+     "label": "亲和",
+     "value": 49
+    },
+    {
+     "label": "气场",
+     "value": 95
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "kaiju_no_8_155898",
+   "name": "德田正英",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "讨伐",
+     "value": 90
+    },
+    {
+     "label": "体能",
+     "value": 76
+    },
+    {
+     "label": "解剖",
+     "value": 84
+    },
+    {
+     "label": "变身",
+     "value": 36
+    },
+    {
+     "label": "爆发力",
+     "value": 73
+    },
+    {
+     "label": "气势",
+     "value": 56
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "kaiju_no_8_155899",
+   "name": "沟口",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "解剖",
+     "value": 41
+    },
+    {
+     "label": "枪械",
+     "value": 95
+    },
+    {
+     "label": "灵觉",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 59
+    },
+    {
+     "label": "预兆",
+     "value": 40
+    },
+    {
+     "label": "耐力",
+     "value": 89
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "kaiju_no_8_155900",
+   "name": "三池一贵",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪兽",
+     "value": 34
+    },
+    {
+     "label": "讨伐",
+     "value": 35
+    },
+    {
+     "label": "解剖",
+     "value": 36
+    },
+    {
+     "label": "执念",
+     "value": 66
+    },
+    {
+     "label": "抗压",
+     "value": 93
+    },
+    {
+     "label": "静观",
+     "value": 82
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "kaiju_no_8_155901",
+   "name": "吉村",
+   "source": "怪兽8号",
+   "work_id": "kaiju_no_8",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "枪械",
+     "value": 64
+    },
+    {
+     "label": "变身",
+     "value": 44
+    },
+    {
+     "label": "体能",
+     "value": 62
+    },
+    {
+     "label": "恢复",
+     "value": 54
+    },
+    {
+     "label": "沉稳",
+     "value": 56
+    },
+    {
+     "label": "执念",
+     "value": 84
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_28322",
+   "name": "迪普",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "小屋",
+     "value": 82
+    },
+    {
+     "label": "兄妹",
+     "value": 75
+    },
+    {
+     "label": "怪诞",
+     "value": 98
+    },
+    {
+     "label": "计算",
+     "value": 47
+    },
+    {
+     "label": "布局",
+     "value": 42
+    },
+    {
+     "label": "节奏",
+     "value": 63
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_28323",
+   "name": "梅贝尔",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "怪诞",
+     "value": 25
+    },
+    {
+     "label": "密码",
+     "value": 89
+    },
+    {
+     "label": "兄妹",
+     "value": 76
+    },
+    {
+     "label": "谜团",
+     "value": 60
+    },
+    {
+     "label": "耐力",
+     "value": 42
+    },
+    {
+     "label": "胆识",
+     "value": 84
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_28324",
+   "name": "斯坦",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄妹",
+     "value": 27
+    },
+    {
+     "label": "小屋",
+     "value": 46
+    },
+    {
+     "label": "怪诞",
+     "value": 58
+    },
+    {
+     "label": "谈判",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 87
+    },
+    {
+     "label": "布局",
+     "value": 52
+    }
+   ],
+   "total": 67,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_28326",
+   "name": "苏斯",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幽默",
+     "value": 27
+    },
+    {
+     "label": "小屋",
+     "value": 56
+    },
+    {
+     "label": "谜团",
+     "value": 36
+    },
+    {
+     "label": "兄妹",
+     "value": 92
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    },
+    {
+     "label": "恢复",
+     "value": 43
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_65726",
+   "name": "比尔·赛弗",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谜团",
+     "value": 47
+    },
+    {
+     "label": "怪诞",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 35
+    },
+    {
+     "label": "应变",
+     "value": 86
+    }
+   ],
+   "total": 85,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "gravity_falls_173950",
+   "name": "温蒂",
+   "source": "怪诞小镇",
+   "work_id": "gravity_falls",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "怪诞",
+     "value": 69
+    },
+    {
+     "label": "兄妹",
+     "value": 92
+    },
+    {
+     "label": "小屋",
+     "value": 65
+    },
+    {
+     "label": "手法",
+     "value": 75
+    },
+    {
+     "label": "平衡",
+     "value": 89
+    },
+    {
+     "label": "手艺",
+     "value": 69
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_90574",
+   "name": "山田杏奈",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "表白",
+     "value": 67
+    },
+    {
+     "label": "甜点",
+     "value": 45
+    },
+    {
+     "label": "图书室",
+     "value": 97
+    },
+    {
+     "label": "手艺",
+     "value": 56
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "节奏",
+     "value": 34
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_123909",
+   "name": "市川京太郎",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "图书室",
+     "value": 83
+    },
+    {
+     "label": "捉弄",
+     "value": 25
+    },
+    {
+     "label": "甜点",
+     "value": 80
+    },
+    {
+     "label": "校园",
+     "value": 51
+    },
+    {
+     "label": "义气",
+     "value": 56
+    },
+    {
+     "label": "察言",
+     "value": 45
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_123910",
+   "name": "小林千寻",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "捉弄",
+     "value": 98
+    },
+    {
+     "label": "图书室",
+     "value": 28
+    },
+    {
+     "label": "心动",
+     "value": 78
+    },
+    {
+     "label": "表白",
+     "value": 44
+    },
+    {
+     "label": "记忆",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 34
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_123911",
+   "name": "関根萌子",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 94
+    },
+    {
+     "label": "捉弄",
+     "value": 39
+    },
+    {
+     "label": "校园",
+     "value": 29
+    },
+    {
+     "label": "亲和",
+     "value": 29
+    },
+    {
+     "label": "分寸",
+     "value": 74
+    },
+    {
+     "label": "义气",
+     "value": 92
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_123912",
+   "name": "吉田芹那",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "表白",
+     "value": 61
+    },
+    {
+     "label": "心动",
+     "value": 85
+    },
+    {
+     "label": "图书室",
+     "value": 77
+    },
+    {
+     "label": "捉弄",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 26
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_124457",
+   "name": "足立翔",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "校园",
+     "value": 29
+    },
+    {
+     "label": "表白",
+     "value": 51
+    },
+    {
+     "label": "心动",
+     "value": 30
+    },
+    {
+     "label": "图书室",
+     "value": 88
+    },
+    {
+     "label": "抗压",
+     "value": 25
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_124458",
+   "name": "神崎健太",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "图书室",
+     "value": 67
+    },
+    {
+     "label": "表白",
+     "value": 55
+    },
+    {
+     "label": "甜点",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 48
+    },
+    {
+     "label": "沉稳",
+     "value": 88
+    },
+    {
+     "label": "静观",
+     "value": 79
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_124459",
+   "name": "太田力",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "校园",
+     "value": 51
+    },
+    {
+     "label": "捉弄",
+     "value": 83
+    },
+    {
+     "label": "心动",
+     "value": 41
+    },
+    {
+     "label": "韧性",
+     "value": 59
+    },
+    {
+     "label": "恢复",
+     "value": 55
+    },
+    {
+     "label": "通感",
+     "value": 98
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_124460",
+   "name": "原穂乃香",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "校园",
+     "value": 55
+    },
+    {
+     "label": "心动",
+     "value": 96
+    },
+    {
+     "label": "捉弄",
+     "value": 78
+    },
+    {
+     "label": "执念",
+     "value": 84
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "忍耐",
+     "value": 68
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_125396",
+   "name": "市川香菜",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 36
+    },
+    {
+     "label": "表白",
+     "value": 53
+    },
+    {
+     "label": "校园",
+     "value": 84
+    },
+    {
+     "label": "甜点",
+     "value": 77
+    },
+    {
+     "label": "平衡",
+     "value": 73
+    },
+    {
+     "label": "节奏",
+     "value": 36
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_125397",
+   "name": "南条春也",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "表白",
+     "value": 28
+    },
+    {
+     "label": "捉弄",
+     "value": 27
+    },
+    {
+     "label": "平衡",
+     "value": 64
+    },
+    {
+     "label": "专注",
+     "value": 35
+    },
+    {
+     "label": "精细",
+     "value": 83
+    },
+    {
+     "label": "亲和",
+     "value": 85
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_127872",
+   "name": "金生谷伦",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "图书室",
+     "value": 37
+    },
+    {
+     "label": "表白",
+     "value": 37
+    },
+    {
+     "label": "甜点",
+     "value": 56
+    },
+    {
+     "label": "精细",
+     "value": 91
+    },
+    {
+     "label": "节奏",
+     "value": 52
+    },
+    {
+     "label": "专注",
+     "value": 88
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_129888",
+   "name": "市川母",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "捉弄",
+     "value": 40
+    },
+    {
+     "label": "表白",
+     "value": 85
+    },
+    {
+     "label": "隐秘",
+     "value": 32
+    },
+    {
+     "label": "灵觉",
+     "value": 50
+    },
+    {
+     "label": "感知",
+     "value": 36
+    },
+    {
+     "label": "气势",
+     "value": 95
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "boku_no_kokoro_no_yabai_yatsu_129889",
+   "name": "山田母",
+   "source": "我心里危险的东西",
+   "work_id": "boku_no_kokoro_no_yabai_yatsu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "图书室",
+     "value": 39
+    },
+    {
+     "label": "心动",
+     "value": 86
+    },
+    {
+     "label": "表白",
+     "value": 26
+    },
+    {
+     "label": "校园",
+     "value": 30
+    },
+    {
+     "label": "精细",
+     "value": 71
+    },
+    {
+     "label": "节奏",
+     "value": 90
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102125",
+   "name": "星野爱久爱海",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 97
+    },
+    {
+     "label": "谎言",
+     "value": 90
+    },
+    {
+     "label": "分寸",
+     "value": 65
+    },
+    {
+     "label": "说服",
+     "value": 80
+    },
+    {
+     "label": "察言",
+     "value": 78
+    },
+    {
+     "label": "忍耐",
+     "value": 52
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102126",
+   "name": "星野瑠美衣",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 49
+    },
+    {
+     "label": "舞台",
+     "value": 94
+    },
+    {
+     "label": "偶像",
+     "value": 37
+    },
+    {
+     "label": "韧性",
+     "value": 87
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    },
+    {
+     "label": "抗压",
+     "value": 53
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102127",
+   "name": "星野爱",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 84
+    },
+    {
+     "label": "作画",
+     "value": 50
+    },
+    {
+     "label": "舞台",
+     "value": 97
+    },
+    {
+     "label": "演技",
+     "value": 63
+    },
+    {
+     "label": "气场",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 35
+    }
+   ],
+   "total": 66,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102128",
+   "name": "有马加奈",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "舞台",
+     "value": 92
+    },
+    {
+     "label": "偶像",
+     "value": 70
+    },
+    {
+     "label": "谎言",
+     "value": 61
+    },
+    {
+     "label": "布局",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 49
+    },
+    {
+     "label": "谈判",
+     "value": 94
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102129",
+   "name": "MEM啾",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光芒",
+     "value": 37
+    },
+    {
+     "label": "谎言",
+     "value": 56
+    },
+    {
+     "label": "作画",
+     "value": 96
+    },
+    {
+     "label": "舞台",
+     "value": 61
+    },
+    {
+     "label": "忍耐",
+     "value": 98
+    },
+    {
+     "label": "韧性",
+     "value": 30
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102130",
+   "name": "黑川茜",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偶像",
+     "value": 61
+    },
+    {
+     "label": "演技",
+     "value": 93
+    },
+    {
+     "label": "舞台",
+     "value": 43
+    },
+    {
+     "label": "作画",
+     "value": 78
+    },
+    {
+     "label": "说服",
+     "value": 37
+    },
+    {
+     "label": "气场",
+     "value": 40
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "oshi_no_ko_102131",
+   "name": "斎藤壱护",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 61
+    },
+    {
+     "label": "舞台",
+     "value": 59
+    },
+    {
+     "label": "偶像",
+     "value": 48
+    },
+    {
+     "label": "耐力",
+     "value": 90
+    },
+    {
+     "label": "胆识",
+     "value": 44
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102132",
+   "name": "斋藤宫子",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 28
+    },
+    {
+     "label": "光芒",
+     "value": 59
+    },
+    {
+     "label": "作画",
+     "value": 48
+    },
+    {
+     "label": "洞察",
+     "value": 91
+    },
+    {
+     "label": "布局",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 98
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102133",
+   "name": "五反田泰志",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "偶像",
+     "value": 40
+    },
+    {
+     "label": "舞台",
+     "value": 68
+    },
+    {
+     "label": "谎言",
+     "value": 55
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    },
+    {
+     "label": "抗压",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 40
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102134",
+   "name": "皮耶勇",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "谎言",
+     "value": 47
+    },
+    {
+     "label": "舞台",
+     "value": 73
+    },
+    {
+     "label": "偶像",
+     "value": 71
+    },
+    {
+     "label": "应变",
+     "value": 42
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    },
+    {
+     "label": "计算",
+     "value": 92
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102135",
+   "name": "鸣岛梅尔特",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光芒",
+     "value": 62
+    },
+    {
+     "label": "舞台",
+     "value": 90
+    },
+    {
+     "label": "爆发力",
+     "value": 35
+    },
+    {
+     "label": "耐力",
+     "value": 67
+    },
+    {
+     "label": "直觉",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 33
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102136",
+   "name": "寿美奈美",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演技",
+     "value": 69
+    },
+    {
+     "label": "偶像",
+     "value": 55
+    },
+    {
+     "label": "光芒",
+     "value": 77
+    },
+    {
+     "label": "谎言",
+     "value": 83
+    },
+    {
+     "label": "气场",
+     "value": 30
+    },
+    {
+     "label": "察言",
+     "value": 87
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102137",
+   "name": "不知火芙莉露",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光芒",
+     "value": 85
+    },
+    {
+     "label": "偶像",
+     "value": 26
+    },
+    {
+     "label": "演技",
+     "value": 93
+    },
+    {
+     "label": "舞台",
+     "value": 46
+    },
+    {
+     "label": "沉稳",
+     "value": 65
+    },
+    {
+     "label": "执念",
+     "value": 52
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "oshi_no_ko_102138",
+   "name": "镝木胜也",
+   "source": "我推的孩子",
+   "work_id": "oshi_no_ko",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光芒",
+     "value": 34
+    },
+    {
+     "label": "演技",
+     "value": 88
+    },
+    {
+     "label": "作画",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 73
+    },
+    {
+     "label": "记忆",
+     "value": 42
+    },
+    {
+     "label": "计算",
+     "value": 71
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "my_hero_academia_36543",
+   "name": "绿谷出久",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "英雄",
+     "value": 42
+    },
+    {
+     "label": "救援",
+     "value": 57
+    },
+    {
+     "label": "应变",
+     "value": 88
+    },
+    {
+     "label": "记忆",
+     "value": 68
+    },
+    {
+     "label": "计算",
+     "value": 88
+    },
+    {
+     "label": "节奏",
+     "value": 48
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "my_hero_academia_36546",
+   "name": "爆豪胜己",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 58
+    },
+    {
+     "label": "特训",
+     "value": 26
+    },
+    {
+     "label": "灵觉",
+     "value": 89
+    },
+    {
+     "label": "通感",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 46
+    },
+    {
+     "label": "直觉",
+     "value": 70
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "my_hero_academia_36786",
+   "name": "欧尔麦特",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "救援",
+     "value": 85
+    },
+    {
+     "label": "特训",
+     "value": 70
+    },
+    {
+     "label": "个性",
+     "value": 46
+    },
+    {
+     "label": "英雄",
+     "value": 67
+    },
+    {
+     "label": "恢复",
+     "value": 74
+    },
+    {
+     "label": "执念",
+     "value": 72
+    }
+   ],
+   "total": 192,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_36544",
+   "name": "丽日御茶子",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "体术",
+     "value": 85
+    },
+    {
+     "label": "特训",
+     "value": 68
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 57
+    },
+    {
+     "label": "气场",
+     "value": 47
+    },
+    {
+     "label": "韧性",
+     "value": 42
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_36545",
+   "name": "饭田天哉",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救援",
+     "value": 88
+    },
+    {
+     "label": "特训",
+     "value": 34
+    },
+    {
+     "label": "个性",
+     "value": 26
+    },
+    {
+     "label": "英雄",
+     "value": 37
+    },
+    {
+     "label": "记忆",
+     "value": 70
+    },
+    {
+     "label": "计算",
+     "value": 64
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_36547",
+   "name": "轰焦冻",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救援",
+     "value": 65
+    },
+    {
+     "label": "个性",
+     "value": 48
+    },
+    {
+     "label": "体术",
+     "value": 90
+    },
+    {
+     "label": "精细",
+     "value": 61
+    },
+    {
+     "label": "手艺",
+     "value": 25
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38500",
+   "name": "蛙吹梅雨",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "个性",
+     "value": 88
+    },
+    {
+     "label": "特训",
+     "value": 90
+    },
+    {
+     "label": "救援",
+     "value": 47
+    },
+    {
+     "label": "战术",
+     "value": 76
+    },
+    {
+     "label": "胆识",
+     "value": 58
+    },
+    {
+     "label": "气势",
+     "value": 54
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38501",
+   "name": "峰田实",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "特训",
+     "value": 77
+    },
+    {
+     "label": "战术",
+     "value": 38
+    },
+    {
+     "label": "英雄",
+     "value": 97
+    },
+    {
+     "label": "布局",
+     "value": 71
+    },
+    {
+     "label": "洞察",
+     "value": 62
+    },
+    {
+     "label": "谈判",
+     "value": 35
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38933",
+   "name": "八百万百",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 44
+    },
+    {
+     "label": "体术",
+     "value": 96
+    },
+    {
+     "label": "英雄",
+     "value": 28
+    },
+    {
+     "label": "个性",
+     "value": 49
+    },
+    {
+     "label": "义气",
+     "value": 91
+    },
+    {
+     "label": "气场",
+     "value": 54
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38934",
+   "name": "常暗踏阴",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "英雄",
+     "value": 66
+    },
+    {
+     "label": "个性",
+     "value": 79
+    },
+    {
+     "label": "特训",
+     "value": 28
+    },
+    {
+     "label": "救援",
+     "value": 74
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "布局",
+     "value": 82
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38935",
+   "name": "切岛锐儿郎",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "救援",
+     "value": 94
+    },
+    {
+     "label": "特训",
+     "value": 45
+    },
+    {
+     "label": "个性",
+     "value": 41
+    },
+    {
+     "label": "英雄",
+     "value": 57
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    },
+    {
+     "label": "爆发力",
+     "value": 51
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_38936",
+   "name": "上鸣电気",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "英雄",
+     "value": 83
+    },
+    {
+     "label": "个性",
+     "value": 60
+    },
+    {
+     "label": "特训",
+     "value": 57
+    },
+    {
+     "label": "救援",
+     "value": 39
+    },
+    {
+     "label": "谈判",
+     "value": 89
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "my_hero_academia_39306",
+   "name": "青山优雅",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 82
+    },
+    {
+     "label": "救援",
+     "value": 94
+    },
+    {
+     "label": "特训",
+     "value": 74
+    },
+    {
+     "label": "个性",
+     "value": 75
+    },
+    {
+     "label": "爆发力",
+     "value": 78
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "my_hero_academia_39307",
+   "name": "耳郎响香",
+   "source": "我的英雄学院",
+   "work_id": "my_hero_academia",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战术",
+     "value": 89
+    },
+    {
+     "label": "个性",
+     "value": 53
+    },
+    {
+     "label": "抗压",
+     "value": 75
+    },
+    {
+     "label": "沉稳",
+     "value": 39
+    },
+    {
+     "label": "韧性",
+     "value": 98
+    },
+    {
+     "label": "通感",
+     "value": 70
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24322",
+   "name": "日向翔阳",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "发球",
+     "value": 49
+    },
+    {
+     "label": "跳跃",
+     "value": 94
+    },
+    {
+     "label": "拦网",
+     "value": 70
+    },
+    {
+     "label": "分寸",
+     "value": 72
+    },
+    {
+     "label": "察言",
+     "value": 66
+    },
+    {
+     "label": "说服",
+     "value": 30
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24323",
+   "name": "影山飞雄",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "托球",
+     "value": 96
+    },
+    {
+     "label": "发球",
+     "value": 27
+    },
+    {
+     "label": "扣球",
+     "value": 44
+    },
+    {
+     "label": "拦网",
+     "value": 59
+    },
+    {
+     "label": "耐力",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 74
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24324",
+   "name": "泽村大地",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "托球",
+     "value": 83
+    },
+    {
+     "label": "发球",
+     "value": 41
+    },
+    {
+     "label": "扣球",
+     "value": 27
+    },
+    {
+     "label": "拦网",
+     "value": 54
+    },
+    {
+     "label": "节奏",
+     "value": 79
+    },
+    {
+     "label": "手法",
+     "value": 95
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24325",
+   "name": "菅原孝支",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "扣球",
+     "value": 70
+    },
+    {
+     "label": "发球",
+     "value": 87
+    },
+    {
+     "label": "托球",
+     "value": 97
+    },
+    {
+     "label": "跳跃",
+     "value": 55
+    },
+    {
+     "label": "爆发力",
+     "value": 46
+    },
+    {
+     "label": "耐力",
+     "value": 59
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24326",
+   "name": "田中龙之介",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扣球",
+     "value": 69
+    },
+    {
+     "label": "发球",
+     "value": 59
+    },
+    {
+     "label": "托球",
+     "value": 80
+    },
+    {
+     "label": "跳跃",
+     "value": 56
+    },
+    {
+     "label": "计算",
+     "value": 82
+    },
+    {
+     "label": "记忆",
+     "value": 95
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24327",
+   "name": "东峰旭",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 51
+    },
+    {
+     "label": "拦网",
+     "value": 67
+    },
+    {
+     "label": "发球",
+     "value": 41
+    },
+    {
+     "label": "压迫感",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 98
+    },
+    {
+     "label": "胆识",
+     "value": 42
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24328",
+   "name": "西谷夕",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "跳跃",
+     "value": 52
+    },
+    {
+     "label": "扣球",
+     "value": 89
+    },
+    {
+     "label": "爆发力",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 87
+    },
+    {
+     "label": "气势",
+     "value": 31
+    },
+    {
+     "label": "计算",
+     "value": 58
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24329",
+   "name": "月岛萤",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "发球",
+     "value": 51
+    },
+    {
+     "label": "跳跃",
+     "value": 57
+    },
+    {
+     "label": "拦网",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 45
+    },
+    {
+     "label": "感知",
+     "value": 68
+    },
+    {
+     "label": "隐秘",
+     "value": 92
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "haikyuu_24330",
+   "name": "山口忠",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 96
+    },
+    {
+     "label": "扣球",
+     "value": 75
+    },
+    {
+     "label": "托球",
+     "value": 40
+    },
+    {
+     "label": "义气",
+     "value": 79
+    },
+    {
+     "label": "说服",
+     "value": 94
+    },
+    {
+     "label": "沉稳",
+     "value": 64
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "haikyuu_24331",
+   "name": "清水洁子",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "拦网",
+     "value": 95
+    },
+    {
+     "label": "托球",
+     "value": 44
+    },
+    {
+     "label": "分寸",
+     "value": 51
+    },
+    {
+     "label": "亲和",
+     "value": 83
+    },
+    {
+     "label": "说服",
+     "value": 47
+    },
+    {
+     "label": "沉稳",
+     "value": 56
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "haikyuu_24332",
+   "name": "武田一铁",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扣球",
+     "value": 90
+    },
+    {
+     "label": "发球",
+     "value": 92
+    },
+    {
+     "label": "托球",
+     "value": 57
+    },
+    {
+     "label": "跳跃",
+     "value": 63
+    },
+    {
+     "label": "爆发力",
+     "value": 75
+    },
+    {
+     "label": "压迫感",
+     "value": 79
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "haikyuu_24333",
+   "name": "乌养繋心",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "团队",
+     "value": 92
+    },
+    {
+     "label": "发球",
+     "value": 54
+    },
+    {
+     "label": "精细",
+     "value": 54
+    },
+    {
+     "label": "专注",
+     "value": 83
+    },
+    {
+     "label": "平衡",
+     "value": 25
+    },
+    {
+     "label": "义气",
+     "value": 67
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "haikyuu_24334",
+   "name": "及川彻",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "发球",
+     "value": 88
+    },
+    {
+     "label": "拦网",
+     "value": 56
+    },
+    {
+     "label": "跳跃",
+     "value": 84
+    },
+    {
+     "label": "直觉",
+     "value": 41
+    },
+    {
+     "label": "胆识",
+     "value": 33
+    },
+    {
+     "label": "记忆",
+     "value": 58
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "haikyuu_25117",
+   "name": "黑尾铁朗",
+   "source": "排球少年",
+   "work_id": "haikyuu",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扣球",
+     "value": 89
+    },
+    {
+     "label": "发球",
+     "value": 66
+    },
+    {
+     "label": "托球",
+     "value": 97
+    },
+    {
+     "label": "跳跃",
+     "value": 68
+    },
+    {
+     "label": "节奏",
+     "value": 43
+    },
+    {
+     "label": "专注",
+     "value": 72
+    }
+   ],
+   "total": 90,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "adventure_time_17137",
+   "name": "芬恩",
+   "source": "探险活宝",
+   "work_id": "adventure_time",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 78
+    },
+    {
+     "label": "笑料",
+     "value": 64
+    },
+    {
+     "label": "魔法",
+     "value": 41
+    },
+    {
+     "label": "冒险",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 93
+    },
+    {
+     "label": "分寸",
+     "value": 91
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "adventure_time_17138",
+   "name": "杰克",
+   "source": "探险活宝",
+   "work_id": "adventure_time",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "笑料",
+     "value": 52
+    },
+    {
+     "label": "冒险",
+     "value": 85
+    },
+    {
+     "label": "兄弟",
+     "value": 39
+    },
+    {
+     "label": "亲和",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 27
+    },
+    {
+     "label": "义气",
+     "value": 36
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "adventure_time_17139",
+   "name": "泡泡糖公主",
+   "source": "探险活宝",
+   "work_id": "adventure_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄弟",
+     "value": 82
+    },
+    {
+     "label": "冒险",
+     "value": 41
+    },
+    {
+     "label": "笑料",
+     "value": 94
+    },
+    {
+     "label": "洞察",
+     "value": 76
+    },
+    {
+     "label": "布局",
+     "value": 45
+    },
+    {
+     "label": "应变",
+     "value": 72
+    }
+   ],
+   "total": 167,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "adventure_time_17140",
+   "name": "玛瑟琳",
+   "source": "探险活宝",
+   "work_id": "adventure_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 90
+    },
+    {
+     "label": "笑料",
+     "value": 52
+    },
+    {
+     "label": "剑术",
+     "value": 66
+    },
+    {
+     "label": "兄弟",
+     "value": 94
+    },
+    {
+     "label": "精细",
+     "value": 57
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "adventure_time_17207",
+   "name": "冰霸王",
+   "source": "探险活宝",
+   "work_id": "adventure_time",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "兄弟",
+     "value": 55
+    },
+    {
+     "label": "魔法",
+     "value": 31
+    },
+    {
+     "label": "察言",
+     "value": 36
+    },
+    {
+     "label": "亲和",
+     "value": 84
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_56775",
+   "name": "各务原抚子",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "传说",
+   "stats": [
+    {
+     "label": "露营",
+     "value": 48
+    },
+    {
+     "label": "温泉",
+     "value": 78
+    },
+    {
+     "label": "篝火",
+     "value": 84
+    },
+    {
+     "label": "料理",
+     "value": 35
+    },
+    {
+     "label": "义气",
+     "value": 94
+    },
+    {
+     "label": "说服",
+     "value": 38
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_56776",
+   "name": "志摩凛",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "篝火",
+     "value": 98
+    },
+    {
+     "label": "露营",
+     "value": 77
+    },
+    {
+     "label": "独行",
+     "value": 53
+    },
+    {
+     "label": "义气",
+     "value": 37
+    },
+    {
+     "label": "说服",
+     "value": 85
+    },
+    {
+     "label": "忍耐",
+     "value": 52
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_56777",
+   "name": "大垣千明",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "风景",
+     "value": 67
+    },
+    {
+     "label": "露营",
+     "value": 91
+    },
+    {
+     "label": "温泉",
+     "value": 27
+    },
+    {
+     "label": "篝火",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 28
+    },
+    {
+     "label": "灵觉",
+     "value": 93
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_56778",
+   "name": "犬山葵",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "露营",
+     "value": 33
+    },
+    {
+     "label": "温泉",
+     "value": 69
+    },
+    {
+     "label": "篝火",
+     "value": 84
+    },
+    {
+     "label": "料理",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 30
+    },
+    {
+     "label": "布局",
+     "value": 35
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_56779",
+   "name": "斉藤惠那",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "篝火",
+     "value": 64
+    },
+    {
+     "label": "温泉",
+     "value": 95
+    },
+    {
+     "label": "露营",
+     "value": 49
+    },
+    {
+     "label": "风景",
+     "value": 97
+    },
+    {
+     "label": "手法",
+     "value": 77
+    },
+    {
+     "label": "精细",
+     "value": 62
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_59944",
+   "name": "各务原樱",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "独行",
+     "value": 93
+    },
+    {
+     "label": "料理",
+     "value": 94
+    },
+    {
+     "label": "篝火",
+     "value": 34
+    },
+    {
+     "label": "温泉",
+     "value": 52
+    },
+    {
+     "label": "布局",
+     "value": 47
+    },
+    {
+     "label": "谈判",
+     "value": 65
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_61103",
+   "name": "鸟羽美波",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "风景",
+     "value": 84
+    },
+    {
+     "label": "温泉",
+     "value": 86
+    },
+    {
+     "label": "料理",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 29
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    },
+    {
+     "label": "恢复",
+     "value": 62
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_61104",
+   "name": "志摩咲",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "独行",
+     "value": 56
+    },
+    {
+     "label": "料理",
+     "value": 55
+    },
+    {
+     "label": "篝火",
+     "value": 56
+    },
+    {
+     "label": "温泉",
+     "value": 86
+    },
+    {
+     "label": "爆发力",
+     "value": 95
+    },
+    {
+     "label": "气势",
+     "value": 32
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_61105",
+   "name": "鸟羽凉子",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "篝火",
+     "value": 92
+    },
+    {
+     "label": "料理",
+     "value": 95
+    },
+    {
+     "label": "独行",
+     "value": 78
+    },
+    {
+     "label": "风景",
+     "value": 71
+    },
+    {
+     "label": "气场",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 38
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "yuru_camp_61106",
+   "name": "新城肇",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "露营",
+     "value": 73
+    },
+    {
+     "label": "风景",
+     "value": 71
+    },
+    {
+     "label": "独行",
+     "value": 60
+    },
+    {
+     "label": "料理",
+     "value": 72
+    },
+    {
+     "label": "洞察",
+     "value": 53
+    },
+    {
+     "label": "应变",
+     "value": 96
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "yuru_camp_61107",
+   "name": "各务原静花",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 94
+    },
+    {
+     "label": "露营",
+     "value": 34
+    },
+    {
+     "label": "直觉",
+     "value": 42
+    },
+    {
+     "label": "气势",
+     "value": 44
+    },
+    {
+     "label": "爆发力",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "yuru_camp_61444",
+   "name": "各务原修一朗",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "独行",
+     "value": 46
+    },
+    {
+     "label": "露营",
+     "value": 82
+    },
+    {
+     "label": "篝火",
+     "value": 91
+    },
+    {
+     "label": "抗压",
+     "value": 27
+    },
+    {
+     "label": "恢复",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 63
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "yuru_camp_61445",
+   "name": "犬山朱莉",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "篝火",
+     "value": 78
+    },
+    {
+     "label": "露营",
+     "value": 62
+    },
+    {
+     "label": "独行",
+     "value": 86
+    },
+    {
+     "label": "爆发力",
+     "value": 54
+    },
+    {
+     "label": "耐力",
+     "value": 58
+    },
+    {
+     "label": "直觉",
+     "value": 45
+    }
+   ],
+   "total": 82,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "yuru_camp_61447",
+   "name": "菊川昴",
+   "source": "摇曳露营",
+   "work_id": "yuru_camp",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 95
+    },
+    {
+     "label": "露营",
+     "value": 26
+    },
+    {
+     "label": "抗压",
+     "value": 33
+    },
+    {
+     "label": "恢复",
+     "value": 56
+    },
+    {
+     "label": "沉稳",
+     "value": 45
+    },
+    {
+     "label": "预兆",
+     "value": 70
+    }
+   ],
+   "total": 121,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  }
+ ]
+}

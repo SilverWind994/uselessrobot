@@ -1,0 +1,3671 @@
+{
+ "pack": "pack-020",
+ "cards": [
+  {
+   "id": "clannad_4",
+   "name": "古河渚",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 53
+    },
+    {
+     "label": "妹妹",
+     "value": 85
+    },
+    {
+     "label": "棒球",
+     "value": 59
+    },
+    {
+     "label": "演剧",
+     "value": 39
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    },
+    {
+     "label": "应变",
+     "value": 53
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_5",
+   "name": "一之濑琴美",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 63
+    },
+    {
+     "label": "眼泪",
+     "value": 45
+    },
+    {
+     "label": "演剧",
+     "value": 80
+    },
+    {
+     "label": "棒球",
+     "value": 84
+    },
+    {
+     "label": "恢复",
+     "value": 26
+    },
+    {
+     "label": "执念",
+     "value": 91
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_6",
+   "name": "伊吹风子",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "妹妹",
+     "value": 52
+    },
+    {
+     "label": "演剧",
+     "value": 33
+    },
+    {
+     "label": "家族",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    },
+    {
+     "label": "计算",
+     "value": 91
+    },
+    {
+     "label": "应变",
+     "value": 77
+    }
+   ],
+   "total": 172,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_7",
+   "name": "藤林杏",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 71
+    },
+    {
+     "label": "演剧",
+     "value": 28
+    },
+    {
+     "label": "棒球",
+     "value": 29
+    },
+    {
+     "label": "妹妹",
+     "value": 45
+    },
+    {
+     "label": "预兆",
+     "value": 55
+    },
+    {
+     "label": "灵觉",
+     "value": 87
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_8",
+   "name": "坂上智代",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 93
+    },
+    {
+     "label": "妹妹",
+     "value": 80
+    },
+    {
+     "label": "韧性",
+     "value": 39
+    },
+    {
+     "label": "忍耐",
+     "value": 76
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 70
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1007",
+   "name": "冈崎朋也",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 29
+    },
+    {
+     "label": "眼泪",
+     "value": 51
+    },
+    {
+     "label": "棒球",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 45
+    },
+    {
+     "label": "手法",
+     "value": 83
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1013",
+   "name": "藤林椋",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妹妹",
+     "value": 91
+    },
+    {
+     "label": "奇迹",
+     "value": 97
+    },
+    {
+     "label": "家族",
+     "value": 36
+    },
+    {
+     "label": "眼泪",
+     "value": 64
+    },
+    {
+     "label": "执念",
+     "value": 60
+    },
+    {
+     "label": "沉稳",
+     "value": 42
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1014",
+   "name": "春原阳平",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演剧",
+     "value": 51
+    },
+    {
+     "label": "棒球",
+     "value": 72
+    },
+    {
+     "label": "妹妹",
+     "value": 55
+    },
+    {
+     "label": "奇迹",
+     "value": 74
+    },
+    {
+     "label": "谈判",
+     "value": 88
+    },
+    {
+     "label": "布局",
+     "value": 90
+    }
+   ],
+   "total": 113,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1015",
+   "name": "宫泽有纪宁",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "家族",
+     "value": 46
+    },
+    {
+     "label": "眼泪",
+     "value": 79
+    },
+    {
+     "label": "演剧",
+     "value": 70
+    },
+    {
+     "label": "棒球",
+     "value": 31
+    },
+    {
+     "label": "计算",
+     "value": 97
+    },
+    {
+     "label": "洞察",
+     "value": 98
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1016",
+   "name": "相楽美佐枝",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "演剧",
+     "value": 38
+    },
+    {
+     "label": "眼泪",
+     "value": 85
+    },
+    {
+     "label": "家族",
+     "value": 30
+    },
+    {
+     "label": "奇迹",
+     "value": 84
+    },
+    {
+     "label": "灵觉",
+     "value": 28
+    },
+    {
+     "label": "预兆",
+     "value": 76
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "clannad_1017",
+   "name": "仁科理惠",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 89
+    },
+    {
+     "label": "棒球",
+     "value": 93
+    },
+    {
+     "label": "眼泪",
+     "value": 73
+    },
+    {
+     "label": "记忆",
+     "value": 71
+    },
+    {
+     "label": "谈判",
+     "value": 76
+    },
+    {
+     "label": "布局",
+     "value": 42
+    }
+   ],
+   "total": 104,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "clannad_1018",
+   "name": "春原芽衣",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 62
+    },
+    {
+     "label": "棒球",
+     "value": 71
+    },
+    {
+     "label": "眼泪",
+     "value": 53
+    },
+    {
+     "label": "忍耐",
+     "value": 94
+    },
+    {
+     "label": "韧性",
+     "value": 93
+    },
+    {
+     "label": "执念",
+     "value": 63
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "clannad_1019",
+   "name": "古河秋生",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "眼泪",
+     "value": 33
+    },
+    {
+     "label": "家族",
+     "value": 74
+    },
+    {
+     "label": "奇迹",
+     "value": 45
+    },
+    {
+     "label": "妹妹",
+     "value": 85
+    },
+    {
+     "label": "耐力",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 85
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "clannad_1020",
+   "name": "古河早苗",
+   "source": "CLANNAD",
+   "work_id": "clannad",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "奇迹",
+     "value": 46
+    },
+    {
+     "label": "棒球",
+     "value": 78
+    },
+    {
+     "label": "眼泪",
+     "value": 80
+    },
+    {
+     "label": "专注",
+     "value": 76
+    },
+    {
+     "label": "手艺",
+     "value": 94
+    },
+    {
+     "label": "平衡",
+     "value": 92
+    }
+   ],
+   "total": 145,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_3728",
+   "name": "大崎娜娜",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 89
+    },
+    {
+     "label": "乐队",
+     "value": 85
+    },
+    {
+     "label": "吉他",
+     "value": 50
+    },
+    {
+     "label": "谈判",
+     "value": 49
+    },
+    {
+     "label": "洞察",
+     "value": 64
+    },
+    {
+     "label": "布局",
+     "value": 49
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_16926",
+   "name": "小松奈々",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 88
+    },
+    {
+     "label": "烟草",
+     "value": 71
+    },
+    {
+     "label": "吉他",
+     "value": 62
+    },
+    {
+     "label": "孤独",
+     "value": 71
+    },
+    {
+     "label": "气势",
+     "value": 47
+    },
+    {
+     "label": "直觉",
+     "value": 97
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_4557",
+   "name": "寺岛伸夫",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吉他",
+     "value": 67
+    },
+    {
+     "label": "恋爱",
+     "value": 75
+    },
+    {
+     "label": "乐队",
+     "value": 96
+    },
+    {
+     "label": "执念",
+     "value": 95
+    },
+    {
+     "label": "沉稳",
+     "value": 76
+    },
+    {
+     "label": "恢复",
+     "value": 37
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_4558",
+   "name": "高木泰士",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 71
+    },
+    {
+     "label": "烟草",
+     "value": 65
+    },
+    {
+     "label": "孤独",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 41
+    },
+    {
+     "label": "布局",
+     "value": 86
+    },
+    {
+     "label": "应变",
+     "value": 43
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_4559",
+   "name": "本城莲",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吉他",
+     "value": 43
+    },
+    {
+     "label": "乐队",
+     "value": 96
+    },
+    {
+     "label": "恋爱",
+     "value": 93
+    },
+    {
+     "label": "执念",
+     "value": 61
+    },
+    {
+     "label": "恢复",
+     "value": 30
+    },
+    {
+     "label": "忍耐",
+     "value": 67
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_4576",
+   "name": "藤枝直树",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "烟草",
+     "value": 49
+    },
+    {
+     "label": "孤独",
+     "value": 33
+    },
+    {
+     "label": "歌声",
+     "value": 38
+    },
+    {
+     "label": "压迫感",
+     "value": 71
+    },
+    {
+     "label": "耐力",
+     "value": 91
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "nana_16927",
+   "name": "一之濑巧",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "恋爱",
+     "value": 29
+    },
+    {
+     "label": "乐队",
+     "value": 83
+    },
+    {
+     "label": "吉他",
+     "value": 89
+    },
+    {
+     "label": "说服",
+     "value": 26
+    },
+    {
+     "label": "分寸",
+     "value": 65
+    },
+    {
+     "label": "察言",
+     "value": 64
+    }
+   ],
+   "total": 173,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_16928",
+   "name": "冈崎真一",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "孤独",
+     "value": 69
+    },
+    {
+     "label": "吉他",
+     "value": 75
+    },
+    {
+     "label": "烟草",
+     "value": 39
+    },
+    {
+     "label": "恋爱",
+     "value": 90
+    },
+    {
+     "label": "察言",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 87
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_16929",
+   "name": "芹泽蕾拉",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "烟草",
+     "value": 56
+    },
+    {
+     "label": "恋爱",
+     "value": 90
+    },
+    {
+     "label": "歌声",
+     "value": 47
+    },
+    {
+     "label": "乐队",
+     "value": 86
+    },
+    {
+     "label": "气势",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 64
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_27572",
+   "name": "都筑舞",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐队",
+     "value": 92
+    },
+    {
+     "label": "孤独",
+     "value": 69
+    },
+    {
+     "label": "吉他",
+     "value": 48
+    },
+    {
+     "label": "烟草",
+     "value": 92
+    },
+    {
+     "label": "平衡",
+     "value": 80
+    },
+    {
+     "label": "专注",
+     "value": 47
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_27574",
+   "name": "诸星银平",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐队",
+     "value": 75
+    },
+    {
+     "label": "歌声",
+     "value": 91
+    },
+    {
+     "label": "恋爱",
+     "value": 54
+    },
+    {
+     "label": "烟草",
+     "value": 67
+    },
+    {
+     "label": "应变",
+     "value": 93
+    },
+    {
+     "label": "谈判",
+     "value": 58
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_27575",
+   "name": "筿田美雨",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 65
+    },
+    {
+     "label": "吉他",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 79
+    },
+    {
+     "label": "灵觉",
+     "value": 98
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    },
+    {
+     "label": "压迫感",
+     "value": 75
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_27576",
+   "name": "香坂百合",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 87
+    },
+    {
+     "label": "吉他",
+     "value": 88
+    },
+    {
+     "label": "专注",
+     "value": 66
+    },
+    {
+     "label": "精细",
+     "value": 66
+    },
+    {
+     "label": "平衡",
+     "value": 50
+    },
+    {
+     "label": "察言",
+     "value": 62
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "nana_27593",
+   "name": "早乙女淳子",
+   "source": "NANA",
+   "work_id": "nana",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "烟草",
+     "value": 63
+    },
+    {
+     "label": "歌声",
+     "value": 55
+    },
+    {
+     "label": "孤独",
+     "value": 65
+    },
+    {
+     "label": "察言",
+     "value": 97
+    },
+    {
+     "label": "亲和",
+     "value": 59
+    },
+    {
+     "label": "沉稳",
+     "value": 97
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_79188",
+   "name": "白小纯",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "逆天",
+     "value": 83
+    },
+    {
+     "label": "机缘",
+     "value": 28
+    },
+    {
+     "label": "符箓",
+     "value": 93
+    },
+    {
+     "label": "火道",
+     "value": 46
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    },
+    {
+     "label": "计算",
+     "value": 41
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_79189",
+   "name": "侯小妹",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "逆天",
+     "value": 84
+    },
+    {
+     "label": "机缘",
+     "value": 97
+    },
+    {
+     "label": "符箓",
+     "value": 59
+    },
+    {
+     "label": "火道",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 72
+    },
+    {
+     "label": "说服",
+     "value": 56
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_79190",
+   "name": "杜凌菲",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "丹药",
+     "value": 65
+    },
+    {
+     "label": "火道",
+     "value": 79
+    },
+    {
+     "label": "符箓",
+     "value": 31
+    },
+    {
+     "label": "机缘",
+     "value": 83
+    },
+    {
+     "label": "静观",
+     "value": 30
+    },
+    {
+     "label": "通感",
+     "value": 93
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_79191",
+   "name": "李青候",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符箓",
+     "value": 77
+    },
+    {
+     "label": "逆天",
+     "value": 88
+    },
+    {
+     "label": "丹药",
+     "value": 35
+    },
+    {
+     "label": "亲和",
+     "value": 27
+    },
+    {
+     "label": "气场",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 66
+    }
+   ],
+   "total": 138,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_79192",
+   "name": "周心琪",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火道",
+     "value": 27
+    },
+    {
+     "label": "机缘",
+     "value": 76
+    },
+    {
+     "label": "修真",
+     "value": 69
+    },
+    {
+     "label": "察言",
+     "value": 30
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "说服",
+     "value": 84
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "yi_nian_yong_heng_132751",
+   "name": "宋君婉",
+   "source": "一念永恒",
+   "work_id": "yi_nian_yong_heng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符箓",
+     "value": 72
+    },
+    {
+     "label": "火道",
+     "value": 45
+    },
+    {
+     "label": "丹药",
+     "value": 40
+    },
+    {
+     "label": "修真",
+     "value": 76
+    },
+    {
+     "label": "爆发力",
+     "value": 82
+    },
+    {
+     "label": "胆识",
+     "value": 89
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_7145",
+   "name": "夕城美朱",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 56
+    },
+    {
+     "label": "四神",
+     "value": 69
+    },
+    {
+     "label": "召唤",
+     "value": 93
+    },
+    {
+     "label": "说服",
+     "value": 56
+    },
+    {
+     "label": "亲和",
+     "value": 72
+    },
+    {
+     "label": "分寸",
+     "value": 82
+    }
+   ],
+   "total": 115,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_7146",
+   "name": "鬼宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "四神",
+     "value": 67
+    },
+    {
+     "label": "命运",
+     "value": 30
+    },
+    {
+     "label": "恢复",
+     "value": 90
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    },
+    {
+     "label": "执念",
+     "value": 68
+    },
+    {
+     "label": "感知",
+     "value": 51
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_7147",
+   "name": "翼宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神书",
+     "value": 43
+    },
+    {
+     "label": "巫女",
+     "value": 85
+    },
+    {
+     "label": "命运",
+     "value": 39
+    },
+    {
+     "label": "韧性",
+     "value": 34
+    },
+    {
+     "label": "忍耐",
+     "value": 57
+    },
+    {
+     "label": "抗压",
+     "value": 54
+    }
+   ],
+   "total": 154,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_7149",
+   "name": "星宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "巫女",
+     "value": 59
+    },
+    {
+     "label": "守护",
+     "value": 88
+    },
+    {
+     "label": "韧性",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 83
+    },
+    {
+     "label": "沉稳",
+     "value": 59
+    },
+    {
+     "label": "隐秘",
+     "value": 43
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_7150",
+   "name": "井宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "神书",
+     "value": 61
+    },
+    {
+     "label": "召唤",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 51
+    },
+    {
+     "label": "忍耐",
+     "value": 60
+    },
+    {
+     "label": "感知",
+     "value": 27
+    }
+   ],
+   "total": 183,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_25903",
+   "name": "柳宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "命运",
+     "value": 82
+    },
+    {
+     "label": "巫女",
+     "value": 52
+    },
+    {
+     "label": "神书",
+     "value": 29
+    },
+    {
+     "label": "布局",
+     "value": 85
+    },
+    {
+     "label": "记忆",
+     "value": 49
+    },
+    {
+     "label": "谈判",
+     "value": 65
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87666",
+   "name": "本郷唯",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "巫女",
+     "value": 83
+    },
+    {
+     "label": "召唤",
+     "value": 89
+    },
+    {
+     "label": "命运",
+     "value": 45
+    },
+    {
+     "label": "守护",
+     "value": 49
+    },
+    {
+     "label": "通感",
+     "value": 55
+    },
+    {
+     "label": "静观",
+     "value": 74
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87667",
+   "name": "夕城奎介",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "巫女",
+     "value": 36
+    },
+    {
+     "label": "神书",
+     "value": 46
+    },
+    {
+     "label": "命运",
+     "value": 46
+    },
+    {
+     "label": "气场",
+     "value": 86
+    },
+    {
+     "label": "亲和",
+     "value": 31
+    },
+    {
+     "label": "义气",
+     "value": 93
+    }
+   ],
+   "total": 156,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87669",
+   "name": "梶原哲也",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "四神",
+     "value": 32
+    },
+    {
+     "label": "召唤",
+     "value": 54
+    },
+    {
+     "label": "守护",
+     "value": 65
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 25
+    },
+    {
+     "label": "布局",
+     "value": 95
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87670",
+   "name": "大杉铃乃",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 90
+    },
+    {
+     "label": "巫女",
+     "value": 26
+    },
+    {
+     "label": "隐秘",
+     "value": 82
+    },
+    {
+     "label": "预兆",
+     "value": 28
+    },
+    {
+     "label": "静观",
+     "value": 46
+    },
+    {
+     "label": "爆发力",
+     "value": 43
+    }
+   ],
+   "total": 144,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87676",
+   "name": "轸宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 25
+    },
+    {
+     "label": "四神",
+     "value": 85
+    },
+    {
+     "label": "召唤",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 52
+    },
+    {
+     "label": "气势",
+     "value": 58
+    },
+    {
+     "label": "胆识",
+     "value": 79
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87677",
+   "name": "张宿",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "召唤",
+     "value": 40
+    },
+    {
+     "label": "巫女",
+     "value": 85
+    },
+    {
+     "label": "四神",
+     "value": 42
+    },
+    {
+     "label": "神书",
+     "value": 39
+    },
+    {
+     "label": "专注",
+     "value": 53
+    },
+    {
+     "label": "精细",
+     "value": 88
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "fushigi_yuugi_87678",
+   "name": "少华",
+   "source": "不思议游戏",
+   "work_id": "fushigi_yuugi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 83
+    },
+    {
+     "label": "神书",
+     "value": 72
+    },
+    {
+     "label": "四神",
+     "value": 69
+    },
+    {
+     "label": "巫女",
+     "value": 68
+    },
+    {
+     "label": "手艺",
+     "value": 52
+    },
+    {
+     "label": "平衡",
+     "value": 63
+    }
+   ],
+   "total": 149,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "liang_bu_yi_17529",
+   "name": "路人角色",
+   "source": "两不疑",
+   "work_id": "liang_bu_yi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谋略",
+     "value": 63
+    },
+    {
+     "label": "互换",
+     "value": 89
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "恢复",
+     "value": 98
+    },
+    {
+     "label": "忍耐",
+     "value": 72
+    },
+    {
+     "label": "通感",
+     "value": 30
+    }
+   ],
+   "total": 153,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "zhong_hua_xiao_zi_73802",
+   "name": "花小兰",
+   "source": "中华小子",
+   "work_id": "zhong_hua_xiao_zi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "少林",
+     "value": 33
+    },
+    {
+     "label": "江湖",
+     "value": 57
+    },
+    {
+     "label": "师徒",
+     "value": 96
+    },
+    {
+     "label": "说服",
+     "value": 86
+    },
+    {
+     "label": "气场",
+     "value": 29
+    },
+    {
+     "label": "察言",
+     "value": 76
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "zhong_hua_xiao_zi_73803",
+   "name": "唐小龙",
+   "source": "中华小子",
+   "work_id": "zhong_hua_xiao_zi",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 87
+    },
+    {
+     "label": "少林",
+     "value": 51
+    },
+    {
+     "label": "师徒",
+     "value": 67
+    },
+    {
+     "label": "通感",
+     "value": 84
+    },
+    {
+     "label": "隐秘",
+     "value": 65
+    },
+    {
+     "label": "胆识",
+     "value": 78
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "zhong_hua_xiao_zi_73804",
+   "name": "陈小虎",
+   "source": "中华小子",
+   "work_id": "zhong_hua_xiao_zi",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "历练",
+     "value": 84
+    },
+    {
+     "label": "江湖",
+     "value": 26
+    },
+    {
+     "label": "分寸",
+     "value": 55
+    },
+    {
+     "label": "说服",
+     "value": 52
+    },
+    {
+     "label": "察言",
+     "value": 88
+    },
+    {
+     "label": "执念",
+     "value": 35
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "zhong_hua_xiao_zi_159800",
+   "name": "黑狐王",
+   "source": "中华小子",
+   "work_id": "zhong_hua_xiao_zi",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "历练",
+     "value": 98
+    },
+    {
+     "label": "江湖",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 65
+    },
+    {
+     "label": "静观",
+     "value": 73
+    },
+    {
+     "label": "感知",
+     "value": 59
+    },
+    {
+     "label": "气势",
+     "value": 37
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_14610",
+   "name": "刘昴星",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 96
+    },
+    {
+     "label": "创意",
+     "value": 85
+    },
+    {
+     "label": "对决",
+     "value": 64
+    },
+    {
+     "label": "食材",
+     "value": 74
+    },
+    {
+     "label": "专注",
+     "value": 58
+    },
+    {
+     "label": "精细",
+     "value": 78
+    }
+   ],
+   "total": 177,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_14611",
+   "name": "周梅丽",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 83
+    },
+    {
+     "label": "对决",
+     "value": 93
+    },
+    {
+     "label": "食材",
+     "value": 44
+    },
+    {
+     "label": "料理",
+     "value": 46
+    },
+    {
+     "label": "耐力",
+     "value": 76
+    },
+    {
+     "label": "直觉",
+     "value": 67
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_29215",
+   "name": "兰飞鸿",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 77
+    },
+    {
+     "label": "对决",
+     "value": 27
+    },
+    {
+     "label": "食材",
+     "value": 97
+    },
+    {
+     "label": "料理",
+     "value": 89
+    },
+    {
+     "label": "静观",
+     "value": 40
+    },
+    {
+     "label": "感知",
+     "value": 31
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71639",
+   "name": "四郎",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 96
+    },
+    {
+     "label": "火候",
+     "value": 85
+    },
+    {
+     "label": "对决",
+     "value": 74
+    },
+    {
+     "label": "分寸",
+     "value": 54
+    },
+    {
+     "label": "亲和",
+     "value": 58
+    },
+    {
+     "label": "说服",
+     "value": 57
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71640",
+   "name": "谢尔",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 95
+    },
+    {
+     "label": "料理",
+     "value": 33
+    },
+    {
+     "label": "火候",
+     "value": 88
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    },
+    {
+     "label": "执念",
+     "value": 31
+    },
+    {
+     "label": "通感",
+     "value": 48
+    }
+   ],
+   "total": 58,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71641",
+   "name": "里昂",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火候",
+     "value": 83
+    },
+    {
+     "label": "料理",
+     "value": 35
+    },
+    {
+     "label": "对决",
+     "value": 96
+    },
+    {
+     "label": "压迫感",
+     "value": 78
+    },
+    {
+     "label": "直觉",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71642",
+   "name": "周瑜",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "创意",
+     "value": 79
+    },
+    {
+     "label": "对决",
+     "value": 25
+    },
+    {
+     "label": "食材",
+     "value": 74
+    },
+    {
+     "label": "料理",
+     "value": 96
+    },
+    {
+     "label": "计算",
+     "value": 85
+    },
+    {
+     "label": "洞察",
+     "value": 68
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71643",
+   "name": "罗鋈",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 71
+    },
+    {
+     "label": "火候",
+     "value": 28
+    },
+    {
+     "label": "料理",
+     "value": 83
+    },
+    {
+     "label": "耐力",
+     "value": 74
+    },
+    {
+     "label": "爆发力",
+     "value": 68
+    },
+    {
+     "label": "胆识",
+     "value": 88
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71644",
+   "name": "绍安",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "食材",
+     "value": 95
+    },
+    {
+     "label": "对决",
+     "value": 41
+    },
+    {
+     "label": "创意",
+     "value": 91
+    },
+    {
+     "label": "火候",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 40
+    },
+    {
+     "label": "平衡",
+     "value": 56
+    }
+   ],
+   "total": 102,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71645",
+   "name": "香",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "刀工",
+     "value": 37
+    },
+    {
+     "label": "料理",
+     "value": 27
+    },
+    {
+     "label": "食材",
+     "value": 76
+    },
+    {
+     "label": "对决",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 46
+    },
+    {
+     "label": "气场",
+     "value": 97
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71646",
+   "name": "唐三杰",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "对决",
+     "value": 75
+    },
+    {
+     "label": "料理",
+     "value": 92
+    },
+    {
+     "label": "火候",
+     "value": 73
+    },
+    {
+     "label": "预兆",
+     "value": 50
+    },
+    {
+     "label": "隐秘",
+     "value": 98
+    },
+    {
+     "label": "灵觉",
+     "value": 76
+    }
+   ],
+   "total": 160,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "chuuka_ichiban_71647",
+   "name": "李恩",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 84
+    },
+    {
+     "label": "创意",
+     "value": 52
+    },
+    {
+     "label": "胆识",
+     "value": 37
+    },
+    {
+     "label": "压迫感",
+     "value": 80
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    },
+    {
+     "label": "记忆",
+     "value": 76
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "chuuka_ichiban_119116",
+   "name": "刘珂玲",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "食材",
+     "value": 29
+    },
+    {
+     "label": "料理",
+     "value": 95
+    },
+    {
+     "label": "刀工",
+     "value": 44
+    },
+    {
+     "label": "火候",
+     "value": 32
+    },
+    {
+     "label": "记忆",
+     "value": 89
+    },
+    {
+     "label": "布局",
+     "value": 80
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "chuuka_ichiban_119118",
+   "name": "派",
+   "source": "中华小当家",
+   "work_id": "chuuka_ichiban",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "料理",
+     "value": 34
+    },
+    {
+     "label": "对决",
+     "value": 35
+    },
+    {
+     "label": "火候",
+     "value": 97
+    },
+    {
+     "label": "气势",
+     "value": 78
+    },
+    {
+     "label": "爆发力",
+     "value": 88
+    },
+    {
+     "label": "直觉",
+     "value": 41
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "china_tales_122894",
+   "name": "小猪妖",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "人情",
+     "value": 88
+    },
+    {
+     "label": "水墨",
+     "value": 52
+    },
+    {
+     "label": "乡土",
+     "value": 39
+    },
+    {
+     "label": "胆识",
+     "value": 25
+    },
+    {
+     "label": "直觉",
+     "value": 30
+    },
+    {
+     "label": "布局",
+     "value": 80
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "china_tales_122901",
+   "name": "货郎",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 35
+    },
+    {
+     "label": "乡土",
+     "value": 87
+    },
+    {
+     "label": "奇谭",
+     "value": 96
+    },
+    {
+     "label": "水墨",
+     "value": 32
+    },
+    {
+     "label": "灵觉",
+     "value": 66
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    }
+   ],
+   "total": 179,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "china_tales_122902",
+   "name": "？",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "因果",
+     "value": 28
+    },
+    {
+     "label": "妖怪",
+     "value": 51
+    },
+    {
+     "label": "奇谭",
+     "value": 82
+    },
+    {
+     "label": "韧性",
+     "value": 54
+    },
+    {
+     "label": "沉稳",
+     "value": 93
+    },
+    {
+     "label": "抗压",
+     "value": 48
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "china_tales_124285",
+   "name": "林林",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 53
+    },
+    {
+     "label": "因果",
+     "value": 91
+    },
+    {
+     "label": "奇谭",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 39
+    },
+    {
+     "label": "灵觉",
+     "value": 35
+    },
+    {
+     "label": "隐秘",
+     "value": 69
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "china_tales_124286",
+   "name": "小虎",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "水墨",
+     "value": 79
+    },
+    {
+     "label": "妖怪",
+     "value": 89
+    },
+    {
+     "label": "亲和",
+     "value": 56
+    },
+    {
+     "label": "分寸",
+     "value": 69
+    },
+    {
+     "label": "义气",
+     "value": 45
+    },
+    {
+     "label": "沉稳",
+     "value": 85
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_124290",
+   "name": "我",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "因果",
+     "value": 41
+    },
+    {
+     "label": "水墨",
+     "value": 78
+    },
+    {
+     "label": "奇谭",
+     "value": 93
+    },
+    {
+     "label": "乡土",
+     "value": 54
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    },
+    {
+     "label": "执念",
+     "value": 88
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_124322",
+   "name": "小满",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "水墨",
+     "value": 97
+    },
+    {
+     "label": "因果",
+     "value": 66
+    },
+    {
+     "label": "人情",
+     "value": 93
+    },
+    {
+     "label": "妖怪",
+     "value": 29
+    },
+    {
+     "label": "压迫感",
+     "value": 62
+    },
+    {
+     "label": "气势",
+     "value": 31
+    }
+   ],
+   "total": 99,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_125613",
+   "name": "阿光",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "乡土",
+     "value": 45
+    },
+    {
+     "label": "水墨",
+     "value": 55
+    },
+    {
+     "label": "人情",
+     "value": 62
+    },
+    {
+     "label": "通感",
+     "value": 41
+    },
+    {
+     "label": "感知",
+     "value": 82
+    },
+    {
+     "label": "灵觉",
+     "value": 82
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_125614",
+   "name": "81199",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "奇谭",
+     "value": 93
+    },
+    {
+     "label": "乡土",
+     "value": 55
+    },
+    {
+     "label": "妖怪",
+     "value": 92
+    },
+    {
+     "label": "人情",
+     "value": 52
+    },
+    {
+     "label": "洞察",
+     "value": 55
+    },
+    {
+     "label": "谈判",
+     "value": 32
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_125616",
+   "name": "杨大爷",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "水墨",
+     "value": 89
+    },
+    {
+     "label": "人情",
+     "value": 35
+    },
+    {
+     "label": "乡土",
+     "value": 33
+    },
+    {
+     "label": "气场",
+     "value": 27
+    },
+    {
+     "label": "分寸",
+     "value": 84
+    },
+    {
+     "label": "执念",
+     "value": 70
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_125617",
+   "name": "王小顺",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 76
+    },
+    {
+     "label": "乡土",
+     "value": 82
+    },
+    {
+     "label": "奇谭",
+     "value": 51
+    },
+    {
+     "label": "水墨",
+     "value": 35
+    },
+    {
+     "label": "执念",
+     "value": 54
+    },
+    {
+     "label": "忍耐",
+     "value": 83
+    }
+   ],
+   "total": 103,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_125618",
+   "name": "玉兔",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "乡土",
+     "value": 31
+    },
+    {
+     "label": "因果",
+     "value": 61
+    },
+    {
+     "label": "韧性",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 41
+    },
+    {
+     "label": "预兆",
+     "value": 27
+    },
+    {
+     "label": "隐秘",
+     "value": 96
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_122895",
+   "name": "乌鸦怪",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "水墨",
+     "value": 94
+    },
+    {
+     "label": "奇谭",
+     "value": 60
+    },
+    {
+     "label": "乡土",
+     "value": 43
+    },
+    {
+     "label": "妖怪",
+     "value": 35
+    },
+    {
+     "label": "手法",
+     "value": 40
+    },
+    {
+     "label": "平衡",
+     "value": 90
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "china_tales_122896",
+   "name": "熊教头",
+   "source": "中国奇谭",
+   "work_id": "china_tales",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 55
+    },
+    {
+     "label": "奇谭",
+     "value": 92
+    },
+    {
+     "label": "因果",
+     "value": 43
+    },
+    {
+     "label": "洞察",
+     "value": 42
+    },
+    {
+     "label": "计算",
+     "value": 60
+    },
+    {
+     "label": "应变",
+     "value": 96
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "kochikame_1403",
+   "name": "両津勘吉",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 46
+    },
+    {
+     "label": "摩托",
+     "value": 38
+    },
+    {
+     "label": "巡查",
+     "value": 94
+    },
+    {
+     "label": "整活",
+     "value": 29
+    },
+    {
+     "label": "记忆",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 95
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_1404",
+   "name": "中川圭一",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 91
+    },
+    {
+     "label": "整活",
+     "value": 66
+    },
+    {
+     "label": "气势",
+     "value": 74
+    },
+    {
+     "label": "胆识",
+     "value": 67
+    },
+    {
+     "label": "爆发力",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 36
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_1405",
+   "name": "秋本·凯瑟琳·丽子",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "巡查",
+     "value": 70
+    },
+    {
+     "label": "摩托",
+     "value": 51
+    },
+    {
+     "label": "搞笑",
+     "value": 90
+    },
+    {
+     "label": "破案",
+     "value": 46
+    },
+    {
+     "label": "分寸",
+     "value": 46
+    },
+    {
+     "label": "说服",
+     "value": 83
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_27112",
+   "name": "大原大次郎",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 37
+    },
+    {
+     "label": "街坊",
+     "value": 82
+    },
+    {
+     "label": "破案",
+     "value": 43
+    },
+    {
+     "label": "搞笑",
+     "value": 58
+    },
+    {
+     "label": "忍耐",
+     "value": 94
+    },
+    {
+     "label": "恢复",
+     "value": 66
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118030",
+   "name": "寺井洋一",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 85
+    },
+    {
+     "label": "整活",
+     "value": 33
+    },
+    {
+     "label": "胆识",
+     "value": 56
+    },
+    {
+     "label": "压迫感",
+     "value": 61
+    },
+    {
+     "label": "耐力",
+     "value": 27
+    },
+    {
+     "label": "计算",
+     "value": 84
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118031",
+   "name": "本田速人",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "破案",
+     "value": 73
+    },
+    {
+     "label": "巡查",
+     "value": 42
+    },
+    {
+     "label": "亲和",
+     "value": 49
+    },
+    {
+     "label": "分寸",
+     "value": 59
+    },
+    {
+     "label": "义气",
+     "value": 85
+    },
+    {
+     "label": "执念",
+     "value": 82
+    }
+   ],
+   "total": 164,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118032",
+   "name": "麻里爱",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托",
+     "value": 27
+    },
+    {
+     "label": "整活",
+     "value": 70
+    },
+    {
+     "label": "破案",
+     "value": 40
+    },
+    {
+     "label": "说服",
+     "value": 54
+    },
+    {
+     "label": "察言",
+     "value": 92
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118033",
+   "name": "清正奈绪子",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "巡查",
+     "value": 66
+    },
+    {
+     "label": "街坊",
+     "value": 74
+    },
+    {
+     "label": "搞笑",
+     "value": 85
+    },
+    {
+     "label": "气势",
+     "value": 27
+    },
+    {
+     "label": "爆发力",
+     "value": 45
+    },
+    {
+     "label": "直觉",
+     "value": 98
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118034",
+   "name": "小野小町",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "巡查",
+     "value": 46
+    },
+    {
+     "label": "整活",
+     "value": 97
+    },
+    {
+     "label": "街坊",
+     "value": 52
+    },
+    {
+     "label": "破案",
+     "value": 89
+    },
+    {
+     "label": "恢复",
+     "value": 26
+    },
+    {
+     "label": "韧性",
+     "value": 55
+    }
+   ],
+   "total": 101,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118035",
+   "name": "左近寺龙之介",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托",
+     "value": 27
+    },
+    {
+     "label": "搞笑",
+     "value": 56
+    },
+    {
+     "label": "破案",
+     "value": 75
+    },
+    {
+     "label": "街坊",
+     "value": 90
+    },
+    {
+     "label": "节奏",
+     "value": 26
+    },
+    {
+     "label": "精细",
+     "value": 96
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "kochikame_118036",
+   "name": "西乡波尔波",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "破案",
+     "value": 35
+    },
+    {
+     "label": "搞笑",
+     "value": 71
+    },
+    {
+     "label": "摩托",
+     "value": 77
+    },
+    {
+     "label": "巡查",
+     "value": 58
+    },
+    {
+     "label": "忍耐",
+     "value": 97
+    },
+    {
+     "label": "沉稳",
+     "value": 94
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "kochikame_118037",
+   "name": "日暮熟睡男",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托",
+     "value": 76
+    },
+    {
+     "label": "街坊",
+     "value": 80
+    },
+    {
+     "label": "直觉",
+     "value": 92
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "布局",
+     "value": 62
+    },
+    {
+     "label": "谈判",
+     "value": 38
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "kochikame_118038",
+   "name": "屯田五目须",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "摩托",
+     "value": 86
+    },
+    {
+     "label": "整活",
+     "value": 68
+    },
+    {
+     "label": "破案",
+     "value": 91
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    },
+    {
+     "label": "韧性",
+     "value": 67
+    },
+    {
+     "label": "抗压",
+     "value": 61
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "kochikame_118039",
+   "name": "拟宝珠缠",
+   "source": "乌龙派出所",
+   "work_id": "kochikame",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "搞笑",
+     "value": 33
+    },
+    {
+     "label": "摩托",
+     "value": 67
+    },
+    {
+     "label": "巡查",
+     "value": 35
+    },
+    {
+     "label": "整活",
+     "value": 44
+    },
+    {
+     "label": "静观",
+     "value": 97
+    },
+    {
+     "label": "通感",
+     "value": 96
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  }
+ ]
+}

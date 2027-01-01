@@ -1,0 +1,3593 @@
+{
+ "pack": "pack-026",
+ "cards": [
+  {
+   "id": "noblesse_85372",
+   "name": "卡迪斯",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 32
+    },
+    {
+     "label": "贵族",
+     "value": 65
+    },
+    {
+     "label": "战斗",
+     "value": 95
+    },
+    {
+     "label": "通感",
+     "value": 98
+    },
+    {
+     "label": "预兆",
+     "value": 78
+    },
+    {
+     "label": "灵觉",
+     "value": 28
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_85374",
+   "name": "弗兰肯斯坦",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "血族",
+     "value": 77
+    },
+    {
+     "label": "力量",
+     "value": 59
+    },
+    {
+     "label": "血脉",
+     "value": 25
+    },
+    {
+     "label": "计算",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 98
+    },
+    {
+     "label": "洞察",
+     "value": 35
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_38709",
+   "name": "한신우 / 田代裕介",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "贵族",
+     "value": 90
+    },
+    {
+     "label": "战斗",
+     "value": 98
+    },
+    {
+     "label": "守护",
+     "value": 75
+    },
+    {
+     "label": "预兆",
+     "value": 42
+    },
+    {
+     "label": "感知",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_38710",
+   "name": "우익한 / 加瀬学",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血族",
+     "value": 90
+    },
+    {
+     "label": "力量",
+     "value": 56
+    },
+    {
+     "label": "血脉",
+     "value": 38
+    },
+    {
+     "label": "抗压",
+     "value": 66
+    },
+    {
+     "label": "沉稳",
+     "value": 43
+    },
+    {
+     "label": "韧性",
+     "value": 80
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_38712",
+   "name": "艾姆21",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 38
+    },
+    {
+     "label": "血族",
+     "value": 65
+    },
+    {
+     "label": "爆发力",
+     "value": 26
+    },
+    {
+     "label": "气势",
+     "value": 39
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 89
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_85375",
+   "name": "雷吉斯·兰德格尔",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "力量",
+     "value": 88
+    },
+    {
+     "label": "血族",
+     "value": 35
+    },
+    {
+     "label": "血脉",
+     "value": 29
+    },
+    {
+     "label": "隐秘",
+     "value": 89
+    },
+    {
+     "label": "通感",
+     "value": 77
+    },
+    {
+     "label": "胆识",
+     "value": 77
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_85376",
+   "name": "塞拉·洛伊亚德",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血族",
+     "value": 68
+    },
+    {
+     "label": "力量",
+     "value": 36
+    },
+    {
+     "label": "血脉",
+     "value": 86
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "谈判",
+     "value": 65
+    },
+    {
+     "label": "布局",
+     "value": 54
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_85377",
+   "name": "陶奥",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "守护",
+     "value": 85
+    },
+    {
+     "label": "贵族",
+     "value": 70
+    },
+    {
+     "label": "战斗",
+     "value": 38
+    },
+    {
+     "label": "气场",
+     "value": 77
+    },
+    {
+     "label": "义气",
+     "value": 80
+    },
+    {
+     "label": "亲和",
+     "value": 94
+    }
+   ],
+   "total": 116,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "noblesse_85378",
+   "name": "泷雄",
+   "source": "大贵族",
+   "work_id": "noblesse",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "血脉",
+     "value": 90
+    },
+    {
+     "label": "贵族",
+     "value": 51
+    },
+    {
+     "label": "直觉",
+     "value": 38
+    },
+    {
+     "label": "耐力",
+     "value": 28
+    },
+    {
+     "label": "爆发力",
+     "value": 95
+    },
+    {
+     "label": "洞察",
+     "value": 28
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "janggeum_dream_26214",
+   "name": "徐长今",
+   "source": "大长今",
+   "work_id": "janggeum_dream",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "医术",
+     "value": 48
+    },
+    {
+     "label": "坚韧",
+     "value": 86
+    },
+    {
+     "label": "宫廷",
+     "value": 46
+    },
+    {
+     "label": "医女",
+     "value": 44
+    },
+    {
+     "label": "直觉",
+     "value": 40
+    },
+    {
+     "label": "压迫感",
+     "value": 93
+    }
+   ],
+   "total": 92,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "gurren_lagann_2352",
+   "name": "卡米那",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 88
+    },
+    {
+     "label": "气势",
+     "value": 76
+    },
+    {
+     "label": "合体",
+     "value": 47
+    },
+    {
+     "label": "热血",
+     "value": 33
+    },
+    {
+     "label": "直觉",
+     "value": 79
+    },
+    {
+     "label": "压迫感",
+     "value": 86
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2353",
+   "name": "西蒙",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "热血",
+     "value": 96
+    },
+    {
+     "label": "气势",
+     "value": 88
+    },
+    {
+     "label": "螺旋",
+     "value": 32
+    },
+    {
+     "label": "隐秘",
+     "value": 75
+    },
+    {
+     "label": "灵觉",
+     "value": 78
+    },
+    {
+     "label": "感知",
+     "value": 77
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2354",
+   "name": "庸子·利特纳",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "热血",
+     "value": 32
+    },
+    {
+     "label": "钻头",
+     "value": 40
+    },
+    {
+     "label": "螺旋",
+     "value": 72
+    },
+    {
+     "label": "宇宙",
+     "value": 90
+    },
+    {
+     "label": "爆发力",
+     "value": 89
+    },
+    {
+     "label": "胆识",
+     "value": 73
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2355",
+   "name": "妮亚·缇佩林",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "螺旋",
+     "value": 92
+    },
+    {
+     "label": "热血",
+     "value": 48
+    },
+    {
+     "label": "气势",
+     "value": 37
+    },
+    {
+     "label": "记忆",
+     "value": 72
+    },
+    {
+     "label": "应变",
+     "value": 50
+    },
+    {
+     "label": "布局",
+     "value": 87
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2356",
+   "name": "罗修·阿达伊",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "螺旋",
+     "value": 25
+    },
+    {
+     "label": "合体",
+     "value": 68
+    },
+    {
+     "label": "执念",
+     "value": 92
+    },
+    {
+     "label": "沉稳",
+     "value": 56
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    },
+    {
+     "label": "感知",
+     "value": 57
+    }
+   ],
+   "total": 129,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2392",
+   "name": "基坦·巴奇卡",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气势",
+     "value": 70
+    },
+    {
+     "label": "螺旋",
+     "value": 67
+    },
+    {
+     "label": "热血",
+     "value": 72
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 26
+    },
+    {
+     "label": "应变",
+     "value": 42
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2398",
+   "name": "基侬·巴奇卡",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 75
+    },
+    {
+     "label": "钻头",
+     "value": 97
+    },
+    {
+     "label": "合体",
+     "value": 90
+    },
+    {
+     "label": "分寸",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 53
+    },
+    {
+     "label": "察言",
+     "value": 34
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2945",
+   "name": "维拉尔",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 30
+    },
+    {
+     "label": "螺旋",
+     "value": 89
+    },
+    {
+     "label": "钻头",
+     "value": 39
+    },
+    {
+     "label": "热血",
+     "value": 94
+    },
+    {
+     "label": "直觉",
+     "value": 41
+    },
+    {
+     "label": "耐力",
+     "value": 70
+    }
+   ],
+   "total": 163,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2972",
+   "name": "达莉·阿达伊",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "热血",
+     "value": 57
+    },
+    {
+     "label": "宇宙",
+     "value": 85
+    },
+    {
+     "label": "胆识",
+     "value": 34
+    },
+    {
+     "label": "爆发力",
+     "value": 66
+    },
+    {
+     "label": "耐力",
+     "value": 71
+    },
+    {
+     "label": "布局",
+     "value": 83
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2974",
+   "name": "基米·阿达伊",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "热血",
+     "value": 61
+    },
+    {
+     "label": "钻头",
+     "value": 58
+    },
+    {
+     "label": "螺旋",
+     "value": 89
+    },
+    {
+     "label": "宇宙",
+     "value": 82
+    },
+    {
+     "label": "压迫感",
+     "value": 79
+    },
+    {
+     "label": "气势",
+     "value": 66
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "gurren_lagann_2975",
+   "name": "奇亚尔·巴奇卡",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "螺旋",
+     "value": 60
+    },
+    {
+     "label": "气势",
+     "value": 44
+    },
+    {
+     "label": "热血",
+     "value": 56
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "韧性",
+     "value": 96
+    },
+    {
+     "label": "忍耐",
+     "value": 35
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "gurren_lagann_2976",
+   "name": "奇优·巴奇卡",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 45
+    },
+    {
+     "label": "螺旋",
+     "value": 38
+    },
+    {
+     "label": "胆识",
+     "value": 37
+    },
+    {
+     "label": "爆发力",
+     "value": 44
+    },
+    {
+     "label": "耐力",
+     "value": 83
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "gurren_lagann_2977",
+   "name": "达雅卡·利特纳",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 92
+    },
+    {
+     "label": "钻头",
+     "value": 51
+    },
+    {
+     "label": "宇宙",
+     "value": 67
+    },
+    {
+     "label": "察言",
+     "value": 56
+    },
+    {
+     "label": "气场",
+     "value": 91
+    },
+    {
+     "label": "说服",
+     "value": 69
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "gurren_lagann_2981",
+   "name": "阿迪涅",
+   "source": "天元突破红莲螺岩",
+   "work_id": "gurren_lagann",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "气势",
+     "value": 32
+    },
+    {
+     "label": "钻头",
+     "value": 55
+    },
+    {
+     "label": "忍耐",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 90
+    },
+    {
+     "label": "执念",
+     "value": 28
+    },
+    {
+     "label": "隐秘",
+     "value": 65
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_59544",
+   "name": "卫庄",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 64
+    },
+    {
+     "label": "朝堂",
+     "value": 98
+    },
+    {
+     "label": "乐舞",
+     "value": 68
+    },
+    {
+     "label": "亲和",
+     "value": 47
+    },
+    {
+     "label": "分寸",
+     "value": 57
+    },
+    {
+     "label": "义气",
+     "value": 88
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_77126",
+   "name": "张良",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "朝堂",
+     "value": 49
+    },
+    {
+     "label": "江湖",
+     "value": 38
+    },
+    {
+     "label": "剑术",
+     "value": 91
+    },
+    {
+     "label": "权谋",
+     "value": 53
+    },
+    {
+     "label": "布局",
+     "value": 84
+    },
+    {
+     "label": "计算",
+     "value": 61
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_86069",
+   "name": "紫女",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "刺客",
+     "value": 41
+    },
+    {
+     "label": "剑术",
+     "value": 75
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "平衡",
+     "value": 75
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    },
+    {
+     "label": "亲和",
+     "value": 80
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_20963",
+   "name": "盖聂",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐舞",
+     "value": 65
+    },
+    {
+     "label": "江湖",
+     "value": 74
+    },
+    {
+     "label": "专注",
+     "value": 64
+    },
+    {
+     "label": "节奏",
+     "value": 91
+    },
+    {
+     "label": "精细",
+     "value": 83
+    },
+    {
+     "label": "分寸",
+     "value": 73
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_55668",
+   "name": "司徒万里",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐舞",
+     "value": 83
+    },
+    {
+     "label": "权谋",
+     "value": 48
+    },
+    {
+     "label": "剑术",
+     "value": 73
+    },
+    {
+     "label": "江湖",
+     "value": 51
+    },
+    {
+     "label": "记忆",
+     "value": 93
+    },
+    {
+     "label": "布局",
+     "value": 42
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_77127",
+   "name": "白凤",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "江湖",
+     "value": 64
+    },
+    {
+     "label": "剑术",
+     "value": 31
+    },
+    {
+     "label": "权谋",
+     "value": 39
+    },
+    {
+     "label": "乐舞",
+     "value": 79
+    },
+    {
+     "label": "洞察",
+     "value": 89
+    },
+    {
+     "label": "布局",
+     "value": 88
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_86408",
+   "name": "李斯",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乐舞",
+     "value": 76
+    },
+    {
+     "label": "朝堂",
+     "value": 29
+    },
+    {
+     "label": "剑术",
+     "value": 67
+    },
+    {
+     "label": "应变",
+     "value": 95
+    },
+    {
+     "label": "谈判",
+     "value": 73
+    },
+    {
+     "label": "节奏",
+     "value": 95
+    }
+   ],
+   "total": 122,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_115237",
+   "name": "焰灵姬",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 34
+    },
+    {
+     "label": "朝堂",
+     "value": 84
+    },
+    {
+     "label": "乐舞",
+     "value": 76
+    },
+    {
+     "label": "预兆",
+     "value": 74
+    },
+    {
+     "label": "灵觉",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 68
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "tian_xing_jiu_ge_127469",
+   "name": "燕丹",
+   "source": "天行九歌",
+   "work_id": "tian_xing_jiu_ge",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "朝堂",
+     "value": 43
+    },
+    {
+     "label": "剑术",
+     "value": 53
+    },
+    {
+     "label": "乐舞",
+     "value": 85
+    },
+    {
+     "label": "压迫感",
+     "value": 38
+    },
+    {
+     "label": "气势",
+     "value": 58
+    },
+    {
+     "label": "胆识",
+     "value": 92
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_23248",
+   "name": "丹迪",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 78
+    },
+    {
+     "label": "率性",
+     "value": 79
+    },
+    {
+     "label": "抗压",
+     "value": 32
+    },
+    {
+     "label": "执念",
+     "value": 44
+    },
+    {
+     "label": "预兆",
+     "value": 94
+    },
+    {
+     "label": "通感",
+     "value": 70
+    }
+   ],
+   "total": 77,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_23249",
+   "name": "QT",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "追猎",
+     "value": 59
+    },
+    {
+     "label": "整活",
+     "value": 93
+    },
+    {
+     "label": "宇宙",
+     "value": 75
+    },
+    {
+     "label": "飞船",
+     "value": 54
+    },
+    {
+     "label": "执念",
+     "value": 86
+    },
+    {
+     "label": "沉稳",
+     "value": 59
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_23250",
+   "name": "喵",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "整活",
+     "value": 58
+    },
+    {
+     "label": "宇宙",
+     "value": 89
+    },
+    {
+     "label": "飞船",
+     "value": 49
+    },
+    {
+     "label": "率性",
+     "value": 64
+    },
+    {
+     "label": "感知",
+     "value": 90
+    },
+    {
+     "label": "灵觉",
+     "value": 59
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_24070",
+   "name": "凝胶博士",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 58
+    },
+    {
+     "label": "率性",
+     "value": 35
+    },
+    {
+     "label": "追猎",
+     "value": 83
+    },
+    {
+     "label": "恢复",
+     "value": 84
+    },
+    {
+     "label": "忍耐",
+     "value": 54
+    },
+    {
+     "label": "执念",
+     "value": 64
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_24071",
+   "name": "蜜蜂",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "追猎",
+     "value": 62
+    },
+    {
+     "label": "率性",
+     "value": 56
+    },
+    {
+     "label": "宇宙",
+     "value": 92
+    },
+    {
+     "label": "谈判",
+     "value": 90
+    },
+    {
+     "label": "洞察",
+     "value": 74
+    },
+    {
+     "label": "布局",
+     "value": 33
+    }
+   ],
+   "total": 180,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_24072",
+   "name": "哈妮",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞船",
+     "value": 84
+    },
+    {
+     "label": "外星",
+     "value": 84
+    },
+    {
+     "label": "整活",
+     "value": 35
+    },
+    {
+     "label": "节奏",
+     "value": 78
+    },
+    {
+     "label": "精细",
+     "value": 41
+    },
+    {
+     "label": "手法",
+     "value": 42
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_24073",
+   "name": "斯嘉丽",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞船",
+     "value": 98
+    },
+    {
+     "label": "率性",
+     "value": 64
+    },
+    {
+     "label": "外星",
+     "value": 31
+    },
+    {
+     "label": "追猎",
+     "value": 86
+    },
+    {
+     "label": "执念",
+     "value": 30
+    },
+    {
+     "label": "抗压",
+     "value": 44
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "space_dandy_28999",
+   "name": "玛米塔斯",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "外星",
+     "value": 76
+    },
+    {
+     "label": "率性",
+     "value": 54
+    },
+    {
+     "label": "飞船",
+     "value": 96
+    },
+    {
+     "label": "宇宙",
+     "value": 58
+    },
+    {
+     "label": "记忆",
+     "value": 45
+    },
+    {
+     "label": "布局",
+     "value": 59
+    }
+   ],
+   "total": 84,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29000",
+   "name": "幻之拉面店店长",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 47
+    },
+    {
+     "label": "整活",
+     "value": 50
+    },
+    {
+     "label": "追猎",
+     "value": 77
+    },
+    {
+     "label": "外星",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 80
+    },
+    {
+     "label": "谈判",
+     "value": 38
+    }
+   ],
+   "total": 73,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29001",
+   "name": "拉基星人A",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "追猎",
+     "value": 76
+    },
+    {
+     "label": "飞船",
+     "value": 57
+    },
+    {
+     "label": "节奏",
+     "value": 35
+    },
+    {
+     "label": "专注",
+     "value": 86
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    },
+    {
+     "label": "义气",
+     "value": 87
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29002",
+   "name": "阿德莉",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "率性",
+     "value": 65
+    },
+    {
+     "label": "追猎",
+     "value": 98
+    },
+    {
+     "label": "宇宙",
+     "value": 94
+    },
+    {
+     "label": "预兆",
+     "value": 80
+    },
+    {
+     "label": "感知",
+     "value": 30
+    },
+    {
+     "label": "压迫感",
+     "value": 38
+    }
+   ],
+   "total": 147,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29003",
+   "name": "阿德莉的祖父",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "飞船",
+     "value": 82
+    },
+    {
+     "label": "宇宙",
+     "value": 89
+    },
+    {
+     "label": "整活",
+     "value": 48
+    },
+    {
+     "label": "追猎",
+     "value": 52
+    },
+    {
+     "label": "直觉",
+     "value": 75
+    },
+    {
+     "label": "耐力",
+     "value": 40
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29004",
+   "name": "斯蒂尔顿星人",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "外星",
+     "value": 83
+    },
+    {
+     "label": "飞船",
+     "value": 35
+    },
+    {
+     "label": "整活",
+     "value": 91
+    },
+    {
+     "label": "灵觉",
+     "value": 79
+    },
+    {
+     "label": "预兆",
+     "value": 32
+    },
+    {
+     "label": "通感",
+     "value": 66
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "space_dandy_29005",
+   "name": "拉基星人B",
+   "source": "太空丹迪",
+   "work_id": "space_dandy",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 92
+    },
+    {
+     "label": "整活",
+     "value": 29
+    },
+    {
+     "label": "追猎",
+     "value": 26
+    },
+    {
+     "label": "外星",
+     "value": 56
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "沉稳",
+     "value": 76
+    }
+   ],
+   "total": 110,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1677",
+   "name": "黑沼爽子",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 64
+    },
+    {
+     "label": "爽朗",
+     "value": 37
+    },
+    {
+     "label": "忍耐",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 95
+    },
+    {
+     "label": "隐秘",
+     "value": 74
+    },
+    {
+     "label": "通感",
+     "value": 84
+    }
+   ],
+   "total": 68,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1678",
+   "name": "风早翔太",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "误会",
+     "value": 60
+    },
+    {
+     "label": "爽朗",
+     "value": 96
+    },
+    {
+     "label": "心动",
+     "value": 25
+    },
+    {
+     "label": "成长",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 72
+    },
+    {
+     "label": "忍耐",
+     "value": 92
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1679",
+   "name": "矢野绫音",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 83
+    },
+    {
+     "label": "友情",
+     "value": 71
+    },
+    {
+     "label": "爽朗",
+     "value": 78
+    },
+    {
+     "label": "亲和",
+     "value": 37
+    },
+    {
+     "label": "察言",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 98
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1680",
+   "name": "吉田千鹤",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "误会",
+     "value": 78
+    },
+    {
+     "label": "告白",
+     "value": 53
+    },
+    {
+     "label": "心动",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 74
+    },
+    {
+     "label": "气场",
+     "value": 60
+    },
+    {
+     "label": "说服",
+     "value": 83
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1681",
+   "name": "真田龙",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 97
+    },
+    {
+     "label": "友情",
+     "value": 98
+    },
+    {
+     "label": "误会",
+     "value": 63
+    },
+    {
+     "label": "爽朗",
+     "value": 40
+    },
+    {
+     "label": "察言",
+     "value": 29
+    },
+    {
+     "label": "分寸",
+     "value": 72
+    }
+   ],
+   "total": 143,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_1682",
+   "name": "胡桃泽梅",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 82
+    },
+    {
+     "label": "误会",
+     "value": 84
+    },
+    {
+     "label": "心动",
+     "value": 29
+    },
+    {
+     "label": "执念",
+     "value": 42
+    },
+    {
+     "label": "抗压",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 26
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_10665",
+   "name": "荒井一市",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "误会",
+     "value": 94
+    },
+    {
+     "label": "心动",
+     "value": 37
+    },
+    {
+     "label": "告白",
+     "value": 86
+    },
+    {
+     "label": "专注",
+     "value": 38
+    },
+    {
+     "label": "精细",
+     "value": 45
+    },
+    {
+     "label": "平衡",
+     "value": 28
+    }
+   ],
+   "total": 185,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_11243",
+   "name": "远藤朋美",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 92
+    },
+    {
+     "label": "成长",
+     "value": 90
+    },
+    {
+     "label": "爽朗",
+     "value": 66
+    },
+    {
+     "label": "执念",
+     "value": 70
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    },
+    {
+     "label": "忍耐",
+     "value": 34
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_49081",
+   "name": "真田彻",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "爽朗",
+     "value": 85
+    },
+    {
+     "label": "友情",
+     "value": 36
+    },
+    {
+     "label": "成长",
+     "value": 43
+    },
+    {
+     "label": "预兆",
+     "value": 93
+    },
+    {
+     "label": "灵觉",
+     "value": 25
+    },
+    {
+     "label": "通感",
+     "value": 28
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_49082",
+   "name": "城之内宗一",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "心动",
+     "value": 35
+    },
+    {
+     "label": "友情",
+     "value": 52
+    },
+    {
+     "label": "分寸",
+     "value": 52
+    },
+    {
+     "label": "察言",
+     "value": 84
+    },
+    {
+     "label": "说服",
+     "value": 91
+    },
+    {
+     "label": "沉稳",
+     "value": 79
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_57447",
+   "name": "高桥千草",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 37
+    },
+    {
+     "label": "告白",
+     "value": 97
+    },
+    {
+     "label": "成长",
+     "value": 77
+    },
+    {
+     "label": "心动",
+     "value": 80
+    },
+    {
+     "label": "说服",
+     "value": 93
+    },
+    {
+     "label": "亲和",
+     "value": 68
+    }
+   ],
+   "total": 83,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_155914",
+   "name": "平野依里子",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "告白",
+     "value": 89
+    },
+    {
+     "label": "友情",
+     "value": 39
+    },
+    {
+     "label": "误会",
+     "value": 97
+    },
+    {
+     "label": "爽朗",
+     "value": 47
+    },
+    {
+     "label": "洞察",
+     "value": 53
+    },
+    {
+     "label": "谈判",
+     "value": 42
+    }
+   ],
+   "total": 76,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_155915",
+   "name": "诗乃",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "友情",
+     "value": 29
+    },
+    {
+     "label": "告白",
+     "value": 37
+    },
+    {
+     "label": "成长",
+     "value": 94
+    },
+    {
+     "label": "心动",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 67
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "kimi_ni_todoke_155919",
+   "name": "黑沼阳子",
+   "source": "好想告诉你",
+   "work_id": "kimi_ni_todoke",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "成长",
+     "value": 59
+    },
+    {
+     "label": "友情",
+     "value": 70
+    },
+    {
+     "label": "爽朗",
+     "value": 34
+    },
+    {
+     "label": "恢复",
+     "value": 95
+    },
+    {
+     "label": "韧性",
+     "value": 98
+    },
+    {
+     "label": "静观",
+     "value": 55
+    }
+   ],
+   "total": 63,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "yokai_watch_28653",
+   "name": "地缚猫",
+   "source": "妖怪手表",
+   "work_id": "yokai_watch",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "手表",
+     "value": 90
+    },
+    {
+     "label": "妖怪",
+     "value": 46
+    },
+    {
+     "label": "收集",
+     "value": 65
+    },
+    {
+     "label": "谜题",
+     "value": 86
+    },
+    {
+     "label": "静观",
+     "value": 64
+    },
+    {
+     "label": "隐秘",
+     "value": 29
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "yokai_watch_41923",
+   "name": "天野景太",
+   "source": "妖怪手表",
+   "work_id": "yokai_watch",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "谜题",
+     "value": 64
+    },
+    {
+     "label": "妖怪",
+     "value": 33
+    },
+    {
+     "label": "召唤",
+     "value": 55
+    },
+    {
+     "label": "洞察",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 92
+    },
+    {
+     "label": "计算",
+     "value": 78
+    }
+   ],
+   "total": 146,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "yokai_watch_57870",
+   "name": "威斯帕",
+   "source": "妖怪手表",
+   "work_id": "yokai_watch",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "妖怪",
+     "value": 80
+    },
+    {
+     "label": "手表",
+     "value": 87
+    },
+    {
+     "label": "召唤",
+     "value": 98
+    },
+    {
+     "label": "友情",
+     "value": 68
+    },
+    {
+     "label": "韧性",
+     "value": 47
+    },
+    {
+     "label": "抗压",
+     "value": 51
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_9325",
+   "name": "哈比",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "妖精",
+     "value": 45
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 54
+    },
+    {
+     "label": "伙伴",
+     "value": 52
+    },
+    {
+     "label": "火焰",
+     "value": 96
+    },
+    {
+     "label": "静观",
+     "value": 90
+    },
+    {
+     "label": "隐秘",
+     "value": 31
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_9591",
+   "name": "艾尔莎·斯卡雷特",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 65
+    },
+    {
+     "label": "伙伴",
+     "value": 65
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 86
+    },
+    {
+     "label": "妖精",
+     "value": 64
+    },
+    {
+     "label": "韧性",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 96
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_9592",
+   "name": "格雷·福尔巴斯特",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 91
+    },
+    {
+     "label": "公会",
+     "value": 45
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 58
+    },
+    {
+     "label": "胆识",
+     "value": 38
+    },
+    {
+     "label": "耐力",
+     "value": 42
+    }
+   ],
+   "total": 171,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_11589",
+   "name": "纳兹·多拉格尼尔",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "灭龙魔法",
+     "value": 76
+    },
+    {
+     "label": "妖精",
+     "value": 27
+    },
+    {
+     "label": "公会",
+     "value": 98
+    },
+    {
+     "label": "剑术",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 28
+    },
+    {
+     "label": "节奏",
+     "value": 33
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_11604",
+   "name": "露西·哈特菲利亚",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "灭龙魔法",
+     "value": 88
+    },
+    {
+     "label": "伙伴",
+     "value": 94
+    },
+    {
+     "label": "火焰",
+     "value": 78
+    },
+    {
+     "label": "剑术",
+     "value": 40
+    },
+    {
+     "label": "分寸",
+     "value": 34
+    },
+    {
+     "label": "亲和",
+     "value": 41
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_13621",
+   "name": "温蒂·玛贝尔",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 32
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 34
+    },
+    {
+     "label": "隐秘",
+     "value": 91
+    },
+    {
+     "label": "感知",
+     "value": 33
+    },
+    {
+     "label": "静观",
+     "value": 90
+    },
+    {
+     "label": "爆发力",
+     "value": 63
+    }
+   ],
+   "total": 142,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "fairy_tail_13622",
+   "name": "夏露露",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "公会",
+     "value": 78
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 40
+    },
+    {
+     "label": "火焰",
+     "value": 93
+    },
+    {
+     "label": "忍耐",
+     "value": 90
+    },
+    {
+     "label": "抗压",
+     "value": 40
+    },
+    {
+     "label": "恢复",
+     "value": 33
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10366",
+   "name": "米拉杰·斯特劳斯",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 57
+    },
+    {
+     "label": "公会",
+     "value": 95
+    },
+    {
+     "label": "妖精",
+     "value": 66
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 62
+    },
+    {
+     "label": "隐秘",
+     "value": 80
+    },
+    {
+     "label": "预兆",
+     "value": 87
+    }
+   ],
+   "total": 117,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10367",
+   "name": "卡娜·阿尔贝罗纳",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "公会",
+     "value": 77
+    },
+    {
+     "label": "伙伴",
+     "value": 92
+    },
+    {
+     "label": "恢复",
+     "value": 64
+    },
+    {
+     "label": "忍耐",
+     "value": 87
+    },
+    {
+     "label": "执念",
+     "value": 48
+    },
+    {
+     "label": "通感",
+     "value": 76
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10368",
+   "name": "蕾比·马格加登",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "灭龙魔法",
+     "value": 45
+    },
+    {
+     "label": "剑术",
+     "value": 33
+    },
+    {
+     "label": "手艺",
+     "value": 45
+    },
+    {
+     "label": "手法",
+     "value": 33
+    },
+    {
+     "label": "节奏",
+     "value": 74
+    },
+    {
+     "label": "气场",
+     "value": 95
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10369",
+   "name": "杰拉尔·费尔南德斯",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "妖精",
+     "value": 48
+    },
+    {
+     "label": "公会",
+     "value": 88
+    },
+    {
+     "label": "剑术",
+     "value": 88
+    },
+    {
+     "label": "火焰",
+     "value": 78
+    },
+    {
+     "label": "布局",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 66
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10370",
+   "name": "坎萨",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "火焰",
+     "value": 62
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "公会",
+     "value": 57
+    },
+    {
+     "label": "妖精",
+     "value": 73
+    },
+    {
+     "label": "静观",
+     "value": 96
+    },
+    {
+     "label": "隐秘",
+     "value": 89
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10383",
+   "name": "巴尔戈",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "公会",
+     "value": 40
+    },
+    {
+     "label": "灭龙魔法",
+     "value": 46
+    },
+    {
+     "label": "火焰",
+     "value": 90
+    },
+    {
+     "label": "专注",
+     "value": 25
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    },
+    {
+     "label": "精细",
+     "value": 63
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "fairy_tail_10385",
+   "name": "阿尔扎克·科内尔",
+   "source": "妖精的尾巴",
+   "work_id": "fairy_tail",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 78
+    },
+    {
+     "label": "伙伴",
+     "value": 65
+    },
+    {
+     "label": "妖精",
+     "value": 82
+    },
+    {
+     "label": "洞察",
+     "value": 48
+    },
+    {
+     "label": "计算",
+     "value": 98
+    },
+    {
+     "label": "应变",
+     "value": 51
+    }
+   ],
+   "total": 64,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "elfen_lied_5032",
+   "name": "耕太",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "辉煌",
+   "stats": [
+    {
+     "label": "记忆",
+     "value": 73
+    },
+    {
+     "label": "杀戮",
+     "value": 66
+    },
+    {
+     "label": "变异",
+     "value": 98
+    },
+    {
+     "label": "触手",
+     "value": 57
+    },
+    {
+     "label": "义气",
+     "value": 71
+    },
+    {
+     "label": "说服",
+     "value": 98
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "elfen_lied_5034",
+   "name": "娜娜",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "杀戮",
+     "value": 69
+    },
+    {
+     "label": "记忆",
+     "value": 40
+    },
+    {
+     "label": "悲剧",
+     "value": 47
+    },
+    {
+     "label": "暴力",
+     "value": 78
+    },
+    {
+     "label": "沉稳",
+     "value": 90
+    },
+    {
+     "label": "韧性",
+     "value": 92
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "elfen_lied_11424",
+   "name": "露西",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 58
+    },
+    {
+     "label": "悲剧",
+     "value": 55
+    },
+    {
+     "label": "气势",
+     "value": 45
+    },
+    {
+     "label": "爆发力",
+     "value": 49
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "计算",
+     "value": 90
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_25037",
+   "name": "真由",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 28
+    },
+    {
+     "label": "杀戮",
+     "value": 85
+    },
+    {
+     "label": "触手",
+     "value": 51
+    },
+    {
+     "label": "执念",
+     "value": 61
+    },
+    {
+     "label": "抗压",
+     "value": 44
+    },
+    {
+     "label": "通感",
+     "value": 88
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_59905",
+   "name": "由香",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 66
+    },
+    {
+     "label": "触手",
+     "value": 52
+    },
+    {
+     "label": "杀戮",
+     "value": 70
+    },
+    {
+     "label": "气势",
+     "value": 94
+    },
+    {
+     "label": "胆识",
+     "value": 26
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_5035",
+   "name": "白河",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 78
+    },
+    {
+     "label": "杀戮",
+     "value": 71
+    },
+    {
+     "label": "触手",
+     "value": 88
+    },
+    {
+     "label": "感知",
+     "value": 90
+    },
+    {
+     "label": "通感",
+     "value": 76
+    },
+    {
+     "label": "静观",
+     "value": 33
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_5036",
+   "name": "真理子",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 28
+    },
+    {
+     "label": "悲剧",
+     "value": 37
+    },
+    {
+     "label": "记忆",
+     "value": 38
+    },
+    {
+     "label": "杀戮",
+     "value": 59
+    },
+    {
+     "label": "直觉",
+     "value": 88
+    },
+    {
+     "label": "压迫感",
+     "value": 75
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_5037",
+   "name": "佳苗",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 98
+    },
+    {
+     "label": "触手",
+     "value": 54
+    },
+    {
+     "label": "暴力",
+     "value": 72
+    },
+    {
+     "label": "悲剧",
+     "value": 38
+    },
+    {
+     "label": "说服",
+     "value": 82
+    },
+    {
+     "label": "察言",
+     "value": 31
+    }
+   ],
+   "total": 81,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_5038",
+   "name": "角泽教授",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 42
+    },
+    {
+     "label": "悲剧",
+     "value": 94
+    },
+    {
+     "label": "记忆",
+     "value": 49
+    },
+    {
+     "label": "杀戮",
+     "value": 74
+    },
+    {
+     "label": "爆发力",
+     "value": 31
+    },
+    {
+     "label": "直觉",
+     "value": 97
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_5039",
+   "name": "坂东",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "悲剧",
+     "value": 97
+    },
+    {
+     "label": "杀戮",
+     "value": 60
+    },
+    {
+     "label": "触手",
+     "value": 73
+    },
+    {
+     "label": "恢复",
+     "value": 79
+    },
+    {
+     "label": "韧性",
+     "value": 70
+    },
+    {
+     "label": "隐秘",
+     "value": 39
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_59964",
+   "name": "荒川",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "触手",
+     "value": 86
+    },
+    {
+     "label": "暴力",
+     "value": 96
+    },
+    {
+     "label": "悲剧",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 28
+    },
+    {
+     "label": "布局",
+     "value": 28
+    }
+   ],
+   "total": 72,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_111325",
+   "name": "蔵间",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 82
+    },
+    {
+     "label": "暴力",
+     "value": 35
+    },
+    {
+     "label": "记忆",
+     "value": 83
+    },
+    {
+     "label": "洞察",
+     "value": 62
+    },
+    {
+     "label": "应变",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 47
+    }
+   ],
+   "total": 188,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "elfen_lied_111359",
+   "name": "角泽长官",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "杀戮",
+     "value": 77
+    },
+    {
+     "label": "悲剧",
+     "value": 96
+    },
+    {
+     "label": "触手",
+     "value": 38
+    },
+    {
+     "label": "韧性",
+     "value": 38
+    },
+    {
+     "label": "沉稳",
+     "value": 93
+    },
+    {
+     "label": "抗压",
+     "value": 34
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "elfen_lied_5033",
+   "name": "汪太",
+   "source": "妖精的旋律",
+   "work_id": "elfen_lied",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "暴力",
+     "value": 85
+    },
+    {
+     "label": "触手",
+     "value": 59
+    },
+    {
+     "label": "变异",
+     "value": 87
+    },
+    {
+     "label": "杀戮",
+     "value": 47
+    },
+    {
+     "label": "执念",
+     "value": 62
+    },
+    {
+     "label": "抗压",
+     "value": 48
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  }
+ ]
+}

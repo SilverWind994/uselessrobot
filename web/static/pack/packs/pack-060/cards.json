@@ -1,0 +1,3788 @@
+{
+ "pack": "pack-060",
+ "cards": [
+  {
+   "id": "chu_feng_33552",
+   "name": "琉璃",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "狙击",
+     "value": 52
+    },
+    {
+     "label": "机甲",
+     "value": 71
+    },
+    {
+     "label": "战斗",
+     "value": 33
+    },
+    {
+     "label": "洞察",
+     "value": 83
+    },
+    {
+     "label": "应变",
+     "value": 63
+    },
+    {
+     "label": "计算",
+     "value": 97
+    }
+   ],
+   "total": 134,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_34172",
+   "name": "孙浩轩",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 50
+    },
+    {
+     "label": "少女",
+     "value": 80
+    },
+    {
+     "label": "纳米",
+     "value": 88
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    },
+    {
+     "label": "洞察",
+     "value": 79
+    },
+    {
+     "label": "布局",
+     "value": 71
+    }
+   ],
+   "total": 151,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_34173",
+   "name": "白桦",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变异",
+     "value": 90
+    },
+    {
+     "label": "狙击",
+     "value": 78
+    },
+    {
+     "label": "纳米",
+     "value": 33
+    },
+    {
+     "label": "机甲",
+     "value": 97
+    },
+    {
+     "label": "感知",
+     "value": 25
+    },
+    {
+     "label": "预兆",
+     "value": 33
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_34174",
+   "name": "李教官",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 86
+    },
+    {
+     "label": "狙击",
+     "value": 25
+    },
+    {
+     "label": "战斗",
+     "value": 66
+    },
+    {
+     "label": "沉稳",
+     "value": 68
+    },
+    {
+     "label": "忍耐",
+     "value": 41
+    },
+    {
+     "label": "预兆",
+     "value": 93
+    }
+   ],
+   "total": 137,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_103726",
+   "name": "李老师",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狙击",
+     "value": 91
+    },
+    {
+     "label": "变异",
+     "value": 98
+    },
+    {
+     "label": "战斗",
+     "value": 31
+    },
+    {
+     "label": "少女",
+     "value": 71
+    },
+    {
+     "label": "气势",
+     "value": 63
+    },
+    {
+     "label": "直觉",
+     "value": 78
+    }
+   ],
+   "total": 152,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_103727",
+   "name": "王何",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "少女",
+     "value": 49
+    },
+    {
+     "label": "机甲",
+     "value": 60
+    },
+    {
+     "label": "纳米",
+     "value": 90
+    },
+    {
+     "label": "狙击",
+     "value": 42
+    },
+    {
+     "label": "平衡",
+     "value": 42
+    },
+    {
+     "label": "手艺",
+     "value": 30
+    }
+   ],
+   "total": 98,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_103728",
+   "name": "殷海",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "狙击",
+     "value": 57
+    },
+    {
+     "label": "机甲",
+     "value": 62
+    },
+    {
+     "label": "战斗",
+     "value": 93
+    },
+    {
+     "label": "手艺",
+     "value": 34
+    },
+    {
+     "label": "平衡",
+     "value": 47
+    },
+    {
+     "label": "手法",
+     "value": 90
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 0
+   }
+  },
+  {
+   "id": "chu_feng_103729",
+   "name": "周忠戎",
+   "source": "雏蜂",
+   "work_id": "chu_feng",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "纳米",
+     "value": 91
+    },
+    {
+     "label": "少女",
+     "value": 88
+    },
+    {
+     "label": "变异",
+     "value": 62
+    },
+    {
+     "label": "爆发力",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 54
+    },
+    {
+     "label": "气势",
+     "value": 76
+    }
+   ],
+   "total": 105,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 0
+   }
+  },
+  {
+   "id": "deca_dence_77131",
+   "name": "卡布拉吉",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "废墟",
+     "value": 95
+    },
+    {
+     "label": "战斗",
+     "value": 42
+    },
+    {
+     "label": "人类",
+     "value": 42
+    },
+    {
+     "label": "隐秘",
+     "value": 86
+    },
+    {
+     "label": "感知",
+     "value": 65
+    },
+    {
+     "label": "静观",
+     "value": 29
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 0
+   }
+  },
+  {
+   "id": "deca_dence_77132",
+   "name": "枣",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "废墟",
+     "value": 92
+    },
+    {
+     "label": "吐槽",
+     "value": 96
+    },
+    {
+     "label": "战斗",
+     "value": 33
+    },
+    {
+     "label": "城市",
+     "value": 62
+    },
+    {
+     "label": "手艺",
+     "value": 80
+    },
+    {
+     "label": "手法",
+     "value": 62
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 0
+   }
+  },
+  {
+   "id": "deca_dence_77679",
+   "name": "凑",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废墟",
+     "value": 85
+    },
+    {
+     "label": "机装",
+     "value": 83
+    },
+    {
+     "label": "人类",
+     "value": 66
+    },
+    {
+     "label": "城市",
+     "value": 52
+    },
+    {
+     "label": "感知",
+     "value": 75
+    },
+    {
+     "label": "隐秘",
+     "value": 69
+    }
+   ],
+   "total": 70,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_77680",
+   "name": "红",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "人类",
+     "value": 25
+    },
+    {
+     "label": "吐槽",
+     "value": 50
+    },
+    {
+     "label": "通感",
+     "value": 26
+    },
+    {
+     "label": "预兆",
+     "value": 35
+    },
+    {
+     "label": "灵觉",
+     "value": 51
+    },
+    {
+     "label": "压迫感",
+     "value": 82
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_77681",
+   "name": "菲",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "人类",
+     "value": 50
+    },
+    {
+     "label": "城市",
+     "value": 94
+    },
+    {
+     "label": "战斗",
+     "value": 57
+    },
+    {
+     "label": "吐槽",
+     "value": 33
+    },
+    {
+     "label": "气场",
+     "value": 96
+    },
+    {
+     "label": "义气",
+     "value": 43
+    }
+   ],
+   "total": 135,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_77716",
+   "name": "琳梅",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 69
+    },
+    {
+     "label": "废墟",
+     "value": 62
+    },
+    {
+     "label": "机装",
+     "value": 83
+    },
+    {
+     "label": "人类",
+     "value": 69
+    },
+    {
+     "label": "沉稳",
+     "value": 27
+    },
+    {
+     "label": "执念",
+     "value": 87
+    }
+   ],
+   "total": 87,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_77717",
+   "name": "芬妮尔",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 42
+    },
+    {
+     "label": "战斗",
+     "value": 87
+    },
+    {
+     "label": "城市",
+     "value": 33
+    },
+    {
+     "label": "人类",
+     "value": 77
+    },
+    {
+     "label": "气场",
+     "value": 85
+    },
+    {
+     "label": "亲和",
+     "value": 69
+    }
+   ],
+   "total": 126,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_77718",
+   "name": "派普",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "废墟",
+     "value": 93
+    },
+    {
+     "label": "战斗",
+     "value": 32
+    },
+    {
+     "label": "人类",
+     "value": 97
+    },
+    {
+     "label": "义气",
+     "value": 59
+    },
+    {
+     "label": "气场",
+     "value": 47
+    },
+    {
+     "label": "亲和",
+     "value": 36
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_78593",
+   "name": "胡金",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 77
+    },
+    {
+     "label": "废墟",
+     "value": 49
+    },
+    {
+     "label": "人类",
+     "value": 33
+    },
+    {
+     "label": "耐力",
+     "value": 84
+    },
+    {
+     "label": "胆识",
+     "value": 95
+    },
+    {
+     "label": "压迫感",
+     "value": 48
+    }
+   ],
+   "total": 61,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_86009",
+   "name": "吉尔",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 55
+    },
+    {
+     "label": "废墟",
+     "value": 64
+    },
+    {
+     "label": "胆识",
+     "value": 90
+    },
+    {
+     "label": "直觉",
+     "value": 86
+    },
+    {
+     "label": "记忆",
+     "value": 27
+    },
+    {
+     "label": "谈判",
+     "value": 59
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_119177",
+   "name": "多纳泰罗",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "城市",
+     "value": 93
+    },
+    {
+     "label": "机装",
+     "value": 37
+    },
+    {
+     "label": "吐槽",
+     "value": 62
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "手艺",
+     "value": 47
+    },
+    {
+     "label": "察言",
+     "value": 98
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_119178",
+   "name": "穆宁",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "吐槽",
+     "value": 79
+    },
+    {
+     "label": "机装",
+     "value": 96
+    },
+    {
+     "label": "城市",
+     "value": 38
+    },
+    {
+     "label": "耐力",
+     "value": 76
+    },
+    {
+     "label": "气势",
+     "value": 48
+    },
+    {
+     "label": "布局",
+     "value": 88
+    }
+   ],
+   "total": 131,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 1
+   }
+  },
+  {
+   "id": "deca_dence_119179",
+   "name": "火鸡",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "战斗",
+     "value": 51
+    },
+    {
+     "label": "城市",
+     "value": 78
+    },
+    {
+     "label": "人类",
+     "value": 34
+    },
+    {
+     "label": "机装",
+     "value": 28
+    },
+    {
+     "label": "压迫感",
+     "value": 66
+    },
+    {
+     "label": "气势",
+     "value": 84
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 2
+   }
+  },
+  {
+   "id": "deca_dence_119180",
+   "name": "麦奇",
+   "source": "颓废都市",
+   "work_id": "deca_dence",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机装",
+     "value": 42
+    },
+    {
+     "label": "吐槽",
+     "value": 97
+    },
+    {
+     "label": "城市",
+     "value": 41
+    },
+    {
+     "label": "沉稳",
+     "value": 66
+    },
+    {
+     "label": "恢复",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 63
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25120",
+   "name": "帕特玛",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "天空",
+     "value": 29
+    },
+    {
+     "label": "重力",
+     "value": 82
+    },
+    {
+     "label": "义气",
+     "value": 39
+    },
+    {
+     "label": "分寸",
+     "value": 77
+    },
+    {
+     "label": "亲和",
+     "value": 95
+    },
+    {
+     "label": "忍耐",
+     "value": 75
+    }
+   ],
+   "total": 71,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25121",
+   "name": "艾吉",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "王子",
+     "value": 54
+    },
+    {
+     "label": "地下",
+     "value": 83
+    },
+    {
+     "label": "重力",
+     "value": 95
+    },
+    {
+     "label": "颠倒",
+     "value": 71
+    },
+    {
+     "label": "亲和",
+     "value": 76
+    },
+    {
+     "label": "察言",
+     "value": 32
+    }
+   ],
+   "total": 62,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25118",
+   "name": "拉戈斯",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "颠倒",
+     "value": 88
+    },
+    {
+     "label": "勇气",
+     "value": 28
+    },
+    {
+     "label": "天空",
+     "value": 67
+    },
+    {
+     "label": "王子",
+     "value": 70
+    },
+    {
+     "label": "静观",
+     "value": 53
+    },
+    {
+     "label": "灵觉",
+     "value": 31
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25119",
+   "name": "荣一",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "勇气",
+     "value": 73
+    },
+    {
+     "label": "颠倒",
+     "value": 86
+    },
+    {
+     "label": "重力",
+     "value": 42
+    },
+    {
+     "label": "地下",
+     "value": 83
+    },
+    {
+     "label": "气场",
+     "value": 35
+    },
+    {
+     "label": "分寸",
+     "value": 30
+    }
+   ],
+   "total": 125,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25122",
+   "name": "波尔塔",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "重力",
+     "value": 98
+    },
+    {
+     "label": "王子",
+     "value": 63
+    },
+    {
+     "label": "勇气",
+     "value": 70
+    },
+    {
+     "label": "洞察",
+     "value": 95
+    },
+    {
+     "label": "布局",
+     "value": 48
+    },
+    {
+     "label": "应变",
+     "value": 37
+    }
+   ],
+   "total": 174,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25123",
+   "name": "花穗",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "颠倒",
+     "value": 68
+    },
+    {
+     "label": "地下",
+     "value": 30
+    },
+    {
+     "label": "天空",
+     "value": 90
+    },
+    {
+     "label": "执念",
+     "value": 32
+    },
+    {
+     "label": "忍耐",
+     "value": 48
+    },
+    {
+     "label": "恢复",
+     "value": 44
+    }
+   ],
+   "total": 89,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25124",
+   "name": "吉爷爷",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "天空",
+     "value": 96
+    },
+    {
+     "label": "重力",
+     "value": 52
+    },
+    {
+     "label": "布局",
+     "value": 91
+    },
+    {
+     "label": "记忆",
+     "value": 60
+    },
+    {
+     "label": "谈判",
+     "value": 47
+    },
+    {
+     "label": "精细",
+     "value": 68
+    }
+   ],
+   "total": 189,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25125",
+   "name": "杰克",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "王子",
+     "value": 28
+    },
+    {
+     "label": "天空",
+     "value": 34
+    },
+    {
+     "label": "勇气",
+     "value": 44
+    },
+    {
+     "label": "颠倒",
+     "value": 89
+    },
+    {
+     "label": "气场",
+     "value": 78
+    },
+    {
+     "label": "察言",
+     "value": 94
+    }
+   ],
+   "total": 150,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 2
+   }
+  },
+  {
+   "id": "patema_inverted_25126",
+   "name": "伊座村",
+   "source": "颠倒的帕特玛",
+   "work_id": "patema_inverted",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "重力",
+     "value": 90
+    },
+    {
+     "label": "颠倒",
+     "value": 42
+    },
+    {
+     "label": "勇气",
+     "value": 46
+    },
+    {
+     "label": "天空",
+     "value": 64
+    },
+    {
+     "label": "抗压",
+     "value": 45
+    },
+    {
+     "label": "执念",
+     "value": 46
+    }
+   ],
+   "total": 128,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_35388",
+   "name": "木幡真琴",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 93
+    },
+    {
+     "label": "扫帚",
+     "value": 97
+    },
+    {
+     "label": "乡间",
+     "value": 78
+    },
+    {
+     "label": "魔法",
+     "value": 36
+    },
+    {
+     "label": "分寸",
+     "value": 45
+    },
+    {
+     "label": "说服",
+     "value": 66
+    }
+   ],
+   "total": 100,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_35390",
+   "name": "仓本圭",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 57
+    },
+    {
+     "label": "实习",
+     "value": 58
+    },
+    {
+     "label": "魔女",
+     "value": 65
+    },
+    {
+     "label": "扫帚",
+     "value": 85
+    },
+    {
+     "label": "抗压",
+     "value": 93
+    },
+    {
+     "label": "韧性",
+     "value": 61
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_35391",
+   "name": "仓本千夏",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 75
+    },
+    {
+     "label": "实习",
+     "value": 95
+    },
+    {
+     "label": "日常",
+     "value": 42
+    },
+    {
+     "label": "魔法",
+     "value": 40
+    },
+    {
+     "label": "精细",
+     "value": 35
+    },
+    {
+     "label": "专注",
+     "value": 87
+    }
+   ],
+   "total": 191,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_39269",
+   "name": "奇多",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 73
+    },
+    {
+     "label": "扫帚",
+     "value": 91
+    },
+    {
+     "label": "实习",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 65
+    },
+    {
+     "label": "手艺",
+     "value": 70
+    },
+    {
+     "label": "手法",
+     "value": 52
+    }
+   ],
+   "total": 91,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_35392",
+   "name": "犬养",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 74
+    },
+    {
+     "label": "乡间",
+     "value": 83
+    },
+    {
+     "label": "扫帚",
+     "value": 97
+    },
+    {
+     "label": "魔女",
+     "value": 69
+    },
+    {
+     "label": "爆发力",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 52
+    }
+   ],
+   "total": 170,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_35393",
+   "name": "石渡直",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "扫帚",
+     "value": 34
+    },
+    {
+     "label": "实习",
+     "value": 85
+    },
+    {
+     "label": "分寸",
+     "value": 50
+    },
+    {
+     "label": "说服",
+     "value": 68
+    },
+    {
+     "label": "察言",
+     "value": 39
+    }
+   ],
+   "total": 79,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_37916",
+   "name": "木幡茜",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔女",
+     "value": 61
+    },
+    {
+     "label": "日常",
+     "value": 70
+    },
+    {
+     "label": "乡间",
+     "value": 84
+    },
+    {
+     "label": "气场",
+     "value": 57
+    },
+    {
+     "label": "察言",
+     "value": 72
+    },
+    {
+     "label": "义气",
+     "value": 82
+    }
+   ],
+   "total": 162,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_37917",
+   "name": "椎名杏子",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乡间",
+     "value": 42
+    },
+    {
+     "label": "扫帚",
+     "value": 85
+    },
+    {
+     "label": "魔女",
+     "value": 83
+    },
+    {
+     "label": "实习",
+     "value": 53
+    },
+    {
+     "label": "恢复",
+     "value": 48
+    },
+    {
+     "label": "抗压",
+     "value": 40
+    }
+   ],
+   "total": 106,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_39271",
+   "name": "肯尼",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 95
+    },
+    {
+     "label": "实习",
+     "value": 48
+    },
+    {
+     "label": "魔女",
+     "value": 66
+    },
+    {
+     "label": "扫帚",
+     "value": 66
+    },
+    {
+     "label": "恢复",
+     "value": 92
+    },
+    {
+     "label": "韧性",
+     "value": 43
+    }
+   ],
+   "total": 112,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 3
+   }
+  },
+  {
+   "id": "flying_witch_39272",
+   "name": "阿尔",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 44
+    },
+    {
+     "label": "乡间",
+     "value": 98
+    },
+    {
+     "label": "魔法",
+     "value": 47
+    },
+    {
+     "label": "日常",
+     "value": 90
+    },
+    {
+     "label": "说服",
+     "value": 64
+    },
+    {
+     "label": "亲和",
+     "value": 63
+    }
+   ],
+   "total": 193,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 4
+   }
+  },
+  {
+   "id": "flying_witch_40598",
+   "name": "仓本奈々",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "日常",
+     "value": 42
+    },
+    {
+     "label": "魔女",
+     "value": 53
+    },
+    {
+     "label": "乡间",
+     "value": 70
+    },
+    {
+     "label": "亲和",
+     "value": 93
+    },
+    {
+     "label": "气场",
+     "value": 87
+    },
+    {
+     "label": "义气",
+     "value": 44
+    }
+   ],
+   "total": 65,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 4
+   }
+  },
+  {
+   "id": "flying_witch_40599",
+   "name": "春之搬运人",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "乡间",
+     "value": 69
+    },
+    {
+     "label": "扫帚",
+     "value": 85
+    },
+    {
+     "label": "魔女",
+     "value": 92
+    },
+    {
+     "label": "实习",
+     "value": 62
+    },
+    {
+     "label": "压迫感",
+     "value": 32
+    },
+    {
+     "label": "胆识",
+     "value": 72
+    }
+   ],
+   "total": 127,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 4
+   }
+  },
+  {
+   "id": "flying_witch_40751",
+   "name": "仓本启司",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 62
+    },
+    {
+     "label": "实习",
+     "value": 32
+    },
+    {
+     "label": "扫帚",
+     "value": 69
+    },
+    {
+     "label": "隐秘",
+     "value": 84
+    },
+    {
+     "label": "感知",
+     "value": 96
+    },
+    {
+     "label": "静观",
+     "value": 47
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 4
+   }
+  },
+  {
+   "id": "flying_witch_41937",
+   "name": "雏",
+   "source": "飞翔的魔女",
+   "work_id": "flying_witch",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "扫帚",
+     "value": 84
+    },
+    {
+     "label": "日常",
+     "value": 84
+    },
+    {
+     "label": "察言",
+     "value": 67
+    },
+    {
+     "label": "亲和",
+     "value": 44
+    },
+    {
+     "label": "抗压",
+     "value": 67
+    },
+    {
+     "label": "忍耐",
+     "value": 39
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_3174",
+   "name": "高屋法子",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 67
+    },
+    {
+     "label": "宇宙",
+     "value": 57
+    },
+    {
+     "label": "机甲",
+     "value": 85
+    },
+    {
+     "label": "光速",
+     "value": 51
+    },
+    {
+     "label": "专注",
+     "value": 30
+    },
+    {
+     "label": "手艺",
+     "value": 73
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_3175",
+   "name": "天野和美",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 96
+    },
+    {
+     "label": "努力",
+     "value": 42
+    },
+    {
+     "label": "合体",
+     "value": 33
+    },
+    {
+     "label": "光速",
+     "value": 92
+    },
+    {
+     "label": "韧性",
+     "value": 29
+    },
+    {
+     "label": "执念",
+     "value": 52
+    }
+   ],
+   "total": 56,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_14080",
+   "name": "容格·弗洛伊德",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 89
+    },
+    {
+     "label": "宇宙",
+     "value": 96
+    },
+    {
+     "label": "教练",
+     "value": 57
+    },
+    {
+     "label": "努力",
+     "value": 32
+    },
+    {
+     "label": "静观",
+     "value": 29
+    },
+    {
+     "label": "通感",
+     "value": 75
+    }
+   ],
+   "total": 88,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_14081",
+   "name": "太田浩一郎",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 28
+    },
+    {
+     "label": "宇宙",
+     "value": 87
+    },
+    {
+     "label": "机甲",
+     "value": 86
+    },
+    {
+     "label": "光速",
+     "value": 62
+    },
+    {
+     "label": "灵觉",
+     "value": 47
+    },
+    {
+     "label": "静观",
+     "value": 38
+    }
+   ],
+   "total": 186,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_14082",
+   "name": "樋口纪美子",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 73
+    },
+    {
+     "label": "合体",
+     "value": 41
+    },
+    {
+     "label": "教练",
+     "value": 90
+    },
+    {
+     "label": "耐力",
+     "value": 67
+    },
+    {
+     "label": "气势",
+     "value": 47
+    },
+    {
+     "label": "洞察",
+     "value": 85
+    }
+   ],
+   "total": 194,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 4
+   }
+  },
+  {
+   "id": "gunbuster_14083",
+   "name": "田代辰美",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 85
+    },
+    {
+     "label": "教练",
+     "value": 37
+    },
+    {
+     "label": "努力",
+     "value": 26
+    },
+    {
+     "label": "合体",
+     "value": 92
+    },
+    {
+     "label": "洞察",
+     "value": 73
+    },
+    {
+     "label": "布局",
+     "value": 60
+    }
+   ],
+   "total": 108,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_14085",
+   "name": "史密斯·托伦",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 29
+    },
+    {
+     "label": "合体",
+     "value": 89
+    },
+    {
+     "label": "谈判",
+     "value": 44
+    },
+    {
+     "label": "应变",
+     "value": 73
+    },
+    {
+     "label": "平衡",
+     "value": 29
+    },
+    {
+     "label": "手艺",
+     "value": 28
+    }
+   ],
+   "total": 159,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_14086",
+   "name": "柏原玲子",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "合体",
+     "value": 69
+    },
+    {
+     "label": "努力",
+     "value": 62
+    },
+    {
+     "label": "教练",
+     "value": 92
+    },
+    {
+     "label": "宇宙",
+     "value": 64
+    },
+    {
+     "label": "手法",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 77
+    }
+   ],
+   "total": 96,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_114911",
+   "name": "钢巴斯塔",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "宇宙",
+     "value": 52
+    },
+    {
+     "label": "教练",
+     "value": 65
+    },
+    {
+     "label": "努力",
+     "value": 29
+    },
+    {
+     "label": "合体",
+     "value": 61
+    },
+    {
+     "label": "手艺",
+     "value": 87
+    },
+    {
+     "label": "平衡",
+     "value": 49
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_164514",
+   "name": "黑色希兹拉",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 76
+    },
+    {
+     "label": "光速",
+     "value": 31
+    },
+    {
+     "label": "合体",
+     "value": 55
+    },
+    {
+     "label": "努力",
+     "value": 78
+    },
+    {
+     "label": "计算",
+     "value": 96
+    },
+    {
+     "label": "记忆",
+     "value": 80
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_164515",
+   "name": "娜乌西卡",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "机甲",
+     "value": 90
+    },
+    {
+     "label": "教练",
+     "value": 53
+    },
+    {
+     "label": "合体",
+     "value": 30
+    },
+    {
+     "label": "执念",
+     "value": 30
+    },
+    {
+     "label": "恢复",
+     "value": 91
+    },
+    {
+     "label": "忍耐",
+     "value": 44
+    }
+   ],
+   "total": 136,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_164698",
+   "name": "艾克塞利翁",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "光速",
+     "value": 85
+    },
+    {
+     "label": "教练",
+     "value": 64
+    },
+    {
+     "label": "隐秘",
+     "value": 70
+    },
+    {
+     "label": "预兆",
+     "value": 75
+    },
+    {
+     "label": "静观",
+     "value": 47
+    },
+    {
+     "label": "爆发力",
+     "value": 83
+    }
+   ],
+   "total": 187,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 5
+   }
+  },
+  {
+   "id": "gunbuster_170238",
+   "name": "吉赛尔",
+   "source": "飞跃巅峰",
+   "work_id": "gunbuster",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "教练",
+     "value": 38
+    },
+    {
+     "label": "宇宙",
+     "value": 53
+    },
+    {
+     "label": "机甲",
+     "value": 27
+    },
+    {
+     "label": "光速",
+     "value": 37
+    },
+    {
+     "label": "灵觉",
+     "value": 92
+    },
+    {
+     "label": "隐秘",
+     "value": 76
+    }
+   ],
+   "total": 60,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 5
+   }
+  },
+  {
+   "id": "maou_2099_137905",
+   "name": "贝尔托尔",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔王",
+     "value": 59
+    },
+    {
+     "label": "统治",
+     "value": 38
+    },
+    {
+     "label": "胆识",
+     "value": 62
+    },
+    {
+     "label": "耐力",
+     "value": 89
+    },
+    {
+     "label": "压迫感",
+     "value": 88
+    },
+    {
+     "label": "布局",
+     "value": 65
+    }
+   ],
+   "total": 195,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 5
+   }
+  },
+  {
+   "id": "maou_2099_137906",
+   "name": "玛琪娜·索雷朱",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔王",
+     "value": 26
+    },
+    {
+     "label": "都市",
+     "value": 86
+    },
+    {
+     "label": "剑术",
+     "value": 55
+    },
+    {
+     "label": "记忆",
+     "value": 94
+    },
+    {
+     "label": "计算",
+     "value": 52
+    },
+    {
+     "label": "谈判",
+     "value": 74
+    }
+   ],
+   "total": 86,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 5
+   }
+  },
+  {
+   "id": "maou_2099_154350",
+   "name": "高桥",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "剑术",
+     "value": 71
+    },
+    {
+     "label": "魔王",
+     "value": 26
+    },
+    {
+     "label": "都市",
+     "value": 68
+    },
+    {
+     "label": "精细",
+     "value": 50
+    },
+    {
+     "label": "手艺",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 83
+    }
+   ],
+   "total": 133,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_162292",
+   "name": "格拉姆",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "现代",
+     "value": 98
+    },
+    {
+     "label": "都市",
+     "value": 43
+    },
+    {
+     "label": "手艺",
+     "value": 63
+    },
+    {
+     "label": "专注",
+     "value": 35
+    },
+    {
+     "label": "节奏",
+     "value": 69
+    },
+    {
+     "label": "义气",
+     "value": 93
+    }
+   ],
+   "total": 190,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_162293",
+   "name": "马尔丘斯",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "现代",
+     "value": 50
+    },
+    {
+     "label": "统治",
+     "value": 34
+    },
+    {
+     "label": "魔法",
+     "value": 34
+    },
+    {
+     "label": "执念",
+     "value": 82
+    },
+    {
+     "label": "忍耐",
+     "value": 46
+    },
+    {
+     "label": "恢复",
+     "value": 89
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_162294",
+   "name": "木之原",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "统治",
+     "value": 61
+    },
+    {
+     "label": "魔法",
+     "value": 72
+    },
+    {
+     "label": "现代",
+     "value": 36
+    },
+    {
+     "label": "记忆",
+     "value": 62
+    },
+    {
+     "label": "应变",
+     "value": 94
+    },
+    {
+     "label": "布局",
+     "value": 65
+    }
+   ],
+   "total": 74,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166044",
+   "name": "艾雷基莱特",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "都市",
+     "value": 35
+    },
+    {
+     "label": "魔王",
+     "value": 92
+    },
+    {
+     "label": "剑术",
+     "value": 77
+    },
+    {
+     "label": "计算",
+     "value": 51
+    },
+    {
+     "label": "布局",
+     "value": 72
+    },
+    {
+     "label": "手艺",
+     "value": 84
+    }
+   ],
+   "total": 157,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166045",
+   "name": "艾朱",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔王",
+     "value": 71
+    },
+    {
+     "label": "剑术",
+     "value": 26
+    },
+    {
+     "label": "都市",
+     "value": 27
+    },
+    {
+     "label": "气场",
+     "value": 98
+    },
+    {
+     "label": "分寸",
+     "value": 75
+    },
+    {
+     "label": "韧性",
+     "value": 62
+    }
+   ],
+   "total": 57,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166046",
+   "name": "面接官",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "现代",
+     "value": 95
+    },
+    {
+     "label": "魔法",
+     "value": 53
+    },
+    {
+     "label": "统治",
+     "value": 48
+    },
+    {
+     "label": "义气",
+     "value": 41
+    },
+    {
+     "label": "分寸",
+     "value": 64
+    },
+    {
+     "label": "亲和",
+     "value": 85
+    }
+   ],
+   "total": 124,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166235",
+   "name": "米莉娜",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "统治",
+     "value": 40
+    },
+    {
+     "label": "魔法",
+     "value": 42
+    },
+    {
+     "label": "现代",
+     "value": 80
+    },
+    {
+     "label": "通感",
+     "value": 75
+    },
+    {
+     "label": "预兆",
+     "value": 85
+    },
+    {
+     "label": "灵觉",
+     "value": 92
+    }
+   ],
+   "total": 93,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166236",
+   "name": "格拉姆之父",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "都市",
+     "value": 72
+    },
+    {
+     "label": "魔王",
+     "value": 78
+    },
+    {
+     "label": "剑术",
+     "value": 68
+    },
+    {
+     "label": "谈判",
+     "value": 61
+    },
+    {
+     "label": "计算",
+     "value": 98
+    },
+    {
+     "label": "记忆",
+     "value": 85
+    }
+   ],
+   "total": 148,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166237",
+   "name": "格拉姆之母",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "现代",
+     "value": 35
+    },
+    {
+     "label": "都市",
+     "value": 62
+    },
+    {
+     "label": "气场",
+     "value": 74
+    },
+    {
+     "label": "说服",
+     "value": 25
+    },
+    {
+     "label": "亲和",
+     "value": 91
+    },
+    {
+     "label": "抗压",
+     "value": 85
+    }
+   ],
+   "total": 69,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 6
+   }
+  },
+  {
+   "id": "maou_2099_166238",
+   "name": "乌冬店老板",
+   "source": "魔王2099",
+   "work_id": "maou_2099",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔王",
+     "value": 84
+    },
+    {
+     "label": "统治",
+     "value": 59
+    },
+    {
+     "label": "精细",
+     "value": 28
+    },
+    {
+     "label": "手法",
+     "value": 49
+    },
+    {
+     "label": "平衡",
+     "value": 91
+    },
+    {
+     "label": "义气",
+     "value": 57
+    }
+   ],
+   "total": 59,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_72255",
+   "name": "阿诺斯·波鲁迪戈德",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "学园",
+     "value": 73
+    },
+    {
+     "label": "魔王",
+     "value": 82
+    },
+    {
+     "label": "记忆",
+     "value": 88
+    },
+    {
+     "label": "应变",
+     "value": 55
+    },
+    {
+     "label": "布局",
+     "value": 65
+    },
+    {
+     "label": "专注",
+     "value": 69
+    }
+   ],
+   "total": 182,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_72256",
+   "name": "米夏·涅克伦",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 97
+    },
+    {
+     "label": "根基",
+     "value": 91
+    },
+    {
+     "label": "学园",
+     "value": 59
+    },
+    {
+     "label": "直觉",
+     "value": 73
+    },
+    {
+     "label": "压迫感",
+     "value": 44
+    },
+    {
+     "label": "气势",
+     "value": 75
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_72257",
+   "name": "莎夏·涅克伦",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "学园",
+     "value": 59
+    },
+    {
+     "label": "全能",
+     "value": 96
+    },
+    {
+     "label": "根基",
+     "value": 78
+    },
+    {
+     "label": "魔王",
+     "value": 92
+    },
+    {
+     "label": "精细",
+     "value": 71
+    },
+    {
+     "label": "平衡",
+     "value": 25
+    }
+   ],
+   "total": 178,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_78179",
+   "name": "伊莎贝拉",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔王",
+     "value": 34
+    },
+    {
+     "label": "转生",
+     "value": 72
+    },
+    {
+     "label": "全能",
+     "value": 76
+    },
+    {
+     "label": "气势",
+     "value": 32
+    },
+    {
+     "label": "耐力",
+     "value": 74
+    },
+    {
+     "label": "记忆",
+     "value": 89
+    }
+   ],
+   "total": 120,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_78180",
+   "name": "古斯塔",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "魔法",
+     "value": 26
+    },
+    {
+     "label": "全能",
+     "value": 30
+    },
+    {
+     "label": "记忆",
+     "value": 90
+    },
+    {
+     "label": "应变",
+     "value": 63
+    },
+    {
+     "label": "布局",
+     "value": 30
+    },
+    {
+     "label": "平衡",
+     "value": 98
+    }
+   ],
+   "total": 141,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_78181",
+   "name": "艾米莉亚·鲁德威尔",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "全能",
+     "value": 54
+    },
+    {
+     "label": "魔法",
+     "value": 93
+    },
+    {
+     "label": "应变",
+     "value": 48
+    },
+    {
+     "label": "记忆",
+     "value": 37
+    },
+    {
+     "label": "计算",
+     "value": 94
+    },
+    {
+     "label": "专注",
+     "value": 40
+    }
+   ],
+   "total": 155,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_78878",
+   "name": "雷·格兰兹多利",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学园",
+     "value": 89
+    },
+    {
+     "label": "魔法",
+     "value": 55
+    },
+    {
+     "label": "根基",
+     "value": 32
+    },
+    {
+     "label": "察言",
+     "value": 98
+    },
+    {
+     "label": "亲和",
+     "value": 43
+    },
+    {
+     "label": "沉稳",
+     "value": 34
+    }
+   ],
+   "total": 139,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_78879",
+   "name": "米莎·伊里奥罗格",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学园",
+     "value": 30
+    },
+    {
+     "label": "根基",
+     "value": 98
+    },
+    {
+     "label": "魔法",
+     "value": 72
+    },
+    {
+     "label": "亲和",
+     "value": 53
+    },
+    {
+     "label": "气场",
+     "value": 84
+    },
+    {
+     "label": "义气",
+     "value": 35
+    }
+   ],
+   "total": 114,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_81297",
+   "name": "艾莲欧诺露·比安卡",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 41
+    },
+    {
+     "label": "根基",
+     "value": 27
+    },
+    {
+     "label": "胆识",
+     "value": 97
+    },
+    {
+     "label": "耐力",
+     "value": 80
+    },
+    {
+     "label": "压迫感",
+     "value": 47
+    },
+    {
+     "label": "计算",
+     "value": 46
+    }
+   ],
+   "total": 166,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 7
+   }
+  },
+  {
+   "id": "maou_gakuin_121621",
+   "name": "泽希亚·比安卡",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "全能",
+     "value": 74
+    },
+    {
+     "label": "魔王",
+     "value": 86
+    },
+    {
+     "label": "转生",
+     "value": 26
+    },
+    {
+     "label": "气势",
+     "value": 37
+    },
+    {
+     "label": "胆识",
+     "value": 85
+    },
+    {
+     "label": "爆发力",
+     "value": 61
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 8
+   }
+  },
+  {
+   "id": "maou_gakuin_121622",
+   "name": "辛·雷古利亚",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "根基",
+     "value": 77
+    },
+    {
+     "label": "转生",
+     "value": 59
+    },
+    {
+     "label": "亲和",
+     "value": 82
+    },
+    {
+     "label": "分寸",
+     "value": 39
+    },
+    {
+     "label": "义气",
+     "value": 85
+    },
+    {
+     "label": "韧性",
+     "value": 33
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 8
+   }
+  },
+  {
+   "id": "maou_gakuin_125002",
+   "name": "里尼永",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "学园",
+     "value": 38
+    },
+    {
+     "label": "魔法",
+     "value": 26
+    },
+    {
+     "label": "根基",
+     "value": 84
+    },
+    {
+     "label": "节奏",
+     "value": 60
+    },
+    {
+     "label": "手艺",
+     "value": 51
+    },
+    {
+     "label": "手法",
+     "value": 89
+    }
+   ],
+   "total": 118,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 8
+   }
+  },
+  {
+   "id": "maou_gakuin_125379",
+   "name": "玛瑙·希斯托利亚",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 59
+    },
+    {
+     "label": "根基",
+     "value": 49
+    },
+    {
+     "label": "应变",
+     "value": 91
+    },
+    {
+     "label": "谈判",
+     "value": 50
+    },
+    {
+     "label": "精细",
+     "value": 54
+    },
+    {
+     "label": "手法",
+     "value": 80
+    }
+   ],
+   "total": 111,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 8
+   }
+  },
+  {
+   "id": "maou_gakuin_139395",
+   "name": "创造神米莉蒂亚",
+   "source": "魔王学院的不适任者",
+   "work_id": "maou_gakuin",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "转生",
+     "value": 84
+    },
+    {
+     "label": "魔王",
+     "value": 58
+    },
+    {
+     "label": "全能",
+     "value": 72
+    },
+    {
+     "label": "布局",
+     "value": 50
+    },
+    {
+     "label": "洞察",
+     "value": 77
+    },
+    {
+     "label": "谈判",
+     "value": 53
+    }
+   ],
+   "total": 181,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 8
+   }
+  },
+  {
+   "id": "hei_bai_wu_shuang_226792",
+   "name": "小黑",
+   "source": "黑白无双",
+   "work_id": "hei_bai_wu_shuang",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "轮回",
+     "value": 29
+    },
+    {
+     "label": "双使",
+     "value": 39
+    },
+    {
+     "label": "幽冥",
+     "value": 80
+    },
+    {
+     "label": "耐力",
+     "value": 87
+    },
+    {
+     "label": "爆发力",
+     "value": 53
+    },
+    {
+     "label": "胆识",
+     "value": 83
+    }
+   ],
+   "total": 78,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 8
+   }
+  },
+  {
+   "id": "hei_bai_wu_shuang_226793",
+   "name": "小白",
+   "source": "黑白无双",
+   "work_id": "hei_bai_wu_shuang",
+   "rarity": "稀有",
+   "stats": [
+    {
+     "label": "符箓",
+     "value": 39
+    },
+    {
+     "label": "神魔",
+     "value": 57
+    },
+    {
+     "label": "法器",
+     "value": 46
+    },
+    {
+     "label": "胆识",
+     "value": 66
+    },
+    {
+     "label": "直觉",
+     "value": 55
+    },
+    {
+     "label": "应变",
+     "value": 92
+    }
+   ],
+   "total": 80,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 8
+   }
+  },
+  {
+   "id": "hei_bai_wu_shuang_226794",
+   "name": "钟馗",
+   "source": "黑白无双",
+   "work_id": "hei_bai_wu_shuang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "幽冥",
+     "value": 76
+    },
+    {
+     "label": "法器",
+     "value": 75
+    },
+    {
+     "label": "双使",
+     "value": 94
+    },
+    {
+     "label": "神魔",
+     "value": 75
+    },
+    {
+     "label": "预兆",
+     "value": 37
+    },
+    {
+     "label": "隐秘",
+     "value": 91
+    }
+   ],
+   "total": 119,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 7,
+    "row": 8
+   }
+  },
+  {
+   "id": "hei_bai_wu_shuang_226795",
+   "name": "鹿蜀",
+   "source": "黑白无双",
+   "work_id": "hei_bai_wu_shuang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "符箓",
+     "value": 61
+    },
+    {
+     "label": "轮回",
+     "value": 28
+    },
+    {
+     "label": "神魔",
+     "value": 39
+    },
+    {
+     "label": "双使",
+     "value": 87
+    },
+    {
+     "label": "手艺",
+     "value": 26
+    },
+    {
+     "label": "专注",
+     "value": 45
+    }
+   ],
+   "total": 123,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 8,
+    "row": 8
+   }
+  },
+  {
+   "id": "hei_bai_wu_shuang_249307",
+   "name": "雷",
+   "source": "黑白无双",
+   "work_id": "hei_bai_wu_shuang",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "双使",
+     "value": 64
+    },
+    {
+     "label": "法器",
+     "value": 38
+    },
+    {
+     "label": "幽冥",
+     "value": 98
+    },
+    {
+     "label": "符箓",
+     "value": 36
+    },
+    {
+     "label": "谈判",
+     "value": 86
+    },
+    {
+     "label": "计算",
+     "value": 28
+    }
+   ],
+   "total": 140,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 9,
+    "row": 8
+   }
+  },
+  {
+   "id": "belle_97631",
+   "name": "内藤铃",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "史诗",
+   "stats": [
+    {
+     "label": "父亲",
+     "value": 51
+    },
+    {
+     "label": "歌声",
+     "value": 29
+    },
+    {
+     "label": "龙威",
+     "value": 60
+    },
+    {
+     "label": "亲和",
+     "value": 97
+    },
+    {
+     "label": "气场",
+     "value": 45
+    },
+    {
+     "label": "义气",
+     "value": 40
+    }
+   ],
+   "total": 165,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 0,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_95881",
+   "name": "久武忍",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 89
+    },
+    {
+     "label": "少女",
+     "value": 69
+    },
+    {
+     "label": "胆识",
+     "value": 27
+    },
+    {
+     "label": "爆发力",
+     "value": 67
+    },
+    {
+     "label": "耐力",
+     "value": 67
+    },
+    {
+     "label": "计算",
+     "value": 43
+    }
+   ],
+   "total": 169,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 1,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_95882",
+   "name": "千头慎次郎",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 55
+    },
+    {
+     "label": "龙威",
+     "value": 96
+    },
+    {
+     "label": "父亲",
+     "value": 41
+    },
+    {
+     "label": "计算",
+     "value": 70
+    },
+    {
+     "label": "应变",
+     "value": 57
+    },
+    {
+     "label": "洞察",
+     "value": 86
+    }
+   ],
+   "total": 75,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 2,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_95883",
+   "name": "渡边瑠果",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "龙威",
+     "value": 92
+    },
+    {
+     "label": "变身",
+     "value": 73
+    },
+    {
+     "label": "沉稳",
+     "value": 37
+    },
+    {
+     "label": "忍耐",
+     "value": 84
+    },
+    {
+     "label": "静观",
+     "value": 67
+    },
+    {
+     "label": "感知",
+     "value": 79
+    }
+   ],
+   "total": 176,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 3,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_95884",
+   "name": "别役弘香",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 96
+    },
+    {
+     "label": "歌声",
+     "value": 41
+    },
+    {
+     "label": "虚拟世界",
+     "value": 62
+    },
+    {
+     "label": "龙威",
+     "value": 70
+    },
+    {
+     "label": "感知",
+     "value": 50
+    },
+    {
+     "label": "预兆",
+     "value": 33
+    }
+   ],
+   "total": 109,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 4,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_99763",
+   "name": "铃父",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "歌声",
+     "value": 74
+    },
+    {
+     "label": "父亲",
+     "value": 96
+    },
+    {
+     "label": "龙威",
+     "value": 34
+    },
+    {
+     "label": "分寸",
+     "value": 36
+    },
+    {
+     "label": "说服",
+     "value": 58
+    },
+    {
+     "label": "察言",
+     "value": 87
+    }
+   ],
+   "total": 94,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 5,
+    "row": 9
+   }
+  },
+  {
+   "id": "belle_99764",
+   "name": "龙",
+   "source": "龙与雀斑公主",
+   "work_id": "belle",
+   "rarity": "普通",
+   "stats": [
+    {
+     "label": "变身",
+     "value": 92
+    },
+    {
+     "label": "虚拟世界",
+     "value": 63
+    },
+    {
+     "label": "少女",
+     "value": 82
+    },
+    {
+     "label": "沉稳",
+     "value": 80
+    },
+    {
+     "label": "恢复",
+     "value": 59
+    },
+    {
+     "label": "抗压",
+     "value": 55
+    }
+   ],
+   "total": 55,
+   "image": {
+    "sprite": "sprite-01.webp",
+    "col": 6,
+    "row": 9
+   }
+  }
+ ]
+}

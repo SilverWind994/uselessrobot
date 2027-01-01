@@ -60,6 +60,7 @@ body {
   font-size: 14px;
   font-family: inherit;
   cursor: pointer;
+  text-decoration: none;
 }
 .nav-tab:hover { color: var(--text); border-color: var(--gold); }
 .nav-tab.is-active { background: var(--gold); border-color: var(--gold); color: #2a1d06; font-weight: 700; }

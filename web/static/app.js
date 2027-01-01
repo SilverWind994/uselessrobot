@@ -12,9 +12,9 @@ const GUEST_FLAG = 'lineCatGuest';
 let isGuest = false;
 
 function setNavTabs(allowed) {
-  // 「管理」页单独由管理员身份控制，这里不改
+  // 「管理」页单独由管理员身份控制，没有 data-tab 的（如「题库修正」外链）也不在这里改
   document.querySelectorAll('#main-nav .nav-tab').forEach((b) => {
-    if (b.dataset.tab === 'admin') return;
+    if (!b.dataset.tab || b.dataset.tab === 'admin') return;
     b.classList.toggle('hidden', !allowed.includes(b.dataset.tab));
   });
 }
@@ -93,6 +93,7 @@ function showGuestHome() {
   document.getElementById('btn-change-pwd').classList.add('hidden');
   document.getElementById('btn-logout').textContent = '退出游客';
   document.getElementById('nav-admin').classList.add('hidden');
+  document.getElementById('nav-guessfix').classList.add('hidden');
   setNavTabs(['games', 'cardgame']);
   currentTab = 'cardgame';
   if (window.CardGame) CardGame.setOwner('guest');
@@ -5265,12 +5266,6 @@ const stockRankSubEl = document.getElementById('stock-rank-sub');
 const stockRankBestEl = document.getElementById('stock-rank-best');
 const stockRankWorstEl = document.getElementById('stock-rank-worst');
 const stockNewsEl = document.getElementById('stock-news');
-const stockAdminCardEl = document.getElementById('stock-admin-card');
-const stockAdminSubEl = document.getElementById('stock-admin-sub');
-const stockNewsRangeUpEl = document.getElementById('stock-news-range-up');
-const stockNewsRangeDownEl = document.getElementById('stock-news-range-down');
-const stockNewsRangeSaveEl = document.getElementById('stock-news-range-save');
-const stockNewsRangeResetEl = document.getElementById('stock-news-range-reset');
 let stockLastData = null;
 const stockModalEl = document.getElementById('stock-modal');
 const stockModalBodyEl = document.getElementById('stock-modal-body');
@@ -5360,35 +5355,8 @@ function renderStockWars(data) {
     : '<p class="room-empty">当前没有正在进行的商战喵</p>';
 }
 
-function renderStockAdmin(admin) {
-  // 只有掌管者的响应里才带 admin 字段，玩家看不到这张卡片
-  if (!admin) {
-    stockAdminCardEl.classList.add('hidden');
-    return;
-  }
-  stockAdminCardEl.classList.remove('hidden');
-  const up = Math.round(Number(admin.up || 0) * 100);
-  const down = Math.round(Number(admin.down || 0) * 100);
-  stockAdminSubEl.textContent = `新闻单条影响上限 上涨 +${up}% ｜ 下跌 -${down}%`;
-  if (document.activeElement !== stockNewsRangeUpEl) stockNewsRangeUpEl.value = up;
-  if (document.activeElement !== stockNewsRangeDownEl) stockNewsRangeDownEl.value = down;
-}
-
-async function stockSetNewsRange(up, down) {
-  const { status, data } = await api('/api/stock/news_range', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ up, down }),
-  });
-  if (status === 401) { homePanel.classList.add('hidden'); showLogin(); return; }
-  stockMsgEl.textContent = data.msg || '设置失败喵';
-  stockMsgEl.classList.toggle('ok', !!data.ok);
-  if (data.ok) renderStockAdmin({ up: data.up, down: data.down });
-}
-
 function renderStock(data) {
   stockLastData = data;
-  renderStockAdmin(data.admin);
   const r = data.rules || {};
   const p = data.portfolio || {};
   const companies = data.companies || [];
@@ -5735,14 +5703,6 @@ async function stockAction(path, body, actionName) {
 }
 
 document.getElementById('btn-stock-refresh').addEventListener('click', () => loadStock());
-stockNewsRangeSaveEl.addEventListener('click', () => {
-  const read = (el) => {
-    const v = String(el.value || '').trim();
-    return v === '' ? null : v;
-  };
-  stockSetNewsRange(read(stockNewsRangeUpEl), read(stockNewsRangeDownEl));
-});
-stockNewsRangeResetEl.addEventListener('click', () => stockSetNewsRange('默认', '默认'));
 
 stockHoldingsEl.addEventListener('click', (e) => {
   const detailBtn = e.target.closest('.stock-detail-btn');

@@ -795,7 +795,10 @@
     const narrow = window.innerWidth < 720;
     const perRow = narrow ? Math.min(n, 2) : Math.min(n, 3);
     const avail = Math.min(window.innerWidth - 40, 960);
-    const heightCap = (window.innerHeight * 0.52) / 1.8;
+    // 窗口越矮，卡片按档位再缩一点，保证卡片和底部按钮尽量一屏放得下
+    const vh = window.innerHeight;
+    const ratio = vh < 620 ? 0.40 : (vh < 780 ? 0.48 : 0.58);
+    const heightCap = (vh * ratio) / 1.8;
     const cw = Math.max(112, Math.min(206, avail / Math.max(perRow, 1) - 24, heightCap));
     ov.slots.style.setProperty('--cw', `${cw.toFixed(0)}px`);
     ovSlots.forEach((s, i) => {

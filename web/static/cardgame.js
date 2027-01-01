@@ -1203,17 +1203,12 @@
     return `${d.getMonth() + 1}/${d.getDate()} ${p(d.getHours())}:${p(d.getMinutes())}`;
   }
 
-  function fbParse(text) {
-    const m = /^\[卡牌\]\s*([^\n]*)\n([\s\S]*)$/.exec(text || '');
-    return m ? { title: m[1], body: m[2] } : { title: '', body: text || '' };
-  }
-
   async function loadAdminFeedback() {
     const card = $('cg-admin-card');
     if (!card) return;
     let data = null;
     try {
-      const resp = await fetch('/api/feedback');
+      const resp = await fetch('/api/cg/feedback');
       if (!resp.ok) { card.classList.add('hidden'); return; }
       data = await resp.json();
     } catch (e) {
@@ -1243,15 +1238,17 @@
       return;
     }
     list.innerHTML = items.map((it) => {
-      const p = fbParse(it.text);
       const state = it.status === 'approved' ? ['已处理 · 采纳', 'ok']
         : it.status === 'rejected' ? ['已处理 · 忽略', 'off'] : ['待处理', 'wait'];
+      const card = it.card_name
+        ? `${esc(it.card_name)}${it.source ? `《${esc(it.source)}》` : ''}`
+        : '未指明卡牌';
       return `<div class="cg-fb-item">
         <div class="cg-fb-item-head">
-          <b>${esc(p.title || '未指明卡牌')}</b>
+          <b>${card}${it.type ? ` · ${esc(it.type)}` : ''}</b>
           <span>${esc(it.nick || '')} · ${fbTime(it.ts)} · <em class="fb-st ${state[1]}">${state[0]}</em></span>
         </div>
-        <div class="cg-fb-item-text">${esc(p.body)}</div>
+        <div class="cg-fb-item-text">${esc(it.text || '')}</div>
         ${it.reply ? `<div class="cg-fb-item-reply">回复：${esc(it.reply)}</div>` : ''}
         <div class="cg-fb-admin-row">
           <button class="btn btn-ghost btn-sm" data-fb-act="approved" data-fb-id="${it.id}" type="button">标记已处理</button>
@@ -1273,7 +1270,7 @@
       if (el) { el.textContent = text || ''; el.classList.toggle('ok', !!ok); }
     };
     try {
-      const resp = await fetch('/api/feedback/review', {
+      const resp = await fetch('/api/cg/feedback/review', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(Object.assign({ id }, body)),
@@ -1318,21 +1315,25 @@
     const cardName = nameEl ? nameEl.value.trim() : '';
     const desc = textEl ? textEl.value.trim() : '';
     if (!desc) { fbMsg('先写一下问题是什么喵'); return; }
-    const payload = `[卡牌] ${cardName || '未指明卡牌'}`
-      + `${fbCard ? ` #${fbCard.id}《${fbCard.source}》` : ''} · ${type}\n${desc}`;
     const entry = { t: Date.now(), type, card: cardName, text: desc, sent: false };
     fbMsg('提交中…');
     try {
-      const resp = await fetch('/api/feedback', {
+      const resp = await fetch('/api/cg/feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: payload }),
+        body: JSON.stringify({
+          card_id: fbCard ? fbCard.id : '',
+          card_name: cardName,
+          source: fbCard ? fbCard.source : '',
+          type,
+          text: desc,
+        }),
       });
       if (resp.ok) {
         entry.sent = true;
-        fbMsg('反馈已送到「意见栏」，谢谢喵～', true);
+        fbMsg('反馈已提交，管理员会来看喵～', true);
       } else if (resp.status === 401) {
-        fbMsg('已记在本机：登录网页后再提交一次就能进「意见栏」', true);
+        fbMsg('已记在本机：登录网页后再提交一次就能送到管理员那边', true);
       } else {
         fbMsg(`服务器没接住（${resp.status}），先记在本机了喵`);
       }

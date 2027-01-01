@@ -1785,3 +1785,135 @@ def feedback_review(payload: dict, cat_token: str = Cookie(default="")) -> JSONR
             target["reply_ts"] = time.time() if reply else 0
         _save_feedback(items)
     return JSONResponse({"ok": True, "item": _feedback_view(target, qq, True)})
+
+
+# ==================== 卡牌问题反馈（独立存储，不混进网页意见栏） ====================
+
+_CG_FB_PATH = os.path.join(_NEWBOT_DIR, "assets", "card_feedback.json")
+_CG_FB_MAX = 2000
+_CG_FB_TEXT_MAX = 500
+_CG_FB_REPLY_MAX = 300
+_CG_FB_COOLDOWN = 10
+_CG_FB_LOCK = threading.Lock()
+
+
+def _load_cg_fb() -> list:
+    if not os.path.exists(_CG_FB_PATH):
+        return []
+    try:
+        with open(_CG_FB_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    return data if isinstance(data, list) else []
+
+
+def _save_cg_fb(items: list) -> None:
+    os.makedirs(os.path.dirname(_CG_FB_PATH), exist_ok=True)
+    tmp = _CG_FB_PATH + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(items[-_CG_FB_MAX:], f, ensure_ascii=False, indent=2)
+    os.replace(tmp, _CG_FB_PATH)
+
+
+def _cg_fb_view(item: dict, qq: int, is_admin: bool) -> dict:
+    view = {
+        "id": int(item.get("id", 0) or 0),
+        "nick": (player_name(item.get("qq"), item.get("nick") or "")
+                 if item.get("qq") else (item.get("nick") or "无名喵")),
+        "card_id": item.get("card_id", ""),
+        "card_name": item.get("card_name", ""),
+        "source": item.get("source", ""),
+        "type": item.get("type", ""),
+        "text": item.get("text", ""),
+        "ts": float(item.get("ts", 0) or 0),
+        "status": item.get("status") or "pending",
+        "reply": item.get("reply", ""),
+        "reply_ts": float(item.get("reply_ts", 0) or 0),
+        "is_mine": int(item.get("qq", 0) or 0) == qq,
+    }
+    if is_admin:
+        view["qq"] = int(item.get("qq", 0) or 0)
+    return view
+
+
+@app.get("/api/cg/feedback")
+def cg_feedback_list(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    is_admin = Config.is_admin(qq)
+    items = _load_cg_fb()
+    views = [_cg_fb_view(item, qq, is_admin) for item in items]
+    views.reverse()
+    return JSONResponse({"ok": True, "items": views, "qq": qq, "is_admin": is_admin})
+
+
+@app.post("/api/cg/feedback")
+def cg_feedback_add(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    text = str(payload.get("text", "")).strip()
+    if not text:
+        return JSONResponse({"ok": False, "msg": "说说这张卡哪里不对喵"}, status_code=400)
+    if len(text) > _CG_FB_TEXT_MAX:
+        return JSONResponse(
+            {"ok": False, "msg": f"说明最多 {_CG_FB_TEXT_MAX} 字喵"}, status_code=400)
+    with _CG_FB_LOCK:
+        items = _load_cg_fb()
+        now = time.time()
+        for item in items:
+            if int(item.get("qq", 0) or 0) == qq \
+                    and now - float(item.get("ts", 0) or 0) < _CG_FB_COOLDOWN:
+                return JSONResponse(
+                    {"ok": False, "msg": "提交太快了，稍等几秒再发喵"}, status_code=429)
+        entry = {
+            "id": max([int(i.get("id", 0) or 0) for i in items] + [0]) + 1,
+            "qq": qq, "nick": _nick_of(qq),
+            "card_id": str(payload.get("card_id") or "")[:64],
+            "card_name": str(payload.get("card_name") or "")[:64],
+            "source": str(payload.get("source") or "")[:64],
+            "type": str(payload.get("type") or "其他")[:24],
+            "text": text, "ts": now,
+            "status": "pending", "reply": "", "reply_ts": 0,
+        }
+        items.append(entry)
+        _save_cg_fb(items)
+    return JSONResponse({"ok": True, "item": _cg_fb_view(entry, qq, Config.is_admin(qq))})
+
+
+@app.post("/api/cg/feedback/review")
+def cg_feedback_review(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    if not Config.is_admin(qq):
+        return JSONResponse({"ok": False, "msg": "只有管理员能处理反馈喵"}, status_code=403)
+    try:
+        fid = int(payload.get("id"))
+    except (TypeError, ValueError):
+        return JSONResponse({"ok": False, "msg": "反馈编号不对喵"}, status_code=400)
+    status = str(payload.get("status") or "").strip()
+    if status and status not in ("pending", "approved", "rejected"):
+        return JSONResponse({"ok": False, "msg": "状态只能是 pending/approved/rejected"}, status_code=400)
+    reply = str(payload.get("reply") or "").strip()
+    if len(reply) > _CG_FB_REPLY_MAX:
+        return JSONResponse(
+            {"ok": False, "msg": f"回复最多 {_CG_FB_REPLY_MAX} 字喵"}, status_code=400)
+    with _CG_FB_LOCK:
+        items = _load_cg_fb()
+        target = None
+        for item in items:
+            if int(item.get("id", 0) or 0) == fid:
+                target = item
+                break
+        if target is None:
+            return JSONResponse({"ok": False, "msg": "找不到这条反馈喵"}, status_code=404)
+        if status:
+            target["status"] = status
+        if reply or "reply" in payload:
+            target["reply"] = reply
+            target["reply_ts"] = time.time() if reply else 0
+        _save_cg_fb(items)
+    return JSONResponse({"ok": True, "item": _cg_fb_view(target, qq, True)})

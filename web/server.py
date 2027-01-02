@@ -1926,16 +1926,19 @@ _GUESS_FIX = {
         "title": "猜三国",
         "path": os.path.join(_NEWBOT_DIR, "assets", "sanguo_guess", "data_cleaned.json"),
         "key": "characters",
-        "columns": ["name", "aliases", "faction", "identity", "hometown", "gender",
-                    "birth", "death", "leadership", "war", "intellect", "politics",
-                    "charm", "fame", "rank"],
+        "columns": ["name", "aliases", "faction", "factions", "identity", "gender", "clan",
+                    "hometown", "hometown_region", "hometown_state", "birth", "death",
+                    "active_period", "ending", "leadership", "war", "intellect", "politics",
+                    "charm", "fame", "rank", "events", "relations"],
     },
     "game": {
         "title": "猜游戏",
         "path": os.path.join(_NEWBOT_DIR, "assets", "game_guess", "data.json"),
         "key": "games",
         "columns": ["name", "name_en", "aliases", "platforms", "genres", "year",
-                    "developers", "publishers", "metacritic", "steam_pct", "sales"],
+                    "developers", "publishers", "metacritic", "steam_pct", "sales",
+                    "series", "themes", "steam_reviews", "award_nominee", "award_sources",
+                    "sitelinks"],
     },
     "mh": {
         "title": "猜怪物猎人",
@@ -1949,7 +1952,8 @@ _GUESS_FIX = {
         "path": os.path.join(_NEWBOT_DIR, "assets", "sts_cards", "data.json"),
         "key": "cards",
         "columns": ["name", "name_en", "base_name", "aliases", "color", "type",
-                    "rarity", "cost_num", "cost_text", "damage", "block", "description"],
+                    "rarity", "rarity_num", "cost_num", "cost_text", "damage", "block",
+                    "target", "traits", "version", "description", "upgrade_description"],
     },
 }
 _GUESS_LOCK = threading.Lock()

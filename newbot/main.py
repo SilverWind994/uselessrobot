@@ -31,6 +31,7 @@ from plugins.monster_hunter_guess import MonsterHunterGuessPlugin
 from plugins.game_guess import GameGuessPlugin
 from plugins.sts_card_guess import StsCardGuessPlugin
 from plugins.sanguo_guess import SanguoGuessPlugin
+from plugins.card_game import CardGamePlugin
 
 # AI 自动回复读取的群聊上下文条数
 GROUP_CHAT_CONTEXT_LEN = 20
@@ -138,6 +139,10 @@ class Bot:
         # 猜三国人物插件（游戏版 / 历史版）
         self._sanguo_guess = SanguoGuessPlugin(self._sender)
         self._sanguo_guess.register(self._router)
+
+        # 卡牌抽卡（群聊版）
+        self._card_game = CardGamePlugin(self._sender)
+        self._card_game.register(self._router)
 
         # 猜谜游戏统一终止指令：结束当前会话里进行中的猜怪猎 / 猜游戏 / 猜尖塔 / 猜三国
         self._router.register(

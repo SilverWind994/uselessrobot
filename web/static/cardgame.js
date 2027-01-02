@@ -96,10 +96,12 @@
   const warmMode = canCache ? 'cache' : 'http';
 
   // cards.json / manifest 也落一份到本地，服务抖动时还能从缓存读到卡池
-  const POOL_CACHE = 'cg-pool-v1';
+  // v2：卡池数据（稀有度/六维/总评）会随版本更新，旧版缓存名直接作废，避免一直读到旧数据
+  const POOL_CACHE = 'cg-pool-v2';
 
   async function fetchJsonCached(url, preferCache) {
-    const plain = () => fetch(url).then((r) => r.json());
+    // no-cache：每次都向服务器确认有没有更新（没变时走 304，不浪费流量）
+    const plain = () => fetch(url, { cache: 'no-cache' }).then((r) => r.json());
     if (!canCache) return plain();
     try {
       const cache = await caches.open(POOL_CACHE);
@@ -222,7 +224,7 @@
       while (queue.length) {
         const p = queue.shift();
         try {
-          const data = await fetchJsonCached(`${POOL_BASE}packs/${p.id}/cards.json`, true);
+          const data = await fetchJsonCached(`${POOL_BASE}packs/${p.id}/cards.json`, false);
           (data.cards || []).forEach((c) => {
             const meta = RARITY[c.rarity];
             if (!meta) return;

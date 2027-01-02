@@ -20,6 +20,7 @@ _RUNTIME_IMAGE_DIRS = [
     "monster_hunter",     # 怪物猎人猜怪：guess_*.png
     "sts_cards",          # 杀戮尖塔猜卡牌：guess_*.png
     "game_guess",         # 猜游戏作品：guess_*.png
+    "cardgame/out",       # 卡牌抽卡（群聊版）：open_/vault_*.jpg
 ]
 
 # 这些扩展名的文件才会被清理（避免误删 state.json 等）

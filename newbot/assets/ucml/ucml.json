@@ -1,0 +1,6120 @@
+{
+  "version": 1,
+  "season": 2,
+  "stage": 0,
+  "teams": [],
+  "players": [],
+  "matches": [],
+  "inherit": {},
+  "seasons": [
+    {
+      "season": 1,
+      "stage": 3,
+      "teams": [
+        {
+          "name": "🐗👑冲锋",
+          "r": 198,
+          "g": 174,
+          "b": 111
+        },
+        {
+          "name": "八分糖奶龙",
+          "r": 255,
+          "g": 225,
+          "b": 114
+        },
+        {
+          "name": "白龙会集合",
+          "r": 219,
+          "g": 180,
+          "b": 0
+        },
+        {
+          "name": "白色的黑龙会",
+          "r": 0,
+          "g": 105,
+          "b": 52
+        },
+        {
+          "name": "轻风山幼儿园",
+          "r": 181,
+          "g": 126,
+          "b": 220
+        },
+        {
+          "name": "三索搭子拆得队",
+          "r": 5,
+          "g": 130,
+          "b": 200
+        },
+        {
+          "name": "一直狗摸一直爽",
+          "r": 248,
+          "g": 149,
+          "b": 181
+        },
+        {
+          "name": "宇宙冷漠",
+          "r": 255,
+          "g": 0,
+          "b": 0
+        },
+        {
+          "name": "怎么择都队",
+          "r": 128,
+          "g": 0,
+          "b": 2
+        },
+        {
+          "name": "正直不正经",
+          "r": 255,
+          "g": 165,
+          "b": 0
+        }
+      ],
+      "players": [
+        {
+          "name": "CalMasKomm",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "Fheicat",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "Yoyiちゃん",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "吃不下饭了",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "犬饲贵丈的犬",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "小白的呼唤",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "优衣雪碧",
+          "team": "🐗👑冲锋"
+        },
+        {
+          "name": "AKiha",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "MusicForever",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "电竞少爷",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "奶茶喵喵QwQ",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "南风southwind",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "太卜司雀圣",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "望水宝",
+          "team": "八分糖奶龙"
+        },
+        {
+          "name": "geanyous",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "Y1f",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "白黬",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "鈴木小介",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "喵喵小面包",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "危险婚一色",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "影子灬圣光",
+          "team": "白龙会集合"
+        },
+        {
+          "name": "__Shiki",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "b站小V",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "silverwind",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "SunQ栋",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "阿好哥哥",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "鈴木優衣",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "千里山天和空",
+          "team": "白色的黑龙会"
+        },
+        {
+          "name": "M10P",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "Ra1n_北笙",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "TTxY",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "风与阳",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "琳琅丶五子洋",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "帽帽qwq",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "优衣献北",
+          "team": "轻风山幼儿园"
+        },
+        {
+          "name": "tenryoku",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "背拉格朗日",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "狗狗不喜欢骨头",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "世界一可愛い私",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "爽滑漫天起手",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "炎の太陽神",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "一眼苍穹阅天机",
+          "team": "三索搭子拆得队"
+        },
+        {
+          "name": "HhhCurry",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "kekeke呢",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "Kira星",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "Morty桑",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "龙灬虎",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "人工智障绊爱酱",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "晓圆幽径徘徊",
+          "team": "一直狗摸一直爽"
+        },
+        {
+          "name": "xlfd",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "独行者泰坦",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "菅原千瑛的老公",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "前原K7",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "神祈kamiki",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "优衣仙贝",
+          "team": "宇宙冷漠"
+        },
+        {
+          "name": "K0ngjumow4ng",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "SaKi天下第一",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "不点炮把把胡",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "丶喏崽子",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "你才是小浣熊",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "有风南来0",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "园田导",
+          "team": "怎么择都队"
+        },
+        {
+          "name": "Tonylu",
+          "team": "正直不正经"
+        },
+        {
+          "name": "曾鸟栖夜夏",
+          "team": "正直不正经"
+        },
+        {
+          "name": "茶田纱佳",
+          "team": "正直不正经"
+        },
+        {
+          "name": "咕々派",
+          "team": "正直不正经"
+        },
+        {
+          "name": "素履祥晖",
+          "team": "正直不正经"
+        },
+        {
+          "name": "仙贝味の咸鱼",
+          "team": "正直不正经"
+        },
+        {
+          "name": "一世梦琉璃",
+          "team": "正直不正经"
+        }
+      ],
+      "matches": [
+        {
+          "id": 1,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 60.1
+            },
+            {
+              "rank": 2,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 6.9
+            },
+            {
+              "rank": 3,
+              "player": "kekeke呢",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -14.2
+            },
+            {
+              "rank": 4,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -52.8
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 75.6
+            },
+            {
+              "rank": 2,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 6.4
+            },
+            {
+              "rank": 3,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -20.5
+            },
+            {
+              "rank": 4,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -61.5
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 68.5
+            },
+            {
+              "rank": 2,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 16.2
+            },
+            {
+              "rank": 3,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -10.2
+            },
+            {
+              "rank": 4,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -74.5
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 66.8
+            },
+            {
+              "rank": 2,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 7.8
+            },
+            {
+              "rank": 3,
+              "player": "园田导",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -22.0
+            },
+            {
+              "rank": 4,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -52.6
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 68.2
+            },
+            {
+              "rank": 2,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 14.4
+            },
+            {
+              "rank": 3,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -25.0
+            },
+            {
+              "rank": 4,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -57.6
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 56.2
+            },
+            {
+              "rank": 2,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 10.3
+            },
+            {
+              "rank": 3,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -18.9
+            },
+            {
+              "rank": 4,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -47.6
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 73.1
+            },
+            {
+              "rank": 2,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 6.3
+            },
+            {
+              "rank": 3,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -24.7
+            },
+            {
+              "rank": 4,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -54.7
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 60.9
+            },
+            {
+              "rank": 2,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 5.4
+            },
+            {
+              "rank": 3,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -15.8
+            },
+            {
+              "rank": 4,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -50.5
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 64.8
+            },
+            {
+              "rank": 2,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 20.2
+            },
+            {
+              "rank": 3,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -25.9
+            },
+            {
+              "rank": 4,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -59.1
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 59.8
+            },
+            {
+              "rank": 2,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 9.8
+            },
+            {
+              "rank": 3,
+              "player": "Morty桑",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -16.8
+            },
+            {
+              "rank": 4,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -52.8
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 73.7
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 29.7
+            },
+            {
+              "rank": 3,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -32.0
+            },
+            {
+              "rank": 4,
+              "player": "Morty桑",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -71.4
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 79.3
+            },
+            {
+              "rank": 2,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 6.9
+            },
+            {
+              "rank": 3,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -32.6
+            },
+            {
+              "rank": 4,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -53.6
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 68.2
+            },
+            {
+              "rank": 2,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 16.7
+            },
+            {
+              "rank": 3,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -7.9
+            },
+            {
+              "rank": 4,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -77.0
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 60.4
+            },
+            {
+              "rank": 2,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 8.6
+            },
+            {
+              "rank": 3,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -22.4
+            },
+            {
+              "rank": 4,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -46.6
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 62.9
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 10.8
+            },
+            {
+              "rank": 3,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -25.0
+            },
+            {
+              "rank": 4,
+              "player": "不点炮把把胡",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -48.7
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 61.0
+            },
+            {
+              "rank": 2,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 7.8
+            },
+            {
+              "rank": 3,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -24.1
+            },
+            {
+              "rank": 4,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -44.7
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 55.9
+            },
+            {
+              "rank": 2,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 12.3
+            },
+            {
+              "rank": 3,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -19.8
+            },
+            {
+              "rank": 4,
+              "player": "HhhCurry",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -48.4
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 30.6
+            },
+            {
+              "rank": 2,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 30.6
+            },
+            {
+              "rank": 3,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -11.0
+            },
+            {
+              "rank": 4,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -50.2
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 57.9
+            },
+            {
+              "rank": 2,
+              "player": "小白的呼唤",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 2.5
+            },
+            {
+              "rank": 3,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -18.7
+            },
+            {
+              "rank": 4,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -41.7
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 55.4
+            },
+            {
+              "rank": 2,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 14.2
+            },
+            {
+              "rank": 3,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -21.9
+            },
+            {
+              "rank": 4,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -47.7
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 63.7
+            },
+            {
+              "rank": 2,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 14.5
+            },
+            {
+              "rank": 3,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -19.6
+            },
+            {
+              "rank": 4,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -58.6
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 108.4
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 13.3
+            },
+            {
+              "rank": 3,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -44.4
+            },
+            {
+              "rank": 4,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -77.3
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 59.2
+            },
+            {
+              "rank": 2,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 9.3
+            },
+            {
+              "rank": 3,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -13.3
+            },
+            {
+              "rank": 4,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -55.2
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 58.1
+            },
+            {
+              "rank": 2,
+              "player": "kekeke呢",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 13.4
+            },
+            {
+              "rank": 3,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -20.1
+            },
+            {
+              "rank": 4,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -51.4
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 58.6
+            },
+            {
+              "rank": 2,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 11.0
+            },
+            {
+              "rank": 3,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -19.0
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -50.6
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 62.9
+            },
+            {
+              "rank": 2,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 12.5
+            },
+            {
+              "rank": 3,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -23.0
+            },
+            {
+              "rank": 4,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -52.4
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 78.2
+            },
+            {
+              "rank": 2,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 0.7
+            },
+            {
+              "rank": 3,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -24.0
+            },
+            {
+              "rank": 4,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -54.9
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 49.1
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 7.6
+            },
+            {
+              "rank": 3,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -13.4
+            },
+            {
+              "rank": 4,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -43.3
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "园田导",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 57.0
+            },
+            {
+              "rank": 2,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 15.2
+            },
+            {
+              "rank": 3,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -9.9
+            },
+            {
+              "rank": 4,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -62.3
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 54.3
+            },
+            {
+              "rank": 2,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 9.3
+            },
+            {
+              "rank": 3,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -17.5
+            },
+            {
+              "rank": 4,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -46.1
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 58.1
+            },
+            {
+              "rank": 2,
+              "player": "HhhCurry",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 17.0
+            },
+            {
+              "rank": 3,
+              "player": "SunQ栋",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -24.8
+            },
+            {
+              "rank": 4,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -50.3
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 64.7
+            },
+            {
+              "rank": 2,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 13.4
+            },
+            {
+              "rank": 3,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -28.9
+            },
+            {
+              "rank": 4,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -49.2
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 63.5
+            },
+            {
+              "rank": 2,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 13.6
+            },
+            {
+              "rank": 3,
+              "player": "SunQ栋",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -27.0
+            },
+            {
+              "rank": 4,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -50.1
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 60.7
+            },
+            {
+              "rank": 2,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 17.4
+            },
+            {
+              "rank": 3,
+              "player": "园田导",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -19.9
+            },
+            {
+              "rank": 4,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -58.2
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 63.0
+            },
+            {
+              "rank": 2,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 19.7
+            },
+            {
+              "rank": 3,
+              "player": "Morty桑",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -10.4
+            },
+            {
+              "rank": 4,
+              "player": "SunQ栋",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -72.3
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 81.2
+            },
+            {
+              "rank": 2,
+              "player": "园田导",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 2.3
+            },
+            {
+              "rank": 3,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -28.6
+            },
+            {
+              "rank": 4,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -54.9
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 54.8
+            },
+            {
+              "rank": 2,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 5.6
+            },
+            {
+              "rank": 3,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -18.1
+            },
+            {
+              "rank": 4,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -42.3
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 67.8
+            },
+            {
+              "rank": 2,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 16.2
+            },
+            {
+              "rank": 3,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -27.2
+            },
+            {
+              "rank": 4,
+              "player": "b站小V",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -56.8
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 78.0
+            },
+            {
+              "rank": 2,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 10.3
+            },
+            {
+              "rank": 3,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -31.0
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -57.3
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "b站小V",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 62.4
+            },
+            {
+              "rank": 2,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 16.8
+            },
+            {
+              "rank": 3,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -19.3
+            },
+            {
+              "rank": 4,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -59.9
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 84.0
+            },
+            {
+              "rank": 2,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -1.7
+            },
+            {
+              "rank": 3,
+              "player": "b站小V",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -28.5
+            },
+            {
+              "rank": 4,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -53.8
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 67.5
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 26.5
+            },
+            {
+              "rank": 3,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -28.7
+            },
+            {
+              "rank": 4,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -65.3
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "小白的呼唤",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 73.8
+            },
+            {
+              "rank": 2,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 17.8
+            },
+            {
+              "rank": 3,
+              "player": "不点炮把把胡",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -32.0
+            },
+            {
+              "rank": 4,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -59.6
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 113.8
+            },
+            {
+              "rank": 2,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 29.3
+            },
+            {
+              "rank": 3,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -43.2
+            },
+            {
+              "rank": 4,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -99.9
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 77.1
+            },
+            {
+              "rank": 2,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 24.4
+            },
+            {
+              "rank": 3,
+              "player": "不点炮把把胡",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -35.0
+            },
+            {
+              "rank": 4,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -66.5
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 64.6
+            },
+            {
+              "rank": 2,
+              "player": "Morty桑",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 12.3
+            },
+            {
+              "rank": 3,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -18.3
+            },
+            {
+              "rank": 4,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -58.6
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 53.8
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 9.8
+            },
+            {
+              "rank": 3,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -11.3
+            },
+            {
+              "rank": 4,
+              "player": "Morty桑",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -52.3
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 61.5
+            },
+            {
+              "rank": 2,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 8.8
+            },
+            {
+              "rank": 3,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -20.5
+            },
+            {
+              "rank": 4,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -49.8
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 59.2
+            },
+            {
+              "rank": 2,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 15.4
+            },
+            {
+              "rank": 3,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -21.3
+            },
+            {
+              "rank": 4,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -53.3
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 65.0
+            },
+            {
+              "rank": 2,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 19.4
+            },
+            {
+              "rank": 3,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -30.1
+            },
+            {
+              "rank": 4,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -54.3
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 91.8
+            },
+            {
+              "rank": 2,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -0.2
+            },
+            {
+              "rank": 3,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -29.1
+            },
+            {
+              "rank": 4,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -62.5
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 55.0
+            },
+            {
+              "rank": 2,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 9.2
+            },
+            {
+              "rank": 3,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -15.5
+            },
+            {
+              "rank": 4,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -48.7
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 60.8
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 5.0
+            },
+            {
+              "rank": 3,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -20.1
+            },
+            {
+              "rank": 4,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -45.7
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 58.5
+            },
+            {
+              "rank": 2,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 8.5
+            },
+            {
+              "rank": 3,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -15.8
+            },
+            {
+              "rank": 4,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -51.2
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 61.9
+            },
+            {
+              "rank": 2,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 14.4
+            },
+            {
+              "rank": 3,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -23.0
+            },
+            {
+              "rank": 4,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -53.3
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 82.7
+            },
+            {
+              "rank": 2,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 3.0
+            },
+            {
+              "rank": 3,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -32.7
+            },
+            {
+              "rank": 4,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -53.0
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 53.8
+            },
+            {
+              "rank": 2,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 9.0
+            },
+            {
+              "rank": 3,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -19.0
+            },
+            {
+              "rank": 4,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -43.8
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 57.8
+            },
+            {
+              "rank": 2,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 10.2
+            },
+            {
+              "rank": 3,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -12.8
+            },
+            {
+              "rank": 4,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -55.2
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "kekeke呢",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 76.7
+            },
+            {
+              "rank": 2,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 18.1
+            },
+            {
+              "rank": 3,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -35.1
+            },
+            {
+              "rank": 4,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -59.7
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 93.4
+            },
+            {
+              "rank": 2,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 11.1
+            },
+            {
+              "rank": 3,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -38.5
+            },
+            {
+              "rank": 4,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -66.0
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 71.5
+            },
+            {
+              "rank": 2,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 6.2
+            },
+            {
+              "rank": 3,
+              "player": "Fheicat",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -26.6
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -51.1
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 69.2
+            },
+            {
+              "rank": 2,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 16.2
+            },
+            {
+              "rank": 3,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -19.4
+            },
+            {
+              "rank": 4,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -66.0
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 67.0
+            },
+            {
+              "rank": 2,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 20.0
+            },
+            {
+              "rank": 3,
+              "player": "Fheicat",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -21.9
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -65.1
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 70.9
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 0.3
+            },
+            {
+              "rank": 3,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -25.2
+            },
+            {
+              "rank": 4,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -46.0
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 78.1
+            },
+            {
+              "rank": 2,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 5.7
+            },
+            {
+              "rank": 3,
+              "player": "不点炮把把胡",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -29.5
+            },
+            {
+              "rank": 4,
+              "player": "Fheicat",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -54.3
+            }
+          ]
+        },
+        {
+          "id": 66,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 65.5
+            },
+            {
+              "rank": 2,
+              "player": "b站小V",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 0.5
+            },
+            {
+              "rank": 3,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -22.0
+            },
+            {
+              "rank": 4,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -44.0
+            }
+          ]
+        },
+        {
+          "id": 67,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 49.4
+            },
+            {
+              "rank": 2,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 8.3
+            },
+            {
+              "rank": 3,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -16.8
+            },
+            {
+              "rank": 4,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -40.9
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 94.5
+            },
+            {
+              "rank": 2,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 1.5
+            },
+            {
+              "rank": 3,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -36.1
+            },
+            {
+              "rank": 4,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -59.9
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 61.0
+            },
+            {
+              "rank": 2,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 9.5
+            },
+            {
+              "rank": 3,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -25.0
+            },
+            {
+              "rank": 4,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -45.5
+            }
+          ]
+        },
+        {
+          "id": 70,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 50.8
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 5.9
+            },
+            {
+              "rank": 3,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -15.8
+            },
+            {
+              "rank": 4,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -40.9
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 72.2
+            },
+            {
+              "rank": 2,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 17.4
+            },
+            {
+              "rank": 3,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -26.7
+            },
+            {
+              "rank": 4,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -62.9
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 63.9
+            },
+            {
+              "rank": 2,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 17.7
+            },
+            {
+              "rank": 3,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -24.9
+            },
+            {
+              "rank": 4,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -56.7
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 55.8
+            },
+            {
+              "rank": 2,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 7.6
+            },
+            {
+              "rank": 3,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -16.0
+            },
+            {
+              "rank": 4,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -47.4
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 54.7
+            },
+            {
+              "rank": 2,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 7.5
+            },
+            {
+              "rank": 3,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -14.9
+            },
+            {
+              "rank": 4,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -47.3
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 53.7
+            },
+            {
+              "rank": 2,
+              "player": "犬饲贵丈的犬",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 6.1
+            },
+            {
+              "rank": 3,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -18.1
+            },
+            {
+              "rank": 4,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -41.7
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 51.4
+            },
+            {
+              "rank": 2,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 6.8
+            },
+            {
+              "rank": 3,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -18.5
+            },
+            {
+              "rank": 4,
+              "player": "阿好哥哥",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -39.7
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 61.0
+            },
+            {
+              "rank": 2,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 8.0
+            },
+            {
+              "rank": 3,
+              "player": "千里山天和空",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -13.4
+            },
+            {
+              "rank": 4,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -55.6
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 52.4
+            },
+            {
+              "rank": 2,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.4
+            },
+            {
+              "rank": 3,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -17.3
+            },
+            {
+              "rank": 4,
+              "player": "小白的呼唤",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -45.5
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 58.4
+            },
+            {
+              "rank": 2,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 8.8
+            },
+            {
+              "rank": 3,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -11.9
+            },
+            {
+              "rank": 4,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -55.3
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 57.3
+            },
+            {
+              "rank": 2,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 13.4
+            },
+            {
+              "rank": 3,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -11.0
+            },
+            {
+              "rank": 4,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -59.7
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 76.1
+            },
+            {
+              "rank": 2,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 19.2
+            },
+            {
+              "rank": 3,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -23.7
+            },
+            {
+              "rank": 4,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -71.6
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 81.4
+            },
+            {
+              "rank": 2,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 10.3
+            },
+            {
+              "rank": 3,
+              "player": "Yoyiちゃん",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -29.8
+            },
+            {
+              "rank": 4,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -61.9
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 88.0
+            },
+            {
+              "rank": 2,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 0.8
+            },
+            {
+              "rank": 3,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -22.5
+            },
+            {
+              "rank": 4,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -66.3
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 52.9
+            },
+            {
+              "rank": 2,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 7.7
+            },
+            {
+              "rank": 3,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -19.6
+            },
+            {
+              "rank": 4,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -41.0
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "HhhCurry",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 70.6
+            },
+            {
+              "rank": 2,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 5.2
+            },
+            {
+              "rank": 3,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -27.4
+            },
+            {
+              "rank": 4,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -48.4
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 60.4
+            },
+            {
+              "rank": 2,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 5.4
+            },
+            {
+              "rank": 3,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -22.4
+            },
+            {
+              "rank": 4,
+              "player": "HhhCurry",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -43.4
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 55.6
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 11.8
+            },
+            {
+              "rank": 3,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -23.2
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -44.2
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 81.1
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 8.7
+            },
+            {
+              "rank": 3,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -14.6
+            },
+            {
+              "rank": 4,
+              "player": "有风南来0",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -75.2
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 56.0
+            },
+            {
+              "rank": 2,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 9.0
+            },
+            {
+              "rank": 3,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -17.2
+            },
+            {
+              "rank": 4,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -47.8
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 67.7
+            },
+            {
+              "rank": 2,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 10.3
+            },
+            {
+              "rank": 3,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -26.6
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -51.4
+            }
+          ]
+        },
+        {
+          "id": 91,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 82.9
+            },
+            {
+              "rank": 2,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 5.1
+            },
+            {
+              "rank": 3,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -23.5
+            },
+            {
+              "rank": 4,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -64.5
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 53.2
+            },
+            {
+              "rank": 2,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 8.9
+            },
+            {
+              "rank": 3,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -17.3
+            },
+            {
+              "rank": 4,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -44.8
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 63.9
+            },
+            {
+              "rank": 2,
+              "player": "鈴木優衣",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 10.7
+            },
+            {
+              "rank": 3,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -21.7
+            },
+            {
+              "rank": 4,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -52.9
+            }
+          ]
+        },
+        {
+          "id": 94,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 59.7
+            },
+            {
+              "rank": 2,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 12.5
+            },
+            {
+              "rank": 3,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -10.0
+            },
+            {
+              "rank": 4,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -62.2
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 68.3
+            },
+            {
+              "rank": 2,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 23.2
+            },
+            {
+              "rank": 3,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -31.5
+            },
+            {
+              "rank": 4,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -60.0
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 65.1
+            },
+            {
+              "rank": 2,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.7
+            },
+            {
+              "rank": 3,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -14.6
+            },
+            {
+              "rank": 4,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -61.2
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 61.5
+            },
+            {
+              "rank": 2,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 12.7
+            },
+            {
+              "rank": 3,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -22.9
+            },
+            {
+              "rank": 4,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -51.3
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 65.4
+            },
+            {
+              "rank": 2,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 14.4
+            },
+            {
+              "rank": 3,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -25.7
+            },
+            {
+              "rank": 4,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -54.1
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 75.6
+            },
+            {
+              "rank": 2,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 10.7
+            },
+            {
+              "rank": 3,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -31.0
+            },
+            {
+              "rank": 4,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -55.3
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 65.8
+            },
+            {
+              "rank": 2,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 4.0
+            },
+            {
+              "rank": 3,
+              "player": "晓圆幽径徘徊",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -22.3
+            },
+            {
+              "rank": 4,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -47.5
+            }
+          ]
+        },
+        {
+          "id": 101,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "__Shiki",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 53.4
+            },
+            {
+              "rank": 2,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 11.0
+            },
+            {
+              "rank": 3,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -19.9
+            },
+            {
+              "rank": 4,
+              "player": "优衣雪碧",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -44.5
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 55.3
+            },
+            {
+              "rank": 2,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": 13.2
+            },
+            {
+              "rank": 3,
+              "player": "kekeke呢",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -11.0
+            },
+            {
+              "rank": 4,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -57.5
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 52.3
+            },
+            {
+              "rank": 2,
+              "player": "Kira星",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 8.2
+            },
+            {
+              "rank": 3,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -18.2
+            },
+            {
+              "rank": 4,
+              "player": "CalMasKomm",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -42.3
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 69.8
+            },
+            {
+              "rank": 2,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 3.1
+            },
+            {
+              "rank": 3,
+              "player": "SunQ栋",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -23.3
+            },
+            {
+              "rank": 4,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -49.6
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "HhhCurry",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 68.8
+            },
+            {
+              "rank": 2,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 19.1
+            },
+            {
+              "rank": 3,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -33.5
+            },
+            {
+              "rank": 4,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -54.4
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 68.7
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 7.7
+            },
+            {
+              "rank": 3,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -26.4
+            },
+            {
+              "rank": 4,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -50.0
+            }
+          ]
+        },
+        {
+          "id": 107,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "吃不下饭了",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 76.3
+            },
+            {
+              "rank": 2,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.6
+            },
+            {
+              "rank": 3,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -25.6
+            },
+            {
+              "rank": 4,
+              "player": "kekeke呢",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -61.3
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 64.5
+            },
+            {
+              "rank": 2,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 5.2
+            },
+            {
+              "rank": 3,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -19.5
+            },
+            {
+              "rank": 4,
+              "player": "你才是小浣熊",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -50.2
+            }
+          ]
+        },
+        {
+          "id": 109,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Fheicat",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 90.7
+            },
+            {
+              "rank": 2,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -6.7
+            },
+            {
+              "rank": 3,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -30.6
+            },
+            {
+              "rank": 4,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -53.4
+            }
+          ]
+        },
+        {
+          "id": 110,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 68.0
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 2.8
+            },
+            {
+              "rank": 3,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -23.3
+            },
+            {
+              "rank": 4,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -47.5
+            }
+          ]
+        },
+        {
+          "id": 111,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 60.3
+            },
+            {
+              "rank": 2,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 16.7
+            },
+            {
+              "rank": 3,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -22.8
+            },
+            {
+              "rank": 4,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -54.2
+            }
+          ]
+        },
+        {
+          "id": 112,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 68.3
+            },
+            {
+              "rank": 2,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 7.7
+            },
+            {
+              "rank": 3,
+              "player": "小白的呼唤",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": -17.2
+            },
+            {
+              "rank": 4,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -58.8
+            }
+          ]
+        },
+        {
+          "id": 113,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 64.7
+            },
+            {
+              "rank": 2,
+              "player": "小白的呼唤",
+              "team": "🐗👑冲锋",
+              "raw": null,
+              "pt": 1.1
+            },
+            {
+              "rank": 3,
+              "player": "人工智障绊爱酱",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": -21.9
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -43.9
+            }
+          ]
+        },
+        {
+          "id": 114,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 77.4
+            },
+            {
+              "rank": 2,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 2.0
+            },
+            {
+              "rank": 3,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -28.8
+            },
+            {
+              "rank": 4,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -50.6
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 68.7
+            },
+            {
+              "rank": 2,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 2.1
+            },
+            {
+              "rank": 3,
+              "player": "丶喏崽子",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -20.1
+            },
+            {
+              "rank": 4,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": -50.7
+            }
+          ]
+        },
+        {
+          "id": 116,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 62.5
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 4.5
+            },
+            {
+              "rank": 3,
+              "player": "K0ngjumow4ng",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -21.3
+            },
+            {
+              "rank": 4,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -45.7
+            }
+          ]
+        },
+        {
+          "id": 117,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 73.8
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 29.5
+            },
+            {
+              "rank": 3,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -37.3
+            },
+            {
+              "rank": 4,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -66.0
+            }
+          ]
+        },
+        {
+          "id": 118,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 65.7
+            },
+            {
+              "rank": 2,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 5.9
+            },
+            {
+              "rank": 3,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -17.5
+            },
+            {
+              "rank": 4,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -54.1
+            }
+          ]
+        },
+        {
+          "id": 119,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "龙灬虎",
+              "team": "一直狗摸一直爽",
+              "raw": null,
+              "pt": 57.4
+            },
+            {
+              "rank": 2,
+              "player": "silverwind",
+              "team": "白色的黑龙会",
+              "raw": null,
+              "pt": 3.2
+            },
+            {
+              "rank": 3,
+              "player": "SaKi天下第一",
+              "team": "怎么择都队",
+              "raw": null,
+              "pt": -18.9
+            },
+            {
+              "rank": 4,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -41.7
+            }
+          ]
+        },
+        {
+          "id": 120,
+          "stage": 1,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 54.6
+            },
+            {
+              "rank": 2,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 4.6
+            },
+            {
+              "rank": 3,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -18.3
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -40.9
+            }
+          ]
+        },
+        {
+          "id": 121,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 58.1
+            },
+            {
+              "rank": 2,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 8.8
+            },
+            {
+              "rank": 3,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -11.5
+            },
+            {
+              "rank": 4,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -55.4
+            }
+          ]
+        },
+        {
+          "id": 122,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 59.9
+            },
+            {
+              "rank": 2,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 9.4
+            },
+            {
+              "rank": 3,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -21.4
+            },
+            {
+              "rank": 4,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -47.9
+            }
+          ]
+        },
+        {
+          "id": 123,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 52.8
+            },
+            {
+              "rank": 2,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.8
+            },
+            {
+              "rank": 3,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -12.2
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -51.4
+            }
+          ]
+        },
+        {
+          "id": 124,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 58.1
+            },
+            {
+              "rank": 2,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 13.9
+            },
+            {
+              "rank": 3,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -14.3
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -57.7
+            }
+          ]
+        },
+        {
+          "id": 125,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 62.8
+            },
+            {
+              "rank": 2,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 15.1
+            },
+            {
+              "rank": 3,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -9.8
+            },
+            {
+              "rank": 4,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -68.1
+            }
+          ]
+        },
+        {
+          "id": 126,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 58.5
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 12.5
+            },
+            {
+              "rank": 3,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -17.3
+            },
+            {
+              "rank": 4,
+              "player": "仙贝味の咸鱼",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -53.7
+            }
+          ]
+        },
+        {
+          "id": 127,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 66.6
+            },
+            {
+              "rank": 2,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 14.3
+            },
+            {
+              "rank": 3,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -11.9
+            },
+            {
+              "rank": 4,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -69.0
+            }
+          ]
+        },
+        {
+          "id": 128,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 59.0
+            },
+            {
+              "rank": 2,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 7.7
+            },
+            {
+              "rank": 3,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -17.6
+            },
+            {
+              "rank": 4,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -49.1
+            }
+          ]
+        },
+        {
+          "id": 129,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 57.8
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 8.1
+            },
+            {
+              "rank": 3,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -18.3
+            },
+            {
+              "rank": 4,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -47.6
+            }
+          ]
+        },
+        {
+          "id": 130,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "曾鸟栖夜夏",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 51.3
+            },
+            {
+              "rank": 2,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 7.7
+            },
+            {
+              "rank": 3,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -17.5
+            },
+            {
+              "rank": 4,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -41.5
+            }
+          ]
+        },
+        {
+          "id": 131,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 68.1
+            },
+            {
+              "rank": 2,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 7.5
+            },
+            {
+              "rank": 3,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -22.8
+            },
+            {
+              "rank": 4,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -52.8
+            }
+          ]
+        },
+        {
+          "id": 132,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 66.9
+            },
+            {
+              "rank": 2,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 23.4
+            },
+            {
+              "rank": 3,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -25.0
+            },
+            {
+              "rank": 4,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -65.3
+            }
+          ]
+        },
+        {
+          "id": 133,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 60.9
+            },
+            {
+              "rank": 2,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 4.7
+            },
+            {
+              "rank": 3,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -19.0
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -46.6
+            }
+          ]
+        },
+        {
+          "id": 134,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 59.5
+            },
+            {
+              "rank": 2,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 10.8
+            },
+            {
+              "rank": 3,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -9.3
+            },
+            {
+              "rank": 4,
+              "player": "一世梦琉璃",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -61.0
+            }
+          ]
+        },
+        {
+          "id": 135,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 68.6
+            },
+            {
+              "rank": 2,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 13.4
+            },
+            {
+              "rank": 3,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -15.2
+            },
+            {
+              "rank": 4,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -66.8
+            }
+          ]
+        },
+        {
+          "id": 136,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 60.9
+            },
+            {
+              "rank": 2,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 5.4
+            },
+            {
+              "rank": 3,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -21.8
+            },
+            {
+              "rank": 4,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -44.5
+            }
+          ]
+        },
+        {
+          "id": 137,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 72.5
+            },
+            {
+              "rank": 2,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 31.0
+            },
+            {
+              "rank": 3,
+              "player": "素履祥晖",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -30.6
+            },
+            {
+              "rank": 4,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -72.9
+            }
+          ]
+        },
+        {
+          "id": 138,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 77.1
+            },
+            {
+              "rank": 2,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 24.4
+            },
+            {
+              "rank": 3,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -23.1
+            },
+            {
+              "rank": 4,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -78.4
+            }
+          ]
+        },
+        {
+          "id": 139,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 70.3
+            },
+            {
+              "rank": 2,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 3.7
+            },
+            {
+              "rank": 3,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -25.7
+            },
+            {
+              "rank": 4,
+              "player": "神祈kamiki",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -48.3
+            }
+          ]
+        },
+        {
+          "id": 140,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "tenryoku",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 59.6
+            },
+            {
+              "rank": 2,
+              "player": "优衣仙贝",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 9.7
+            },
+            {
+              "rank": 3,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -20.0
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -49.3
+            }
+          ]
+        },
+        {
+          "id": 141,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 77.9
+            },
+            {
+              "rank": 2,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 12.1
+            },
+            {
+              "rank": 3,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -25.4
+            },
+            {
+              "rank": 4,
+              "player": "独行者泰坦",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -64.6
+            }
+          ]
+        },
+        {
+          "id": 142,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 75.5
+            },
+            {
+              "rank": 2,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 29.9
+            },
+            {
+              "rank": 3,
+              "player": "xlfd",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -31.3
+            },
+            {
+              "rank": 4,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -74.1
+            }
+          ]
+        },
+        {
+          "id": 143,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 54.7
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 11.0
+            },
+            {
+              "rank": 3,
+              "player": "琳琅丶五子洋",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -13.4
+            },
+            {
+              "rank": 4,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -52.3
+            }
+          ]
+        },
+        {
+          "id": 144,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 54.7
+            },
+            {
+              "rank": 2,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 7.8
+            },
+            {
+              "rank": 3,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -19.5
+            },
+            {
+              "rank": 4,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -43.0
+            }
+          ]
+        },
+        {
+          "id": 145,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 56.3
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 8.9
+            },
+            {
+              "rank": 3,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -13.4
+            },
+            {
+              "rank": 4,
+              "player": "茶田纱佳",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -51.8
+            }
+          ]
+        },
+        {
+          "id": 146,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 51.4
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 7.8
+            },
+            {
+              "rank": 3,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -19.1
+            },
+            {
+              "rank": 4,
+              "player": "咕々派",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -40.1
+            }
+          ]
+        },
+        {
+          "id": 147,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "背拉格朗日",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 56.6
+            },
+            {
+              "rank": 2,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 8.7
+            },
+            {
+              "rank": 3,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -22.6
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -42.7
+            }
+          ]
+        },
+        {
+          "id": 148,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 105.7
+            },
+            {
+              "rank": 2,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 1.7
+            },
+            {
+              "rank": 3,
+              "player": "菅原千瑛的老公",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -37.0
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -70.4
+            }
+          ]
+        },
+        {
+          "id": 149,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 56.0
+            },
+            {
+              "rank": 2,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": 11.0
+            },
+            {
+              "rank": 3,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -13.0
+            },
+            {
+              "rank": 4,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": -54.0
+            }
+          ]
+        },
+        {
+          "id": 150,
+          "stage": 2,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Tonylu",
+              "team": "正直不正经",
+              "raw": null,
+              "pt": 83.6
+            },
+            {
+              "rank": 2,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -1.8
+            },
+            {
+              "rank": 3,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -22.0
+            },
+            {
+              "rank": 4,
+              "player": "前原K7",
+              "team": "宇宙冷漠",
+              "raw": null,
+              "pt": -59.8
+            }
+          ]
+        },
+        {
+          "id": 151,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 66.0
+            },
+            {
+              "rank": 2,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 11.8
+            },
+            {
+              "rank": 3,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -23.5
+            },
+            {
+              "rank": 4,
+              "player": "奶茶喵喵QwQ",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -54.3
+            }
+          ]
+        },
+        {
+          "id": 152,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 62.3
+            },
+            {
+              "rank": 2,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 7.2
+            },
+            {
+              "rank": 3,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -22.0
+            },
+            {
+              "rank": 4,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -47.5
+            }
+          ]
+        },
+        {
+          "id": 153,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 72.0
+            },
+            {
+              "rank": 2,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 5.7
+            },
+            {
+              "rank": 3,
+              "player": "望水宝",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -28.1
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -49.6
+            }
+          ]
+        },
+        {
+          "id": 154,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "AKiha",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 69.0
+            },
+            {
+              "rank": 2,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 5.9
+            },
+            {
+              "rank": 3,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -20.8
+            },
+            {
+              "rank": 4,
+              "player": "鈴木小介",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -54.1
+            }
+          ]
+        },
+        {
+          "id": 155,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 65.7
+            },
+            {
+              "rank": 2,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.9
+            },
+            {
+              "rank": 3,
+              "player": "白黬",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -25.0
+            },
+            {
+              "rank": 4,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -51.6
+            }
+          ]
+        },
+        {
+          "id": 156,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "影子灬圣光",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 68.2
+            },
+            {
+              "rank": 2,
+              "player": "M10P",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 10.4
+            },
+            {
+              "rank": 3,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -21.2
+            },
+            {
+              "rank": 4,
+              "player": "一眼苍穹阅天机",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -57.4
+            }
+          ]
+        },
+        {
+          "id": 157,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "Ra1n_北笙",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 66.3
+            },
+            {
+              "rank": 2,
+              "player": "爽滑漫天起手",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 11.4
+            },
+            {
+              "rank": 3,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -13.8
+            },
+            {
+              "rank": 4,
+              "player": "MusicForever",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -63.9
+            }
+          ]
+        },
+        {
+          "id": 158,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 57.1
+            },
+            {
+              "rank": 2,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 8.8
+            },
+            {
+              "rank": 3,
+              "player": "狗狗不喜欢骨头",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -22.1
+            },
+            {
+              "rank": 4,
+              "player": "Y1f",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -43.8
+            }
+          ]
+        },
+        {
+          "id": 159,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "危险婚一色",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 61.5
+            },
+            {
+              "rank": 2,
+              "player": "风与阳",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 15.2
+            },
+            {
+              "rank": 3,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -19.3
+            },
+            {
+              "rank": 4,
+              "player": "电竞少爷",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -57.4
+            }
+          ]
+        },
+        {
+          "id": 160,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "世界一可愛い私",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 74.8
+            },
+            {
+              "rank": 2,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 22.3
+            },
+            {
+              "rank": 3,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -32.2
+            },
+            {
+              "rank": 4,
+              "player": "帽帽qwq",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -64.9
+            }
+          ]
+        },
+        {
+          "id": 161,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": 62.8
+            },
+            {
+              "rank": 2,
+              "player": "geanyous",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": 8.7
+            },
+            {
+              "rank": 3,
+              "player": "南风southwind",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": -16.1
+            },
+            {
+              "rank": 4,
+              "player": "TTxY",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": -55.4
+            }
+          ]
+        },
+        {
+          "id": 162,
+          "stage": 3,
+          "time": 0.0,
+          "entries": [
+            {
+              "rank": 1,
+              "player": "优衣献北",
+              "team": "轻风山幼儿园",
+              "raw": null,
+              "pt": 64.1
+            },
+            {
+              "rank": 2,
+              "player": "太卜司雀圣",
+              "team": "八分糖奶龙",
+              "raw": null,
+              "pt": 1.9
+            },
+            {
+              "rank": 3,
+              "player": "炎の太陽神",
+              "team": "三索搭子拆得队",
+              "raw": null,
+              "pt": -18.9
+            },
+            {
+              "rank": 4,
+              "player": "喵喵小面包",
+              "team": "白龙会集合",
+              "raw": null,
+              "pt": -47.1
+            }
+          ]
+        }
+      ],
+      "inherit": {
+        "2": {
+          "teams": {
+            "轻风山幼儿园": 248.4,
+            "宇宙冷漠": 178.1,
+            "白龙会集合": 112.1,
+            "三索搭子拆得队": 76.7,
+            "八分糖奶龙": 65.8,
+            "正直不正经": -53.0
+          },
+          "players": [
+            "AKiha",
+            "MusicForever",
+            "电竞少爷",
+            "奶茶喵喵QwQ",
+            "南风southwind",
+            "太卜司雀圣",
+            "望水宝",
+            "geanyous",
+            "Y1f",
+            "白黬",
+            "鈴木小介",
+            "喵喵小面包",
+            "危险婚一色",
+            "影子灬圣光",
+            "M10P",
+            "Ra1n_北笙",
+            "TTxY",
+            "风与阳",
+            "琳琅丶五子洋",
+            "帽帽qwq",
+            "优衣献北",
+            "tenryoku",
+            "背拉格朗日",
+            "狗狗不喜欢骨头",
+            "世界一可愛い私",
+            "爽滑漫天起手",
+            "炎の太陽神",
+            "一眼苍穹阅天机",
+            "xlfd",
+            "独行者泰坦",
+            "菅原千瑛的老公",
+            "前原K7",
+            "神祈kamiki",
+            "优衣仙贝",
+            "Tonylu",
+            "曾鸟栖夜夏",
+            "茶田纱佳",
+            "咕々派",
+            "素履祥晖",
+            "仙贝味の咸鱼",
+            "一世梦琉璃"
+          ]
+        },
+        "3": {
+          "teams": {
+            "三索搭子拆得队": 209.3,
+            "轻风山幼儿园": 130.7,
+            "白龙会集合": 67.4,
+            "八分糖奶龙": 2.2
+          },
+          "players": [
+            "AKiha",
+            "MusicForever",
+            "电竞少爷",
+            "奶茶喵喵QwQ",
+            "南风southwind",
+            "太卜司雀圣",
+            "望水宝",
+            "geanyous",
+            "Y1f",
+            "白黬",
+            "鈴木小介",
+            "喵喵小面包",
+            "危险婚一色",
+            "影子灬圣光",
+            "M10P",
+            "Ra1n_北笙",
+            "TTxY",
+            "风与阳",
+            "琳琅丶五子洋",
+            "帽帽qwq",
+            "优衣献北",
+            "tenryoku",
+            "背拉格朗日",
+            "狗狗不喜欢骨头",
+            "世界一可愛い私",
+            "爽滑漫天起手",
+            "炎の太陽神",
+            "一眼苍穹阅天机"
+          ]
+        }
+      }
+    }
+  ]
+}

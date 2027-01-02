@@ -1137,34 +1137,34 @@
    "name": "独角兽",
    "source": "碧蓝航线",
    "work_id": "azur_lane",
-   "rarity": "辉煌",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "航空",
-     "value": 79
+     "value": 69
     },
     {
      "label": "建造",
-     "value": 77
+     "value": 67
     },
     {
      "label": "炮击",
-     "value": 75
+     "value": 65
     },
     {
      "label": "气势",
-     "value": 92
+     "value": 82
     },
     {
      "label": "胆识",
-     "value": 84
+     "value": 74
     },
     {
      "label": "爆发力",
-     "value": 84
+     "value": 74
     }
    ],
-   "total": 164,
+   "total": 144,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1176,34 +1176,34 @@
    "name": "绫波",
    "source": "碧蓝航线",
    "work_id": "azur_lane",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "航空",
-     "value": 62
+     "value": 52
     },
     {
      "label": "编队",
-     "value": 84
+     "value": 74
     },
     {
      "label": "建造",
-     "value": 75
+     "value": 65
     },
     {
      "label": "舰装",
-     "value": 66
+     "value": 56
     },
     {
      "label": "直觉",
-     "value": 82
+     "value": 72
     },
     {
      "label": "压迫感",
-     "value": 63
+     "value": 53
     }
    ],
-   "total": 144,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1254,34 +1254,34 @@
    "name": "埃尔德里奇",
    "source": "碧蓝航线",
    "work_id": "azur_lane",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "航空",
-     "value": 76
+     "value": 66
     },
     {
      "label": "炮击",
-     "value": 49
+     "value": 39
     },
     {
      "label": "建造",
-     "value": 76
+     "value": 66
     },
     {
      "label": "亲和",
-     "value": 65
+     "value": 55
     },
     {
      "label": "气场",
-     "value": 49
+     "value": 39
     },
     {
      "label": "义气",
-     "value": 55
+     "value": 45
     }
    ],
-   "total": 123,
+   "total": 103,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -1488,34 +1488,34 @@
    "name": "企业",
    "source": "碧蓝航线",
    "work_id": "azur_lane",
-   "rarity": "普通",
+   "rarity": "辉煌",
    "stats": [
     {
      "label": "航空",
-     "value": 46
+     "value": 76
     },
     {
      "label": "炮击",
-     "value": 72
+     "value": 99
     },
     {
      "label": "建造",
-     "value": 52
+     "value": 82
     },
     {
      "label": "察言",
-     "value": 53
+     "value": 83
     },
     {
      "label": "亲和",
-     "value": 48
+     "value": 78
     },
     {
      "label": "抗压",
-     "value": 67
+     "value": 97
     }
    ],
-   "total": 113,
+   "total": 172,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1683,34 +1683,34 @@
    "name": "伊莱·克拉克",
    "source": "第五人格",
    "work_id": "identity_v",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "经营",
-     "value": 66
+     "value": 56
     },
     {
      "label": "人格",
-     "value": 80
+     "value": 70
     },
     {
      "label": "破译",
-     "value": 74
+     "value": 64
     },
     {
      "label": "亲和",
-     "value": 77
+     "value": 67
     },
     {
      "label": "分寸",
-     "value": 85
+     "value": 75
     },
     {
      "label": "义气",
-     "value": 71
+     "value": 61
     }
    ],
-   "total": 151,
+   "total": 131,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -1722,34 +1722,34 @@
    "name": "阿尔瓦·洛伦兹",
    "source": "第五人格",
    "work_id": "identity_v",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "翻窗",
-     "value": 56
+     "value": 46
     },
     {
      "label": "逃生",
-     "value": 51
+     "value": 41
     },
     {
      "label": "追猎",
-     "value": 58
+     "value": 48
     },
     {
      "label": "平衡",
-     "value": 72
+     "value": 62
     },
     {
      "label": "节奏",
-     "value": 51
+     "value": 41
     },
     {
      "label": "说服",
-     "value": 62
+     "value": 52
     }
    ],
-   "total": 117,
+   "total": 97,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -1839,34 +1839,34 @@
    "name": "艾玛·伍兹",
    "source": "第五人格",
    "work_id": "identity_v",
-   "rarity": "普通",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "逃生",
-     "value": 43
+     "value": 63
     },
     {
      "label": "破译",
-     "value": 45
+     "value": 65
     },
     {
      "label": "追猎",
-     "value": 42
+     "value": 62
     },
     {
      "label": "人格",
-     "value": 67
+     "value": 87
     },
     {
      "label": "布局",
-     "value": 61
+     "value": 81
     },
     {
      "label": "计算",
-     "value": 48
+     "value": 68
     }
    ],
-   "total": 102,
+   "total": 142,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,

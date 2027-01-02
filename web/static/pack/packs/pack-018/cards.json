@@ -552,34 +552,34 @@
    "name": "夏铃",
    "source": "镇魂街",
    "work_id": "zhen_hun_jie",
-   "rarity": "辉煌",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "兄弟",
-     "value": 83
+     "value": 73
     },
     {
      "label": "寄灵",
-     "value": 82
+     "value": 72
     },
     {
      "label": "压迫感",
-     "value": 81
+     "value": 71
     },
     {
      "label": "直觉",
-     "value": 70
+     "value": 60
     },
     {
      "label": "耐力",
-     "value": 99
+     "value": 90
     },
     {
      "label": "洞察",
-     "value": 77
+     "value": 67
     }
    ],
-   "total": 164,
+   "total": 144,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -591,34 +591,34 @@
    "name": "曹焱兵",
    "source": "镇魂街",
    "work_id": "zhen_hun_jie",
-   "rarity": "史诗",
+   "rarity": "辉煌",
    "stats": [
     {
      "label": "寄灵",
-     "value": 91
+     "value": 99
     },
     {
      "label": "镇魂",
-     "value": 86
+     "value": 96
     },
     {
      "label": "武神",
-     "value": 60
+     "value": 70
     },
     {
      "label": "兄弟",
-     "value": 64
-    },
-    {
-     "label": "压迫感",
      "value": 74
     },
     {
+     "label": "压迫感",
+     "value": 84
+    },
+    {
      "label": "胆识",
-     "value": 76
+     "value": 86
     }
    ],
-   "total": 150,
+   "total": 170,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,

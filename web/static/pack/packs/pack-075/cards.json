@@ -1137,34 +1137,34 @@
    "name": "司马懿",
    "source": "真三国无双",
    "work_id": "dynasty_warriors",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "兵器",
-     "value": 65
+     "value": 55
     },
     {
      "label": "武将",
-     "value": 80
+     "value": 70
     },
     {
      "label": "无双",
-     "value": 65
+     "value": 55
     },
     {
      "label": "恢复",
-     "value": 66
-    },
-    {
-     "label": "抗压",
      "value": 56
     },
     {
+     "label": "抗压",
+     "value": 46
+    },
+    {
      "label": "忍耐",
-     "value": 76
+     "value": 66
     }
    ],
-   "total": 136,
+   "total": 116,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1293,34 +1293,34 @@
    "name": "赵云",
    "source": "真三国无双",
    "work_id": "dynasty_warriors",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "武将",
-     "value": 46
+     "value": 56
     },
     {
      "label": "骑乘",
-     "value": 40
+     "value": 50
     },
     {
      "label": "兵器",
-     "value": 63
+     "value": 73
     },
     {
      "label": "连击",
-     "value": 39
+     "value": 49
     },
     {
      "label": "谈判",
-     "value": 55
+     "value": 65
     },
     {
      "label": "布局",
-     "value": 69
+     "value": 79
     }
    ],
-   "total": 104,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,

@@ -1098,34 +1098,34 @@
    "name": "许墨",
    "source": "恋与制作人",
    "work_id": "love_producer",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "约会",
-     "value": 74
+     "value": 64
     },
     {
      "label": "心动",
-     "value": 67
+     "value": 57
     },
     {
      "label": "沉稳",
-     "value": 60
+     "value": 50
     },
     {
      "label": "抗压",
-     "value": 61
+     "value": 51
     },
     {
      "label": "韧性",
-     "value": 77
+     "value": 67
     },
     {
      "label": "灵觉",
-     "value": 94
+     "value": 84
     }
    ],
-   "total": 144,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1137,34 +1137,34 @@
    "name": "白起",
    "source": "恋与制作人",
    "work_id": "love_producer",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "企划",
-     "value": 51
+     "value": 41
     },
     {
      "label": "制作",
-     "value": 83
+     "value": 73
     },
     {
      "label": "气场",
-     "value": 72
+     "value": 62
     },
     {
      "label": "分寸",
-     "value": 66
+     "value": 56
     },
     {
      "label": "忍耐",
-     "value": 59
+     "value": 49
     },
     {
      "label": "执念",
-     "value": 67
+     "value": 57
     }
    ],
-   "total": 133,
+   "total": 113,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1254,34 +1254,34 @@
    "name": "我",
    "source": "恋与制作人",
    "work_id": "love_producer",
-   "rarity": "普通",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "约会",
-     "value": 47
+     "value": 67
     },
     {
      "label": "制作",
-     "value": 54
+     "value": 74
     },
     {
      "label": "剧本",
-     "value": 49
+     "value": 69
     },
     {
      "label": "节奏",
-     "value": 65
+     "value": 85
     },
     {
      "label": "手艺",
-     "value": 39
+     "value": 59
     },
     {
      "label": "手法",
-     "value": 56
+     "value": 76
     }
    ],
-   "total": 103,
+   "total": 143,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -3087,34 +3087,34 @@
    "name": "向日葵",
    "source": "植物大战僵尸",
    "work_id": "pvz",
-   "rarity": "辉煌",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "坚果",
-     "value": 99
+     "value": 92
     },
     {
      "label": "植物",
-     "value": 85
-    },
-    {
-     "label": "防守",
-     "value": 86
-    },
-    {
-     "label": "布阵",
-     "value": 76
-    },
-    {
-     "label": "分寸",
      "value": 75
     },
     {
+     "label": "防守",
+     "value": 76
+    },
+    {
+     "label": "布阵",
+     "value": 66
+    },
+    {
+     "label": "分寸",
+     "value": 65
+    },
+    {
      "label": "亲和",
-     "value": 99
+     "value": 89
     }
    ],
-   "total": 173,
+   "total": 154,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -3126,34 +3126,34 @@
    "name": "豌豆射手",
    "source": "植物大战僵尸",
    "work_id": "pvz",
-   "rarity": "史诗",
+   "rarity": "辉煌",
    "stats": [
     {
      "label": "坚果",
-     "value": 64
-    },
-    {
-     "label": "阳光",
-     "value": 86
-    },
-    {
-     "label": "豌豆",
-     "value": 82
-    },
-    {
-     "label": "布阵",
-     "value": 63
-    },
-    {
-     "label": "计算",
      "value": 74
     },
     {
-     "label": "布局",
+     "label": "阳光",
+     "value": 96
+    },
+    {
+     "label": "豌豆",
+     "value": 92
+    },
+    {
+     "label": "布阵",
      "value": 73
+    },
+    {
+     "label": "计算",
+     "value": 84
+    },
+    {
+     "label": "布局",
+     "value": 83
     }
    ],
-   "total": 147,
+   "total": 167,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,

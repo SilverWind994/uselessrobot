@@ -2697,34 +2697,34 @@
    "name": "风鸣翼",
    "source": "战姬绝唱",
    "work_id": "symphogear",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "合体",
-     "value": 73
-    },
-    {
-     "label": "战姬",
-     "value": 88
-    },
-    {
-     "label": "圣遗物",
-     "value": 91
-    },
-    {
-     "label": "歌声",
-     "value": 65
-    },
-    {
-     "label": "静观",
      "value": 63
     },
     {
+     "label": "战姬",
+     "value": 78
+    },
+    {
+     "label": "圣遗物",
+     "value": 81
+    },
+    {
+     "label": "歌声",
+     "value": 55
+    },
+    {
+     "label": "静观",
+     "value": 53
+    },
+    {
      "label": "预兆",
-     "value": 65
+     "value": 55
     }
    ],
-   "total": 148,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -2736,34 +2736,34 @@
    "name": "立花响",
    "source": "战姬绝唱",
    "work_id": "symphogear",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "合体",
-     "value": 82
+     "value": 92
     },
     {
      "label": "圣遗物",
-     "value": 60
+     "value": 70
     },
     {
      "label": "绝唱",
-     "value": 64
+     "value": 74
     },
     {
      "label": "沉稳",
-     "value": 59
+     "value": 69
     },
     {
      "label": "忍耐",
-     "value": 56
+     "value": 66
     },
     {
      "label": "感知",
-     "value": 61
+     "value": 71
     }
    ],
-   "total": 127,
+   "total": 147,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,

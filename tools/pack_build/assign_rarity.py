@@ -57,16 +57,23 @@ def norm_name(name):
 
 
 def order_characters(chars, names_map, work_id, protagonist):
-    """按人工标注的主角顺序重排「主角」组；未标注到的角色保持原顺序。"""
+    """按人工主角表把指定角色排到最前（可以是任意 relation）；其余主角保持原序，再是其他角色。
+
+    主角表判据（核心角色标准）：
+      1. 作品标题直指/同名角色（《兰斯》《芙莉莲》《信长之野望》）；
+      2. 叙事型作品（动画/小说/影视/剧情游戏）取故事围绕其展开的第一主角；
+         gal/视觉小说取「最重要的女主」（真结局/封面/官方主推），乙女向取女主/玩家；
+         恋爱喜剧/群像取主线核心或标题指向的一方；
+      3. 无固定主角的类型（MOBA/格斗/音游/抽卡/模拟/竞技）取官方看板角色，池内没有则保留原序；
+      4. 玩家化身（主人公/我/漂泊者/褪色者等）保留，代表玩家视角。
+    """
     if not protagonist:
         return chars
     wanted = protagonist if isinstance(protagonist, list) else [protagonist]
     wanted = [norm_name(w) for w in wanted if w]
-    mains = [c for c in chars if (c.get('relation') or '').strip() == '主角']
-    others = [c for c in chars if (c.get('relation') or '').strip() != '主角']
     ordered, used = [], set()
     for w in wanted:
-        for c in mains:
+        for c in chars:
             if c['source_id'] in used:
                 continue
             nm = names_map.get(f"{work_id}_{c['source_id']}") or c.get('name') or ''
@@ -74,8 +81,11 @@ def order_characters(chars, names_map, work_id, protagonist):
                 ordered.append(c)
                 used.add(c['source_id'])
                 break
-    ordered += [c for c in mains if c['source_id'] not in used]
-    return ordered + others
+    rest_mains = [c for c in chars
+                  if c['source_id'] not in used and (c.get('relation') or '').strip() == '主角']
+    rest_others = [c for c in chars
+                   if c['source_id'] not in used and (c.get('relation') or '').strip() != '主角']
+    return ordered + rest_mains + rest_others
 
 
 def role_factor(rank, relation, name=''):
@@ -144,11 +154,21 @@ def main():
         work_score = 100 * (0.6 * fame + 0.4 * quality)
         # 叠加人工热度分级：Bangumi 收藏数偏核心向，用热度校正全球知名度
         work_score *= {'S': 1.35, 'A': 1.15, 'B': 1.0, 'C': 0.85}.get(d.get('heat'), 1.0)
-        chars = order_characters(d['characters'], names_map, work_id, protagonist_map.get(work_id))
+        prot = protagonist_map.get(work_id)
+        chars = order_characters(d['characters'], names_map, work_id, prot)
+        # 主角表点名的角色一律按「主角」算，即使 Bangumi 把它标成配角/未标注
+        wanted = [norm_name(x) for x in (prot if isinstance(prot, list) else [prot]) if x] if prot else []
+        promoted = set()
+        for c in chars[:len(wanted)]:
+            card_id = f"{work_id}_{c['source_id']}"
+            name_cn = names_map.get(card_id) or c.get('name') or ''
+            if norm_name(name_cn) in wanted:
+                promoted.add(card_id)
         for rank, c in enumerate(chars):
             card_id = f"{work_id}_{c['source_id']}"
             name_cn = names_map.get(card_id) or c.get('name') or ''
-            f = role_factor(rank, c.get('relation') or '', name_cn)
+            rel = '主角' if card_id in promoted else (c.get('relation') or '')
+            f = role_factor(rank, rel, name_cn)
             if GROUP_PATTERN.search(c.get('name') or ''):
                 f *= 0.45
             score = work_score * f + hnum(card_id, 1000) / 100000.0

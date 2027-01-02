@@ -283,6 +283,21 @@
     } catch (e) { /* ignore */ }
   }
 
+  // 切回页面/打开卡牌页时拉一次服务器最新存档（例如刚在群聊里抽过卡）
+  async function refreshFromServer(k) {
+    if (!serverSync.enabled || !serverSync.ready || serverSync.key !== k) return;
+    if (serverSync.dirty || serverSync.inflight || serverSync.needsReload) return;
+    try {
+      const data = await fetchServerState();
+      if (ownerKey !== k || serverSync.dirty || serverSync.inflight) return;
+      if (data && data.state) {
+        S = normalizeState(data.state);
+        writeLocal(S, k);
+        renderAll();
+      }
+    } catch (e) { /* 断网就先用本地 */ }
+  }
+
   window.addEventListener('online', () => {
     const k = serverSync.key;
     if (!serverSync.enabled || !k) return;
@@ -292,6 +307,7 @@
   window.addEventListener('pagehide', flushServerSave);
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') flushServerSave();
+    else if (serverSync.enabled && serverSync.ready) refreshFromServer(serverSync.key);
   });
 
   // ==================== 卡池 ====================
@@ -2112,6 +2128,7 @@
       if (!S) S = load();
       loadPool();
       renderAll();
+      if (serverSync.enabled && serverSync.ready) refreshFromServer(serverSync.key);
     },
     isReady() { return !!S; },
   };

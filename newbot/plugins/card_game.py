@@ -29,7 +29,9 @@ _BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # newbo
 _REPO_ROOT = os.path.dirname(_BASE_DIR)
 PACK_ROOT = os.path.join(_REPO_ROOT, "web", "static", "pack", "packs")
 DATA_DIR = os.path.join(_BASE_DIR, "assets", "cardgame")
-STATE_PATH = os.path.join(DATA_DIR, "players.json")
+# 与网页版共用同一份服务器存档：newbot/assets/cardgame/web_saves/<qq>.json
+SAVE_DIR = os.path.join(DATA_DIR, "web_saves")
+LEGACY_STATE_PATH = os.path.join(DATA_DIR, "players.json")
 OUT_DIR = os.path.join(DATA_DIR, "out")
 
 RARITY_ORDER = ["普通", "稀有", "史诗", "辉煌", "传说", "璀璨"]
@@ -295,9 +297,8 @@ class CardGamePlugin:
         self._lock = threading.RLock()
         self._cards: Dict[str, dict] = {}
         self._by_rarity: Dict[str, List[dict]] = {r: [] for r in RARITY_ORDER}
-        self._users: Dict[str, dict] = {}
         self._load_pool()
-        self._load_users()
+        self._migrate_legacy()
 
     # ---------- 数据加载 ----------
 
@@ -335,53 +336,106 @@ class CardGamePlugin:
                 self._cards[card["id"]] = card
                 self._by_rarity[rarity].append(card)
 
-    def _load_users(self) -> None:
-        if not os.path.isfile(STATE_PATH):
+    def _user_path(self, qq: int) -> str:
+        return os.path.join(SAVE_DIR, f"{int(qq)}.json")
+
+    def _normalize_state(self, raw: Any, now: Optional[int] = None) -> dict:
+        now = now if now is not None else int(time.time() * 1000)
+        base = {
+            "v": 1,
+            "yarn": 0,
+            "packs": {t: 0 for t in PACK_ORDER},
+            "free": {
+                "normal": now - PACKS["normal"]["free"],
+                "big": now,
+                "rare": now,
+            },
+            "owned": {},
+            "history": [],
+            "feedback": [],
+        }
+        if not isinstance(raw, dict):
+            return base
+        st = dict(raw)
+        st["v"] = 1
+        try:
+            st["yarn"] = max(0, int(raw.get("yarn", 0) or 0))
+        except (TypeError, ValueError):
+            st["yarn"] = 0
+        packs = raw.get("packs") if isinstance(raw.get("packs"), dict) else {}
+        st["packs"] = {}
+        for t in PACK_ORDER:
+            try:
+                st["packs"][t] = max(0, int(packs.get(t, 0) or 0))
+            except (TypeError, ValueError):
+                st["packs"][t] = 0
+        free = raw.get("free") if isinstance(raw.get("free"), dict) else {}
+        st["free"] = {}
+        for t in PACK_ORDER:
+            try:
+                v = int(free.get(t) or 0)
+            except (TypeError, ValueError):
+                v = 0
+            st["free"][t] = v if v > 0 else now
+        owned = raw.get("owned") if isinstance(raw.get("owned"), dict) else {}
+        st["owned"] = {str(k): 1 for k, v in owned.items() if v}
+        hist = raw.get("history") if isinstance(raw.get("history"), list) else []
+        st["history"] = hist[:20]
+        fb = raw.get("feedback") if isinstance(raw.get("feedback"), list) else []
+        st["feedback"] = fb[:60]
+        return st
+
+    def _write_state_file(self, path: str, st: dict) -> None:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        tmp = f"{path}.{os.getpid()}.{threading.get_ident()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"state": st, "updated_at": time.time()}, f, ensure_ascii=False)
+        os.replace(tmp, path)
+
+    def _migrate_legacy(self) -> None:
+        """把旧版群聊存档 players.json 迁移到与网页共用的 web_saves/<qq>.json"""
+        if not os.path.isfile(LEGACY_STATE_PATH):
             return
         try:
-            with open(STATE_PATH, encoding="utf-8") as f:
+            with open(LEGACY_STATE_PATH, encoding="utf-8") as f:
                 data = json.load(f)
-            if isinstance(data, dict):
-                self._users = data
         except Exception as e:
-            print(f"[cardgame] 读取存档失败: {e}")
-
-    def _save_users(self) -> None:
-        os.makedirs(DATA_DIR, exist_ok=True)
-        tmp = STATE_PATH + ".tmp"
-        with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(self._users, f, ensure_ascii=False)
-        os.replace(tmp, STATE_PATH)
+            print(f"[cardgame] 读取旧群聊存档失败: {e}")
+            return
+        if not isinstance(data, dict):
+            return
+        migrated = 0
+        for key, raw in data.items():
+            if not str(key).isdigit():
+                continue
+            path = self._user_path(int(key))
+            if os.path.exists(path):
+                continue
+            self._write_state_file(path, self._normalize_state(raw))
+            migrated += 1
+        try:
+            os.replace(LEGACY_STATE_PATH, LEGACY_STATE_PATH + ".migrated")
+        except OSError:
+            pass
+        print(f"[cardgame] 已迁移 {migrated} 份群聊旧存档到 web_saves")
 
     def _user(self, qq: int, now: Optional[int] = None) -> dict:
+        """每次从磁盘读最新状态，保证网页版和群聊版看到的是同一份存档"""
         now = now if now is not None else int(time.time() * 1000)
-        key = str(qq)
-        st = self._users.get(key)
-        if not isinstance(st, dict):
-            st = {
-                "yarn": 0,
-                "packs": {t: 0 for t in PACK_ORDER},
-                "free": {
-                    "normal": now - PACKS["normal"]["free"],
-                    "big": now,
-                    "rare": now,
-                },
-                "owned": {},
-                "history": [],
-            }
-            self._users[key] = st
-            return st
-        st.setdefault("yarn", 0)
-        packs = st.setdefault("packs", {})
-        for t in PACK_ORDER:
-            packs[t] = int(packs.get(t, 0) or 0)
-        free = st.setdefault("free", {})
-        for t in PACK_ORDER:
-            if not free.get(t):
-                free[t] = now
-        st.setdefault("owned", {})
-        st.setdefault("history", [])
-        return st
+        path = self._user_path(qq)
+        raw = None
+        if os.path.isfile(path):
+            try:
+                with open(path, encoding="utf-8") as f:
+                    data = json.load(f)
+                if isinstance(data, dict):
+                    raw = data.get("state") if isinstance(data.get("state"), dict) else data
+            except Exception as e:
+                print(f"[cardgame] 读取存档失败 {qq}: {e}")
+        return self._normalize_state(raw, now)
+
+    def _save_user(self, qq: int, st: dict) -> None:
+        self._write_state_file(self._user_path(qq), st)
 
     # ---------- 抽卡逻辑 ----------
 
@@ -552,7 +606,7 @@ class CardGamePlugin:
                     self._consume_free(st, t, n, now)
                     got[t] = n
             if got:
-                self._save_users()
+                self._save_user(ctx.user_id, st)
                 got_text = "、".join(f"{PACKS[t]['name']}×{n}" for t, n in got.items())
                 lines = [f"领到 {got_text}，去开包吧喵",
                          f"当前卡包：{self._pack_inv_text(st)}"]
@@ -594,7 +648,7 @@ class CardGamePlugin:
                 return
             st["yarn"] = yarn - cost
             st["packs"][kind] = int(st["packs"].get(kind, 0) or 0) + qty
-            self._save_users()
+            self._save_user(ctx.user_id, st)
             self._sender.reply(
                 ctx,
                 f"买到 {qty} 个{p['name']}，花费 {cost} 毛线球\n"
@@ -617,7 +671,7 @@ class CardGamePlugin:
                 return
             st["packs"][kind] -= 1
             results = self._open_one_pack(st, kind, now)
-            self._save_users()
+            self._save_user(ctx.user_id, st)
             leftover = self._pack_inv_text(st)
 
         cards_info = []
@@ -678,7 +732,7 @@ class CardGamePlugin:
                 if len(results) + p["count"] > MAX_CARDS_PER_IMAGE:
                     # 当前类型放不下，后面的类型也不开了，避免顺序混乱
                     break
-            self._save_users()
+            self._save_user(ctx.user_id, st)
             leftover_packs = sum(int(st["packs"].get(t, 0) or 0) for t in PACK_ORDER)
             leftover_text = self._pack_inv_text(st)
 

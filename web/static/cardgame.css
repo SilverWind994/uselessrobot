@@ -256,10 +256,14 @@
   flex-wrap: nowrap; justify-content: flex-start; align-items: center;
   width: 100%; box-sizing: border-box;
   overflow-x: auto; overflow-y: hidden;
+  touch-action: pan-y; overscroll-behavior-x: contain;
+  cursor: grab;
   scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
   padding: 12px calc(50% - var(--cw, 186px) / 2);
   scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent;
 }
+.cg-slots.cg-carousel.dragging { cursor: grabbing; scroll-snap-type: none; }
+.cg-slots.cg-carousel.dragging .cg-slot { pointer-events: none; }
 .cg-slots.cg-carousel .cg-slot { flex: 0 0 auto; scroll-snap-align: center; }
 .cg-slots.cg-carousel .cg-slot.dealt { transform: none; }
 .cg-back.cg-back-normal {

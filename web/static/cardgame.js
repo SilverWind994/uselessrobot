@@ -545,6 +545,7 @@
     });
     ov.pack.addEventListener('click', tearPack);
     ov.slots.addEventListener('click', (event) => {
+      if (dragMoved) return;
       const el2 = event.target.closest('.cg-slot');
       if (!el2) return;
       flipSlot(ovSlots.find((s) => s.el === el2));
@@ -561,6 +562,71 @@
       if (!ovBulk || ovState !== 'reveal') return;
       requestAnimationFrame(checkCarouselFlip);
     }, { passive: true });
+    // 一键全开：触屏/鼠标按住左右滑动（touch-action: pan-y 让竖向滚动照常）
+    let drag = null;
+    let dragMoved = false;
+    ov.slots.addEventListener('pointerdown', (event) => {
+      if (!ovBulk || ovState !== 'reveal') return;
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      drag = {
+        id: event.pointerId, x: event.clientX, y: event.clientY,
+        left: ov.slots.scrollLeft, axis: '', moved: false,
+      };
+      ov.slots.classList.add('dragging');
+    });
+    ov.slots.addEventListener('pointermove', (event) => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const dx = event.clientX - drag.x;
+      const dy = event.clientY - drag.y;
+      if (!drag.axis) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+        drag.axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
+        if (drag.axis === 'y') {
+          // 竖向滑动交给页面滚动，不抢手势
+          ov.slots.classList.remove('dragging');
+          drag = null;
+          return;
+        }
+        try { ov.slots.setPointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
+      }
+      drag.moved = true;
+      ov.slots.scrollLeft = drag.left - dx;
+      checkCarouselFlip();
+    });
+    const endDrag = (event) => {
+      if (!drag || event.pointerId !== drag.id) return;
+      const d = drag;
+      drag = null;
+      ov.slots.classList.remove('dragging');
+      try { ov.slots.releasePointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
+      if (d.moved) {
+        dragMoved = true;
+        setTimeout(() => { dragMoved = false; }, 80);
+        snapCarousel();
+      }
+      requestAnimationFrame(checkCarouselFlip);
+    };
+    ov.slots.addEventListener('pointerup', endDrag);
+    ov.slots.addEventListener('pointercancel', endDrag);
+  }
+
+  // 松手后把最近的一张卡吸附到中间
+  function snapCarousel() {
+    if (!ovBulk || !ovSlots.length || !ov.slots) return;
+    const cr = ov.slots.getBoundingClientRect();
+    const mid = cr.left + cr.width / 2;
+    let best = null;
+    let bestD = Infinity;
+    ovSlots.forEach((s) => {
+      const r = s.el.getBoundingClientRect();
+      const d = Math.abs(r.left + r.width / 2 - mid);
+      if (d < bestD) { bestD = d; best = s; }
+    });
+    if (!best) return;
+    const r = best.el.getBoundingClientRect();
+    const target = ov.slots.scrollLeft + (r.left + r.width / 2 - mid);
+    try { ov.slots.scrollTo({ left: target, behavior: 'smooth' }); }
+    catch (e) { ov.slots.scrollLeft = target; }
   }
 
   // 「再开一包」按钮：翻完牌才出现；数量为 0 时直接禁用

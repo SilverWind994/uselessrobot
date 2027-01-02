@@ -90,14 +90,30 @@ def pick_rarity(card_id, heat, relation='', rank=99):
     return picked
 
 
-def make_stats(card_id, labels):
+# 各稀有度的六维基准分：稀有度越高，整体数值越强
+RARITY_BASE = {
+    '普通': 48, '稀有': 58, '史诗': 68, '辉煌': 78, '传说': 86, '璀璨': 92,
+}
+
+
+def make_stats(card_id, labels, rarity='普通'):
+    """六维数值：按稀有度给基准分，两个「招牌维度」再抬高，其余在基准附近浮动。"""
+    base = RARITY_BASE.get(rarity, RARITY_BASE['普通'])
+    strong = {hnum(f'{card_id}:strong', 6), hnum(f'{card_id}:strong2', 6)}
     stats = []
     for i, label in enumerate(labels):
-        v = 25 + hnum(f'{card_id}:s{i}', 56)          # 25~80
-        if i in (hnum(f'{card_id}:strong', 6), hnum(f'{card_id}:strong2', 6)):
-            v = 82 + hnum(f'{card_id}:hi{i}', 17)      # 82~98
-        stats.append({'label': label, 'value': v})
+        v = base + hnum(f'{card_id}:s{i}', 19) - 9              # 基准 ±9
+        if i in strong:
+            v += 14 + hnum(f'{card_id}:hi{i}', 8)               # 招牌维度 +14~21
+        stats.append({'label': label, 'value': max(25, min(99, v))})
     return stats
+
+
+def make_total(stats):
+    """总评由六维均值换算，避免出现「六维不错但总评很低」的矛盾。"""
+    if not stats:
+        return 0
+    return int(round(sum(s['value'] for s in stats) / len(stats) * 2))
 
 
 def load_json(path, default):
@@ -237,15 +253,17 @@ def main():
 
             name_cn = names_map.get(card_id) or ch.get('name') or ch.get('name_native') or ''
             name_cn = to_simplified(name_cn)
+            rarity = rarity_map.get(card_id) \
+                or pick_rarity(card_id, work['heat'], ch.get('relation') or '', rank)
+            card_stats = make_stats(card_id, char_labels_map.get(card_id) or labels, rarity)
             cards.append({
                 'id': card_id,
                 'name': name_cn,
                 'source': work['title_cn'],
                 'work_id': work_id,
-                'rarity': rarity_map.get(card_id)
-                          or pick_rarity(card_id, work['heat'], ch.get('relation') or '', rank),
-                'stats': make_stats(card_id, char_labels_map.get(card_id) or labels),
-                'total': 55 + hnum(f'{card_id}:total', 141),
+                'rarity': rarity,
+                'stats': card_stats,
+                'total': make_total(card_stats),
                 'image': {'sprite': f'sprite-{sheet_no:02d}.webp', 'col': col, 'row': row},
             })
             idx += 1

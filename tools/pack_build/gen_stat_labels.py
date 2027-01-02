@@ -20,7 +20,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'pack_build'))
 
-from build_pack import make_stats  # noqa: E402  复用同一套数值算法
+from build_pack import make_stats, make_total  # noqa: E402  复用同一套数值算法
 
 POOL_DIR = os.path.join(ROOT, 'tools', 'pack_build', 'stat_label_pool')
 OUT_JSON = os.path.join(ROOT, 'tools', 'pack_build', 'stat_labels_char.json')
@@ -126,9 +126,11 @@ def main():
             picked = pick_labels(card['id'], work_pool)
             labels_by_card[card['id']] = picked
             if args.apply:
-                stats = make_stats(card['id'], picked)
-                if card.get('stats') != stats:
+                stats = make_stats(card['id'], picked, card.get('rarity') or '普通')
+                total = make_total(stats)
+                if card.get('stats') != stats or card.get('total') != total:
                     card['stats'] = stats
+                    card['total'] = total
                     touched = True
         if touched:
             with open(path, 'w', encoding='utf-8') as f:

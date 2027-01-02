@@ -10,30 +10,30 @@
    "stats": [
     {
      "label": "咒具",
-     "value": 73
+     "value": 82
     },
     {
      "label": "领域",
-     "value": 55
+     "value": 92
     },
     {
      "label": "宿傩",
-     "value": 93
+     "value": 99
     },
     {
      "label": "反转术式",
-     "value": 85
+     "value": 99
     },
     {
      "label": "察言",
-     "value": 71
+     "value": 81
     },
     {
      "label": "气场",
-     "value": 76
+     "value": 95
     }
    ],
-   "total": 188,
+   "total": 183,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -49,30 +49,30 @@
    "stats": [
     {
      "label": "咒力",
-     "value": 63
+     "value": 87
     },
     {
      "label": "咒术",
-     "value": 49
+     "value": 84
     },
     {
      "label": "领域",
-     "value": 45
+     "value": 74
     },
     {
      "label": "体术",
-     "value": 55
+     "value": 80
     },
     {
      "label": "隐秘",
-     "value": 97
+     "value": 99
     },
     {
      "label": "通感",
-     "value": 93
+     "value": 91
     }
    ],
-   "total": 115,
+   "total": 172,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -88,30 +88,30 @@
    "stats": [
     {
      "label": "体术",
-     "value": 89
+     "value": 87
     },
     {
      "label": "宿傩",
-     "value": 28
+     "value": 77
     },
     {
      "label": "说服",
-     "value": 55
+     "value": 69
     },
     {
      "label": "分寸",
-     "value": 62
+     "value": 74
     },
     {
      "label": "察言",
-     "value": 89
+     "value": 87
     },
     {
      "label": "忍耐",
-     "value": 34
+     "value": 71
     }
    ],
-   "total": 110,
+   "total": 155,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -127,30 +127,30 @@
    "stats": [
     {
      "label": "咒力",
-     "value": 75
-    },
-    {
-     "label": "反转术式",
-     "value": 30
-    },
-    {
-     "label": "耐力",
      "value": 66
     },
     {
+     "label": "反转术式",
+     "value": 70
+    },
+    {
+     "label": "耐力",
+     "value": 72
+    },
+    {
      "label": "胆识",
-     "value": 85
+     "value": 95
     },
     {
      "label": "压迫感",
-     "value": 31
+     "value": 74
     },
     {
      "label": "谈判",
-     "value": 84
+     "value": 74
     }
    ],
-   "total": 101,
+   "total": 150,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -162,34 +162,34 @@
    "name": "両面宿傩",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "咒具",
-     "value": 25
+     "value": 75
     },
     {
      "label": "领域",
-     "value": 94
+     "value": 78
     },
     {
      "label": "宿傩",
-     "value": 77
+     "value": 66
     },
     {
      "label": "反转术式",
-     "value": 25
+     "value": 68
     },
     {
      "label": "预兆",
-     "value": 88
+     "value": 80
     },
     {
      "label": "感知",
-     "value": 38
+     "value": 77
     }
    ],
-   "total": 87,
+   "total": 148,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -201,34 +201,34 @@
    "name": "禅院真希",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "体术",
-     "value": 47
+     "value": 59
     },
     {
      "label": "咒术",
-     "value": 97
+     "value": 89
     },
     {
      "label": "宿傩",
-     "value": 97
+     "value": 95
     },
     {
      "label": "咒具",
-     "value": 26
+     "value": 70
     },
     {
      "label": "应变",
-     "value": 64
+     "value": 66
     },
     {
      "label": "谈判",
-     "value": 70
+     "value": 73
     }
    ],
-   "total": 188,
+   "total": 151,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -240,34 +240,34 @@
    "name": "狗巻棘",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "宿傩",
-     "value": 55
+     "value": 77
     },
     {
      "label": "咒力",
-     "value": 75
+     "value": 64
     },
     {
      "label": "咒术",
-     "value": 94
+     "value": 78
     },
     {
      "label": "领域",
-     "value": 59
+     "value": 63
     },
     {
      "label": "忍耐",
-     "value": 34
+     "value": 76
     },
     {
      "label": "沉稳",
-     "value": 47
+     "value": 76
     }
    ],
-   "total": 175,
+   "total": 145,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -279,34 +279,34 @@
    "name": "熊猫",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "领域",
-     "value": 45
+     "value": 77
     },
     {
      "label": "反转术式",
-     "value": 82
+     "value": 80
     },
     {
      "label": "式神",
-     "value": 87
+     "value": 89
     },
     {
      "label": "咒力",
-     "value": 78
+     "value": 63
     },
     {
      "label": "分寸",
-     "value": 51
+     "value": 59
     },
     {
      "label": "亲和",
-     "value": 66
+     "value": 75
     }
    ],
-   "total": 191,
+   "total": 148,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -318,31 +318,31 @@
    "name": "七海建人",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "体术",
-     "value": 80
+     "value": 61
     },
     {
      "label": "咒术",
-     "value": 49
+     "value": 61
     },
     {
      "label": "宿傩",
-     "value": 43
+     "value": 70
     },
     {
      "label": "咒具",
-     "value": 85
+     "value": 90
     },
     {
      "label": "洞察",
-     "value": 85
+     "value": 86
     },
     {
      "label": "布局",
-     "value": 73
+     "value": 76
     }
    ],
    "total": 148,
@@ -357,31 +357,31 @@
    "name": "伊地知洁高",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "宿傩",
-     "value": 34
+     "value": 72
     },
     {
      "label": "体术",
-     "value": 75
+     "value": 59
     },
     {
      "label": "感知",
-     "value": 80
+     "value": 72
     },
     {
      "label": "通感",
-     "value": 55
+     "value": 61
     },
     {
      "label": "静观",
-     "value": 38
+     "value": 73
     },
     {
      "label": "爆发力",
-     "value": 91
+     "value": 79
     }
    ],
    "total": 139,
@@ -396,34 +396,34 @@
    "name": "家入硝子",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "反转术式",
-     "value": 57
+     "value": 65
     },
     {
      "label": "咒术",
-     "value": 31
+     "value": 62
     },
     {
      "label": "式神",
-     "value": 57
+     "value": 74
     },
     {
      "label": "体术",
-     "value": 52
+     "value": 67
     },
     {
      "label": "沉稳",
-     "value": 92
+     "value": 77
     },
     {
      "label": "执念",
-     "value": 96
+     "value": 73
     }
    ],
-   "total": 190,
+   "total": 139,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -435,23 +435,23 @@
    "name": "夜蛾正道",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "宿傩",
-     "value": 43
+     "value": 76
     },
     {
      "label": "领域",
-     "value": 46
+     "value": 65
     },
     {
      "label": "咒具",
-     "value": 35
+     "value": 64
     },
     {
      "label": "咒力",
-     "value": 88
+     "value": 85
     },
     {
      "label": "忍耐",
@@ -459,10 +459,10 @@
     },
     {
      "label": "执念",
-     "value": 83
+     "value": 90
     }
    ],
-   "total": 172,
+   "total": 149,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -474,34 +474,34 @@
    "name": "东堂葵",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "咒术",
-     "value": 26
+     "value": 62
     },
     {
      "label": "领域",
-     "value": 73
+     "value": 64
     },
     {
      "label": "体术",
-     "value": 84
+     "value": 80
     },
     {
      "label": "反转术式",
-     "value": 92
+     "value": 75
     },
     {
      "label": "手法",
-     "value": 29
+     "value": 64
     },
     {
      "label": "平衡",
-     "value": 27
+     "value": 74
     }
    ],
-   "total": 58,
+   "total": 140,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -513,34 +513,34 @@
    "name": "禅院真依",
    "source": "咒术回战",
    "work_id": "jujutsu_kaisen",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "咒力",
-     "value": 43
+     "value": 60
     },
     {
      "label": "体术",
-     "value": 74
+     "value": 69
     },
     {
      "label": "式神",
-     "value": 89
+     "value": 81
     },
     {
      "label": "咒术",
-     "value": 43
+     "value": 74
     },
     {
      "label": "恢复",
-     "value": 72
+     "value": 71
     },
     {
      "label": "执念",
-     "value": 66
+     "value": 68
     }
    ],
-   "total": 160,
+   "total": 141,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -556,30 +556,30 @@
    "stats": [
     {
      "label": "四次元袋",
-     "value": 74
-    },
-    {
-     "label": "任意门",
      "value": 80
     },
     {
-     "label": "道具",
+     "label": "任意门",
      "value": 95
     },
     {
+     "label": "道具",
+     "value": 99
+    },
+    {
      "label": "胆小",
-     "value": 39
+     "value": 91
     },
     {
      "label": "爆发力",
-     "value": 66
+     "value": 81
     },
     {
      "label": "胆识",
-     "value": 86
+     "value": 99
     }
    ],
-   "total": 188,
+   "total": 182,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -595,30 +595,30 @@
    "stats": [
     {
      "label": "胆小",
-     "value": 83
+     "value": 95
     },
     {
      "label": "友情",
-     "value": 51
+     "value": 80
     },
     {
      "label": "四次元袋",
-     "value": 52
+     "value": 81
     },
     {
      "label": "道具",
-     "value": 57
+     "value": 70
     },
     {
      "label": "专注",
-     "value": 86
+     "value": 99
     },
     {
      "label": "精细",
-     "value": 79
+     "value": 80
     }
    ],
-   "total": 72,
+   "total": 168,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -634,30 +634,30 @@
    "stats": [
     {
      "label": "任意门",
-     "value": 55
+     "value": 64
     },
     {
      "label": "四次元袋",
-     "value": 53
+     "value": 60
     },
     {
      "label": "竹蜻蜓",
-     "value": 84
+     "value": 85
     },
     {
      "label": "友情",
-     "value": 61
+     "value": 73
     },
     {
      "label": "节奏",
-     "value": 67
+     "value": 69
     },
     {
      "label": "平衡",
-     "value": 90
+     "value": 85
     }
    ],
-   "total": 148,
+   "total": 145,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -673,30 +673,30 @@
    "stats": [
     {
      "label": "四次元袋",
-     "value": 39
+     "value": 61
     },
     {
      "label": "胆小",
-     "value": 82
+     "value": 86
     },
     {
      "label": "竹蜻蜓",
-     "value": 43
+     "value": 66
     },
     {
      "label": "道具",
-     "value": 96
+     "value": 77
     },
     {
      "label": "静观",
-     "value": 51
+     "value": 72
     },
     {
      "label": "通感",
-     "value": 73
+     "value": 62
     }
    ],
-   "total": 188,
+   "total": 141,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -708,34 +708,34 @@
    "name": "骨川小夫",
    "source": "哆啦A梦",
    "work_id": "doraemon",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "铜锣烧",
-     "value": 98
+     "value": 85
     },
     {
      "label": "任意门",
-     "value": 61
+     "value": 59
     },
     {
      "label": "友情",
-     "value": 58
+     "value": 55
     },
     {
      "label": "道具",
-     "value": 79
+     "value": 62
     },
     {
      "label": "洞察",
-     "value": 56
+     "value": 52
     },
     {
      "label": "计算",
-     "value": 82
+     "value": 68
     }
    ],
-   "total": 188,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -751,30 +751,30 @@
    "stats": [
     {
      "label": "道具",
-     "value": 37
+     "value": 61
     },
     {
      "label": "竹蜻蜓",
-     "value": 82
+     "value": 71
     },
     {
      "label": "胆小",
-     "value": 88
+     "value": 72
     },
     {
      "label": "四次元袋",
-     "value": 27
+     "value": 61
     },
     {
      "label": "忍耐",
-     "value": 78
+     "value": 52
     },
     {
      "label": "执念",
      "value": 59
     }
    ],
-   "total": 76,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -790,30 +790,30 @@
    "stats": [
     {
      "label": "任意门",
-     "value": 97
+     "value": 84
     },
     {
      "label": "胆小",
-     "value": 25
+     "value": 49
     },
     {
      "label": "友情",
-     "value": 31
+     "value": 59
     },
     {
      "label": "四次元袋",
-     "value": 27
+     "value": 60
     },
     {
      "label": "韧性",
-     "value": 41
+     "value": 60
     },
     {
      "label": "沉稳",
-     "value": 82
+     "value": 74
     }
    ],
-   "total": 153,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -829,27 +829,27 @@
    "stats": [
     {
      "label": "四次元袋",
-     "value": 50
+     "value": 64
     },
     {
      "label": "胆小",
-     "value": 78
+     "value": 65
     },
     {
      "label": "竹蜻蜓",
-     "value": 44
+     "value": 59
     },
     {
      "label": "道具",
-     "value": 62
+     "value": 55
     },
     {
      "label": "说服",
-     "value": 86
+     "value": 76
     },
     {
      "label": "义气",
-     "value": 39
+     "value": 56
     }
    ],
    "total": 125,
@@ -868,30 +868,30 @@
    "stats": [
     {
      "label": "四次元袋",
-     "value": 75
+     "value": 49
     },
     {
      "label": "铜锣烧",
-     "value": 39
+     "value": 49
     },
     {
      "label": "任意门",
-     "value": 55
+     "value": 52
     },
     {
      "label": "友情",
-     "value": 62
+     "value": 66
     },
     {
      "label": "察言",
-     "value": 82
+     "value": 73
     },
     {
      "label": "分寸",
-     "value": 83
+     "value": 72
     }
    ],
-   "total": 104,
+   "total": 120,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -907,30 +907,30 @@
    "stats": [
     {
      "label": "竹蜻蜓",
-     "value": 86
+     "value": 74
     },
     {
      "label": "友情",
-     "value": 67
+     "value": 52
     },
     {
      "label": "铜锣烧",
-     "value": 41
+     "value": 59
     },
     {
      "label": "胆小",
-     "value": 61
+     "value": 67
     },
     {
      "label": "洞察",
-     "value": 45
+     "value": 62
     },
     {
      "label": "记忆",
-     "value": 48
+     "value": 60
     }
    ],
-   "total": 65,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -946,30 +946,30 @@
    "stats": [
     {
      "label": "胆小",
-     "value": 96
+     "value": 71
     },
     {
      "label": "四次元袋",
-     "value": 30
+     "value": 66
     },
     {
      "label": "铜锣烧",
-     "value": 65
+     "value": 58
     },
     {
      "label": "任意门",
-     "value": 41
+     "value": 65
     },
     {
      "label": "气场",
-     "value": 49
+     "value": 55
     },
     {
      "label": "义气",
-     "value": 95
+     "value": 71
     }
    ],
-   "total": 110,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -985,30 +985,30 @@
    "stats": [
     {
      "label": "竹蜻蜓",
-     "value": 69
+     "value": 66
     },
     {
      "label": "铜锣烧",
-     "value": 91
+     "value": 77
     },
     {
      "label": "道具",
-     "value": 48
+     "value": 59
     },
     {
      "label": "四次元袋",
-     "value": 37
+     "value": 54
     },
     {
      "label": "沉稳",
-     "value": 55
+     "value": 50
     },
     {
      "label": "恢复",
-     "value": 96
+     "value": 68
     }
    ],
-   "total": 137,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1024,30 +1024,30 @@
    "stats": [
     {
      "label": "铜锣烧",
-     "value": 95
+     "value": 68
     },
     {
      "label": "竹蜻蜓",
-     "value": 89
+     "value": 75
     },
     {
      "label": "任意门",
-     "value": 58
+     "value": 56
     },
     {
      "label": "胆小",
-     "value": 37
+     "value": 60
     },
     {
      "label": "布局",
-     "value": 52
+     "value": 58
     },
     {
      "label": "应变",
-     "value": 66
+     "value": 60
     }
    ],
-   "total": 174,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1063,30 +1063,30 @@
    "stats": [
     {
      "label": "友情",
-     "value": 85
+     "value": 88
     },
     {
      "label": "竹蜻蜓",
-     "value": 48
+     "value": 59
     },
     {
      "label": "四次元袋",
-     "value": 95
+     "value": 77
     },
     {
      "label": "任意门",
-     "value": 51
+     "value": 60
     },
     {
      "label": "抗压",
-     "value": 53
+     "value": 56
     },
     {
      "label": "忍耐",
-     "value": 68
+     "value": 56
     }
    ],
-   "total": 147,
+   "total": 132,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1102,30 +1102,30 @@
    "stats": [
     {
      "label": "混天绫",
-     "value": 60
+     "value": 85
     },
     {
      "label": "逆天",
-     "value": 34
+     "value": 74
     },
     {
      "label": "魔丸",
-     "value": 95
+     "value": 99
     },
     {
      "label": "乾坤圈",
-     "value": 53
+     "value": 78
     },
     {
      "label": "直觉",
-     "value": 71
+     "value": 79
     },
     {
      "label": "胆识",
-     "value": 33
+     "value": 80
     }
    ],
-   "total": 186,
+   "total": 165,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1141,30 +1141,30 @@
    "stats": [
     {
      "label": "风火轮",
-     "value": 91
+     "value": 95
     },
     {
      "label": "魔丸",
-     "value": 85
+     "value": 83
     },
     {
      "label": "三昧真火",
-     "value": 29
+     "value": 64
     },
     {
      "label": "乾坤圈",
-     "value": 58
+     "value": 69
     },
     {
      "label": "感知",
-     "value": 43
+     "value": 66
     },
     {
      "label": "隐秘",
-     "value": 33
+     "value": 73
     }
    ],
-   "total": 95,
+   "total": 150,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1180,30 +1180,30 @@
    "stats": [
     {
      "label": "三昧真火",
-     "value": 40
-    },
-    {
-     "label": "风火轮",
      "value": 60
     },
     {
+     "label": "风火轮",
+     "value": 54
+    },
+    {
      "label": "莲花身",
-     "value": 94
+     "value": 79
     },
     {
      "label": "乾坤圈",
-     "value": 98
+     "value": 75
     },
     {
      "label": "谈判",
-     "value": 74
+     "value": 57
     },
     {
      "label": "记忆",
-     "value": 52
+     "value": 50
     }
    ],
-   "total": 55,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1219,30 +1219,30 @@
    "stats": [
     {
      "label": "混天绫",
-     "value": 96
+     "value": 75
     },
     {
      "label": "魔丸",
-     "value": 35
+     "value": 53
     },
     {
      "label": "莲花身",
-     "value": 34
+     "value": 52
     },
     {
      "label": "三昧真火",
-     "value": 51
+     "value": 58
     },
     {
      "label": "直觉",
-     "value": 96
+     "value": 79
     },
     {
      "label": "胆识",
-     "value": 55
+     "value": 59
     }
    ],
-   "total": 85,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -1254,34 +1254,34 @@
    "name": "太乙真人",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "混天绫",
-     "value": 49
+     "value": 57
     },
     {
      "label": "三昧真火",
-     "value": 70
+     "value": 61
     },
     {
      "label": "风火轮",
-     "value": 82
+     "value": 84
     },
     {
      "label": "莲花身",
-     "value": 48
+     "value": 67
     },
     {
      "label": "沉稳",
-     "value": 45
+     "value": 62
     },
     {
      "label": "忍耐",
-     "value": 96
+     "value": 76
     }
    ],
-   "total": 193,
+   "total": 136,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -1293,34 +1293,34 @@
    "name": "申公豹",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "逆天",
-     "value": 91
+     "value": 75
     },
     {
      "label": "混天绫",
-     "value": 50
+     "value": 64
     },
     {
      "label": "三昧真火",
-     "value": 31
+     "value": 61
     },
     {
      "label": "风火轮",
-     "value": 44
+     "value": 64
     },
     {
      "label": "沉稳",
-     "value": 69
+     "value": 55
     },
     {
      "label": "执念",
-     "value": 61
+     "value": 58
     }
    ],
-   "total": 178,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -1332,34 +1332,34 @@
    "name": "敖光",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "莲花身",
-     "value": 85
+     "value": 71
     },
     {
      "label": "混天绫",
-     "value": 29
+     "value": 62
     },
     {
      "label": "乾坤圈",
-     "value": 40
+     "value": 57
     },
     {
      "label": "三昧真火",
-     "value": 80
+     "value": 64
     },
     {
      "label": "压迫感",
-     "value": 90
+     "value": 77
     },
     {
      "label": "耐力",
-     "value": 36
+     "value": 67
     }
    ],
-   "total": 155,
+   "total": 133,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -1371,34 +1371,34 @@
    "name": "敖闰",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "风火轮",
-     "value": 69
+     "value": 59
     },
     {
      "label": "乾坤圈",
-     "value": 44
+     "value": 66
     },
     {
      "label": "逆天",
-     "value": 53
+     "value": 59
     },
     {
      "label": "三昧真火",
-     "value": 93
+     "value": 78
     },
     {
      "label": "手艺",
-     "value": 67
+     "value": 58
     },
     {
      "label": "专注",
-     "value": 89
+     "value": 73
     }
    ],
-   "total": 62,
+   "total": 131,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1410,7 +1410,7 @@
    "name": "申小豹",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "乾坤圈",
@@ -1418,26 +1418,26 @@
     },
     {
      "label": "混天绫",
-     "value": 93
+     "value": 80
     },
     {
      "label": "莲花身",
-     "value": 37
+     "value": 51
     },
     {
      "label": "逆天",
-     "value": 94
+     "value": 72
     },
     {
      "label": "耐力",
-     "value": 43
+     "value": 56
     },
     {
      "label": "爆发力",
-     "value": 70
+     "value": 60
     }
    ],
-   "total": 183,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1449,34 +1449,34 @@
    "name": "结界兽",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔丸",
-     "value": 46
+     "value": 59
     },
     {
      "label": "逆天",
-     "value": 76
+     "value": 63
     },
     {
      "label": "混天绫",
-     "value": 28
+     "value": 57
     },
     {
      "label": "三昧真火",
-     "value": 90
-    },
-    {
-     "label": "韧性",
      "value": 77
     },
     {
+     "label": "韧性",
+     "value": 66
+    },
+    {
      "label": "执念",
-     "value": 92
+     "value": 69
     }
    ],
-   "total": 169,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1488,34 +1488,34 @@
    "name": "无量仙翁",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "乾坤圈",
-     "value": 54
+     "value": 63
     },
     {
      "label": "混天绫",
-     "value": 34
+     "value": 52
     },
     {
      "label": "莲花身",
-     "value": 46
+     "value": 57
     },
     {
      "label": "逆天",
-     "value": 83
+     "value": 71
     },
     {
      "label": "感知",
-     "value": 94
+     "value": 71
     },
     {
      "label": "静观",
-     "value": 79
+     "value": 67
     }
    ],
-   "total": 133,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1527,34 +1527,34 @@
    "name": "鹿童",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "莲花身",
-     "value": 94
+     "value": 67
     },
     {
      "label": "风火轮",
-     "value": 76
+     "value": 61
     },
     {
      "label": "三昧真火",
-     "value": 52
+     "value": 53
     },
     {
      "label": "混天绫",
-     "value": 77
+     "value": 66
     },
     {
      "label": "亲和",
-     "value": 35
+     "value": 67
     },
     {
      "label": "说服",
-     "value": 31
+     "value": 65
     }
    ],
-   "total": 133,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1566,34 +1566,34 @@
    "name": "鹤童",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "三昧真火",
-     "value": 42
+     "value": 50
     },
     {
      "label": "风火轮",
-     "value": 45
+     "value": 66
     },
     {
      "label": "莲花身",
-     "value": 96
+     "value": 77
     },
     {
      "label": "乾坤圈",
-     "value": 41
+     "value": 60
     },
     {
      "label": "爆发力",
-     "value": 89
+     "value": 78
     },
     {
      "label": "耐力",
-     "value": 55
+     "value": 60
     }
    ],
-   "total": 193,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1605,34 +1605,34 @@
    "name": "敖钦",
    "source": "哪吒之魔童闹海",
    "work_id": "ne_zha_mo_tong_nao_hai",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔丸",
-     "value": 91
-    },
-    {
-     "label": "风火轮",
-     "value": 70
-    },
-    {
-     "label": "逆天",
-     "value": 75
-    },
-    {
-     "label": "莲花身",
      "value": 68
     },
     {
+     "label": "风火轮",
+     "value": 52
+    },
+    {
+     "label": "逆天",
+     "value": 51
+    },
+    {
+     "label": "莲花身",
+     "value": 52
+    },
+    {
      "label": "气势",
-     "value": 86
+     "value": 72
     },
     {
      "label": "胆识",
-     "value": 56
+     "value": 57
     }
    ],
-   "total": 180,
+   "total": 117,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -1648,30 +1648,30 @@
    "stats": [
     {
      "label": "乾坤圈",
-     "value": 96
+     "value": 99
     },
     {
      "label": "魔丸",
-     "value": 67
+     "value": 83
     },
     {
      "label": "混天绫",
-     "value": 30
+     "value": 77
     },
     {
      "label": "火尖枪",
-     "value": 79
+     "value": 84
     },
     {
      "label": "洞察",
-     "value": 38
+     "value": 92
     },
     {
      "label": "布局",
-     "value": 83
+     "value": 99
     }
    ],
-   "total": 128,
+   "total": 178,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -1691,26 +1691,26 @@
     },
     {
      "label": "逆天",
-     "value": 48
+     "value": 72
     },
     {
      "label": "乾坤圈",
-     "value": 38
+     "value": 65
     },
     {
      "label": "恢复",
-     "value": 31
+     "value": 77
     },
     {
      "label": "抗压",
-     "value": 60
+     "value": 76
     },
     {
      "label": "忍耐",
-     "value": 59
+     "value": 66
     }
    ],
-   "total": 194,
+   "total": 147,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -1722,15 +1722,15 @@
    "name": "殷夫人",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "混天绫",
-     "value": 74
+     "value": 63
     },
     {
      "label": "魔丸",
-     "value": 76
+     "value": 70
     },
     {
      "label": "乾坤圈",
@@ -1738,18 +1738,18 @@
     },
     {
      "label": "暴脾气",
-     "value": 56
+     "value": 62
     },
     {
      "label": "直觉",
-     "value": 84
+     "value": 92
     },
     {
      "label": "爆发力",
-     "value": 54
+     "value": 63
     }
    ],
-   "total": 109,
+   "total": 145,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -1761,34 +1761,34 @@
    "name": "李靖",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "暴脾气",
-     "value": 79
+     "value": 75
     },
     {
      "label": "乾坤圈",
-     "value": 47
+     "value": 61
     },
     {
      "label": "魔丸",
-     "value": 27
+     "value": 69
     },
     {
      "label": "混天绫",
-     "value": 74
+     "value": 73
     },
     {
      "label": "说服",
-     "value": 94
+     "value": 86
     },
     {
      "label": "察言",
-     "value": 33
+     "value": 67
     }
    ],
-   "total": 111,
+   "total": 144,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1800,34 +1800,34 @@
    "name": "太乙真人",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔丸",
-     "value": 89
+     "value": 74
     },
     {
      "label": "暴脾气",
-     "value": 71
+     "value": 57
     },
     {
      "label": "火尖枪",
-     "value": 28
+     "value": 62
     },
     {
      "label": "胆识",
-     "value": 85
+     "value": 81
     },
     {
      "label": "气势",
-     "value": 35
+     "value": 53
     },
     {
      "label": "压迫感",
-     "value": 25
+     "value": 61
     }
    ],
-   "total": 189,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1839,34 +1839,34 @@
    "name": "申公豹",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "乾坤圈",
-     "value": 72
+     "value": 55
     },
     {
      "label": "魔丸",
-     "value": 49
+     "value": 62
     },
     {
      "label": "混天绫",
-     "value": 54
+     "value": 61
     },
     {
      "label": "火尖枪",
-     "value": 93
+     "value": 77
     },
     {
      "label": "忍耐",
-     "value": 36
+     "value": 50
     },
     {
      "label": "韧性",
-     "value": 96
+     "value": 85
     }
    ],
-   "total": 80,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1878,34 +1878,34 @@
    "name": "结界兽",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "混天绫",
-     "value": 87
+     "value": 75
     },
     {
      "label": "魔丸",
-     "value": 30
+     "value": 53
     },
     {
      "label": "乾坤圈",
-     "value": 89
+     "value": 74
     },
     {
      "label": "暴脾气",
-     "value": 31
+     "value": 54
     },
     {
      "label": "隐秘",
-     "value": 26
+     "value": 67
     },
     {
      "label": "感知",
-     "value": 43
+     "value": 50
     }
    ],
-   "total": 75,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1917,34 +1917,34 @@
    "name": "阿丑",
    "source": "哪吒之魔童降世",
    "work_id": "nezha",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "混天绫",
-     "value": 33
+     "value": 64
     },
     {
      "label": "暴脾气",
-     "value": 34
+     "value": 50
     },
     {
      "label": "分寸",
-     "value": 78
+     "value": 60
     },
     {
      "label": "气场",
-     "value": 93
+     "value": 71
     },
     {
      "label": "忍耐",
-     "value": 87
+     "value": 84
     },
     {
      "label": "恢复",
-     "value": 60
+     "value": 65
     }
    ],
-   "total": 164,
+   "total": 131,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1960,30 +1960,30 @@
    "stats": [
     {
      "label": "逃命",
-     "value": 88
+     "value": 99
     },
     {
      "label": "灰太狼",
-     "value": 86
+     "value": 97
     },
     {
      "label": "羊村",
-     "value": 51
+     "value": 75
     },
     {
      "label": "手法",
-     "value": 27
+     "value": 74
     },
     {
      "label": "节奏",
-     "value": 49
+     "value": 83
     },
     {
      "label": "手艺",
-     "value": 49
+     "value": 72
     }
    ],
-   "total": 80,
+   "total": 167,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1999,30 +1999,30 @@
    "stats": [
     {
      "label": "逃命",
-     "value": 65
+     "value": 62
     },
     {
      "label": "平底锅",
-     "value": 53
+     "value": 62
     },
     {
      "label": "手法",
-     "value": 45
+     "value": 65
     },
     {
      "label": "精细",
-     "value": 88
+     "value": 80
     },
     {
      "label": "节奏",
-     "value": 84
+     "value": 89
     },
     {
      "label": "说服",
-     "value": 67
+     "value": 69
     }
    ],
-   "total": 149,
+   "total": 142,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2034,34 +2034,34 @@
    "name": "美羊羊",
    "source": "喜羊羊与灰太狼",
    "work_id": "xi_yang_yang",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "平底锅",
-     "value": 42
+     "value": 51
     },
     {
      "label": "逃命",
-     "value": 45
+     "value": 65
     },
     {
      "label": "洞察",
-     "value": 44
+     "value": 67
     },
     {
      "label": "布局",
-     "value": 25
+     "value": 67
     },
     {
      "label": "应变",
-     "value": 43
+     "value": 60
     },
     {
      "label": "平衡",
-     "value": 97
+     "value": 80
     }
    ],
-   "total": 59,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2073,34 +2073,34 @@
    "name": "懒羊羊",
    "source": "喜羊羊与灰太狼",
    "work_id": "xi_yang_yang",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "逃命",
-     "value": 91
+     "value": 76
     },
     {
      "label": "灰太狼",
-     "value": 69
+     "value": 56
     },
     {
      "label": "羊村",
-     "value": 84
+     "value": 77
     },
     {
      "label": "洞察",
-     "value": 61
+     "value": 51
     },
     {
      "label": "布局",
-     "value": 60
+     "value": 64
     },
     {
      "label": "应变",
-     "value": 35
+     "value": 54
     }
    ],
-   "total": 92,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2116,30 +2116,30 @@
    "stats": [
     {
      "label": "逃命",
-     "value": 57
+     "value": 42
     },
     {
      "label": "机智",
-     "value": 88
+     "value": 70
     },
     {
      "label": "羊村",
-     "value": 69
+     "value": 41
     },
     {
      "label": "平底锅",
-     "value": 94
+     "value": 61
     },
     {
      "label": "谈判",
-     "value": 72
+     "value": 54
     },
     {
      "label": "洞察",
-     "value": 48
+     "value": 53
     }
    ],
-   "total": 71,
+   "total": 107,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2155,30 +2155,30 @@
    "stats": [
     {
      "label": "平底锅",
-     "value": 37
+     "value": 44
     },
     {
      "label": "发明",
-     "value": 74
+     "value": 50
     },
     {
      "label": "机智",
-     "value": 87
+     "value": 59
     },
     {
      "label": "抗压",
-     "value": 76
+     "value": 50
     },
     {
      "label": "执念",
-     "value": 79
+     "value": 47
     },
     {
      "label": "静观",
-     "value": 31
+     "value": 55
     }
    ],
-   "total": 170,
+   "total": 102,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2194,30 +2194,30 @@
    "stats": [
     {
      "label": "灰太狼",
-     "value": 70
+     "value": 44
     },
     {
      "label": "发明",
-     "value": 93
+     "value": 72
     },
     {
      "label": "逃命",
-     "value": 93
+     "value": 66
     },
     {
      "label": "机智",
-     "value": 50
+     "value": 41
     },
     {
      "label": "手法",
-     "value": 57
+     "value": 51
     },
     {
      "label": "平衡",
-     "value": 65
+     "value": 50
     }
    ],
-   "total": 150,
+   "total": 108,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -2233,15 +2233,15 @@
    "stats": [
     {
      "label": "平底锅",
-     "value": 97
+     "value": 63
     },
     {
      "label": "逃命",
-     "value": 36
+     "value": 39
     },
     {
      "label": "专注",
-     "value": 40
+     "value": 39
     },
     {
      "label": "手艺",
@@ -2249,14 +2249,14 @@
     },
     {
      "label": "平衡",
-     "value": 70
+     "value": 43
     },
     {
      "label": "气场",
-     "value": 82
+     "value": 61
     }
    ],
-   "total": 157,
+   "total": 99,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -2272,30 +2272,30 @@
    "stats": [
     {
      "label": "平底锅",
-     "value": 94
+     "value": 61
     },
     {
      "label": "灰太狼",
-     "value": 43
+     "value": 40
     },
     {
      "label": "发明",
-     "value": 37
+     "value": 52
     },
     {
      "label": "逃命",
-     "value": 87
+     "value": 72
     },
     {
      "label": "耐力",
-     "value": 45
+     "value": 51
     },
     {
      "label": "爆发力",
-     "value": 29
+     "value": 43
     }
    ],
-   "total": 144,
+   "total": 106,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -2311,19 +2311,19 @@
    "stats": [
     {
      "label": "机智",
-     "value": 59
+     "value": 44
     },
     {
      "label": "平底锅",
-     "value": 26
+     "value": 56
     },
     {
      "label": "发明",
-     "value": 71
+     "value": 47
     },
     {
      "label": "手法",
-     "value": 66
+     "value": 42
     },
     {
      "label": "精细",
@@ -2331,10 +2331,10 @@
     },
     {
      "label": "节奏",
-     "value": 89
+     "value": 62
     }
    ],
-   "total": 81,
+   "total": 97,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -2350,30 +2350,30 @@
    "stats": [
     {
      "label": "发明",
-     "value": 71
+     "value": 53
     },
     {
      "label": "灰太狼",
-     "value": 55
+     "value": 45
     },
     {
      "label": "平底锅",
-     "value": 90
+     "value": 61
     },
     {
      "label": "羊村",
-     "value": 82
+     "value": 64
     },
     {
      "label": "沉稳",
-     "value": 37
+     "value": 43
     },
     {
      "label": "韧性",
-     "value": 54
+     "value": 55
     }
    ],
-   "total": 70,
+   "total": 107,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -2389,30 +2389,30 @@
    "stats": [
     {
      "label": "机智",
-     "value": 53
+     "value": 54
     },
     {
      "label": "平底锅",
-     "value": 98
+     "value": 70
     },
     {
      "label": "发明",
-     "value": 36
+     "value": 50
     },
     {
      "label": "专注",
-     "value": 85
+     "value": 67
     },
     {
      "label": "手法",
-     "value": 55
+     "value": 48
     },
     {
      "label": "说服",
-     "value": 25
+     "value": 42
     }
    ],
-   "total": 176,
+   "total": 110,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2428,30 +2428,30 @@
    "stats": [
     {
      "label": "逃命",
-     "value": 98
+     "value": 77
     },
     {
      "label": "机智",
-     "value": 75
+     "value": 54
     },
     {
      "label": "羊村",
-     "value": 90
+     "value": 74
     },
     {
      "label": "平底锅",
-     "value": 75
+     "value": 55
     },
     {
      "label": "手法",
-     "value": 38
+     "value": 49
     },
     {
      "label": "节奏",
-     "value": 29
+     "value": 53
     }
    ],
-   "total": 133,
+   "total": 121,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2467,30 +2467,30 @@
    "stats": [
     {
      "label": "机智",
-     "value": 89
+     "value": 67
     },
     {
      "label": "发明",
-     "value": 40
+     "value": 39
     },
     {
      "label": "平底锅",
-     "value": 74
+     "value": 42
     },
     {
      "label": "精细",
-     "value": 54
+     "value": 50
     },
     {
      "label": "手艺",
-     "value": 86
+     "value": 62
     },
     {
      "label": "说服",
-     "value": 35
+     "value": 46
     }
    ],
-   "total": 90,
+   "total": 102,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2506,30 +2506,30 @@
    "stats": [
     {
      "label": "七十二变",
-     "value": 82
+     "value": 99
     },
     {
      "label": "大闹",
-     "value": 86
+     "value": 98
     },
     {
      "label": "炼丹",
-     "value": 33
+     "value": 92
     },
     {
      "label": "镇压",
-     "value": 64
+     "value": 77
     },
     {
      "label": "手艺",
-     "value": 45
+     "value": 91
     },
     {
      "label": "专注",
-     "value": 73
+     "value": 95
     }
    ],
-   "total": 56,
+   "total": 184,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2545,30 +2545,30 @@
    "stats": [
     {
      "label": "炼丹",
-     "value": 70
+     "value": 74
     },
     {
      "label": "七十二变",
-     "value": 84
+     "value": 79
     },
     {
      "label": "金箍棒",
-     "value": 54
+     "value": 66
     },
     {
      "label": "感知",
-     "value": 25
+     "value": 72
     },
     {
      "label": "隐秘",
-     "value": 56
+     "value": 59
     },
     {
      "label": "静观",
-     "value": 91
+     "value": 74
     }
    ],
-   "total": 89,
+   "total": 141,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2580,15 +2580,15 @@
    "name": "东海龙王",
    "source": "大闹天宫",
    "work_id": "da_nao_tian_gong",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "筋斗云",
-     "value": 93
+     "value": 89
     },
     {
      "label": "镇压",
-     "value": 32
+     "value": 70
     },
     {
      "label": "大闹",
@@ -2596,18 +2596,18 @@
     },
     {
      "label": "精细",
-     "value": 56
+     "value": 76
     },
     {
      "label": "节奏",
-     "value": 67
+     "value": 74
     },
     {
      "label": "专注",
-     "value": 34
+     "value": 63
     }
    ],
-   "total": 86,
+   "total": 152,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -2619,34 +2619,34 @@
    "name": "玉皇大帝",
    "source": "大闹天宫",
    "work_id": "da_nao_tian_gong",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "七十二变",
-     "value": 63
+     "value": 66
     },
     {
      "label": "金箍棒",
-     "value": 32
+     "value": 63
     },
     {
      "label": "炼丹",
-     "value": 28
+     "value": 72
     },
     {
      "label": "布局",
-     "value": 31
+     "value": 76
     },
     {
      "label": "洞察",
-     "value": 59
+     "value": 67
     },
     {
      "label": "谈判",
-     "value": 86
+     "value": 90
     }
    ],
-   "total": 109,
+   "total": 145,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -2658,34 +2658,34 @@
    "name": "太白金星",
    "source": "大闹天宫",
    "work_id": "da_nao_tian_gong",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "大闹",
-     "value": 95
+     "value": 67
     },
     {
      "label": "七十二变",
-     "value": 57
+     "value": 53
     },
     {
      "label": "筋斗云",
-     "value": 69
+     "value": 49
     },
     {
      "label": "金箍棒",
-     "value": 63
+     "value": 59
     },
     {
      "label": "胆识",
-     "value": 97
+     "value": 77
     },
     {
      "label": "气势",
-     "value": 76
+     "value": 49
     }
    ],
-   "total": 110,
+   "total": 118,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -2697,34 +2697,34 @@
    "name": "托塔李天王",
    "source": "大闹天宫",
    "work_id": "da_nao_tian_gong",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "大闹",
-     "value": 33
+     "value": 55
     },
     {
      "label": "炼丹",
-     "value": 36
+     "value": 65
     },
     {
      "label": "镇压",
-     "value": 93
+     "value": 73
     },
     {
      "label": "金箍棒",
-     "value": 68
+     "value": 54
     },
     {
      "label": "胆识",
-     "value": 98
+     "value": 71
     },
     {
      "label": "爆发力",
-     "value": 36
+     "value": 52
     }
    ],
-   "total": 176,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -2736,34 +2736,34 @@
    "name": "怕怕",
    "source": "头脑特工队",
    "work_id": "inside_out",
-   "rarity": "传说",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "厌恶",
-     "value": 95
+     "value": 84
     },
     {
      "label": "喜悦",
-     "value": 30
+     "value": 59
     },
     {
      "label": "恐惧",
-     "value": 70
+     "value": 77
     },
     {
      "label": "梦境",
-     "value": 94
+     "value": 75
     },
     {
      "label": "韧性",
-     "value": 35
+     "value": 70
     },
     {
      "label": "恢复",
-     "value": 39
+     "value": 64
     }
    ],
-   "total": 137,
+   "total": 143,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -2775,34 +2775,34 @@
    "name": "乐乐",
    "source": "头脑特工队",
    "work_id": "inside_out",
-   "rarity": "史诗",
+   "rarity": "传说",
    "stats": [
     {
      "label": "梦境",
-     "value": 78
+     "value": 94
     },
     {
      "label": "喜悦",
-     "value": 77
+     "value": 94
     },
     {
      "label": "悲伤",
-     "value": 96
+     "value": 99
     },
     {
      "label": "愤怒",
-     "value": 29
+     "value": 84
     },
     {
      "label": "应变",
-     "value": 40
+     "value": 85
     },
     {
      "label": "洞察",
-     "value": 83
+     "value": 99
     }
    ],
-   "total": 85,
+   "total": 185,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2818,11 +2818,11 @@
    "stats": [
     {
      "label": "愤怒",
-     "value": 40
+     "value": 67
     },
     {
      "label": "记忆球",
-     "value": 37
+     "value": 59
     },
     {
      "label": "悲伤",
@@ -2830,18 +2830,18 @@
     },
     {
      "label": "厌恶",
-     "value": 48
+     "value": 62
     },
     {
      "label": "洞察",
-     "value": 59
+     "value": 75
     },
     {
      "label": "谈判",
-     "value": 96
+     "value": 77
     }
    ],
-   "total": 138,
+   "total": 143,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2857,7 +2857,7 @@
    "stats": [
     {
      "label": "记忆球",
-     "value": 33
+     "value": 66
     },
     {
      "label": "厌恶",
@@ -2865,22 +2865,22 @@
     },
     {
      "label": "恐惧",
-     "value": 85
+     "value": 96
     },
     {
      "label": "愤怒",
-     "value": 87
+     "value": 82
     },
     {
      "label": "韧性",
-     "value": 27
+     "value": 64
     },
     {
      "label": "抗压",
-     "value": 34
+     "value": 76
     }
    ],
-   "total": 162,
+   "total": 151,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2896,30 +2896,30 @@
    "stats": [
     {
      "label": "愤怒",
-     "value": 96
+     "value": 75
     },
     {
      "label": "厌恶",
-     "value": 44
+     "value": 54
     },
     {
      "label": "梦境",
-     "value": 72
+     "value": 57
     },
     {
      "label": "悲伤",
-     "value": 86
+     "value": 83
     },
     {
      "label": "通感",
-     "value": 43
+     "value": 52
     },
     {
      "label": "隐秘",
-     "value": 28
+     "value": 53
     }
    ],
-   "total": 167,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2935,30 +2935,30 @@
    "stats": [
     {
      "label": "喜悦",
-     "value": 75
+     "value": 67
     },
     {
      "label": "厌恶",
-     "value": 87
+     "value": 78
     },
     {
      "label": "悲伤",
-     "value": 92
+     "value": 81
     },
     {
      "label": "记忆球",
-     "value": 54
+     "value": 61
     },
     {
      "label": "手法",
-     "value": 79
+     "value": 63
     },
     {
      "label": "手艺",
-     "value": 65
+     "value": 66
     }
    ],
-   "total": 109,
+   "total": 139,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2970,34 +2970,34 @@
    "name": "冰棒",
    "source": "头脑特工队",
    "work_id": "inside_out",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "记忆球",
-     "value": 96
+     "value": 74
     },
     {
      "label": "喜悦",
-     "value": 42
+     "value": 51
     },
     {
      "label": "愤怒",
-     "value": 94
+     "value": 82
     },
     {
      "label": "厌恶",
-     "value": 28
+     "value": 54
     },
     {
      "label": "手艺",
-     "value": 46
+     "value": 53
     },
     {
      "label": "手法",
-     "value": 64
+     "value": 63
     }
    ],
-   "total": 144,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -3009,34 +3009,34 @@
    "name": "比尔·安德森",
    "source": "头脑特工队",
    "work_id": "inside_out",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "恐惧",
-     "value": 92
+     "value": 80
     },
     {
      "label": "喜悦",
-     "value": 73
+     "value": 62
     },
     {
      "label": "厌恶",
-     "value": 74
+     "value": 59
     },
     {
      "label": "悲伤",
-     "value": 93
+     "value": 81
     },
     {
      "label": "灵觉",
-     "value": 36
+     "value": 67
     },
     {
      "label": "预兆",
-     "value": 48
+     "value": 57
     }
    ],
-   "total": 172,
+   "total": 135,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -3048,34 +3048,34 @@
    "name": "吉尔·安德森",
    "source": "头脑特工队",
    "work_id": "inside_out",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "恐惧",
-     "value": 90
+     "value": 68
     },
     {
      "label": "悲伤",
-     "value": 80
+     "value": 63
     },
     {
      "label": "梦境",
-     "value": 44
+     "value": 58
     },
     {
      "label": "厌恶",
-     "value": 79
+     "value": 63
     },
     {
      "label": "气势",
-     "value": 74
+     "value": 56
     },
     {
      "label": "压迫感",
-     "value": 87
+     "value": 77
     }
    ],
-   "total": 126,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -3087,34 +3087,34 @@
    "name": "小智的皮卡丘",
    "source": "宝可梦",
    "work_id": "pokemon",
-   "rarity": "传说",
+   "rarity": "辉煌",
    "stats": [
     {
      "label": "十万伏特",
-     "value": 25
+     "value": 81
     },
     {
      "label": "图鉴",
-     "value": 40
+     "value": 72
     },
     {
      "label": "进化",
-     "value": 94
+     "value": 99
     },
     {
      "label": "精灵球",
-     "value": 60
+     "value": 86
     },
     {
      "label": "灵觉",
-     "value": 90
+     "value": 85
     },
     {
      "label": "通感",
-     "value": 26
+     "value": 87
     }
    ],
-   "total": 109,
+   "total": 170,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -3126,34 +3126,34 @@
    "name": "喵喵",
    "source": "宝可梦",
    "work_id": "pokemon",
-   "rarity": "辉煌",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "补给",
-     "value": 87
+     "value": 85
     },
     {
      "label": "十万伏特",
-     "value": 35
+     "value": 76
     },
     {
      "label": "精灵球",
-     "value": 58
+     "value": 64
     },
     {
      "label": "羁绊",
-     "value": 88
+     "value": 97
     },
     {
      "label": "平衡",
-     "value": 79
+     "value": 63
     },
     {
      "label": "手艺",
-     "value": 49
+     "value": 65
     }
    ],
-   "total": 155,
+   "total": 150,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -3169,30 +3169,30 @@
    "stats": [
     {
      "label": "十万伏特",
-     "value": 72
+     "value": 74
     },
     {
      "label": "羁绊",
-     "value": 45
+     "value": 64
     },
     {
      "label": "道馆",
-     "value": 52
+     "value": 63
     },
     {
      "label": "补给",
-     "value": 77
+     "value": 70
     },
     {
      "label": "隐秘",
-     "value": 88
+     "value": 75
     },
     {
      "label": "预兆",
-     "value": 73
+     "value": 71
     }
    ],
-   "total": 98,
+   "total": 139,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -3208,30 +3208,30 @@
    "stats": [
     {
      "label": "进化",
-     "value": 62
+     "value": 69
     },
     {
      "label": "十万伏特",
-     "value": 75
+     "value": 77
     },
     {
      "label": "道馆",
-     "value": 27
+     "value": 71
     },
     {
      "label": "精灵球",
-     "value": 26
+     "value": 73
     },
     {
      "label": "执念",
-     "value": 28
+     "value": 69
     },
     {
      "label": "忍耐",
-     "value": 84
+     "value": 82
     }
    ],
-   "total": 158,
+   "total": 147,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -3243,34 +3243,34 @@
    "name": "小智",
    "source": "宝可梦",
    "work_id": "pokemon",
-   "rarity": "史诗",
+   "rarity": "传说",
    "stats": [
     {
      "label": "图鉴",
-     "value": 26
+     "value": 87
     },
     {
      "label": "十万伏特",
-     "value": 82
+     "value": 99
     },
     {
      "label": "羁绊",
-     "value": 42
+     "value": 88
     },
     {
      "label": "道馆",
-     "value": 46
+     "value": 87
     },
     {
      "label": "精细",
-     "value": 86
+     "value": 98
     },
     {
      "label": "平衡",
-     "value": 25
+     "value": 83
     }
    ],
-   "total": 120,
+   "total": 181,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -3286,30 +3286,30 @@
    "stats": [
     {
      "label": "道馆",
-     "value": 89
+     "value": 92
     },
     {
      "label": "图鉴",
-     "value": 74
+     "value": 70
     },
     {
      "label": "补给",
-     "value": 44
+     "value": 72
     },
     {
      "label": "十万伏特",
-     "value": 77
+     "value": 73
     },
     {
      "label": "谈判",
-     "value": 66
+     "value": 62
     },
     {
      "label": "计算",
-     "value": 88
+     "value": 86
     }
    ],
-   "total": 71,
+   "total": 152,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -3325,30 +3325,30 @@
    "stats": [
     {
      "label": "十万伏特",
-     "value": 71
+     "value": 75
     },
     {
      "label": "精灵球",
-     "value": 29
+     "value": 59
     },
     {
      "label": "羁绊",
-     "value": 62
+     "value": 70
     },
     {
      "label": "进化",
-     "value": 71
+     "value": 76
     },
     {
      "label": "感知",
-     "value": 97
+     "value": 86
     },
     {
      "label": "预兆",
-     "value": 97
+     "value": 78
     }
    ],
-   "total": 105,
+   "total": 148,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -3364,30 +3364,30 @@
    "stats": [
     {
      "label": "进化",
-     "value": 98
+     "value": 85
     },
     {
      "label": "补给",
-     "value": 72
+     "value": 69
     },
     {
      "label": "羁绊",
-     "value": 37
+     "value": 63
     },
     {
      "label": "图鉴",
-     "value": 31
+     "value": 68
     },
     {
      "label": "亲和",
-     "value": 87
+     "value": 91
     },
     {
      "label": "察言",
-     "value": 44
+     "value": 70
     }
    ],
-   "total": 68,
+   "total": 149,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -3403,30 +3403,30 @@
    "stats": [
     {
      "label": "精灵球",
-     "value": 89
+     "value": 79
     },
     {
      "label": "羁绊",
-     "value": 45
+     "value": 75
     },
     {
      "label": "进化",
-     "value": 51
-    },
-    {
-     "label": "道馆",
-     "value": 47
-    },
-    {
-     "label": "预兆",
      "value": 64
     },
     {
+     "label": "道馆",
+     "value": 71
+    },
+    {
+     "label": "预兆",
+     "value": 62
+    },
+    {
      "label": "感知",
-     "value": 46
+     "value": 75
     }
    ],
-   "total": 145,
+   "total": 142,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -3442,30 +3442,30 @@
    "stats": [
     {
      "label": "补给",
-     "value": 76
-    },
-    {
-     "label": "进化",
-     "value": 43
-    },
-    {
-     "label": "十万伏特",
-     "value": 87
-    },
-    {
-     "label": "道馆",
      "value": 65
     },
     {
+     "label": "进化",
+     "value": 52
+    },
+    {
+     "label": "十万伏特",
+     "value": 73
+    },
+    {
+     "label": "道馆",
+     "value": 53
+    },
+    {
      "label": "义气",
-     "value": 66
+     "value": 62
     },
     {
      "label": "亲和",
-     "value": 95
+     "value": 79
     }
    ],
-   "total": 177,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -3481,30 +3481,30 @@
    "stats": [
     {
      "label": "图鉴",
-     "value": 88
+     "value": 77
     },
     {
      "label": "进化",
-     "value": 59
+     "value": 52
     },
     {
      "label": "精灵球",
-     "value": 33
+     "value": 59
     },
     {
      "label": "补给",
-     "value": 63
+     "value": 54
     },
     {
      "label": "直觉",
-     "value": 62
+     "value": 54
     },
     {
      "label": "耐力",
-     "value": 33
+     "value": 66
     }
    ],
-   "total": 70,
+   "total": 121,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -3520,30 +3520,30 @@
    "stats": [
     {
      "label": "图鉴",
-     "value": 38
+     "value": 56
     },
     {
      "label": "道馆",
-     "value": 35
+     "value": 63
     },
     {
      "label": "进化",
-     "value": 79
+     "value": 53
     },
     {
      "label": "羁绊",
-     "value": 96
+     "value": 74
     },
     {
      "label": "计算",
-     "value": 60
+     "value": 49
     },
     {
      "label": "布局",
-     "value": 94
+     "value": 78
     }
    ],
-   "total": 91,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -3559,30 +3559,30 @@
    "stats": [
     {
      "label": "十万伏特",
-     "value": 85
+     "value": 78
     },
     {
      "label": "羁绊",
-     "value": 95
+     "value": 83
     },
     {
      "label": "道馆",
-     "value": 36
+     "value": 60
     },
     {
      "label": "补给",
-     "value": 26
+     "value": 59
     },
     {
      "label": "耐力",
-     "value": 50
+     "value": 60
     },
     {
      "label": "爆发力",
-     "value": 80
+     "value": 61
     }
    ],
-   "total": 109,
+   "total": 134,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -3598,30 +3598,30 @@
    "stats": [
     {
      "label": "精灵球",
-     "value": 79
+     "value": 62
     },
     {
      "label": "图鉴",
-     "value": 25
+     "value": 63
     },
     {
      "label": "羁绊",
-     "value": 77
+     "value": 57
     },
     {
      "label": "补给",
-     "value": 51
+     "value": 59
     },
     {
      "label": "预兆",
-     "value": 75
+     "value": 53
     },
     {
      "label": "通感",
-     "value": 94
+     "value": 71
     }
    ],
-   "total": 131,
+   "total": 122,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -3637,30 +3637,30 @@
    "stats": [
     {
      "label": "亡灵节",
-     "value": 62
-    },
-    {
-     "label": "记忆",
-     "value": 85
-    },
-    {
-     "label": "万寿菊",
      "value": 92
     },
     {
+     "label": "记忆",
+     "value": 95
+    },
+    {
+     "label": "万寿菊",
+     "value": 99
+    },
+    {
      "label": "歌声",
-     "value": 78
+     "value": 87
     },
     {
      "label": "布局",
-     "value": 65
+     "value": 83
     },
     {
      "label": "洞察",
-     "value": 30
+     "value": 94
     }
    ],
-   "total": 131,
+   "total": 183,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -3672,34 +3672,34 @@
    "name": "佩奇",
    "source": "小猪佩奇",
    "work_id": "peppa_pig",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "跳泥坑",
-     "value": 95
+     "value": 82
     },
     {
      "label": "一家人",
-     "value": 53
+     "value": 61
     },
     {
      "label": "连衣裙",
-     "value": 63
+     "value": 49
     },
     {
      "label": "忍耐",
-     "value": 34
+     "value": 56
     },
     {
      "label": "抗压",
-     "value": 87
+     "value": 68
     },
     {
      "label": "恢复",
-     "value": 66
+     "value": 57
     }
    ],
-   "total": 140,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -3711,34 +3711,34 @@
    "name": "乔治",
    "source": "小猪佩奇",
    "work_id": "peppa_pig",
-   "rarity": "史诗",
+   "rarity": "普通",
    "stats": [
     {
      "label": "乔治",
-     "value": 47
+     "value": 57
     },
     {
      "label": "一家人",
-     "value": 26
+     "value": 56
     },
     {
      "label": "猪叫",
-     "value": 48
+     "value": 46
     },
     {
      "label": "跳泥坑",
-     "value": 91
+     "value": 65
     },
     {
      "label": "记忆",
-     "value": 63
+     "value": 56
     },
     {
      "label": "应变",
-     "value": 91
+     "value": 64
     }
    ],
-   "total": 70,
+   "total": 115,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -3750,34 +3750,34 @@
    "name": "猪妈妈",
    "source": "小猪佩奇",
    "work_id": "peppa_pig",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "一家人",
-     "value": 62
+     "value": 49
     },
     {
      "label": "跳泥坑",
-     "value": 36
+     "value": 41
     },
     {
      "label": "连衣裙",
-     "value": 88
+     "value": 61
     },
     {
      "label": "节奏",
-     "value": 70
+     "value": 51
     },
     {
      "label": "专注",
-     "value": 93
+     "value": 74
     },
     {
      "label": "手艺",
-     "value": 62
+     "value": 52
     }
    ],
-   "total": 193,
+   "total": 109,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -3789,34 +3789,34 @@
    "name": "猪爸爸",
    "source": "小猪佩奇",
    "work_id": "peppa_pig",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "猪叫",
-     "value": 73
+     "value": 55
     },
     {
      "label": "乔治",
-     "value": 80
+     "value": 42
     },
     {
      "label": "广播",
-     "value": 25
+     "value": 40
     },
     {
      "label": "谈判",
-     "value": 73
+     "value": 55
     },
     {
      "label": "布局",
-     "value": 67
+     "value": 55
     },
     {
      "label": "记忆",
-     "value": 82
+     "value": 66
     }
    ],
-   "total": 177,
+   "total": 104,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,

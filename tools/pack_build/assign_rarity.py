@@ -14,6 +14,17 @@ import os
 import re
 import sys
 
+try:
+    import zhconv
+except ImportError:
+    zhconv = None
+
+try:
+    from build_pack import to_simplified as _to_simplified
+except Exception:
+    def _to_simplified(name):
+        return name
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CACHE = os.path.join(ROOT, 'tools', 'pack_build', '.cache')
 RATINGS = os.path.join(CACHE, 'ratings.json')
@@ -24,13 +35,50 @@ TIERS = [('璀璨', 10), ('传说', 80), ('辉煌', 260), ('史诗', 1100), ('�
 
 # 团体/组织类条目不算核心角色
 GROUP_PATTERN = re.compile(r'(一伙|全员|全员|战队|小队|部队|军团|家族|团伙|众|团|队)$')
+# 明显是路人/占位性质的名字（relation 为主角的同名角色不受影响，如「无名」「士兵」）
+PLACEHOLDER_PATTERN = re.compile(r'^(路人角色|路人|路人甲|路人乙|无名氏|モブ|モブキャラ|村民|群众|兵士|士兵|通行人|其他|其它|旁白)$')
+
+# 关系对应的权重：客串/闲角/未标注都不该和主角配角同档
+RELATION_FACTOR = {
+    '主角': 1.0,
+    '配角': 0.95,
+    '客串': 0.55,
+    '闲角': 0.35,
+}
 
 
 def hnum(key, mod):
     return int(hashlib.md5(key.encode('utf-8')).hexdigest()[:8], 16) % mod
 
 
-def role_factor(rank, relation):
+def norm_name(name):
+    """繁简/日文新字体统一，便于主角表匹配（表里写的是卡面简体名）。"""
+    return _to_simplified((name or '').strip())
+
+
+def order_characters(chars, names_map, work_id, protagonist):
+    """按人工标注的主角顺序重排「主角」组；未标注到的角色保持原顺序。"""
+    if not protagonist:
+        return chars
+    wanted = protagonist if isinstance(protagonist, list) else [protagonist]
+    wanted = [norm_name(w) for w in wanted if w]
+    mains = [c for c in chars if (c.get('relation') or '').strip() == '主角']
+    others = [c for c in chars if (c.get('relation') or '').strip() != '主角']
+    ordered, used = [], set()
+    for w in wanted:
+        for c in mains:
+            if c['source_id'] in used:
+                continue
+            nm = names_map.get(f"{work_id}_{c['source_id']}") or c.get('name') or ''
+            if norm_name(nm) == w:
+                ordered.append(c)
+                used.add(c['source_id'])
+                break
+    ordered += [c for c in mains if c['source_id'] not in used]
+    return ordered + others
+
+
+def role_factor(rank, relation, name=''):
     if rank == 0:
         f = 2.2
     elif rank == 1:
@@ -39,8 +87,10 @@ def role_factor(rank, relation):
         f = 1.2
     else:
         f = 1.0
-    if relation == '配角':
-        f *= 0.6
+    rel = (relation or '').strip()
+    f *= RELATION_FACTOR.get(rel, 0.7)       # 没标关系按次要角色处理
+    if rel != '主角' and PLACEHOLDER_PATTERN.match(name or ''):
+        f *= 0.25                            # 路人/占位角色直接压到底
     return f
 
 
@@ -71,6 +121,13 @@ def main():
         if d.get('media_id'):
             media_of[d['work_id']] = str(d['media_id'])
 
+    # 人工标注的真正主角：Bangumi 的角色列表顺序是数据库 id 顺序，不代表重要度
+    protagonist_path = os.path.join(ROOT, 'tools', 'pack_build', 'protagonist_override.json')
+    protagonist_map = {}
+    if os.path.exists(protagonist_path):
+        with open(protagonist_path, encoding='utf-8') as f:
+            protagonist_map = json.load(f)
+
     for p in glob.glob(os.path.join(CACHE, 'chars_bgm', '*.json')):
         with open(p, encoding='utf-8') as f:
             d = json.load(f)
@@ -87,13 +144,30 @@ def main():
         work_score = 100 * (0.6 * fame + 0.4 * quality)
         # 叠加人工热度分级：Bangumi 收藏数偏核心向，用热度校正全球知名度
         work_score *= {'S': 1.35, 'A': 1.15, 'B': 1.0, 'C': 0.85}.get(d.get('heat'), 1.0)
-        for rank, c in enumerate(d['characters']):
+        chars = order_characters(d['characters'], names_map, work_id, protagonist_map.get(work_id))
+        for rank, c in enumerate(chars):
             card_id = f"{work_id}_{c['source_id']}"
-            f = role_factor(rank, c.get('relation') or '')
+            name_cn = names_map.get(card_id) or c.get('name') or ''
+            f = role_factor(rank, c.get('relation') or '', name_cn)
             if GROUP_PATTERN.search(c.get('name') or ''):
                 f *= 0.45
             score = work_score * f + hnum(card_id, 1000) / 100000.0
-            cards.append((score, card_id, names_map.get(card_id) or c.get('name'), d['title_cn']))
+            cards.append((score, card_id, name_cn, d['title_cn']))
+
+    # 人工主角表：检查有没有写错名字/没匹配上的
+    for wid, prot in protagonist_map.items():
+        p = os.path.join(CACHE, 'chars_bgm', f'{wid}.json')
+        if not os.path.exists(p):
+            print(f'主角表未匹配（无作品缓存）: {wid}')
+            continue
+        with open(p, encoding='utf-8') as f:
+            d = json.load(f)
+        want = prot[0] if isinstance(prot, list) else prot
+        ordered = order_characters(d['characters'], names_map, wid, prot)
+        first = ordered[0] if ordered else None
+        got = (names_map.get(f"{wid}_{first['source_id']}") or first.get('name')) if first else ''
+        if norm_name(got) != norm_name(want):
+            print(f'主角表未匹配: {wid} 想要 {want} 实际 {got}')
 
     cards.sort(key=lambda x: -x[0])
     rarity = {}

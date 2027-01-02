@@ -10,30 +10,30 @@
    "stats": [
     {
      "label": "火候",
-     "value": 67
+     "value": 93
     },
     {
      "label": "嗅觉",
-     "value": 96
+     "value": 99
     },
     {
      "label": "创意",
-     "value": 65
+     "value": 83
     },
     {
      "label": "对决",
-     "value": 92
+     "value": 99
     },
     {
      "label": "布局",
-     "value": 39
+     "value": 94
     },
     {
      "label": "计算",
-     "value": 60
+     "value": 82
     }
    ],
-   "total": 64,
+   "total": 183,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -49,30 +49,30 @@
    "stats": [
     {
      "label": "火候",
-     "value": 35
+     "value": 69
     },
     {
      "label": "对决",
-     "value": 58
+     "value": 64
     },
     {
      "label": "手艺",
-     "value": 59
+     "value": 72
     },
     {
      "label": "手法",
-     "value": 85
+     "value": 79
     },
     {
      "label": "节奏",
-     "value": 80
+     "value": 64
     },
     {
      "label": "说服",
-     "value": 85
+     "value": 87
     }
    ],
-   "total": 156,
+   "total": 145,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -88,30 +88,30 @@
    "stats": [
     {
      "label": "对决",
-     "value": 95
+     "value": 92
     },
     {
      "label": "料理",
-     "value": 29
+     "value": 61
     },
     {
      "label": "刀工",
-     "value": 30
+     "value": 72
     },
     {
      "label": "火候",
-     "value": 98
+     "value": 86
     },
     {
      "label": "平衡",
-     "value": 56
+     "value": 74
     },
     {
      "label": "手艺",
-     "value": 32
+     "value": 77
     }
    ],
-   "total": 69,
+   "total": 154,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -123,34 +123,34 @@
    "name": "一色慧",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "火候",
-     "value": 35
+     "value": 74
     },
     {
      "label": "嗅觉",
-     "value": 27
+     "value": 76
     },
     {
      "label": "创意",
-     "value": 54
+     "value": 76
     },
     {
      "label": "对决",
-     "value": 84
+     "value": 89
     },
     {
      "label": "气场",
-     "value": 43
+     "value": 73
     },
     {
      "label": "察言",
-     "value": 91
+     "value": 82
     }
    ],
-   "total": 98,
+   "total": 157,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -162,34 +162,34 @@
    "name": "吉野悠姫",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "创意",
-     "value": 48
+     "value": 59
     },
     {
      "label": "嗅觉",
-     "value": 51
+     "value": 52
     },
     {
      "label": "火候",
-     "value": 80
+     "value": 52
     },
     {
      "label": "刀工",
-     "value": 82
+     "value": 75
     },
     {
      "label": "韧性",
-     "value": 49
+     "value": 62
     },
     {
      "label": "忍耐",
-     "value": 64
+     "value": 49
     }
    ],
-   "total": 143,
+   "total": 116,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -201,34 +201,34 @@
    "name": "榊凉子",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "创意",
-     "value": 32
+     "value": 60
     },
     {
      "label": "对决",
-     "value": 87
+     "value": 83
     },
     {
      "label": "料理",
-     "value": 34
+     "value": 67
     },
     {
      "label": "刀工",
-     "value": 95
+     "value": 68
     },
     {
      "label": "精细",
-     "value": 28
+     "value": 61
     },
     {
      "label": "手法",
-     "value": 47
+     "value": 64
     }
    ],
-   "total": 90,
+   "total": 134,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -240,34 +240,34 @@
    "name": "伊武崎峻",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "料理",
-     "value": 96
+     "value": 87
     },
     {
      "label": "创意",
-     "value": 34
+     "value": 56
     },
     {
      "label": "火候",
-     "value": 28
+     "value": 53
     },
     {
      "label": "分寸",
-     "value": 68
+     "value": 58
     },
     {
      "label": "气场",
-     "value": 98
+     "value": 81
     },
     {
      "label": "恢复",
-     "value": 63
+     "value": 55
     }
    ],
-   "total": 89,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -279,34 +279,34 @@
    "name": "丸井善二",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "料理",
-     "value": 74
+     "value": 58
     },
     {
      "label": "创意",
-     "value": 28
+     "value": 60
     },
     {
      "label": "火候",
-     "value": 84
+     "value": 81
     },
     {
      "label": "灵觉",
-     "value": 62
+     "value": 53
     },
     {
      "label": "感知",
-     "value": 90
+     "value": 80
     },
     {
      "label": "通感",
-     "value": 26
+     "value": 50
     }
    ],
-   "total": 105,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -318,34 +318,34 @@
    "name": "水户郁魅",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "对决",
-     "value": 35
+     "value": 61
     },
     {
      "label": "创意",
-     "value": 73
+     "value": 50
     },
     {
      "label": "嗅觉",
-     "value": 55
+     "value": 64
     },
     {
      "label": "火候",
-     "value": 93
+     "value": 77
     },
     {
      "label": "手艺",
-     "value": 52
+     "value": 62
     },
     {
      "label": "精细",
-     "value": 76
+     "value": 56
     }
    ],
-   "total": 161,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -357,34 +357,34 @@
    "name": "塔克米·阿尔迪尼",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "火候",
-     "value": 30
+     "value": 51
     },
     {
      "label": "对决",
-     "value": 30
+     "value": 51
     },
     {
      "label": "记忆",
-     "value": 70
+     "value": 50
     },
     {
      "label": "布局",
-     "value": 95
+     "value": 79
     },
     {
      "label": "谈判",
-     "value": 93
+     "value": 76
     },
     {
      "label": "平衡",
-     "value": 63
+     "value": 54
     }
    ],
-   "total": 71,
+   "total": 120,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -396,15 +396,15 @@
    "name": "伊萨米·阿尔迪尼",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "嗅觉",
-     "value": 61
+     "value": 58
     },
     {
      "label": "火候",
-     "value": 25
+     "value": 58
     },
     {
      "label": "刀工",
@@ -412,18 +412,18 @@
     },
     {
      "label": "料理",
-     "value": 41
+     "value": 60
     },
     {
      "label": "恢复",
-     "value": 42
+     "value": 56
     },
     {
      "label": "抗压",
-     "value": 75
+     "value": 52
     }
    ],
-   "total": 82,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -435,19 +435,19 @@
    "name": "小西寛一",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "对决",
-     "value": 83
+     "value": 75
     },
     {
      "label": "创意",
-     "value": 63
+     "value": 59
     },
     {
      "label": "嗅觉",
-     "value": 27
+     "value": 67
     },
     {
      "label": "火候",
@@ -459,10 +459,10 @@
     },
     {
      "label": "耐力",
-     "value": 34
+     "value": 61
     }
    ],
-   "total": 122,
+   "total": 137,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -474,34 +474,34 @@
    "name": "豪田林清志",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "创意",
-     "value": 65
+     "value": 59
     },
     {
      "label": "火候",
-     "value": 85
+     "value": 78
     },
     {
      "label": "料理",
-     "value": 84
+     "value": 69
     },
     {
      "label": "手法",
-     "value": 27
+     "value": 63
     },
     {
      "label": "精细",
-     "value": 39
+     "value": 65
     },
     {
      "label": "节奏",
-     "value": 47
+     "value": 63
     }
    ],
-   "total": 55,
+   "total": 132,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -513,34 +513,34 @@
    "name": "薙切仙左卫门",
    "source": "食戟之灵",
    "work_id": "shokugeki_no_soma",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "对决",
-     "value": 69
+     "value": 52
     },
     {
      "label": "嗅觉",
-     "value": 73
+     "value": 61
     },
     {
      "label": "刀工",
-     "value": 69
+     "value": 67
     },
     {
      "label": "察言",
-     "value": 94
+     "value": 78
     },
     {
      "label": "义气",
-     "value": 82
+     "value": 67
     },
     {
      "label": "分寸",
-     "value": 79
+     "value": 54
     }
    ],
-   "total": 188,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -556,30 +556,30 @@
    "stats": [
     {
      "label": "对白",
-     "value": 29
+     "value": 81
     },
     {
      "label": "酒精",
-     "value": 84
+     "value": 99
     },
     {
      "label": "马术",
-     "value": 33
+     "value": 75
     },
     {
      "label": "手法",
-     "value": 78
+     "value": 76
     },
     {
      "label": "节奏",
-     "value": 31
+     "value": 81
     },
     {
      "label": "手艺",
-     "value": 91
+     "value": 99
     }
    ],
-   "total": 162,
+   "total": 170,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -595,19 +595,19 @@
    "stats": [
     {
      "label": "抑郁",
-     "value": 89
+     "value": 83
     },
     {
      "label": "马术",
-     "value": 68
+     "value": 61
     },
     {
      "label": "抗压",
-     "value": 41
+     "value": 61
     },
     {
      "label": "忍耐",
-     "value": 49
+     "value": 65
     },
     {
      "label": "韧性",
@@ -615,10 +615,10 @@
     },
     {
      "label": "感知",
-     "value": 31
+     "value": 67
     }
    ],
-   "total": 123,
+   "total": 143,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -634,30 +634,30 @@
    "stats": [
     {
      "label": "马术",
-     "value": 46
+     "value": 63
     },
     {
      "label": "酒精",
-     "value": 46
+     "value": 61
     },
     {
      "label": "对白",
-     "value": 84
+     "value": 83
     },
     {
      "label": "韧性",
-     "value": 69
+     "value": 50
     },
     {
      "label": "恢复",
-     "value": 94
+     "value": 79
     },
     {
      "label": "灵觉",
-     "value": 72
+     "value": 66
     }
    ],
-   "total": 109,
+   "total": 134,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -673,30 +673,30 @@
    "stats": [
     {
      "label": "自嘲",
-     "value": 73
+     "value": 64
     },
     {
      "label": "抑郁",
-     "value": 78
+     "value": 57
     },
     {
      "label": "好莱坞",
-     "value": 54
+     "value": 58
     },
     {
      "label": "预兆",
-     "value": 88
+     "value": 83
     },
     {
      "label": "隐秘",
-     "value": 94
+     "value": 71
     },
     {
      "label": "灵觉",
-     "value": 30
+     "value": 58
     }
    ],
-   "total": 61,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -708,19 +708,19 @@
    "name": "陶德",
    "source": "马男波杰克",
    "work_id": "bojack_horseman",
-   "rarity": "稀有",
+   "rarity": "普通",
    "stats": [
     {
      "label": "对白",
-     "value": 64
+     "value": 54
     },
     {
      "label": "自嘲",
-     "value": 96
+     "value": 72
     },
     {
      "label": "马术",
-     "value": 94
+     "value": 71
     },
     {
      "label": "好莱坞",
@@ -728,14 +728,14 @@
     },
     {
      "label": "灵觉",
-     "value": 29
+     "value": 57
     },
     {
      "label": "感知",
-     "value": 42
+     "value": 45
     }
    ],
-   "total": 74,
+   "total": 117,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -751,30 +751,30 @@
    "stats": [
     {
      "label": "酒精",
-     "value": 75
+     "value": 50
     },
     {
      "label": "抑郁",
-     "value": 71
+     "value": 48
     },
     {
      "label": "对白",
-     "value": 97
+     "value": 67
     },
     {
      "label": "自嘲",
-     "value": 73
+     "value": 48
     },
     {
      "label": "应变",
-     "value": 94
+     "value": 58
     },
     {
      "label": "记忆",
-     "value": 58
+     "value": 46
     }
    ],
-   "total": 170,
+   "total": 106,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -790,30 +790,30 @@
    "stats": [
     {
      "label": "力量",
-     "value": 52
+     "value": 74
     },
     {
      "label": "拳法",
-     "value": 63
+     "value": 74
     },
     {
      "label": "踢技",
-     "value": 61
+     "value": 80
     },
     {
      "label": "擂台",
-     "value": 41
+     "value": 76
     },
     {
      "label": "爆发力",
-     "value": 78
+     "value": 84
     },
     {
      "label": "压迫感",
-     "value": 86
+     "value": 99
     }
    ],
-   "total": 151,
+   "total": 162,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -829,30 +829,30 @@
    "stats": [
     {
      "label": "腿法",
-     "value": 57
+     "value": 67
     },
     {
      "label": "力量",
-     "value": 44
+     "value": 61
     },
     {
      "label": "拳法",
-     "value": 85
+     "value": 80
     },
     {
      "label": "踢技",
-     "value": 34
+     "value": 69
     },
     {
      "label": "静观",
-     "value": 87
+     "value": 94
     },
     {
      "label": "预兆",
-     "value": 43
+     "value": 68
     }
    ],
-   "total": 76,
+   "total": 146,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -868,30 +868,30 @@
    "stats": [
     {
      "label": "踢技",
-     "value": 87
-    },
-    {
-     "label": "力量",
-     "value": 73
-    },
-    {
-     "label": "格斗",
-     "value": 28
-    },
-    {
-     "label": "说服",
-     "value": 26
-    },
-    {
-     "label": "察言",
      "value": 72
     },
     {
+     "label": "力量",
+     "value": 56
+    },
+    {
+     "label": "格斗",
+     "value": 67
+    },
+    {
+     "label": "说服",
+     "value": 62
+    },
+    {
+     "label": "察言",
+     "value": 63
+    },
+    {
      "label": "分寸",
-     "value": 96
+     "value": 73
     }
    ],
-   "total": 86,
+   "total": 131,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -903,34 +903,34 @@
    "name": "박무진",
    "source": "高校之神",
    "work_id": "god_of_high_school",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "拳法",
-     "value": 94
+     "value": 63
     },
     {
      "label": "格斗",
-     "value": 36
+     "value": 66
     },
     {
      "label": "平衡",
-     "value": 60
+     "value": 58
     },
     {
      "label": "手艺",
-     "value": 50
+     "value": 53
     },
     {
      "label": "专注",
-     "value": 43
+     "value": 54
     },
     {
      "label": "察言",
-     "value": 76
+     "value": 63
     }
    ],
-   "total": 139,
+   "total": 119,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -946,30 +946,30 @@
    "stats": [
     {
      "label": "拳法",
-     "value": 92
+     "value": 56
     },
     {
      "label": "擂台",
-     "value": 86
+     "value": 62
     },
     {
      "label": "腿法",
-     "value": 80
+     "value": 39
     },
     {
      "label": "亲和",
-     "value": 37
+     "value": 52
     },
     {
      "label": "分寸",
-     "value": 38
+     "value": 52
     },
     {
      "label": "义气",
-     "value": 29
+     "value": 50
     }
    ],
-   "total": 156,
+   "total": 104,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -985,30 +985,30 @@
    "stats": [
     {
      "label": "擂台",
-     "value": 33
+     "value": 57
     },
     {
      "label": "拳法",
-     "value": 55
+     "value": 50
     },
     {
      "label": "腿法",
-     "value": 60
+     "value": 43
     },
     {
      "label": "应变",
-     "value": 97
+     "value": 61
     },
     {
      "label": "计算",
-     "value": 88
+     "value": 70
     },
     {
      "label": "洞察",
-     "value": 44
+     "value": 47
     }
    ],
-   "total": 167,
+   "total": 109,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1028,26 +1028,26 @@
     },
     {
      "label": "腿法",
-     "value": 30
+     "value": 50
     },
     {
      "label": "谈判",
-     "value": 42
+     "value": 51
     },
     {
      "label": "记忆",
-     "value": 83
+     "value": 59
     },
     {
      "label": "布局",
-     "value": 65
+     "value": 53
     },
     {
      "label": "专注",
-     "value": 88
+     "value": 61
     }
    ],
-   "total": 187,
+   "total": 104,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1063,30 +1063,30 @@
    "stats": [
     {
      "label": "力量",
-     "value": 58
+     "value": 45
     },
     {
      "label": "擂台",
-     "value": 90
+     "value": 63
     },
     {
      "label": "爆发力",
-     "value": 55
+     "value": 46
     },
     {
      "label": "耐力",
-     "value": 91
+     "value": 67
     },
     {
      "label": "直觉",
-     "value": 52
+     "value": 39
     },
     {
      "label": "计算",
-     "value": 38
+     "value": 50
     }
    ],
-   "total": 162,
+   "total": 103,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1102,30 +1102,30 @@
    "stats": [
     {
      "label": "拳法",
-     "value": 42
+     "value": 51
     },
     {
      "label": "腿法",
-     "value": 89
+     "value": 59
     },
     {
      "label": "擂台",
-     "value": 73
+     "value": 52
     },
     {
      "label": "爆发力",
-     "value": 88
+     "value": 65
     },
     {
      "label": "耐力",
-     "value": 50
+     "value": 42
     },
     {
      "label": "直觉",
-     "value": 77
+     "value": 41
     }
    ],
-   "total": 113,
+   "total": 103,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1141,30 +1141,30 @@
    "stats": [
     {
      "label": "力量",
-     "value": 58
+     "value": 39
     },
     {
      "label": "拳法",
-     "value": 77
+     "value": 52
     },
     {
      "label": "踢技",
-     "value": 98
+     "value": 65
     },
     {
      "label": "擂台",
-     "value": 60
+     "value": 48
     },
     {
      "label": "通感",
-     "value": 28
+     "value": 53
     },
     {
      "label": "预兆",
-     "value": 83
+     "value": 68
     }
    ],
-   "total": 103,
+   "total": 108,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1180,30 +1180,30 @@
    "stats": [
     {
      "label": "踢技",
-     "value": 82
+     "value": 63
     },
     {
      "label": "擂台",
-     "value": 39
+     "value": 51
     },
     {
      "label": "格斗",
-     "value": 35
+     "value": 53
     },
     {
      "label": "腿法",
-     "value": 58
+     "value": 46
     },
     {
      "label": "手艺",
-     "value": 49
+     "value": 48
     },
     {
      "label": "平衡",
-     "value": 51
+     "value": 48
     }
    ],
-   "total": 110,
+   "total": 103,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1219,30 +1219,30 @@
    "stats": [
     {
      "label": "腿法",
-     "value": 38
+     "value": 50
     },
     {
      "label": "擂台",
-     "value": 58
+     "value": 55
     },
     {
      "label": "拳法",
-     "value": 90
+     "value": 59
     },
     {
      "label": "分寸",
-     "value": 28
+     "value": 56
     },
     {
      "label": "说服",
-     "value": 70
+     "value": 41
     },
     {
      "label": "察言",
-     "value": 84
+     "value": 70
     }
    ],
-   "total": 176,
+   "total": 110,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -1258,15 +1258,15 @@
    "stats": [
     {
      "label": "力量",
-     "value": 32
+     "value": 44
     },
     {
      "label": "腿法",
-     "value": 55
+     "value": 39
     },
     {
      "label": "格斗",
-     "value": 94
+     "value": 75
     },
     {
      "label": "擂台",
@@ -1274,14 +1274,14 @@
     },
     {
      "label": "义气",
-     "value": 50
+     "value": 57
     },
     {
      "label": "气场",
-     "value": 97
+     "value": 71
     }
    ],
-   "total": 84,
+   "total": 109,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -1297,30 +1297,30 @@
    "stats": [
     {
      "label": "格斗",
-     "value": 75
+     "value": 41
     },
     {
      "label": "拳法",
-     "value": 32
+     "value": 49
     },
     {
      "label": "察言",
-     "value": 98
+     "value": 75
     },
     {
      "label": "气场",
-     "value": 90
+     "value": 71
     },
     {
      "label": "说服",
-     "value": 63
+     "value": 53
     },
     {
      "label": "抗压",
-     "value": 55
+     "value": 41
     }
    ],
-   "total": 130,
+   "total": 110,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -1336,30 +1336,30 @@
    "stats": [
     {
      "label": "变身",
-     "value": 76
+     "value": 95
     },
     {
      "label": "库洛牌",
-     "value": 68
+     "value": 92
     },
     {
      "label": "封印",
-     "value": 76
+     "value": 78
     },
     {
      "label": "察言",
-     "value": 96
+     "value": 99
     },
     {
      "label": "分寸",
-     "value": 40
+     "value": 91
     },
     {
      "label": "说服",
-     "value": 96
+     "value": 99
     }
    ],
-   "total": 154,
+   "total": 185,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -1375,30 +1375,30 @@
    "stats": [
     {
      "label": "魔杖",
-     "value": 48
+     "value": 64
     },
     {
      "label": "库洛牌",
-     "value": 46
+     "value": 71
     },
     {
      "label": "友情",
-     "value": 85
+     "value": 97
     },
     {
      "label": "变身",
-     "value": 68
+     "value": 74
     },
     {
      "label": "平衡",
-     "value": 47
+     "value": 65
     },
     {
      "label": "手法",
-     "value": 83
+     "value": 91
     }
    ],
-   "total": 167,
+   "total": 154,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1414,30 +1414,30 @@
    "stats": [
     {
      "label": "库洛牌",
-     "value": 73
+     "value": 65
     },
     {
      "label": "变身",
-     "value": 51
+     "value": 63
     },
     {
      "label": "封印",
-     "value": 83
+     "value": 92
     },
     {
      "label": "胆识",
-     "value": 54
+     "value": 62
     },
     {
      "label": "压迫感",
-     "value": 44
+     "value": 77
     },
     {
      "label": "耐力",
-     "value": 90
+     "value": 88
     }
    ],
-   "total": 69,
+   "total": 149,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1453,30 +1453,30 @@
    "stats": [
     {
      "label": "封印",
-     "value": 70
+     "value": 59
     },
     {
      "label": "魔杖",
-     "value": 82
+     "value": 94
     },
     {
      "label": "库洛牌",
-     "value": 84
+     "value": 93
     },
     {
      "label": "友情",
-     "value": 52
+     "value": 59
     },
     {
      "label": "记忆",
-     "value": 68
+     "value": 77
     },
     {
      "label": "布局",
-     "value": 71
+     "value": 64
     }
    ],
-   "total": 126,
+   "total": 149,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1488,34 +1488,34 @@
    "name": "月",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔杖",
-     "value": 53
+     "value": 63
     },
     {
      "label": "封印",
-     "value": 46
+     "value": 66
     },
     {
      "label": "封印牌",
-     "value": 88
+     "value": 70
     },
     {
      "label": "变身",
-     "value": 93
+     "value": 76
     },
     {
      "label": "沉稳",
-     "value": 79
+     "value": 57
     },
     {
      "label": "韧性",
-     "value": 47
+     "value": 56
     }
    ],
-   "total": 68,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1527,34 +1527,34 @@
    "name": "木之本桃矢",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "封印牌",
-     "value": 25
+     "value": 63
     },
     {
      "label": "变身",
-     "value": 25
+     "value": 51
     },
     {
      "label": "友情",
-     "value": 69
+     "value": 59
     },
     {
      "label": "库洛牌",
-     "value": 80
+     "value": 61
     },
     {
      "label": "计算",
-     "value": 85
+     "value": 75
     },
     {
      "label": "记忆",
-     "value": 90
+     "value": 74
     }
    ],
-   "total": 88,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1566,34 +1566,34 @@
    "name": "月城雪兔",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "封印",
-     "value": 84
+     "value": 73
     },
     {
      "label": "库洛牌",
-     "value": 57
+     "value": 58
     },
     {
      "label": "变身",
-     "value": 27
+     "value": 66
     },
     {
      "label": "爆发力",
-     "value": 95
+     "value": 70
     },
     {
      "label": "直觉",
-     "value": 75
+     "value": 64
     },
     {
      "label": "气势",
-     "value": 48
+     "value": 51
     }
    ],
-   "total": 137,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1605,34 +1605,34 @@
    "name": "松本真树",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "友情",
-     "value": 96
+     "value": 70
     },
     {
      "label": "魔杖",
-     "value": 75
+     "value": 52
     },
     {
      "label": "封印牌",
-     "value": 67
+     "value": 50
     },
     {
      "label": "恢复",
-     "value": 27
+     "value": 59
     },
     {
      "label": "沉稳",
-     "value": 68
+     "value": 56
     },
     {
      "label": "执念",
-     "value": 88
+     "value": 82
     }
    ],
-   "total": 160,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -1644,34 +1644,34 @@
    "name": "三原千春",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "变身",
-     "value": 40
+     "value": 55
     },
     {
      "label": "封印牌",
-     "value": 94
-    },
-    {
-     "label": "封印",
      "value": 77
     },
     {
+     "label": "封印",
+     "value": 56
+    },
+    {
      "label": "魔杖",
-     "value": 91
+     "value": 74
     },
     {
      "label": "气势",
-     "value": 78
+     "value": 63
     },
     {
      "label": "压迫感",
-     "value": 27
+     "value": 53
     }
    ],
-   "total": 92,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -1683,34 +1683,34 @@
    "name": "柳泽奈绪子",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "封印牌",
-     "value": 74
+     "value": 56
     },
     {
      "label": "友情",
-     "value": 63
+     "value": 49
     },
     {
      "label": "魔杖",
-     "value": 83
+     "value": 81
     },
     {
      "label": "应变",
-     "value": 55
+     "value": 64
     },
     {
      "label": "洞察",
-     "value": 46
+     "value": 55
     },
     {
      "label": "计算",
-     "value": 95
+     "value": 73
     }
    ],
-   "total": 61,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -1722,34 +1722,34 @@
    "name": "佐々木利佳",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "封印",
-     "value": 39
+     "value": 66
     },
     {
      "label": "魔杖",
-     "value": 67
+     "value": 52
     },
     {
      "label": "库洛牌",
-     "value": 54
+     "value": 60
     },
     {
      "label": "友情",
-     "value": 89
+     "value": 76
     },
     {
      "label": "耐力",
-     "value": 25
+     "value": 66
     },
     {
      "label": "爆发力",
-     "value": 96
+     "value": 68
     }
    ],
-   "total": 154,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -1761,34 +1761,34 @@
    "name": "木之本藤隆",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "库洛牌",
-     "value": 83
+     "value": 65
     },
     {
      "label": "封印",
-     "value": 25
+     "value": 63
     },
     {
      "label": "变身",
-     "value": 29
-    },
-    {
-     "label": "节奏",
-     "value": 92
-    },
-    {
-     "label": "手艺",
      "value": 49
     },
     {
+     "label": "节奏",
+     "value": 85
+    },
+    {
+     "label": "手艺",
+     "value": 59
+    },
+    {
      "label": "手法",
-     "value": 65
+     "value": 57
     }
    ],
-   "total": 63,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -1800,34 +1800,34 @@
    "name": "木之本抚子",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "封印牌",
-     "value": 83
+     "value": 74
     },
     {
      "label": "库洛牌",
-     "value": 88
+     "value": 73
     },
     {
      "label": "记忆",
-     "value": 63
+     "value": 54
     },
     {
      "label": "谈判",
-     "value": 34
+     "value": 57
     },
     {
      "label": "布局",
-     "value": 63
+     "value": 57
     },
     {
      "label": "节奏",
-     "value": 71
+     "value": 67
     }
    ],
-   "total": 76,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -1839,34 +1839,34 @@
    "name": "李苺铃",
    "source": "魔卡少女樱",
    "work_id": "cardcaptor_sakura",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "友情",
-     "value": 47
-    },
-    {
-     "label": "库洛牌",
-     "value": 87
-    },
-    {
-     "label": "魔杖",
-     "value": 43
-    },
-    {
-     "label": "封印",
-     "value": 40
-    },
-    {
-     "label": "节奏",
      "value": 50
     },
     {
+     "label": "库洛牌",
+     "value": 63
+    },
+    {
+     "label": "魔杖",
+     "value": 66
+    },
+    {
+     "label": "封印",
+     "value": 62
+    },
+    {
+     "label": "节奏",
+     "value": 62
+    },
+    {
      "label": "精细",
-     "value": 97
+     "value": 81
     }
    ],
-   "total": 94,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -1882,30 +1882,30 @@
    "stats": [
     {
      "label": "飞行",
-     "value": 67
+     "value": 78
     },
     {
      "label": "魔女",
-     "value": 87
+     "value": 99
     },
     {
      "label": "独立",
-     "value": 43
+     "value": 81
     },
     {
      "label": "黑猫",
-     "value": 66
+     "value": 85
     },
     {
      "label": "手法",
-     "value": 35
+     "value": 87
     },
     {
      "label": "精细",
-     "value": 83
+     "value": 92
     }
    ],
-   "total": 195,
+   "total": 174,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -1917,34 +1917,34 @@
    "name": "吉吉",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "飞行",
-     "value": 53
+     "value": 72
     },
     {
      "label": "魔女",
-     "value": 46
+     "value": 73
     },
     {
      "label": "独立",
-     "value": 43
+     "value": 70
     },
     {
      "label": "黑猫",
-     "value": 96
+     "value": 81
     },
     {
      "label": "说服",
-     "value": 84
+     "value": 80
     },
     {
      "label": "分寸",
-     "value": 75
+     "value": 74
     }
    ],
-   "total": 179,
+   "total": 150,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -1956,11 +1956,11 @@
    "name": "柯奇丽",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "飞行",
-     "value": 38
+     "value": 74
     },
     {
      "label": "扫帚",
@@ -1968,22 +1968,22 @@
     },
     {
      "label": "快递",
-     "value": 28
+     "value": 65
     },
     {
      "label": "黑猫",
-     "value": 55
+     "value": 67
     },
     {
      "label": "平衡",
-     "value": 66
+     "value": 73
     },
     {
      "label": "手法",
-     "value": 72
+     "value": 69
     }
    ],
-   "total": 108,
+   "total": 146,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -1995,34 +1995,34 @@
    "name": "欧琪诺",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "扫帚",
-     "value": 91
+     "value": 85
     },
     {
      "label": "魔女",
-     "value": 75
+     "value": 62
     },
     {
      "label": "黑猫",
-     "value": 40
+     "value": 62
     },
     {
      "label": "计算",
-     "value": 80
+     "value": 64
     },
     {
      "label": "谈判",
-     "value": 32
+     "value": 60
     },
     {
      "label": "洞察",
-     "value": 64
+     "value": 67
     }
    ],
-   "total": 83,
+   "total": 133,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2034,34 +2034,34 @@
    "name": "蜻蜓",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "扫帚",
-     "value": 98
+     "value": 84
     },
     {
      "label": "独立",
-     "value": 53
+     "value": 65
     },
     {
      "label": "胆识",
-     "value": 72
+     "value": 49
     },
     {
      "label": "压迫感",
-     "value": 97
+     "value": 75
     },
     {
      "label": "耐力",
-     "value": 28
+     "value": 67
     },
     {
      "label": "计算",
-     "value": 46
+     "value": 59
     }
    ],
-   "total": 135,
+   "total": 133,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2073,34 +2073,34 @@
    "name": "先辈魔女",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "独立",
-     "value": 61
+     "value": 52
     },
     {
      "label": "飞行",
-     "value": 53
+     "value": 66
     },
     {
      "label": "快递",
-     "value": 32
+     "value": 61
     },
     {
      "label": "精细",
-     "value": 91
+     "value": 68
     },
     {
      "label": "手艺",
-     "value": 87
+     "value": 80
     },
     {
      "label": "察言",
-     "value": 38
+     "value": 59
     }
    ],
-   "total": 91,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2112,34 +2112,34 @@
    "name": "阿索诺",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔女",
-     "value": 34
+     "value": 59
     },
     {
      "label": "飞行",
-     "value": 91
+     "value": 71
     },
     {
      "label": "扫帚",
-     "value": 54
+     "value": 64
     },
     {
      "label": "快递",
-     "value": 90
+     "value": 73
     },
     {
      "label": "直觉",
-     "value": 52
+     "value": 49
     },
     {
      "label": "气势",
-     "value": 40
+     "value": 53
     }
    ],
-   "total": 102,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2151,34 +2151,34 @@
    "name": "福雄",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "独立",
-     "value": 61
+     "value": 49
     },
     {
      "label": "飞行",
-     "value": 80
+     "value": 53
     },
     {
      "label": "快递",
-     "value": 86
+     "value": 88
     },
     {
      "label": "节奏",
-     "value": 65
+     "value": 49
     },
     {
      "label": "专注",
-     "value": 57
+     "value": 59
     },
     {
      "label": "手艺",
-     "value": 51
+     "value": 61
     }
    ],
-   "total": 108,
+   "total": 120,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2190,34 +2190,34 @@
    "name": "乌露丝拉",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔女",
-     "value": 41
+     "value": 61
     },
     {
      "label": "快递",
-     "value": 76
+     "value": 50
     },
     {
      "label": "静观",
-     "value": 26
+     "value": 49
     },
     {
      "label": "预兆",
-     "value": 93
+     "value": 79
     },
     {
      "label": "隐秘",
-     "value": 93
+     "value": 72
     },
     {
      "label": "胆识",
-     "value": 55
+     "value": 60
     }
    ],
-   "total": 79,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -2229,34 +2229,34 @@
    "name": "多拉",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "扫帚",
-     "value": 34
+     "value": 52
     },
     {
      "label": "魔女",
-     "value": 75
+     "value": 63
     },
     {
      "label": "黑猫",
-     "value": 80
+     "value": 58
     },
     {
      "label": "恢复",
-     "value": 69
+     "value": 49
     },
     {
      "label": "韧性",
-     "value": 92
+     "value": 83
     },
     {
      "label": "感知",
-     "value": 67
+     "value": 52
     }
    ],
-   "total": 193,
+   "total": 119,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -2268,34 +2268,34 @@
    "name": "玛琪",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "黑猫",
-     "value": 33
+     "value": 51
     },
     {
      "label": "扫帚",
-     "value": 95
+     "value": 76
     },
     {
      "label": "魔女",
-     "value": 88
+     "value": 64
     },
     {
      "label": "胆识",
-     "value": 30
+     "value": 58
     },
     {
      "label": "爆发力",
-     "value": 26
+     "value": 56
     },
     {
      "label": "耐力",
-     "value": 40
+     "value": 63
     }
    ],
-   "total": 168,
+   "total": 123,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -2307,34 +2307,34 @@
    "name": "莉莉",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "飞行",
-     "value": 73
+     "value": 59
     },
     {
      "label": "扫帚",
-     "value": 47
+     "value": 54
     },
     {
      "label": "快递",
-     "value": 29
+     "value": 63
     },
     {
      "label": "黑猫",
-     "value": 25
+     "value": 49
     },
     {
      "label": "耐力",
-     "value": 87
+     "value": 80
     },
     {
      "label": "直觉",
-     "value": 86
+     "value": 81
     }
    ],
-   "total": 157,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -2346,34 +2346,34 @@
    "name": "凯特",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "快递",
-     "value": 47
+     "value": 61
     },
     {
      "label": "扫帚",
-     "value": 68
+     "value": 62
     },
     {
      "label": "飞行",
-     "value": 75
+     "value": 51
     },
     {
      "label": "魔女",
-     "value": 86
+     "value": 82
     },
     {
      "label": "气场",
-     "value": 87
+     "value": 82
     },
     {
      "label": "义气",
-     "value": 62
+     "value": 53
     }
    ],
-   "total": 142,
+   "total": 130,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -2385,34 +2385,34 @@
    "name": "杰夫",
    "source": "魔女宅急便",
    "work_id": "kikis_delivery_service",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "飞行",
-     "value": 43
+     "value": 55
     },
     {
      "label": "快递",
-     "value": 75
+     "value": 64
     },
     {
      "label": "独立",
-     "value": 89
+     "value": 66
     },
     {
      "label": "胆识",
-     "value": 63
+     "value": 62
     },
     {
      "label": "爆发力",
-     "value": 98
+     "value": 76
     },
     {
      "label": "耐力",
-     "value": 80
+     "value": 54
     }
    ],
-   "total": 114,
+   "total": 126,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2428,30 +2428,30 @@
    "stats": [
     {
      "label": "防守",
-     "value": 34
+     "value": 80
     },
     {
      "label": "投篮",
-     "value": 68
+     "value": 76
     },
     {
      "label": "传球",
-     "value": 35
+     "value": 70
     },
     {
      "label": "团队",
-     "value": 87
+     "value": 99
     },
     {
      "label": "气势",
-     "value": 58
+     "value": 78
     },
     {
      "label": "爆发力",
-     "value": 96
+     "value": 99
     }
    ],
-   "total": 62,
+   "total": 167,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2467,7 +2467,7 @@
    "stats": [
     {
      "label": "搭档",
-     "value": 66
+     "value": 67
     },
     {
      "label": "防守",
@@ -2475,22 +2475,22 @@
     },
     {
      "label": "传球",
-     "value": 33
-    },
-    {
-     "label": "感知",
      "value": 63
     },
     {
+     "label": "感知",
+     "value": 74
+    },
+    {
      "label": "预兆",
-     "value": 96
+     "value": 82
     },
     {
      "label": "爆发力",
-     "value": 37
+     "value": 69
     }
    ],
-   "total": 187,
+   "total": 140,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2506,30 +2506,30 @@
    "stats": [
     {
      "label": "防守",
-     "value": 62
+     "value": 61
     },
     {
      "label": "团队",
-     "value": 91
+     "value": 79
     },
     {
      "label": "执念",
-     "value": 70
-    },
-    {
-     "label": "忍耐",
-     "value": 45
-    },
-    {
-     "label": "恢复",
      "value": 54
     },
     {
+     "label": "忍耐",
+     "value": 66
+    },
+    {
+     "label": "恢复",
+     "value": 49
+    },
+    {
      "label": "隐秘",
-     "value": 77
+     "value": 64
     }
    ],
-   "total": 98,
+   "total": 124,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2545,30 +2545,30 @@
    "stats": [
     {
      "label": "搭档",
-     "value": 88
+     "value": 72
     },
     {
      "label": "投篮",
-     "value": 35
+     "value": 52
     },
     {
      "label": "韧性",
-     "value": 44
+     "value": 55
     },
     {
      "label": "抗压",
-     "value": 67
+     "value": 52
     },
     {
      "label": "沉稳",
-     "value": 73
+     "value": 52
     },
     {
      "label": "静观",
-     "value": 49
+     "value": 51
     }
    ],
-   "total": 162,
+   "total": 111,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2580,34 +2580,34 @@
    "name": "小金井慎二",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "防守",
-     "value": 29
+     "value": 51
     },
     {
      "label": "传球",
-     "value": 61
+     "value": 65
     },
     {
      "label": "搭档",
-     "value": 64
+     "value": 62
     },
     {
      "label": "通感",
-     "value": 91
+     "value": 68
     },
     {
      "label": "隐秘",
-     "value": 92
+     "value": 78
     },
     {
      "label": "压迫感",
-     "value": 62
+     "value": 59
     }
    ],
-   "total": 108,
+   "total": 128,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -2619,34 +2619,34 @@
    "name": "土田聡史",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "防守",
-     "value": 28
+     "value": 64
     },
     {
      "label": "传球",
-     "value": 47
+     "value": 61
     },
     {
      "label": "搭档",
-     "value": 90
+     "value": 81
     },
     {
      "label": "抗压",
-     "value": 62
+     "value": 51
     },
     {
      "label": "沉稳",
-     "value": 67
+     "value": 57
     },
     {
      "label": "韧性",
-     "value": 87
+     "value": 72
     }
    ],
-   "total": 112,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -2658,34 +2658,34 @@
    "name": "伊月俊",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "防守",
-     "value": 83
+     "value": 81
     },
     {
      "label": "团队",
-     "value": 53
+     "value": 50
     },
     {
      "label": "平衡",
-     "value": 34
+     "value": 51
     },
     {
      "label": "手艺",
-     "value": 84
+     "value": 82
     },
     {
      "label": "专注",
-     "value": 38
+     "value": 58
     },
     {
      "label": "察言",
-     "value": 42
+     "value": 65
     }
    ],
-   "total": 74,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -2697,34 +2697,34 @@
    "name": "水户部凛之助",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "搭档",
-     "value": 96
+     "value": 81
     },
     {
      "label": "视线诱导",
-     "value": 27
+     "value": 61
     },
     {
      "label": "防守",
-     "value": 53
+     "value": 60
     },
     {
      "label": "投篮",
-     "value": 82
+     "value": 87
     },
     {
      "label": "察言",
-     "value": 36
+     "value": 59
     },
     {
      "label": "义气",
-     "value": 39
+     "value": 63
     }
    ],
-   "total": 109,
+   "total": 137,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -2736,34 +2736,34 @@
    "name": "笠松幸男",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "投篮",
-     "value": 78
+     "value": 49
     },
     {
      "label": "团队",
-     "value": 88
+     "value": 64
     },
     {
      "label": "视线诱导",
-     "value": 63
+     "value": 65
     },
     {
      "label": "应变",
-     "value": 82
+     "value": 66
     },
     {
      "label": "计算",
-     "value": 79
+     "value": 58
     },
     {
      "label": "洞察",
-     "value": 30
+     "value": 52
     }
    ],
-   "total": 101,
+   "total": 118,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -2775,34 +2775,34 @@
    "name": "黄瀬凉太",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "防守",
-     "value": 25
+     "value": 55
     },
     {
      "label": "团队",
-     "value": 26
+     "value": 65
     },
     {
      "label": "感知",
-     "value": 60
+     "value": 55
     },
     {
      "label": "隐秘",
-     "value": 93
+     "value": 73
     },
     {
      "label": "静观",
-     "value": 39
+     "value": 66
     },
     {
      "label": "压迫感",
-     "value": 86
+     "value": 83
     }
    ],
-   "total": 140,
+   "total": 132,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -2814,34 +2814,34 @@
    "name": "绿间真太郎",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "投篮",
-     "value": 93
+     "value": 72
     },
     {
      "label": "搭档",
-     "value": 86
+     "value": 68
     },
     {
      "label": "耐力",
-     "value": 62
+     "value": 60
     },
     {
      "label": "爆发力",
-     "value": 47
+     "value": 52
     },
     {
      "label": "胆识",
-     "value": 26
+     "value": 61
     },
     {
      "label": "谈判",
-     "value": 26
+     "value": 67
     }
    ],
-   "total": 69,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -2853,34 +2853,34 @@
    "name": "高尾和成",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "视线诱导",
-     "value": 28
+     "value": 50
     },
     {
      "label": "防守",
-     "value": 89
+     "value": 74
     },
     {
      "label": "投篮",
-     "value": 53
+     "value": 63
     },
     {
      "label": "传球",
-     "value": 48
+     "value": 57
     },
     {
      "label": "手法",
-     "value": 46
+     "value": 61
     },
     {
      "label": "节奏",
-     "value": 96
+     "value": 69
     }
    ],
-   "total": 138,
+   "total": 125,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -2892,34 +2892,34 @@
    "name": "桃井五月",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "投篮",
-     "value": 91
+     "value": 83
     },
     {
      "label": "传球",
-     "value": 25
+     "value": 64
     },
     {
      "label": "团队",
-     "value": 53
+     "value": 52
     },
     {
      "label": "搭档",
-     "value": 91
+     "value": 75
     },
     {
      "label": "应变",
-     "value": 62
+     "value": 64
     },
     {
      "label": "洞察",
-     "value": 46
+     "value": 66
     }
    ],
-   "total": 57,
+   "total": 135,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -2931,34 +2931,34 @@
    "name": "青峰大辉",
    "source": "黑子的篮球",
    "work_id": "kuroko_no_basuke",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "视线诱导",
-     "value": 51
+     "value": 58
     },
     {
      "label": "投篮",
-     "value": 82
+     "value": 75
     },
     {
      "label": "团队",
-     "value": 92
+     "value": 78
     },
     {
      "label": "胆识",
-     "value": 27
+     "value": 60
     },
     {
      "label": "直觉",
-     "value": 37
+     "value": 66
     },
     {
      "label": "谈判",
-     "value": 29
+     "value": 63
     }
    ],
-   "total": 121,
+   "total": 133,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -2974,30 +2974,30 @@
    "stats": [
     {
      "label": "正义",
-     "value": 41
+     "value": 70
     },
     {
      "label": "手枪",
-     "value": 73
+     "value": 85
     },
     {
      "label": "机智",
-     "value": 95
+     "value": 99
     },
     {
      "label": "恢复",
-     "value": 37
+     "value": 70
     },
     {
      "label": "执念",
-     "value": 72
+     "value": 71
     },
     {
      "label": "忍耐",
-     "value": 89
+     "value": 92
     }
    ],
-   "total": 115,
+   "total": 162,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -3009,34 +3009,34 @@
    "name": "一只耳",
    "source": "黑猫警长",
    "work_id": "hei_mao_jing_zhang",
-   "rarity": "稀有",
+   "rarity": "史诗",
    "stats": [
     {
      "label": "机智",
-     "value": 59
+     "value": 69
     },
     {
      "label": "警长",
-     "value": 44
+     "value": 70
     },
     {
      "label": "义气",
-     "value": 89
+     "value": 87
     },
     {
      "label": "亲和",
-     "value": 93
+     "value": 81
     },
     {
      "label": "气场",
-     "value": 40
+     "value": 68
     },
     {
      "label": "执念",
-     "value": 59
+     "value": 62
     }
    ],
-   "total": 66,
+   "total": 146,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -3048,34 +3048,34 @@
    "name": "白猫班长",
    "source": "黑猫警长",
    "work_id": "hei_mao_jing_zhang",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "老鼠",
-     "value": 60
+     "value": 58
     },
     {
      "label": "警长",
-     "value": 87
+     "value": 66
     },
     {
      "label": "破案",
-     "value": 61
-    },
-    {
-     "label": "爆发力",
-     "value": 61
-    },
-    {
-     "label": "耐力",
      "value": 63
     },
     {
+     "label": "爆发力",
+     "value": 59
+    },
+    {
+     "label": "耐力",
+     "value": 62
+    },
+    {
      "label": "直觉",
-     "value": 82
+     "value": 78
     }
    ],
-   "total": 95,
+   "total": 129,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -3087,11 +3087,11 @@
    "name": "红裤兔",
    "source": "黑猫警长",
    "work_id": "hei_mao_jing_zhang",
-   "rarity": "普通",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "破案",
-     "value": 33
+     "value": 50
     },
     {
      "label": "警长",
@@ -3099,22 +3099,22 @@
     },
     {
      "label": "老鼠",
-     "value": 51
+     "value": 66
     },
     {
      "label": "胆识",
-     "value": 38
+     "value": 56
     },
     {
      "label": "直觉",
-     "value": 36
+     "value": 59
     },
     {
      "label": "谈判",
-     "value": 77
+     "value": 49
     }
    ],
-   "total": 107,
+   "total": 121,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -3130,30 +3130,30 @@
    "stats": [
     {
      "label": "警长",
-     "value": 88
-    },
-    {
-     "label": "手枪",
      "value": 69
     },
     {
+     "label": "手枪",
+     "value": 45
+    },
+    {
      "label": "破案",
-     "value": 80
+     "value": 44
     },
     {
      "label": "机智",
-     "value": 77
+     "value": 48
     },
     {
      "label": "专注",
-     "value": 36
+     "value": 43
     },
     {
      "label": "节奏",
-     "value": 95
+     "value": 57
     }
    ],
-   "total": 195,
+   "total": 102,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -3169,30 +3169,30 @@
    "stats": [
     {
      "label": "努力",
-     "value": 95
+     "value": 97
     },
     {
      "label": "魔导书",
-     "value": 63
+     "value": 72
     },
     {
      "label": "体术",
-     "value": 28
+     "value": 70
     },
     {
      "label": "精细",
-     "value": 85
+     "value": 90
     },
     {
      "label": "手艺",
-     "value": 48
+     "value": 70
     },
     {
      "label": "说服",
-     "value": 35
+     "value": 75
     }
    ],
-   "total": 56,
+   "total": 158,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -3208,30 +3208,30 @@
    "stats": [
     {
      "label": "体术",
-     "value": 43
+     "value": 68
     },
     {
      "label": "努力",
-     "value": 26
+     "value": 69
     },
     {
      "label": "魔导书",
-     "value": 62
+     "value": 77
     },
     {
      "label": "耐力",
-     "value": 93
+     "value": 82
     },
     {
      "label": "压迫感",
-     "value": 86
+     "value": 85
     },
     {
      "label": "胆识",
-     "value": 45
+     "value": 75
     }
    ],
-   "total": 137,
+   "total": 152,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -3243,34 +3243,34 @@
    "name": "夜见介大",
    "source": "黑色五叶草",
    "work_id": "black_clover",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔导书",
-     "value": 84
+     "value": 76
     },
     {
      "label": "体术",
-     "value": 96
+     "value": 84
     },
     {
      "label": "努力",
-     "value": 51
+     "value": 49
     },
     {
      "label": "节奏",
-     "value": 64
+     "value": 63
     },
     {
      "label": "专注",
-     "value": 28
+     "value": 63
     },
     {
      "label": "手艺",
-     "value": 27
+     "value": 58
     }
    ],
-   "total": 134,
+   "total": 131,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -3282,34 +3282,34 @@
    "name": "诺艾尔·希尔巴",
    "source": "黑色五叶草",
    "work_id": "black_clover",
-   "rarity": "史诗",
+   "rarity": "稀有",
    "stats": [
     {
      "label": "魔导书",
-     "value": 87
+     "value": 75
     },
     {
      "label": "努力",
-     "value": 51
+     "value": 58
     },
     {
      "label": "体术",
-     "value": 69
+     "value": 52
     },
     {
      "label": "应变",
-     "value": 98
+     "value": 71
     },
     {
      "label": "记忆",
-     "value": 30
+     "value": 59
     },
     {
      "label": "计算",
-     "value": 46
+     "value": 66
     }
    ],
-   "total": 192,
+   "total": 127,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,
@@ -3325,30 +3325,30 @@
    "stats": [
     {
      "label": "魔法",
-     "value": 35
+     "value": 50
     },
     {
      "label": "努力",
-     "value": 28
+     "value": 46
     },
     {
      "label": "骑士团",
-     "value": 96
+     "value": 57
     },
     {
      "label": "体术",
-     "value": 74
+     "value": 51
     },
     {
      "label": "察言",
-     "value": 82
+     "value": 60
     },
     {
      "label": "分寸",
-     "value": 27
+     "value": 51
     }
    ],
-   "total": 191,
+   "total": 105,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 5,
@@ -3364,30 +3364,30 @@
    "stats": [
     {
      "label": "体术",
-     "value": 57
+     "value": 46
     },
     {
      "label": "骑士团",
-     "value": 77
+     "value": 45
     },
     {
      "label": "努力",
-     "value": 54
+     "value": 57
     },
     {
      "label": "魔法",
-     "value": 87
+     "value": 75
     },
     {
      "label": "耐力",
-     "value": 38
+     "value": 54
     },
     {
      "label": "爆发力",
-     "value": 92
+     "value": 61
     }
    ],
-   "total": 174,
+   "total": 113,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 6,
@@ -3403,30 +3403,30 @@
    "stats": [
     {
      "label": "体术",
-     "value": 29
+     "value": 55
     },
     {
      "label": "魔导书",
-     "value": 40
+     "value": 54
     },
     {
      "label": "努力",
-     "value": 91
+     "value": 71
     },
     {
      "label": "韧性",
-     "value": 98
+     "value": 60
     },
     {
      "label": "沉稳",
-     "value": 61
+     "value": 54
     },
     {
      "label": "抗压",
-     "value": 33
+     "value": 48
     }
    ],
-   "total": 88,
+   "total": 114,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 7,
@@ -3442,30 +3442,30 @@
    "stats": [
     {
      "label": "骑士团",
-     "value": 80
+     "value": 56
     },
     {
      "label": "灭魔",
-     "value": 73
+     "value": 48
     },
     {
      "label": "魔法",
-     "value": 93
+     "value": 67
     },
     {
      "label": "说服",
-     "value": 60
+     "value": 52
     },
     {
      "label": "义气",
-     "value": 75
+     "value": 51
     },
     {
      "label": "沉稳",
-     "value": 89
+     "value": 76
     }
    ],
-   "total": 80,
+   "total": 117,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 8,
@@ -3481,30 +3481,30 @@
    "stats": [
     {
      "label": "魔法",
-     "value": 78
+     "value": 40
     },
     {
      "label": "体术",
-     "value": 34
+     "value": 46
     },
     {
      "label": "气势",
-     "value": 69
+     "value": 40
     },
     {
      "label": "耐力",
-     "value": 57
+     "value": 45
     },
     {
      "label": "谈判",
-     "value": 88
+     "value": 61
     },
     {
      "label": "应变",
-     "value": 46
+     "value": 52
     }
    ],
-   "total": 140,
+   "total": 95,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 9,
@@ -3520,30 +3520,30 @@
    "stats": [
     {
      "label": "骑士团",
-     "value": 76
+     "value": 45
     },
     {
      "label": "魔导书",
-     "value": 25
+     "value": 53
     },
     {
      "label": "计算",
-     "value": 67
+     "value": 52
     },
     {
      "label": "应变",
-     "value": 73
+     "value": 55
     },
     {
      "label": "洞察",
-     "value": 31
+     "value": 53
     },
     {
      "label": "手艺",
-     "value": 86
+     "value": 63
     }
    ],
-   "total": 94,
+   "total": 107,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 0,
@@ -3559,30 +3559,30 @@
    "stats": [
     {
      "label": "努力",
-     "value": 79
+     "value": 45
     },
     {
      "label": "灭魔",
-     "value": 83
+     "value": 60
     },
     {
      "label": "洞察",
-     "value": 36
+     "value": 47
     },
     {
      "label": "应变",
-     "value": 91
+     "value": 57
     },
     {
      "label": "计算",
-     "value": 62
+     "value": 46
     },
     {
      "label": "精细",
-     "value": 28
+     "value": 41
     }
    ],
-   "total": 148,
+   "total": 99,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 1,
@@ -3598,30 +3598,30 @@
    "stats": [
     {
      "label": "努力",
-     "value": 36
+     "value": 57
     },
     {
      "label": "魔法",
-     "value": 40
+     "value": 53
     },
     {
      "label": "魔导书",
-     "value": 58
+     "value": 48
     },
     {
      "label": "灭魔",
-     "value": 97
+     "value": 67
     },
     {
      "label": "气场",
-     "value": 28
+     "value": 55
     },
     {
      "label": "说服",
-     "value": 53
+     "value": 39
     }
    ],
-   "total": 112,
+   "total": 106,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 2,
@@ -3637,30 +3637,30 @@
    "stats": [
     {
      "label": "魔导书",
-     "value": 93
+     "value": 64
     },
     {
      "label": "灭魔",
-     "value": 61
+     "value": 44
     },
     {
      "label": "体术",
-     "value": 59
+     "value": 40
     },
     {
      "label": "骑士团",
-     "value": 49
+     "value": 39
     },
     {
      "label": "爆发力",
-     "value": 38
+     "value": 43
     },
     {
      "label": "直觉",
-     "value": 88
+     "value": 62
     }
    ],
-   "total": 82,
+   "total": 97,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 3,
@@ -3676,30 +3676,30 @@
    "stats": [
     {
      "label": "骑士团",
-     "value": 41
+     "value": 46
     },
     {
      "label": "灭魔",
-     "value": 57
+     "value": 51
     },
     {
      "label": "魔法",
-     "value": 64
+     "value": 57
     },
     {
      "label": "胆识",
-     "value": 90
+     "value": 72
     },
     {
      "label": "直觉",
-     "value": 85
+     "value": 71
     },
     {
      "label": "应变",
-     "value": 48
+     "value": 50
     }
    ],
-   "total": 71,
+   "total": 116,
    "image": {
     "sprite": "sprite-01.webp",
     "col": 4,

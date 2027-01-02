@@ -1919,6 +1919,130 @@ def cg_feedback_review(payload: dict, cat_token: str = Cookie(default="")) -> JS
     return JSONResponse({"ok": True, "item": _cg_fb_view(target, qq, True)})
 
 
+# ==================== 卡牌抽卡存档（登录玩家存服务器，游客只存本地） ====================
+
+_CG_SAVE_DIR = os.path.join(_NEWBOT_DIR, "assets", "cardgame", "web_saves")
+_CG_SAVE_LOCK = threading.Lock()
+
+
+def _cg_save_path(qq: int) -> str:
+    return os.path.join(_CG_SAVE_DIR, f"{int(qq)}.json")
+
+
+def _cg_int(v, lo: int, hi: int, default: int = 0) -> int:
+    try:
+        n = int(v)
+    except (TypeError, ValueError):
+        return default
+    return max(lo, min(hi, n))
+
+
+def _cg_sanitize_state(raw):
+    """只保留卡牌存档需要的字段并限制大小，防止脏数据写进服务器"""
+    if not isinstance(raw, dict):
+        return None
+    packs_raw = raw.get("packs") if isinstance(raw.get("packs"), dict) else {}
+    free_raw = raw.get("free") if isinstance(raw.get("free"), dict) else {}
+    state = {
+        "v": 1,
+        "yarn": _cg_int(raw.get("yarn"), 0, 10 ** 9),
+        "packs": {k: _cg_int(packs_raw.get(k), 0, 10 ** 6)
+                  for k in ("normal", "big", "rare")},
+        "free": {k: _cg_int(free_raw.get(k), 0, 10 ** 15)
+                 for k in ("normal", "big", "rare")},
+    }
+    owned = {}
+    owned_raw = raw.get("owned") if isinstance(raw.get("owned"), dict) else {}
+    for cid, val in owned_raw.items():
+        if len(owned) >= 10000:
+            break
+        cid = str(cid)[:100]
+        if cid and val:
+            owned[cid] = 1
+    state["owned"] = owned
+
+    history = []
+    for h in (raw.get("history") if isinstance(raw.get("history"), list) else [])[:20]:
+        if not isinstance(h, dict):
+            continue
+        items = []
+        for it in (h.get("items") if isinstance(h.get("items"), list) else [])[:6]:
+            if not isinstance(it, dict):
+                continue
+            items.append({
+                "n": str(it.get("n", ""))[:64],
+                "r": str(it.get("r", ""))[:16],
+                "dup": bool(it.get("dup")),
+                "gain": _cg_int(it.get("gain"), 0, 1000),
+            })
+        history.append({
+            "t": _cg_int(h.get("t"), 0, 10 ** 15),
+            "type": str(h.get("type", ""))[:16],
+            "items": items,
+        })
+    state["history"] = history
+
+    feedback = []
+    for f in (raw.get("feedback") if isinstance(raw.get("feedback"), list) else [])[:60]:
+        if not isinstance(f, dict):
+            continue
+        feedback.append({
+            "t": _cg_int(f.get("t"), 0, 10 ** 15),
+            "type": str(f.get("type", ""))[:32],
+            "card": str(f.get("card", ""))[:64],
+            "text": str(f.get("text", ""))[:500],
+            "sent": bool(f.get("sent")),
+        })
+    state["feedback"] = feedback
+    return state
+
+
+def _cg_load_save(qq: int):
+    path = _cg_save_path(qq)
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return None
+    if not isinstance(data, dict) or not isinstance(data.get("state"), dict):
+        return None
+    return data
+
+
+@app.get("/api/cardgame/state")
+def cardgame_state_get(cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    with _CG_SAVE_LOCK:
+        item = _cg_load_save(qq)
+    if not item:
+        return JSONResponse({"ok": True, "state": None, "updated_at": 0})
+    return JSONResponse({"ok": True, "state": item.get("state"),
+                         "updated_at": float(item.get("updated_at", 0) or 0)})
+
+
+@app.post("/api/cardgame/state")
+def cardgame_state_save(payload: dict, cat_token: str = Cookie(default="")) -> JSONResponse:
+    qq = _auth_qq(cat_token)
+    if qq is None:
+        return JSONResponse({"ok": False, "msg": "未登录喵"}, status_code=401)
+    state = _cg_sanitize_state(payload.get("state"))
+    if state is None:
+        return JSONResponse({"ok": False, "msg": "存档格式不对喵"}, status_code=400)
+    now = time.time()
+    with _CG_SAVE_LOCK:
+        os.makedirs(_CG_SAVE_DIR, exist_ok=True)
+        path = _cg_save_path(qq)
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"state": state, "updated_at": now}, f, ensure_ascii=False)
+        os.replace(tmp, path)
+    return JSONResponse({"ok": True, "updated_at": now})
+
+
 # ==================== 猜谜题库修正（仅管理员） ====================
 
 _GUESS_FIX = {

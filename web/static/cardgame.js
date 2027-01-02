@@ -37,11 +37,32 @@
   // 没有出自任何作品的卡（比如主播本人）就别显示空书名号
   const srcText = (s) => (s ? `《${esc(s)}》` : '暂无作品');
 
-  // ==================== 本地存档 ====================
+  // ==================== 本地存档 + 服务器存档 ====================
+  // 登录玩家：存档存服务器（按 QQ），本地保留一份镜像；游客：只存本地 localStorage
   let ownerKey = 'guest';
   let S = null;
+  let localRev = 0;
+  const serverSync = {
+    enabled: false, key: '', ready: false, loading: false,
+    dirty: false, timer: null, inflight: false, again: false,
+    needsReload: false,
+  };
 
-  function lsKey() { return LS_PREFIX + ownerKey; }
+  function lsKey(k) { return LS_PREFIX + (k || ownerKey); }
+  function metaKey(k) { return lsKey(k) + ':meta'; }
+  function isLoggedOwner(k) { return /^qq\d+$/.test(k || ownerKey); }
+
+  function hasLocalSave(k) {
+    try { return localStorage.getItem(lsKey(k)) != null; } catch (e) { return false; }
+  }
+
+  function readMeta(k) {
+    try { return JSON.parse(localStorage.getItem(metaKey(k)) || 'null') || {}; } catch (e) { return {}; }
+  }
+
+  function writeMeta(obj, k) {
+    try { localStorage.setItem(metaKey(k), JSON.stringify(obj)); } catch (e) { /* ignore */ }
+  }
 
   function defState() {
     const now = Date.now();
@@ -57,9 +78,7 @@
     };
   }
 
-  function load() {
-    let raw = null;
-    try { raw = JSON.parse(localStorage.getItem(lsKey()) || 'null'); } catch (e) { raw = null; }
+  function normalizeState(raw) {
     const base = defState();
     if (!raw || typeof raw !== 'object') return base;
     const st = Object.assign(base, raw);
@@ -72,9 +91,208 @@
     return st;
   }
 
-  function save() {
-    try { localStorage.setItem(lsKey(), JSON.stringify(S)); } catch (e) { /* 空间满了就算了 */ }
+  function load(k) {
+    let raw = null;
+    try { raw = JSON.parse(localStorage.getItem(lsKey(k)) || 'null'); } catch (e) { raw = null; }
+    return normalizeState(raw);
   }
+
+  function writeLocal(st, k) {
+    try { localStorage.setItem(lsKey(k), JSON.stringify(st)); } catch (e) { /* 空间满了就算了 */ }
+  }
+
+  function save() {
+    localRev++;
+    writeLocal(S);
+    if (serverSync.enabled && serverSync.key === ownerKey) {
+      serverSync.dirty = true;
+      const meta = readMeta(ownerKey);
+      meta.dirty = 1;
+      writeMeta(meta, ownerKey);
+      if (serverSync.ready) schedulePush();
+    }
+  }
+
+  // 合并本地存档和服务器存档：收藏取并集，历史/反馈去重合并
+  // addResources=true（本地从未同步过，属于老存档迁移）时毛线球和卡包相加，否则取较大值防重复
+  function mergeStates(localRaw, serverRaw, addResources) {
+    const a = normalizeState(localRaw);
+    const b = normalizeState(serverRaw);
+    const out = defState();
+    out.yarn = addResources ? (a.yarn + b.yarn) : Math.max(a.yarn, b.yarn);
+    PACK_ORDER.forEach((t) => {
+      out.packs[t] = addResources ? (a.packs[t] + b.packs[t]) : Math.max(a.packs[t], b.packs[t]);
+      const anchors = [Number(a.free[t]) || 0, Number(b.free[t]) || 0].filter((v) => v > 0);
+      out.free[t] = anchors.length ? Math.min(...anchors) : Date.now();
+    });
+    out.owned = Object.assign({}, b.owned, a.owned);
+    const seenH = new Set();
+    out.history = [];
+    [...a.history, ...b.history].forEach((h) => {
+      const key = JSON.stringify(h);
+      if (!seenH.has(key)) { seenH.add(key); out.history.push(h); }
+    });
+    out.history.sort((x, y) => (Number(y.t) || 0) - (Number(x.t) || 0));
+    out.history = out.history.slice(0, 20);
+    const seenF = new Set();
+    out.feedback = [];
+    [...b.feedback, ...a.feedback].forEach((f) => {
+      const key = JSON.stringify(f);
+      if (!seenF.has(key)) { seenF.add(key); out.feedback.push(f); }
+    });
+    out.feedback = out.feedback.slice(-60);
+    return out;
+  }
+
+  async function fetchServerState() {
+    const resp = await fetch('/api/cardgame/state', { cache: 'no-store' });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok || !data.ok) throw new Error(data.msg || ('HTTP ' + resp.status));
+    return data;
+  }
+
+  async function postServerState(st) {
+    const resp = await fetch('/api/cardgame/state', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ state: st }),
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok || !data.ok) throw new Error(data.msg || ('HTTP ' + resp.status));
+    return data;
+  }
+
+  function schedulePush(delay) {
+    if (!serverSync.enabled || !serverSync.ready || !serverSync.key) return;
+    clearTimeout(serverSync.timer);
+    const k = serverSync.key;
+    serverSync.timer = setTimeout(() => { pushNow(k); }, delay == null ? 300 : delay);
+  }
+
+  async function pushNow(k) {
+    if (!serverSync.enabled || !serverSync.key || serverSync.key !== k || !serverSync.ready) return;
+    if (serverSync.inflight) { serverSync.again = true; return; }
+    serverSync.inflight = true;
+    const revAtSend = localRev;
+    let ok = false;
+    try {
+      await postServerState(S);
+      ok = true;
+      if (serverSync.key === k) {
+        const meta = readMeta(k);
+        meta.lastSync = Date.now();
+        meta.dirty = localRev !== revAtSend ? 1 : 0;
+        writeMeta(meta, k);
+        serverSync.dirty = localRev !== revAtSend;
+      }
+    } catch (e) {
+      if (serverSync.key === k) serverSync.dirty = true;
+    } finally {
+      serverSync.inflight = false;
+      if (serverSync.again) {
+        serverSync.again = false;
+        schedulePush(120);
+      } else if (ok && serverSync.dirty) {
+        schedulePush(100);
+      }
+    }
+  }
+
+  async function loadServerSave(k, hadLocal, revAtStart) {
+    try {
+      const data = await fetchServerState();
+      if (ownerKey !== k) return;
+      const meta = readMeta(k);
+      const serverState = data && data.state ? data.state : null;
+      const localChanged = localRev !== revAtStart;
+      const unsynced = hadLocal && (!meta.lastSync || meta.dirty);
+      let next;
+      let needUpload = false;
+      if (serverState) {
+        if (unsynced || localChanged) {
+          // 首次把本地老存档并入服务器时资源相加；离线改动/加载期间操作只做保守合并
+          next = mergeStates(S, serverState, !meta.lastSync && !meta.dirty);
+          needUpload = true;
+        } else {
+          next = normalizeState(serverState);
+        }
+      } else {
+        next = normalizeState(S);
+        needUpload = true;
+      }
+      S = next;
+      writeLocal(S, k);
+      renderAll();
+      serverSync.enabled = true;
+      serverSync.key = k;
+      serverSync.ready = true;
+      serverSync.loading = false;
+      serverSync.needsReload = false;
+      if (needUpload) {
+        serverSync.dirty = true;
+        const m = readMeta(k);
+        m.dirty = 1;
+        writeMeta(m, k);
+        schedulePush(0);
+      } else {
+        writeMeta(Object.assign({}, meta, { lastSync: Date.now(), dirty: 0 }), k);
+        serverSync.dirty = false;
+      }
+    } catch (e) {
+      if (ownerKey !== k) return;
+      // 拉取失败：先用本地继续玩，联网后再同步
+      serverSync.enabled = true;
+      serverSync.key = k;
+      serverSync.ready = true;
+      serverSync.loading = false;
+      serverSync.needsReload = true;
+      serverSync.dirty = true;
+      const m = readMeta(k);
+      m.dirty = 1;
+      writeMeta(m, k);
+      renderAll();
+    }
+  }
+
+  function beginServerSync(k) {
+    clearTimeout(serverSync.timer);
+    serverSync.enabled = true;
+    serverSync.key = k;
+    serverSync.ready = false;
+    serverSync.loading = true;
+    serverSync.dirty = false;
+    serverSync.inflight = false;
+    serverSync.again = false;
+    serverSync.needsReload = false;
+    const hadLocal = hasLocalSave(k);
+    const revAtStart = localRev;
+    loadServerSave(k, hadLocal, revAtStart);
+  }
+
+  function flushServerSave() {
+    if (!serverSync.enabled || !serverSync.ready || !serverSync.dirty || !S || !serverSync.key) return;
+    try {
+      const body = JSON.stringify({ state: S });
+      if (body.length > 60000) return; // keepalive 请求体上限
+      fetch('/api/cardgame/state', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body,
+        keepalive: true,
+      }).catch(() => {});
+    } catch (e) { /* ignore */ }
+  }
+
+  window.addEventListener('online', () => {
+    const k = serverSync.key;
+    if (!serverSync.enabled || !k) return;
+    if (serverSync.needsReload) beginServerSync(k);
+    else if (serverSync.ready && serverSync.dirty) schedulePush(0);
+  });
+  window.addEventListener('pagehide', flushServerSave);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') flushServerSave();
+  });
 
   // ==================== 卡池 ====================
   let poolState = 'idle';
@@ -1873,10 +2091,22 @@
     setOwner(key) {
       const k = key || 'guest';
       if (k === ownerKey && S) return;
+      clearTimeout(serverSync.timer);
+      serverSync.enabled = false;
+      serverSync.key = '';
+      serverSync.ready = false;
+      serverSync.loading = false;
+      serverSync.dirty = false;
+      serverSync.inflight = false;
+      serverSync.again = false;
+      serverSync.needsReload = false;
       ownerKey = k;
+      localRev = 0;
       S = load();
       vault.limit = 48;
       renderAll();
+      // 登录玩家从服务器拉存档；游客只用本地
+      if (isLoggedOwner(k)) beginServerSync(k);
     },
     show() {
       if (!S) S = load();

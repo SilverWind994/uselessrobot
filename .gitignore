@@ -69,3 +69,23 @@ archive/mybot/jsonFile/*
 
 # ===== 角色开包小游戏：抓取缓存与原始立绘（体积大，不入库） =====
 tools/pack_build/.cache/
+
+# ===== 临时目录与备份（不入库） =====
+TEMP/
+**/TEMP/
+*.bak
+# 打包中间产物
+docs/pack_game/_parts/
+
+# ===== 运行时用户数据与生成图（不入库） =====
+newbot/assets/ai_memory.json
+newbot/assets/ai_settings.json
+newbot/assets/player_names.json
+newbot/assets/feedback.json
+newbot/assets/cat_expedition/avatars/
+newbot/assets/cat_expedition/currency_log.jsonl
+newbot/assets/cat_expedition/relic_research_log.jsonl
+newbot/assets/cat_expedition/relics.json
+newbot/assets/cat_expedition/jobs/*.gif
+newbot/assets/ucml/ucml.json
+newbot/assets/*/guess_*.png

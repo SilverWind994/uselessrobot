@@ -221,9 +221,15 @@ def _relation_names(c):
             out.append(name)
     return out
 
-def _num_feedback(gv, av, close_diff):
+def _year_text(rec, key, unknown="不详"):
+    v = rec.get(key)
+    if _is_unknown(v):
+        return unknown
+    return f"约{v}" if rec.get(f"{key}_approx") else str(v)
+
+def _num_feedback(gv, av, close_diff, display_text=None):
     if _is_unknown(av) or _is_unknown(gv):
-        return _cross_cell(gv)
+        return _cross_cell(display_text if display_text is not None else gv)
     gv, av = int(gv), int(av)
     if gv == av:
         color = "green"
@@ -232,7 +238,7 @@ def _num_feedback(gv, av, close_diff):
     else:
         color = "red"
     arrow = "↑" if av > gv else ("↓" if av < gv else "")
-    return {"color": color, "text": str(gv), "arrow": arrow, "cross": False}
+    return {"color": color, "text": display_text if display_text is not None else str(gv), "arrow": arrow, "cross": False}
 
 def compute_feedback(guess: dict, answer: dict, version: str = "history") -> dict:
     fb = {}
@@ -274,8 +280,9 @@ def compute_feedback(guess: dict, answer: dict, version: str = "history") -> dic
             color = "red"
         fb["hometown"] = {"color": color, "text": _home_text(gv, gs), "arrow": "", "cross": False}
     # 生年 / 卒年
-    fb["birth"] = _num_feedback(guess.get("birth"), answer.get("birth"), YEAR_CLOSE_DIFF)
-    fb["death"] = _num_feedback(guess.get("death"), answer.get("death"), YEAR_CLOSE_DIFF)
+    # 生年 / 卒年（保留纯整数比较，推定年份展示为“约XXX”）
+    fb["birth"] = _num_feedback(guess.get("birth"), answer.get("birth"), YEAR_CLOSE_DIFF, _year_text(guess, "birth"))
+    fb["death"] = _num_feedback(guess.get("death"), answer.get("death"), YEAR_CLOSE_DIFF, _year_text(guess, "death"))
     # 参与著名事件（集合）
     gt = guess.get("events") or []
     at = answer.get("events") or []
@@ -581,9 +588,9 @@ def _hint_text(ans, level, version="history", hidden_cols=None):
         if "birth" not in hidden or "death" not in hidden:
             seg = []
             if "birth" not in hidden:
-                seg.append(f"生年 {ans.get('birth') or '不详'}")
+                seg.append(f"生年 {_year_text(ans, 'birth')}")
             if "death" not in hidden:
-                seg.append(f"卒年 {ans.get('death') or '不详'}")
+                seg.append(f"卒年 {_year_text(ans, 'death')}")
             parts.append("，".join(seg))
         if not parts:
             return "💡 提示 2/4：本局活跃时期、生年、卒年均被随机隐藏，没有可透露的信息。"
@@ -610,8 +617,8 @@ def _hint_text(ans, level, version="history", hidden_cols=None):
     return "💡 提示 4/4：" + "，".join(parts) + "。"
 
 def _answer_brief(ans):
-    b, d = ans.get("birth"), ans.get("death")
-    span = f"{b if b else '?'}—{d if d else '?'}"
+    b, d = _year_text(ans, "birth", "?"), _year_text(ans, "death", "?")
+    span = f"{b}—{d}"
     return (f"{ans['name']}（{_faction_text(ans)} / {ans['identity']} / {ans['gender']}，{span}，"
             f"{ans.get('hometown', '不详')}，结局：{ans.get('ending', '不详')}）")
 

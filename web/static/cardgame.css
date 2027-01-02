@@ -251,21 +251,25 @@
   font-size: calc(var(--cw, 186px) * .32); color: #ffe08a;
   text-shadow: 0 0 18px rgba(255, 215, 102, .85);
 }
-/* 一键全开：横向滑动卡列 + 卡背颜色/图标区分卡包类型 */
-.cg-slots.cg-carousel {
-  flex-wrap: nowrap; justify-content: flex-start; align-items: center;
-  width: 100%; box-sizing: border-box;
-  overflow-x: auto; overflow-y: hidden;
-  touch-action: pan-y; overscroll-behavior-x: contain;
-  cursor: grab;
-  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
-  padding: 12px calc(50% - var(--cw, 186px) / 2);
-  scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent;
+/* 一键全开：扇形卡阵（叠成扇形、拖动跟手、滑到中间自动翻开） + 卡背颜色/图标区分卡包类型 */
+.cg-slots.cg-fan {
+  display: block; position: relative;
+  width: 100%; height: calc(var(--cw, 186px) * 1.8 + 64px);
+  perspective: 1400px; perspective-origin: 50% 42%;
+  overflow: hidden; touch-action: pan-y;
+  cursor: grab; user-select: none; -webkit-user-select: none;
 }
-.cg-slots.cg-carousel.dragging { cursor: grabbing; scroll-snap-type: none; }
-.cg-slots.cg-carousel.dragging .cg-slot { pointer-events: none; }
-.cg-slots.cg-carousel .cg-slot { flex: 0 0 auto; scroll-snap-align: center; }
-.cg-slots.cg-carousel .cg-slot.dealt { transform: none; }
+.cg-slots.cg-fan.dragging { cursor: grabbing; }
+.cg-slots.cg-fan.dragging .cg-slot { pointer-events: none; }
+.cg-slots.cg-fan .cg-slot {
+  position: absolute; left: 50%; top: 50%;
+  margin-left: calc(var(--cw, 186px) / -2);
+  margin-top: calc(var(--cw, 186px) * -0.9);
+  transition: opacity .28s ease;
+  transition-delay: var(--delay, 0s);
+  will-change: transform;
+}
+.cg-slots.cg-fan .cg-slot.dealt { opacity: 1; }
 .cg-back.cg-back-normal {
   background:
     radial-gradient(circle at 50% 35%, rgba(167, 139, 250, .55), transparent 55%),

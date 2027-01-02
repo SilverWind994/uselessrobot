@@ -479,6 +479,14 @@
   let ovBulk = false;
   let ovPackTotal = 0;
 
+  // 一键全开：扇形卡阵状态（炉石手机版开包手感：拖动跟手、惯性、可来回滑）
+  const fan = {
+    pos: 0, vel: 0, target: null, dragging: false, moved: false, axis: '',
+    pointerId: -1, lastX: 0, lastT: 0, downX: 0, downY: 0,
+    spacing: 80, cw: 160, raf: 0, readyAt: 0,
+  };
+  let dragMoved = false;
+
   const later = (fn, ms) => { ovTimers.push(setTimeout(fn, ms)); };
   const clearTimers = () => { ovTimers.forEach(clearTimeout); ovTimers = []; };
 
@@ -548,7 +556,18 @@
       if (dragMoved) return;
       const el2 = event.target.closest('.cg-slot');
       if (!el2) return;
-      flipSlot(ovSlots.find((s) => s.el === el2));
+      const s = ovSlots.find((x) => x.el === el2);
+      if (!s) return;
+      if (ovBulk) {
+        // 点卡牌：把它滑到中间；未翻开且已在中间则直接翻开
+        const idx = ovSlots.indexOf(s);
+        fan.vel = 0;
+        fan.target = idx;
+        if (!s.flipped && ovState === 'reveal' && Math.abs(idx - fan.pos) < 0.52) flipSlot(s);
+        fanWake();
+        return;
+      }
+      flipSlot(s);
     });
     ov.flipAll.addEventListener('click', flipAll);
     ov.again.addEventListener('click', () => {
@@ -557,76 +576,165 @@
       startOpen(ovPackType);
     });
     ov.close.addEventListener('click', closeOverlay);
-    // 一键全开：滑到哪张就自动翻开哪张
-    ov.slots.addEventListener('scroll', () => {
-      if (!ovBulk || ovState !== 'reveal') return;
-      requestAnimationFrame(checkCarouselFlip);
-    }, { passive: true });
-    // 一键全开：触屏/鼠标按住左右滑动（touch-action: pan-y 让竖向滚动照常）
-    let drag = null;
-    let dragMoved = false;
-    ov.slots.addEventListener('pointerdown', (event) => {
-      if (!ovBulk || ovState !== 'reveal') return;
-      if (event.pointerType === 'mouse' && event.button !== 0) return;
-      drag = {
-        id: event.pointerId, x: event.clientX, y: event.clientY,
-        left: ov.slots.scrollLeft, axis: '', moved: false,
-      };
-      ov.slots.classList.add('dragging');
+    // 一键全开：扇形卡阵，按住左右拖动跟手，松手惯性/吸附，可随时往回滑
+    ov.slots.addEventListener('pointerdown', fanDown);
+    ov.slots.addEventListener('pointermove', fanMove);
+    ov.slots.addEventListener('pointerup', fanUp);
+    ov.slots.addEventListener('pointercancel', fanUp);
+    window.addEventListener('resize', () => {
+      if (ovBulk && ovSlots.length) layoutSlots();
     });
-    ov.slots.addEventListener('pointermove', (event) => {
-      if (!drag || event.pointerId !== drag.id) return;
-      const dx = event.clientX - drag.x;
-      const dy = event.clientY - drag.y;
-      if (!drag.axis) {
-        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
-        drag.axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
-        if (drag.axis === 'y') {
-          // 竖向滑动交给页面滚动，不抢手势
-          ov.slots.classList.remove('dragging');
-          drag = null;
-          return;
-        }
-        try { ov.slots.setPointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
-      }
-      drag.moved = true;
-      ov.slots.scrollLeft = drag.left - dx;
-      checkCarouselFlip();
-    });
-    const endDrag = (event) => {
-      if (!drag || event.pointerId !== drag.id) return;
-      const d = drag;
-      drag = null;
-      ov.slots.classList.remove('dragging');
-      try { ov.slots.releasePointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
-      if (d.moved) {
-        dragMoved = true;
-        setTimeout(() => { dragMoved = false; }, 80);
-        snapCarousel();
-      }
-      requestAnimationFrame(checkCarouselFlip);
-    };
-    ov.slots.addEventListener('pointerup', endDrag);
-    ov.slots.addEventListener('pointercancel', endDrag);
   }
 
-  // 松手后把最近的一张卡吸附到中间
-  function snapCarousel() {
-    if (!ovBulk || !ovSlots.length || !ov.slots) return;
-    const cr = ov.slots.getBoundingClientRect();
-    const mid = cr.left + cr.width / 2;
-    let best = null;
-    let bestD = Infinity;
-    ovSlots.forEach((s) => {
-      const r = s.el.getBoundingClientRect();
-      const d = Math.abs(r.left + r.width / 2 - mid);
-      if (d < bestD) { bestD = d; best = s; }
+  function fanStop() {
+    if (fan.raf) cancelAnimationFrame(fan.raf);
+    fan.raf = 0;
+    fan.dragging = false;
+    fan.moved = false;
+    fan.axis = '';
+    fan.vel = 0;
+    fan.target = null;
+    if (ov.slots) ov.slots.classList.remove('dragging');
+  }
+
+  function fanWake() {
+    if (!fan.raf) fan.raf = requestAnimationFrame(fanTick);
+  }
+
+  function fanClampPos(p) {
+    const n = ovSlots.length;
+    if (p < 0) return p * 0.35;
+    if (p > n - 1) return (n - 1) + (p - (n - 1)) * 0.35;
+    return p;
+  }
+
+  function fanRender() {
+    if (!ovBulk || !ovSlots.length) return;
+    ovSlots.forEach((s, i) => {
+      const d = i - fan.pos;
+      const ad = Math.abs(d);
+      const cd = Math.max(-5, Math.min(5, d));
+      const x = d * fan.spacing;
+      const y = Math.pow(Math.min(ad, 6), 1.3) * 5;
+      const rot = cd * 2.8;
+      const sc = Math.max(0.66, 1 - Math.min(ad, 4) * 0.075);
+      const z = -Math.min(ad, 6) * 46;
+      s.el.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, ${z.toFixed(1)}px) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+      s.el.style.zIndex = String(1000 - Math.round(ad * 10));
     });
-    if (!best) return;
-    const r = best.el.getBoundingClientRect();
-    const target = ov.slots.scrollLeft + (r.left + r.width / 2 - mid);
-    try { ov.slots.scrollTo({ left: target, behavior: 'smooth' }); }
-    catch (e) { ov.slots.scrollLeft = target; }
+  }
+
+  // 滑到卡阵中间的牌自动翻开（翻过的保持翻开，往回滑可回看）
+  function fanFlipCheck() {
+    if (ovState !== 'reveal' || performance.now() < fan.readyAt) return;
+    for (let i = 0; i < ovSlots.length; i += 1) {
+      const s = ovSlots[i];
+      if (!s.flipped && Math.abs(i - fan.pos) < 0.52) flipSlot(s);
+    }
+  }
+
+  function fanTick() {
+    fan.raf = 0;
+    if (!ovBulk || !ov.slots || !ovSlots.length) return;
+    const n = ovSlots.length;
+    if (!fan.dragging) {
+      if (fan.target !== null) {
+        const diff = fan.target - fan.pos;
+        if (Math.abs(diff) < 0.004) {
+          fan.pos = fan.target;
+          fan.target = null;
+          fan.vel = 0;
+        } else {
+          fan.pos += diff * 0.22;
+        }
+      } else if (Math.abs(fan.vel) > 0.0025) {
+        fan.pos = fanClampPos(fan.pos + fan.vel);
+        fan.vel *= 0.94;
+        if (fan.pos < 0 || fan.pos > n - 1) fan.vel *= 0.55;
+        if (Math.abs(fan.vel) <= 0.0025) {
+          fan.vel = 0;
+          fan.target = Math.max(0, Math.min(n - 1, Math.round(fanClampPos(fan.pos))));
+        }
+      } else {
+        const near = Math.max(0, Math.min(n - 1, Math.round(fanClampPos(fan.pos))));
+        if (Math.abs(near - fan.pos) > 0.0001) fan.pos = near;
+      }
+    }
+    fanRender();
+    fanFlipCheck();
+    const busy = fan.dragging || fan.target !== null || Math.abs(fan.vel) > 0.0025
+      || performance.now() < fan.readyAt;
+    if (busy) fan.raf = requestAnimationFrame(fanTick);
+  }
+
+  function fanDown(event) {
+    if (!ovBulk || (ovState !== 'reveal' && ovState !== 'done')) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    fan.dragging = true;
+    fan.moved = false;
+    fan.axis = '';
+    fan.pointerId = event.pointerId;
+    fan.lastX = event.clientX;
+    fan.lastT = performance.now();
+    fan.downX = event.clientX;
+    fan.downY = event.clientY;
+    fan.vel = 0;
+    fan.target = null;
+    ov.slots.classList.add('dragging');
+    fanWake();
+  }
+
+  function fanMove(event) {
+    if (!fan.dragging || event.pointerId !== fan.pointerId) return;
+    const dxTotal = event.clientX - fan.downX;
+    const dyTotal = event.clientY - fan.downY;
+    if (!fan.axis) {
+      if (Math.abs(dxTotal) < 6 && Math.abs(dyTotal) < 6) return;
+      fan.axis = Math.abs(dxTotal) >= Math.abs(dyTotal) ? 'x' : 'y';
+      if (fan.axis === 'y') {
+        // 竖向滑动交给页面滚动，不抢手势
+        fan.dragging = false;
+        ov.slots.classList.remove('dragging');
+        return;
+      }
+      try { ov.slots.setPointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
+    }
+    const now = performance.now();
+    const dx = event.clientX - fan.lastX;
+    const dt = Math.max(8, now - fan.lastT);
+    const dp = -dx / fan.spacing;
+    fan.pos = fanClampPos(fan.pos + dp);
+    fan.vel = fan.vel * 0.65 + (dp * (16 / dt)) * 0.35;
+    fan.lastX = event.clientX;
+    fan.lastT = now;
+    if (Math.abs(dxTotal) > 5) fan.moved = true;
+    fanRender();
+    fanFlipCheck();
+  }
+
+  function fanUp(event) {
+    if (!fan.dragging || (event && event.pointerId !== fan.pointerId)) return;
+    fan.dragging = false;
+    ov.slots.classList.remove('dragging');
+    if (event && event.pointerId != null) {
+      try { ov.slots.releasePointerCapture(event.pointerId); } catch (e) { /* 忽略 */ }
+    }
+    const n = ovSlots.length;
+    if (fan.moved) {
+      dragMoved = true;
+      setTimeout(() => { dragMoved = false; }, 80);
+      if (Math.abs(fan.vel) > 0.045) {
+        // 快速甩动保留惯性，自然减速后吸附最近一张
+        fan.vel = Math.max(-0.85, Math.min(0.85, fan.vel));
+      } else {
+        fan.vel = 0;
+        fan.target = Math.max(0, Math.min(n - 1, Math.round(fanClampPos(fan.pos))));
+      }
+    } else {
+      fan.vel = 0;
+      fan.target = Math.max(0, Math.min(n - 1, Math.round(fan.pos)));
+    }
+    fanWake();
   }
 
   // 「再开一包」按钮：翻完牌才出现；数量为 0 时直接禁用
@@ -873,6 +981,7 @@
   function showOverlay(type, results, opts) {
     ensureOverlay();
     clearTimers();
+    fanStop();
     ovBulk = !!(opts && opts.bulk);
     ovPackTotal = (opts && opts.packs) || 0;
     ovPackType = type;
@@ -881,14 +990,14 @@
     ovState = 'idle';
     ov.el.classList.remove('hidden');
     ov.stage.classList.remove('shake', 'shake-strong');
-    ov.slots.classList.toggle('cg-carousel', ovBulk);
+    ov.slots.classList.toggle('cg-fan', ovBulk);
     ov.slots.innerHTML = '';
     ov.summary.innerHTML = '';
     ov.close.textContent = '收下';
     ov.again.classList.add('hidden');
     fxClear();
     if (ovBulk) {
-      // 一键全开：不撕单个卡包，直接铺开整列卡背
+      // 一键全开：不撕单个卡包，直接铺开扇形卡阵
       ov.packWrap.classList.add('gone');
       ov.pack.classList.remove('tearing', 'torn');
       ov.flipAll.classList.add('hidden');
@@ -948,15 +1057,16 @@
 
   function layoutSlots() {
     if (ovBulk) {
-      // 横向滑动：卡片尺寸按窗口高度定，保证一屏能放下整张卡
+      // 扇形卡阵：卡片尺寸按窗口高度定，间距让约 5 张卡在一屏内叠成扇形
       const vh = window.innerHeight;
-      const ratio = vh < 620 ? 0.42 : (vh < 780 ? 0.50 : 0.60);
-      const cw = Math.max(116, Math.min(200, (vh * ratio) / 1.8));
+      const vw = window.innerWidth;
+      const ratio = vh < 620 ? 0.42 : (vh < 780 ? 0.50 : 0.58);
+      const cw = Math.max(112, Math.min(210, (vh * ratio) / 1.8));
       ov.slots.style.setProperty('--cw', `${cw.toFixed(0)}px`);
-      ovSlots.forEach((s) => {
-        s.el.style.setProperty('--ty', '0px');
-        s.el.style.setProperty('--rot', '0deg');
-      });
+      fan.cw = cw;
+      const span = Math.min(vw * 0.86, 760);
+      fan.spacing = Math.max(cw * 0.34, Math.min(cw * 0.64, (span - cw) / 4));
+      fanRender();
       return;
     }
     const n = ovSlots.length || 1;
@@ -996,6 +1106,15 @@
       ov.slots.appendChild(el);
       return { el, r, flipped: false };
     });
+    if (ovBulk) {
+      fan.pos = 0;
+      fan.vel = 0;
+      fan.target = null;
+      fan.dragging = false;
+      fan.moved = false;
+      fan.axis = '';
+      dragMoved = false;
+    }
     layoutSlots();
     requestAnimationFrame(() => requestAnimationFrame(() => {
       ovSlots.forEach((s) => s.el.classList.add('dealt'));
@@ -1007,8 +1126,10 @@
     ov.hint.classList.remove('hidden');
     ov.flipAll.classList.toggle('hidden', n <= 1);
     if (ovBulk) {
-      ov.hint.textContent = `左右滑动查看 · 滑到卡牌自动翻开 · 共 ${n} 张（卡背区分卡包类型）`;
-      later(checkCarouselFlip, 900);
+      ov.hint.textContent = `左右拖动翻牌 · 点卡牌查看 · 共 ${n} 张`;
+      fan.readyAt = performance.now() + 700;
+      fanRender();
+      fanWake();
       return;
     }
     const left = S.packs[ovPackType] || 0;
@@ -1017,18 +1138,6 @@
       : `正在翻开… · 剩余卡包 ${left} 个`;
     updateAgainBtn(false);
     if (n === 1) later(() => flipSlot(ovSlots[0]), 640);
-  }
-
-  // 一键全开：卡牌滑进可视区域（露出过半）就自动翻开
-  function checkCarouselFlip() {
-    if (!ovBulk || ovState !== 'reveal' || !ov.slots) return;
-    const cr = ov.slots.getBoundingClientRect();
-    ovSlots.forEach((s) => {
-      if (s.flipped) return;
-      const r = s.el.getBoundingClientRect();
-      const vis = Math.min(r.right, cr.right) - Math.max(r.left, cr.left);
-      if (vis >= r.width * 0.55) flipSlot(s);
-    });
   }
 
   function flipSlot(s) {
@@ -1041,6 +1150,10 @@
       if (f) f.innerHTML = frontHtml(s.r);
     }
     s.el.classList.add('flipped');
+    if (ovBulk) {
+      const done = ovSlots.filter((x) => x.flipped).length;
+      ov.hint.textContent = `左右拖动翻牌 · 已翻开 ${done} / ${ovSlots.length}`;
+    }
     const key = RARITY[s.r.card.rarity].key;
     const idx = RARITY_KEYS.indexOf(key);
     Sfx.flip(idx);
@@ -1094,13 +1207,14 @@
 
   function closeOverlay() {
     clearTimers();
+    fanStop();
     fxClear();
     ovState = 'hidden';
     ovBulk = false;
     ovPackTotal = 0;
     if (ov.el) ov.el.classList.add('hidden');
     ovSlots = [];
-    if (ov.slots) { ov.slots.innerHTML = ''; ov.slots.classList.remove('cg-carousel'); }
+    if (ov.slots) { ov.slots.innerHTML = ''; ov.slots.classList.remove('cg-fan', 'cg-carousel'); }
     if (ov.summary) ov.summary.innerHTML = '';
   }
 

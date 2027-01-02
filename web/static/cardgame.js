@@ -380,33 +380,87 @@
   }
 
   // ==================== 开包 ====================
+  let openBusy = false;
   async function startOpen(type) {
+    if (openBusy) return;
     if (poolState !== 'ready') { openMsg('卡池还在加载，稍等一下喵'); return; }
     if ((S.packs[type] || 0) <= 0) { openMsg('这个卡包已经开完了喵'); return; }
-    const p = PACKS[type];
-    S.packs[type] -= 1;
-    const results = [];
-    for (let i = 0; i < p.count; i += 1) {
-      const card = drawCard(p.min);
-      if (!card) continue;
-      const dup = (S.owned[card.id] || 0) > 0;
-      const gain = dup ? RARITY[card.rarity].yarn : 0;
-      if (dup) S.yarn += gain;
-      else S.owned[card.id] = 1;
-      results.push({ card, dup, gain });
+    openBusy = true;
+    try {
+      const p = PACKS[type];
+      S.packs[type] -= 1;
+      const results = [];
+      for (let i = 0; i < p.count; i += 1) {
+        const card = drawCard(p.min);
+        if (!card) continue;
+        const dup = (S.owned[card.id] || 0) > 0;
+        const gain = dup ? RARITY[card.rarity].yarn : 0;
+        if (dup) S.yarn += gain;
+        else S.owned[card.id] = 1;
+        results.push({ card, dup, gain });
+      }
+      results.sort((a, b) => RARITY_ORDER.indexOf(a.card.rarity) - RARITY_ORDER.indexOf(b.card.rarity));
+      S.history.unshift({
+        t: Date.now(),
+        type,
+        items: results.map((r) => ({ n: r.card.name, r: r.card.rarity, dup: r.dup, gain: r.gain })),
+      });
+      if (S.history.length > 20) S.history.length = 20;
+      save();
+      renderAll();
+      // 先把这一包要用的卡图落到本地，再开动画，避免翻牌时出现空白
+      await ensureSprites(results.map((r) => r.card));
+      showOverlay(type, results);
+    } finally {
+      openBusy = false;
     }
-    results.sort((a, b) => RARITY_ORDER.indexOf(a.card.rarity) - RARITY_ORDER.indexOf(b.card.rarity));
-    S.history.unshift({
-      t: Date.now(),
-      type,
-      items: results.map((r) => ({ n: r.card.name, r: r.card.rarity, dup: r.dup, gain: r.gain })),
-    });
-    if (S.history.length > 20) S.history.length = 20;
-    save();
-    renderAll();
-    // 先把这一包要用的卡图落到本地，再开动画，避免翻牌时出现空白
-    await ensureSprites(results.map((r) => r.card));
-    showOverlay(type, results);
+  }
+
+  // 一键全开：把所有卡包合到一起开，结果按卡包类型分组，卡背颜色/图标区分类型
+  async function startOpenAll() {
+    if (openBusy) return;
+    if (poolState !== 'ready') { openMsg('卡池还在加载，稍等一下喵'); return; }
+    const counts = {};
+    let totalPacks = 0;
+    PACK_ORDER.forEach((t) => { counts[t] = S.packs[t] || 0; totalPacks += counts[t]; });
+    if (totalPacks <= 0) { openMsg('没有可以开的卡包了喵'); return; }
+    openBusy = true;
+    try {
+      const results = [];
+      const now = Date.now();
+      PACK_ORDER.forEach((t) => {
+        const n = counts[t];
+        if (!n) return;
+        const p = PACKS[t];
+        for (let k = 0; k < n; k += 1) {
+          const packCards = [];
+          for (let i = 0; i < p.count; i += 1) {
+            const card = drawCard(p.min);
+            if (!card) continue;
+            const dup = (S.owned[card.id] || 0) > 0;
+            const gain = dup ? RARITY[card.rarity].yarn : 0;
+            if (dup) S.yarn += gain;
+            else S.owned[card.id] = 1;
+            packCards.push({ card, dup, gain, pack: t });
+          }
+          packCards.sort((a, b) => RARITY_ORDER.indexOf(a.card.rarity) - RARITY_ORDER.indexOf(b.card.rarity));
+          results.push(...packCards);
+          S.history.unshift({
+            t: now + k,
+            type: t,
+            items: packCards.map((r) => ({ n: r.card.name, r: r.card.rarity, dup: r.dup, gain: r.gain })),
+          });
+        }
+        S.packs[t] = 0;
+      });
+      if (S.history.length > 20) S.history.length = 20;
+      save();
+      renderAll();
+      await ensureSprites(results.map((r) => r.card));
+      showOverlay('', results, { bulk: true, packs: totalPacks });
+    } finally {
+      openBusy = false;
+    }
   }
 
   // ==================== 开包舞台 ====================
@@ -416,6 +470,8 @@
   let ovPackType = 'normal';
   let ovSlots = [];
   let ovTimers = [];
+  let ovBulk = false;
+  let ovPackTotal = 0;
 
   const later = (fn, ms) => { ovTimers.push(setTimeout(fn, ms)); };
   const clearTimers = () => { ovTimers.forEach(clearTimeout); ovTimers = []; };
@@ -489,10 +545,25 @@
     });
     ov.flipAll.addEventListener('click', flipAll);
     ov.again.addEventListener('click', () => {
-      if ((S.packs[ovPackType] || 0) <= 0) { ov.again.disabled = true; return; }
+      if (ovState !== 'done') return;
+      if ((S.packs[ovPackType] || 0) <= 0) { updateAgainBtn(true); return; }
       startOpen(ovPackType);
     });
     ov.close.addEventListener('click', closeOverlay);
+    // 一键全开：滑到哪张就自动翻开哪张
+    ov.slots.addEventListener('scroll', () => {
+      if (!ovBulk || ovState !== 'reveal') return;
+      requestAnimationFrame(checkCarouselFlip);
+    }, { passive: true });
+  }
+
+  // 「再开一包」按钮：翻完牌才出现；数量为 0 时直接禁用
+  function updateAgainBtn(show, forceDisabled) {
+    if (ovBulk) { ov.again.classList.add('hidden'); return; }
+    const left = S.packs[ovPackType] || 0;
+    ov.again.textContent = left > 0 ? `再开一包（剩 ${left}）` : '没有这个卡包了';
+    ov.again.disabled = !!forceDisabled || left <= 0;
+    if (show) ov.again.classList.remove('hidden');
   }
 
   // ---------- 音效（WebAudio 合成，零素材） ----------
@@ -727,29 +798,42 @@
     later(() => ov.stage.classList.remove('shake', 'shake-strong'), strong ? 760 : 520);
   }
 
-  function showOverlay(type, results) {
+  function showOverlay(type, results, opts) {
     ensureOverlay();
     clearTimers();
+    ovBulk = !!(opts && opts.bulk);
+    ovPackTotal = (opts && opts.packs) || 0;
     ovPackType = type;
     ovResults = results;
     ovSlots = [];
     ovState = 'idle';
     ov.el.classList.remove('hidden');
     ov.stage.classList.remove('shake', 'shake-strong');
+    ov.slots.classList.toggle('cg-carousel', ovBulk);
+    ov.slots.innerHTML = '';
+    ov.summary.innerHTML = '';
+    ov.close.textContent = '收下';
+    ov.again.classList.add('hidden');
+    fxClear();
+    if (ovBulk) {
+      // 一键全开：不撕单个卡包，直接铺开整列卡背
+      ov.packWrap.classList.add('gone');
+      ov.pack.classList.remove('tearing', 'torn');
+      ov.flipAll.classList.add('hidden');
+      ov.hint.classList.remove('hidden');
+      dealCards();
+      return;
+    }
     ov.packWrap.classList.remove('gone');
     ov.pack.classList.remove('tearing', 'torn');
     const topArt = packArtHtml(type);
     ov.pack.querySelector('.cg-pack-top').innerHTML = topArt;
     ov.pack.querySelector('.cg-pack-bottom').innerHTML = topArt;
-    ov.slots.innerHTML = '';
-    ov.summary.innerHTML = '';
     ov.hint.classList.remove('hidden');
-    ov.hint.textContent = '点击卡包撕开';
+    const leftNow = S.packs[ovPackType] || 0;
+    ov.hint.textContent = `点击卡包撕开 · 剩余卡包 ${leftNow} 个`;
     ov.flipAll.classList.add('hidden');
-    ov.again.classList.add('hidden');
-    ov.again.disabled = false;
-    ov.close.textContent = '收下';
-    fxClear();
+    updateAgainBtn(false);
     // 不点也会自动撕开，避免看起来“卡住没动画”
     later(tearPack, 1200);
   }
@@ -791,6 +875,18 @@
   }
 
   function layoutSlots() {
+    if (ovBulk) {
+      // 横向滑动：卡片尺寸按窗口高度定，保证一屏能放下整张卡
+      const vh = window.innerHeight;
+      const ratio = vh < 620 ? 0.42 : (vh < 780 ? 0.50 : 0.60);
+      const cw = Math.max(116, Math.min(200, (vh * ratio) / 1.8));
+      ov.slots.style.setProperty('--cw', `${cw.toFixed(0)}px`);
+      ovSlots.forEach((s) => {
+        s.el.style.setProperty('--ty', '0px');
+        s.el.style.setProperty('--rot', '0deg');
+      });
+      return;
+    }
     const n = ovSlots.length || 1;
     const narrow = window.innerWidth < 720;
     const perRow = narrow ? Math.min(n, 2) : Math.min(n, 3);
@@ -815,11 +911,15 @@
       const el = document.createElement('div');
       el.className = 'cg-slot';
       el.dataset.rarity = RARITY[r.card.rarity].key;
-      el.style.setProperty('--delay', `${i * 90}ms`);
+      const delay = ovBulk ? Math.min(i, 12) * 60 : i * 90;
+      el.style.setProperty('--delay', `${delay}ms`);
+      const back = ovBulk
+        ? `<div class="cg-face cg-back cg-back-${r.pack}"><span class="cg-back-icon">${PACKS[r.pack].icon}</span></div>`
+        : '<div class="cg-face cg-back">✦</div>';
       el.innerHTML = `<div class="cg-rays"></div>
         <div class="cg-slot-inner">
-          <div class="cg-face cg-back">✦</div>
-          <div class="cg-face cg-front">${frontHtml(r)}</div>
+          ${back}
+          <div class="cg-face cg-front">${ovBulk ? '' : frontHtml(r)}</div>
         </div>`;
       ov.slots.appendChild(el);
       return { el, r, flipped: false };
@@ -827,19 +927,47 @@
     layoutSlots();
     requestAnimationFrame(() => requestAnimationFrame(() => {
       ovSlots.forEach((s) => s.el.classList.add('dealt'));
-      ovSlots.forEach((s, i) => later(() => Sfx.deal(i), 120 + i * 90));
+      ovSlots.forEach((s, i) => {
+        if (i < 16) later(() => Sfx.deal(i), 120 + i * 90);
+      });
     }));
     const n = ovSlots.length;
     ov.hint.classList.remove('hidden');
-    ov.hint.textContent = n > 1 ? `点击卡牌翻开 · 共 ${n} 张` : '正在翻开…';
     ov.flipAll.classList.toggle('hidden', n <= 1);
-    ov.again.classList.remove('hidden');
+    if (ovBulk) {
+      ov.hint.textContent = `左右滑动查看 · 滑到卡牌自动翻开 · 共 ${n} 张（卡背区分卡包类型）`;
+      later(checkCarouselFlip, 900);
+      return;
+    }
+    const left = S.packs[ovPackType] || 0;
+    ov.hint.textContent = n > 1
+      ? `点击卡牌翻开 · 共 ${n} 张 · 剩余卡包 ${left} 个`
+      : `正在翻开… · 剩余卡包 ${left} 个`;
+    updateAgainBtn(false);
     if (n === 1) later(() => flipSlot(ovSlots[0]), 640);
+  }
+
+  // 一键全开：卡牌滑进可视区域（露出过半）就自动翻开
+  function checkCarouselFlip() {
+    if (!ovBulk || ovState !== 'reveal' || !ov.slots) return;
+    const cr = ov.slots.getBoundingClientRect();
+    ovSlots.forEach((s) => {
+      if (s.flipped) return;
+      const r = s.el.getBoundingClientRect();
+      const vis = Math.min(r.right, cr.right) - Math.max(r.left, cr.left);
+      if (vis >= r.width * 0.55) flipSlot(s);
+    });
   }
 
   function flipSlot(s) {
     if (!s || s.flipped || ovState !== 'reveal') return;
     s.flipped = true;
+    if (ovBulk && s.r && !s.frontDone) {
+      // 一键全开时卡面延迟到翻牌前再渲染，卡很多也不卡
+      s.frontDone = true;
+      const f = s.el.querySelector('.cg-front');
+      if (f) f.innerHTML = frontHtml(s.r);
+    }
     s.el.classList.add('flipped');
     const key = RARITY[s.r.card.rarity].key;
     const idx = RARITY_KEYS.indexOf(key);
@@ -850,12 +978,17 @@
     else if (idx === 3) { flash(false); shake(false); }
     const allFlipped = ovSlots.every((x) => x.flipped);
     ov.flipAll.classList.toggle('hidden', allFlipped);
-    if (allFlipped) later(finishReveal, idx >= 4 ? 1500 : 950);
+    if (allFlipped) {
+      // 全部翻开后立刻显示剩余数量，但等翻牌动画收尾完才允许再开
+      if (!ovBulk) updateAgainBtn(true, true);
+      later(finishReveal, idx >= 4 ? 1500 : 950);
+    }
   }
 
   function flipAll() {
     if (ovState !== 'reveal') return;
-    ovSlots.filter((s) => !s.flipped).forEach((s, i) => later(() => flipSlot(s), i * 170));
+    const step = ovBulk ? 60 : 170;
+    ovSlots.filter((s) => !s.flipped).forEach((s, i) => later(() => flipSlot(s), i * step));
   }
 
   function finishReveal() {
@@ -864,15 +997,25 @@
     ov.hint.classList.add('hidden');
     const newCount = ovResults.filter((r) => !r.dup).length;
     const yarn = ovResults.reduce((s, r) => s + r.gain, 0);
-    ov.summary.innerHTML = ovResults.map((r) => {
+    const chipOf = (r) => {
       const meta = RARITY[r.card.rarity];
       return `<span class="cg-sum-chip ${r.dup ? '' : 'new'}" style="color:${metaColor(meta)}">
         ${esc(r.card.name)} · ${meta.label}${r.dup ? ` · 🧶+${r.gain}` : ' · 新卡'}</span>`;
-    }).join('') + `<span class="cg-sum-chip new">共 ${newCount} 张新卡 · 毛线球 +${yarn}</span>`;
-    const left = S.packs[ovPackType] || 0;
-    ov.again.classList.remove('hidden');
-    ov.again.disabled = left <= 0;
-    ov.again.textContent = left > 0 ? `再开一包（剩 ${left}）` : '没有这个卡包了';
+    };
+    if (ovBulk) {
+      // 一键全开卡多，只列史诗及以上，其余合并成一条
+      const high = ovResults.filter((r) => RARITY_ORDER.indexOf(r.card.rarity) >= 2);
+      const rest = ovResults.length - high.length;
+      ov.summary.innerHTML = `<span class="cg-sum-chip new">共开 ${ovPackTotal} 包 · ${ovResults.length} 张卡 · 新卡 ${newCount} 张 · 毛线球 +${yarn}</span>`
+        + high.slice(0, 24).map(chipOf).join('')
+        + (high.length > 24 ? `<span class="cg-sum-chip">…还有 ${high.length - 24} 张史诗及以上</span>` : '')
+        + (rest > 0 ? `<span class="cg-sum-chip">其余 ${rest} 张普通/稀有</span>` : '');
+      updateAgainBtn(false);
+    } else {
+      ov.summary.innerHTML = ovResults.map(chipOf).join('')
+        + `<span class="cg-sum-chip new">共 ${newCount} 张新卡 · 毛线球 +${yarn}</span>`;
+      updateAgainBtn(true);
+    }
     ov.close.textContent = '收下';
     renderAll();
   }
@@ -881,9 +1024,11 @@
     clearTimers();
     fxClear();
     ovState = 'hidden';
+    ovBulk = false;
+    ovPackTotal = 0;
     if (ov.el) ov.el.classList.add('hidden');
     ovSlots = [];
-    if (ov.slots) ov.slots.innerHTML = '';
+    if (ov.slots) { ov.slots.innerHTML = ''; ov.slots.classList.remove('cg-carousel'); }
     if (ov.summary) ov.summary.innerHTML = '';
   }
 
@@ -949,6 +1094,12 @@
         <button class="btn ${n > 0 ? 'btn-primary' : 'btn-ghost'} btn-sm" data-open="${t}" type="button"${n > 0 ? '' : ' disabled'}>${n > 0 ? '撕开卡包' : '没有存货'}</button>
       </div>`;
     }).join('');
+    const allBtn = $('cg-open-all');
+    if (allBtn) {
+      const total = PACK_ORDER.reduce((sum, t) => sum + (S.packs[t] || 0), 0);
+      allBtn.textContent = total > 0 ? `一键全开（共 ${total} 包）` : '一键全开';
+      allBtn.disabled = total <= 0;
+    }
   }
 
   function renderHistory() {
@@ -1454,6 +1605,8 @@
         if (btn && !btn.disabled) startOpen(btn.dataset.open);
       });
     }
+    const openAllBtn = $('cg-open-all');
+    if (openAllBtn) openAllBtn.addEventListener('click', startOpenAll);
     const shop = $('cg-shop');
     if (shop) {
       shop.addEventListener('click', (event) => {

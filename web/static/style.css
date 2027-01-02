@@ -50,7 +50,7 @@ body {
 .brand-sub { color: var(--text-dim); font-size: 13px; letter-spacing: 2px; }
 
 /* 顶部导航：喵喵远征队 / 小游戏 / 个人 / 管理 */
-.main-nav { display: flex; gap: 6px; }
+.main-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
 .nav-tab {
   padding: 8px 16px;
   background: transparent;

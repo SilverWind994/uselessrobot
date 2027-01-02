@@ -316,6 +316,12 @@
     S.free[type] = now - (((now - anchor) % iv) + iv) % iv;
   }
 
+  function consumeFree(type, n, now) {
+    // 攒满后计时应当停住：领满时直接从现在开始整轮重新计时
+    if (n >= FREE_CAP) S.free[type] = now;
+    else resetFreeAnchor(type, now);
+  }
+
   function fmtLeft(ms) {
     const s = Math.max(0, Math.ceil(ms / 1000));
     const h = Math.floor(s / 3600);
@@ -356,7 +362,7 @@
     const n = freeAvailable(type);
     if (n <= 0) { gachaMsg('还没刷新好，再等等喵'); return; }
     S.packs[type] = (S.packs[type] || 0) + n;
-    resetFreeAnchor(type, Date.now());
+    consumeFree(type, n, Date.now());
     save();
     renderAll();
     gachaMsg(`领到 ${n} 个${PACKS[type].name}，去「抽卡」撕开吧喵`, true);
@@ -369,7 +375,7 @@
       const n = freeAvailable(t, now);
       if (n > 0) {
         S.packs[t] = (S.packs[t] || 0) + n;
-        resetFreeAnchor(t, now);
+        consumeFree(t, n, now);
         got += n;
       }
     });
